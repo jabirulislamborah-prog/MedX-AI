@@ -106,19 +106,6 @@ async function loadNotePages(subject) {
 // marker in the reader.
 const UNREADABLE_TOLERANCE = 0.02
 
-// Sources the owner chose to open even though the mechanical gate flags them.
-// This only lifts the refusal: the unreadable pages stay marked in the text and
-// stay counted in the catalog, so opening a source never hides what is missing.
-// Listed by name so the decision stays visible and reversible per source.
-const OPENED_BY_OWNER = new Set([
-  'Anaesthesia (Full Notes)',
-  'Forensic Medicine (Full Notes)',
-  'Microbiology (Full Notes)',
-  'Ophthalmology (Full Notes)',
-  'Orthopaedics (Full Notes)',
-  'Pathology (Full Notes)',
-])
-
 // Counted from the file itself, so the flag cannot drift away from what the
 // library actually contains after a repair.
 async function unresolvedPageCount(subject) {
@@ -149,8 +136,7 @@ export async function GET(request) {
       const notes = []
       for (const [name, item] of Object.entries(NOTES)) {
         const unresolved = await unresolvedPageCount(name)
-        const held = unresolved / item.pages > UNREADABLE_TOLERANCE
-        notes.push({ subject: name, pages: item.pages, kind: item.kind, held, opened: !held || OPENED_BY_OWNER.has(name), unresolved })
+        notes.push({ subject: name, pages: item.pages, kind: item.kind, held: unresolved / item.pages > UNREADABLE_TOLERANCE, unresolved })
       }
       cached.set('catalog', notes)
     }
@@ -165,8 +151,7 @@ export async function GET(request) {
     if (!Object.hasOwn(NOTES, subject)) return json({ error: 'Choose a valid notes subject.' }, 400)
     if (!isPublished) return json({ error: 'This text library is not published yet.' }, 403)
     const unresolved = await unresolvedPageCount(subject)
-    const held = unresolved / NOTES[subject].pages > UNREADABLE_TOLERANCE
-    if (held && !OPENED_BY_OWNER.has(subject)) {
+    if (unresolved / NOTES[subject].pages > UNREADABLE_TOLERANCE) {
       return json({
         error: `This source is held: ${unresolved} of ${NOTES[subject].pages} pages could not be read, which is above the ${UNREADABLE_TOLERANCE * 100}% review threshold.`,
       }, 403)

@@ -61,20 +61,23 @@ export default function CuratedLibraryPage() {
 
   const fullNotes = catalog.notes.filter(note => note.kind === 'full')
   const rapidNotes = catalog.notes.filter(note => note.kind === 'rapid')
-  const heldNotes = catalog.notes.filter(note => note.held)
+  const releasedNotes = catalog.notes.filter(note => note.held && note.releasedReason)
+  const heldNotes = catalog.notes.filter(note => note.held && !note.releasedReason)
   const partialNotes = catalog.notes.filter(note => !note.held && note.unresolved > 0)
   const percentOf = note => ((note.unresolved / note.pages) * 100).toFixed(1)
 
   // A source is held when OCR could not read enough of it. It is named here
   // with its count and ratio, so the reason is stated rather than implied, and
-  // nothing is served past the gate without the owner deciding to.
+  // nothing is served past the gate without the owner deciding to. A released
+  // source serves but keeps both its count and the reason it was opened.
   const renderSourceGroup = (title, notes) => notes.length === 0 ? null : (
     <div style={{ marginBottom: 16 }}>
       <h3 style={{ fontSize: '0.92rem', margin: '0 0 8px', color: '#A29BCC', fontWeight: 600 }}>{title}</h3>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
         {notes.map(note => {
           const reasons = []
-          if (note.held) reasons.push(`Held: ${note.unresolved} of ${note.pages} pages (${percentOf(note)}%) could not be read by OCR and need visual review.`)
+          if (note.held && note.releasedReason) reasons.push(`Opened by your decision: ${note.unresolved} of ${note.pages} pages (${percentOf(note)}%) could not be read and stay marked in the reader. ${note.releasedReason}`)
+          else if (note.held) reasons.push(`Held: ${note.unresolved} of ${note.pages} pages (${percentOf(note)}%) could not be read by OCR and need visual review.`)
           else if (note.unresolved > 0) reasons.push(`${note.unresolved} of ${note.pages} pages could not be read, usually a diagram with no text. Those pages stay marked in the reader.`)
           if (!catalog.published) reasons.push('Opens once the library is published.')
           return (
@@ -82,12 +85,13 @@ export default function CuratedLibraryPage() {
               type="button"
               className="btn btn-ghost btn-sm"
               key={note.subject}
-              disabled={note.held || !catalog.published}
+              disabled={(note.held && !note.releasedReason) || !catalog.published}
               title={reasons.join(' ') || undefined}
               onClick={() => loadNotePage(note.subject, 1)}
             >
               {note.subject} · {note.pages} pages
-              {note.held && <span style={{ color: '#FDCB6E' }}> · held ({note.unresolved} of {note.pages} pages, {percentOf(note)}%)</span>}
+              {note.held && !note.releasedReason && <span style={{ color: '#FDCB6E' }}> · held ({note.unresolved} of {note.pages} pages, {percentOf(note)}%)</span>}
+              {note.held && note.releasedReason && <span style={{ color: '#FDCB6E' }}> · {note.unresolved} of {note.pages} pages unreadable ({percentOf(note)}%) · opened by your decision</span>}
               {!note.held && note.unresolved > 0 && <span style={{ color: '#A29BCC' }}> · {note.unresolved} unreadable page{note.unresolved === 1 ? '' : 's'}</span>}
             </button>
           )
@@ -126,6 +130,11 @@ export default function CuratedLibraryPage() {
                   </ul>
                 </div>
               )}
+              {catalog.published && releasedNotes.map(note => (
+                <p key={note.subject} style={{ color: '#A29BCC', fontSize: '0.85rem' }}>
+                  <strong style={{ color: '#F5F3FF' }}>{note.subject}</strong> is opened despite the gate: {note.unresolved} of {note.pages} pages unreadable ({percentOf(note)}%). {note.releasedReason}
+                </p>
+              ))}
               {catalog.published && partialNotes.length > 0 && <p style={{ color: '#A29BCC' }}>{partialNotes.length} more sources contain a few unreadable pages. They stay marked in the reader and no text was guessed to fill them.</p>}
               {renderSourceGroup(`Full textbooks · ${fullNotes.length}`, fullNotes)}
               {renderSourceGroup(`Rapid revision · ${rapidNotes.length}`, rapidNotes)}

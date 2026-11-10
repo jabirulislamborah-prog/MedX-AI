@@ -1,0 +1,4421 @@
+Physiology study notes
+Source pages: 109
+OCR applied to scanned/image pages. PDF source is not included.
+
+## Page 1
+PREP XI RR
+S T U D Y N O T E S
+PHYSIOLOGY
+8 107
+VIDEOS                             PAGES
+P R E M I U M S T U D Y M A T E R I A L
+PREP XI RR
+APRIL 2026
+
+## Page 2
+INDEX
+Physiology
+#   VIDEO / TOPIC                                                         PAGE
+RAPID REVISION
+1    General Physiology                                                                                3 – 12
+2    Nerve Muscle Physiology                                                                          13 – 24
+3   CNS Physiology                                                                                 25 – 47
+4   CVS Physiology                                                                                 48 – 65
+5     Respiratory Physiology                                                                            66 – 81
+6    GIT Physiology                                                                                  82 – 87
+7    Renal Physiology                                                                                88 – 96
+8    Endocrine and Reproductive Physiology                                                             97 – 109
+Prep Xi RR
+
+## Page 3
+General Physiology
+1. GENERAL PHYSIOLOGY
+ITROL SYSTE/ 00:00:59
+Types of Control Systems
+© Twomain types
+o Feedback control system
+— Negative feedback control system
+— Positive feedback control system
+o Feed-forward control system
+Feedback control system INICET 2020
+Negative Feedback Control System Positive Feedback Control System
+¢ End product inhibits the earlier step © End product stimulates the earlier step
+¢ Maintains the stability of the system © Causes instability
+¢ Most important biological control system « Aka Vicious Cycle System
+« Examples: ¢ Dangerous if uncontrolled
+o Blood pressure regulation: t BP > baroreceptor * Examples:
+stimulation > J sympathetic activity > 1 BP ; frocess of Blood cern (LH surge)
+: ike in estrogen an urge.
+© Endocrine System: TRH > TSH > T4 > inhibits 3. Uterine contraction during childbirth (Ferguson
+TRH and TSH reflex)
+4. Lactation (Suckling of baby)
+5. Generation of an action potential
+6. Release of sarcoplasmic calcium through
+ryanodine receptors, particularly in the case of
+cardiac muscle
+Feed-Forward Control System
+© Type of anticipatory control system
+o Predicts disturbance before it occurs
+o Takes preventive action
+Examples of Feed-Forward Control AIIMS 2019
+1. Thermoregulation ¢ Thermoregulatory center > hypothalamus
+¢ Thermoregulation has both a feedback and a feed-forward control system
+¢ Feed-forward control
+o Skin temperature | before core temperature +
+o When Skin temperature drops > Skin receptors signal the hypothalamus >
+Hypothalamus activates heat conservation early + Feed-forward control
+« Feedback control
+121
+Page 3
+
+## Page 4
+General Physiology
+o When core temperature actually /—» Body raises temperature — this is
+feedback control
+2. Increase in HRand Due to psychic stimulus
+RR even before the « The body prepares in advance
+start of exercise
+3. Cephalic phase of  ¢ By the Sight, smell, or chewing of food —» Gastric secretion starts (even before
+gastric secretion food enters the stomach)
+4, Receptive relaxation « When Food enters the upper part of the esophagus — Stomach dilates
+of the stomach
+5. Cerebellum (Feed- ¢ Granular cell — stimulates basket & stellate cells
+Forward Circuit) ¢ Basket/stellate cells > inhibit Purkinje cell + No feedback to basket cell or
+granular cell
+¢ One-directional signal only
+¢ Example of a feed-forward system
+GAIN OF CONTROL SYSTEM 00:11:51
+¢ Gain=Correction/Error
+« Measures the effectiveness of the control system
+¢ Example: Baroreceptor Reflex
+o Normal MAP = 100 mmHg
+o MAP rises to 110 mmHg
+— Disturbance = 10 mmHg
+o Baroreceptor correction = 8 mmHg
+o Residual error = 2 mmHg
+o Gain=8/2=4
+~» Negative gain (brings value toward normal)
+¢ Normally
+o Baroreceptor reflex gain =-2
+o Thermoregulatory system gain =-33
+Infinite Gain Control System
+© Correction= 100%
+¢ Residual error =0
+© Gain=0 105 siaoenay — — Setting of the thermostat
+e Example: Kidney regulation of blood pressure and volume tos fonvoue ~~ Aetual body temperature
+Crisis
+Q. The following diagram shows the change in 2 102 : :
+hypothalamic set points to body temperature. Which e wry: : ot tly
+change will be seenat A as compared to B > ; 7 ‘ reduced to
+= 100 : ‘ low value
+a. Sweating a : '
+b. Increased blood flow to the skin ot ZS
+c. Shivering 98
+d. Shutdown of the chemical thermoregulator ° ' 2 ; ° ‘ .
+Time (hours)
+122
+Page 4
+
+## Page 5
+General Physiology
+Explanation
+¢ For thermoregulation, the setpoint is located at the preoptic nucleus of the anterior hypothalamus
+¢ Fever Mechanism
+o Pyrogens t hypothalamic set point
+o Body temperature is initially lower than the set point
+o Person feels cold, chills
+o The body generates Heat by: Vasoconstriction, Piloerection, Epinephrine secretion, Shivering
+o Body temperature rises gradually
+¢ Crisis Phase
+o Pyrogens removed
+© Setpoint suddenly 1 to normal
+o Body temperature is higher than the set point
+o Heat Loss by: Vasodilation, Sweating
+¢ At Point A> Heat conservation by Shivering
+Point B > Heat loss by sweating, f skin blood flow
+BODY WATER DISTRIBUTION 00:21:25
+Total Body Water (TBW) INICET 2021
+¢ Adult TBW = 60% of body weight
+o 70kgadult > 42L TBW
+¢ TBWcanbe divided into ICF and ECF
+o Intracellular fluid (ICF)
+> 2/3" of TBRW
+— 40% of body weight
+o Extracellular fluid (ECF)
+= 1/3" of TRW
+~ 20% of body weight
+¢ ECF Subdivision
+o Interstitial fluid
+— 3/4" of ECF
+— 15% of body weight
+o Plasma
+> 1/4" of ECF
+— 5% of body weight
+© Blood volume = Plasma (5%) + RBC volume (3%)
+o Total = 8% of body weight
+Transcellular Fluid
+¢ Separate fluid compartment
+¢ Examples
+o CSF 150 mL
+o Pleural fluid 10-20 mL
+o Pericardial fluid ~50 mL
+o Peritoneal fluid > ~O mL (up to 20 mL post-ovulation)
+o Synovial fluid — 1 mL per large joint
+123
+Page 5
+
+## Page 6
+General Physiology
+Change in body fluid with age
+¢ Y-axis > % body water 3 ;
+© X-axis > Age (intrauterine to adult) ~ =
+© Total Body Water: TBW J with age 8
+o TBW is ~75% of birth weight for a term infant x
+(90% for apreterm infant) 23) Sel
+© Gender Difference Be atta
+o Appears around puberty (~12 years) 2 Sertycee
+o TBWof Male>Female 8 ~
+¢ ICFvsECF
+o Before birth ECF > ICF oe yhes Gps eens Aout
+o By~3 months postnatal —» ICF = ECF Month oe Year
+o After 3 months > ICF > ECF
+¢ Clinical Correlation
+o Infants havea higher ECF proportion — Prone to severe diarrhea
+Measurement of Body Water 00:31:18,
+¢ Method: Volume of Distribution Principle “actms 2020
+o Injectaknown quantity (Q) of substance ne
+o Allowuniform distribution
+o Measure final concentration ©
+o Subtract excreted/metabolized amount (e)
+o Formula: Volume =(Q-e)/C
+Compartment Indicator used
+Total body water D2, tritium oxide, antipyrine
+ECF volume Inulin, sucrose, **Na, “’I-iothalamate, mannitol
+ICF volume = (TBW-ECF)
+Plasma 1257_albumin, Evans’ blue
+ISF = (ECF-Plasma)
+RBC 54Cr, 5°Fe tagged RBC
+Blood volume = Plasma volume / (1 - hematocrit)
+Darrow-Yannet (DY) Diagram 00:37:29
+e X-axis— Volume Neer Re 202)
+* Y-axis —> Osmolality Osmalamy
+Normal DY Diagram
+© Left box—>ICF (larger) cr ECF
+¢ Right box — ECF (smaller)
+© Osmolality of ICF = ECF Volume! I Volume
+Normal
+124
+Page 6
+
+## Page 7
+General Physiology
+Isotonic Gain (0.9% NaCl)
+¢ TECF volume
+¢ Osmolality unchanged
+e ICFunchanged
+oO
+Isotonic Loss (Hemorrhage, diarrhea)
+« LECF volume
+¢ Osmolality unchanged
+Hypotonic Gain (Water intake, SLADH)
+¢ Initial
+o TECF volume
+o YECF osmolality
+© Water shifts ECF > ICF
+° Final Mice ECF
+o TECF volume oma} | Osmo, 1
+o TICF volume [|
+o + Ostmolality in both Pe Rees
+¢ Distribution H,0
+o 2/3 to ICF
+o 1/3" to ECF
+Hypotonic Loss (Diabetes insipidus)
+¢ Initial
+o LECF volume
+o TECF osmolality duce | ttecr
++ Water shifts ICF > ECF 17 Osmo, | Osmo. Ht
+¢ Final ee
+o YECF volume RE
+o LICF volume =
+o t Osmolality inboth
+Hypertonic Gain (3% NaCl)
+¢ TECF volume and f ECF osmolality Hypertonic Gain eg.3% Nacl
+© Water shifts ICF > ECF cor
+¢ Final ot Osmo.
+o TECF volume
+o VICF volume —
+o 1 Osmolality in both Lf J
+Hypertonic Loss (Adrenal insufficiency)
+¢ LECF volumeand | ECF osmolality
+¢ Water shifts ECF > ICF
+125
+Page7
+
+## Page 8
+General Physiology
+¢ Final Hypertonic loss eg. Adrenal insufficieny
+o VECF volume
+o TICF volume crt ECFLL
+o 4 Osmolality in both Cama Osmo.
+ities
+TYPES OF TRANSPORT 00:49:17
+© Active transport
+* Passive transport INICET 2018, 2024, 2025
+¢ Exocytosis and Endocytosis: NEET PG 2018
+o Receptor-mediated endocytosis by Clathrin FINGE 2025
+Active Transport
+¢ Requires ATP
+¢ Moves solutes from low — high concentration
+° Types
+o Primary active transport
+— ATPase-based
+— Examples: Na*/K* ATPase, H*/K* ATPase
+o Secondary active transport
+~ Uses the gradient created by primary transport
+— Symporter: e.g SGLT
+— AntiporterL e.g Na*/Ca** exchanger
+Passive Transport
+¢ NoATPrequired
+¢ High low concentration
+© Types:
+o Osmosis
+o Diffusion
+Diffusion
+Simple diffusion Facilitated diffusion Non-ionic diffusion
+¢ No carrier protein required ¢ Carrier protein * Transport of weak acids at the
+¢ No saturation e¢ No ATP Kidney and the GIT
+¢ Saturation present
+Rate of Transport
+¢ Simple and Facilitated Diffusion Smee or
+¢ Simple dif fusion— Linear increase
+¢ Facilitated diffusion poeaeranven
+o Initial rapid rise
+o Plateau due to carrier saturation
+¢ Fick's Law: used to calculate the rate of simple diffusion
+Conc. Sub.
+126
+Page 8
+
+## Page 9
+General Physiology
+o Rate=(DxAxAC)/X
+> D—diffusion constant
+> A surface area
+> AC— concentration difference
+> X— membrane thickness
+Transporter Summary
+¢ Carrier protein: Cartier protein
+o Binds with the transported substance Co. N
+o Undergoes conformational (shape) 0: Channel
+change protein al OAT? a Are ATP
+o Releases a substance on the opposite IAAI : Nn Mn nin MAMAN ii
+side of the membrane Nee aN SONI © MANN ° HMRI = My
+— If Utilising ATP > Active transport y GLUT
+— If Without ATP — Facilitated diffusion simple Facilitated primar secondary
+¢ Channel Protein: diffusion diffusion ’
+o Doesnot bind with the substance
+o Noconformational change
+o Provides an open pore for movement
+© Gaseous exchange through the cell membrane and channel protein-mediated transport are examples of simple
+diffusion
+MCQ
+Q. A model cell with three different transporters (X, Y, and Z) & a RMP of -75 mV is shown in the figure
+below. Consider the intracellular and extracellular concentrations of all three ions to be typical of a normal
+cell. Which of the following best describes transporter Y? K Na’
+A. Facilitated diffusion Leal t
+B. Primary active transport x >-——Y
+C. Secondary active transport 4 ’
+D. Simple diffusion Na’ Ca”
+Ans. C
+| eee 4
+Explanation [F
+¢ X—Na*/K* ATPase — Primary active
+¢ Y—Na’*/Ca** exchanger — Secondary active
+¢ ZCI channel — Channel protein — Simple diffusion
+Osmosis MCQ Concept
+Q. In the figure below, two compartments (X and Y) are separated by a typical biological membrane. The
+concentrations of glucose in compartments X and Y at time zero are shown in the first diagram. The
+membrane is impermeable to glucose. Which of the figures below best represents the volumes of
+compartments X and Y when the system reaches equilibrium?
+127
+Page 9
+
+## Page 10
+General Physiology
+x Y x Y x Y x Y x Y x Y
+oO oO 0 oO 0
+° 050
+oo
+6 0 88080
+fomne) 0°" A B c D E
+0 0 $62°
+0 0 §6%2°
+¢ Glucose concentrationis high in compartment ¥
+© Glucose is impermeable to the cell membrane
+¢ Water moves from low to high solute concentration via osmosis
+¢ Volume decrease in X compartment and Equal volume increase in ¥
+¢ Correct option — Proportional change (Option B)
+GLT and GLUT 01:02:02
+* SGLT: secondary active transport INICET 2025
+¢ GLUT: facilitated diffusion FMGE 2025
+Name Expression Site
+SGLT1 Kidney (PST), intestinal luminal membrane
+SGLT2 Kidney (PCT)
+SGLT3 Skeletal muscle, small intestine (glucose sensor)
+GLUT1 RBC, BBB, placenta (universal GLUT)
+GLUT2 B-cell pancreas, liver, basolateral membrane of PCT & intestinal epithelium
+GLUT3 WBC, neuronal membrane
+GLUT4 Insulin-responsive GLUT; muscle & adipose tissue
+GLUTS Fructose transporter; luminal membrane of intestine, sperm
+Important GLUTs:
+¢ Insulin-responsive GLUT: GLUT4 and GLUT12
+¢ Insulin-responsive GLUT in blastocyst: GLUT8Fructose transporter GLUT: GLUT5 and GLUTi1
+¢ GLUT inCNS:
+© GLUT1: Endothelium cell (BBB)
+o GLUT3: Neuron
+o GLUTS: Astrocyte
+¢ Major GLUT in placenta & foetus: GLUT1
+CELL CYTOSKELETON 01:04:09
+¢ Functions: Maintains the shape and size of the cell
+128
+Page 10
+
+## Page 11
+General Physiology
+y ’
+Dynamic Cytoskeleton Static Cytoskeleton
+y
+y : Intermediate filament
+Microtubules Microfilament
+SSSSKKS
+pesrseveceeeeee:
+RAPER LEG
+SSS" Pehitititin
+¢ Dynamic cytoskeleton:
+o Length changes according to cell size and shape
+© Grows or shortens as the cell grows or shrinks
+© Static cytoskeleton: length remains fixed
+© Dynamic cytoskeleton can be divided into microtubules and microfilament
+Microtubules Microfilaments
+¢ Diameter > 25 nm © Diameter > 7 nm
+¢ Thickest cytoskeletal element ¢ Thinnest cytoskeletal element
+¢ Dynamic structure ¢ Dynamic structure
+© Subunits © Single microfilament = F-actin (filamentous actin)
+o a-tubulin ¢ F-actin is formed by the polymerization of multiple
+o B-tubulin G-actin (globular actin) subunits
+* and f tubulin assemble to forma hollow cylindrical » Polymerization
+structure o Requires ATP
+¢ Polymerization
+o Requires GTP
+o Plus end grows
+Intermediate Filaments
+¢ Diameter > 10nm
+¢ Static
+¢ Cellmarkers
+o Examples
+— Cytokeratin marker of epithelial cells
+— Desmin— muscle cells
+Drugs Affecting the Cytoskeleton
+¢ Colchicine and Vinblastine:
+o Microtubule assembly (polymerization) is prevented
+o This, in turn, blocks mitosis
+¢ Paclitaxel (Taxol):
+o Binds to microtubules
+129
+Page 11
+
+## Page 12
+General Physiology
+o Makes microtubules excessively stable
+o Organelles cannot move
+© Mitotic spindle cannot form
+© Cell division is blocked — cells die
+Intercellular Junctions 01:09:47
+Apical
+Tight Junetion eg ys Tight Junetion (Zona Occludens)
+(Occluding junction) ay ® seals gap between epithelial cells
+4 <——— Aherens Junction
+Cell-cell | | (Zona Adherens) connects actin filament.
+Anchoring Junction |
+| = al i Desmosome connects
+intermediate filaments
+Channel-forming > f, Gap Junction allows the passage
+Junetion a a of small water-soluble molecules
+© Tight Junction “a Adhesion Homidesmosome
+o Apical-most junction
+o Also known as Zona occludens
+o Formed by two Proteins: Claudin, Occludin
+¢ Cell-Cell Anchoring Junctions
+o Adherens junction
+— Proteins > Cadherin, Catenin
+— Connected intracellularly with microfilaments
+o Desmosome
+— Protein Desmoglein
+— Connected to intermediate filaments
+© Gap Junction
+o Channel-forming junction
+o Protein Connexin
+© Allows small molecules to pass
+© Cell-Matrix Anchoring Junctions
+o Attach the cell to the extracellular matrix
+o Type
+~ Focal adhesion
+— Hemidesmosome
+o Protein— Integrins
+SUMMARY 01:12:40
+¢ Baroreceptor reflex is anexample of which control system: Negative feedback
+¢ Innegative feedback, the feedback gainis infinity in the Kidney
+‘T-labelled albumin is used for measurement of — Plasrna volume
+¢ Interstitial fluid volume canbe calculated by — (ECF - Plasma)
+¢ Normal anion gap is 8-12 mEq/L (mmol/L)
+130
+Page 12
+
+## Page 13
+Nerve Muscle Physiology
+FUNCTIONAL AREAS OF THE NEURON 00:01:00
+¢ Afferent Parts : Dendrites &Soma (Cell body) Dendrites
+o Receives information from different neurons
+¢ Efferent Parts (Delivering Information): Axon
+o Delivers information from this neuron to other parts/neurons ’ =
+e Axon Hillock:
+o Last portion of the cell body ¥
+o Themembrane is alittle bit thick f
+¢ Initial Segment: @
+© The first portion of the axon that is attached to the axon hillock “ y
+¢ Myelination ~
+o Space In between myelinated parts = Node of Ranvier 9 \ie—Telodendria
+@
+Location Cell Type Ratio
+Peripheral Nervous System Schwann Cell 1:1 (one Schwann cell is responsible for myelination in
+a single neuron)
+Central Nervous System Oligodendrocyte 1:30 to 1:50 (one oligodendrocyte can myelinate 30-50
+neurons)
+¢ Graded Electrogenesis Location:
+o Generated at: Soma (cell body) + Dendrites
+¢ Voltage-Gated Sodium Channel Density:
+o Maximum Density: Node of Ranvier > Initial segment
+o Minimum Density: Surface of myelin sheath > Telodendria (axon terminal)
+¢ Action Potential Initiation Site:
+o Motor Neurons /Interneurons: Initial Segment (Lowest threshold due to high channel density).
+o Sensory Neurons: First Node of Ranvier
+: FMGE 2020
+TYPES OF AXONAL TRANSPORT 00:07:12
+¢ Transport relies on microtubules (cytoskeleton) running through the axoplasm
+e Microtubule Orientation: The (-) end is toward the Soma; the (+) end is toward the Axon Terminal
+Type of Transport Direction Speed Mechanism Transported Material
+Fast anterograde Plus end directed ~400 mm/day Kinesin Vesicles and mitochondria
+Fast retrograde Minus end ~200 mm/day Dynein Toxin (tetanus) , growth
+directed factor and viruses (Rabies)
+Slow anterograde Plus end directed 0.5-10 mm/day — Not known Components of
+microtubules(tubulin),
+microfilament(G-actin)
+131
+Page 13
+
+## Page 14
+Nerve Muscle Physiology
+GIBBS-DONNAN EFFECT oo:12:02
+Naé | Naé Na’ | Na INICET 2020
+¢ Initial setup: A semipermeable membrane separates Compartment A and Compartment B
+¢ Bothcompartments contain Na’ and CT , which are permeable ions
+¢ At equilibrium (initially):
+o Na‘ concentration is equal on both sides.
+o CI concentration is equal on both sides.
+¢ Change in the system:
+o Sixproteinmolecules are added only to Compartment A.
+o Proteins are large, impermeable, negatively charged molecules at normal pH.
+o They cannot cross the membrane.
+o This creates an imbalance because the proteins carry anegative charge.
+e Effect onNa’ (positive ion):
+o Thenegatively charged proteins attract Na’
+o Therefore, more Na’ remains in Compartment A.
+e Effect onCI (negative ion):
+o Since proteins are negatively charged, they repel Cl-.
+o Asaresult, more CI moves to Compartment B.
+© The Gibbs-Donnan effect occurs due to the presence of large impermeable charged molecules (e.g., proteins) on
+one side of a semipermeable membrane, causing an unequal distribution of permeable ions across the membrane
+Gibbs-donnan Equilibrium Equations
+Equation 1
+¢ Total positive charge on Compartment A = Total negative charge on Compartment A
+© Total positive charge on Compartment B= Total negative charge on Compartment B
+Equation 2
+¢ (Na* in Compartment A) x (CI in Compartment A) = (Na* in Compartment B) x (Cl- in Compartment B)
+Equation 3
+¢ Osmotic tension of Compartment A >>> Osmotic tension of Compartment B
+© Depends on the total number of molecules due to the addition of a protein molecule
+EQUILIBRIUM POTENTIAL & NERNST EQUATION
+ia >) Electrical
+kK K’
+Chemical
+grad. (conc. diff)
+132
+Page 14
+
+## Page 15
+Nerve Muscle Physiology
+e Intheresting state of acell, some ion channels remain open even without stimulation
+¢ These are called leak channels, which allow ions to move freely across the membrane
+¢ Example: K’ Leak Channels
+o K diffuses from inside > outside of the cell due to its concentration (chemical) gradient
+o AsK* leaves, the outside becomes more positive and the inside becomes more negative
+o This electrical difference pulls some K’ back into the cell (electrical gradient)
+o Eventually, the chemical gradient pushing K out and the electrical gradient pulling K* in become equal
+o At this point, electrochemical equilibrium is reached
+¢ Equilibrium (Nernst) Potential
+o The equilibrium potential, also called the isoelectric potential, is the potential difference across the cell
+membrane when there is no net movement of aspecific ion
+e Nernst Equation FMGE 2018
+o The mathematical equation that is used to measure the equilibrium potential of the cell membrane
+o Formula: E,=(RT/ZF)x Ln ([outside] / [inside])
+— Eq= (+61/Z )x log ([outside}/[inside])
+- R=Gas constant
+- T= Temperature (constant at body temp)
+- Z= Charge of ion
+- F= Faraday constant
+- +61= Constant value after putting all constants
+o Equilibrium Potentials of Different Ions (Normal Mammalian Cell)
+Ton Charge (Z) — Equilibrium Potential
+Na’ +1 +63 mV
+K +1 -90 mV
+cr -1 -70 mV
+Ca2" +2 +132 mV
+Q. The Intracellular and extracellular concentrations of K ions across the plasma membrane of a model cell are 140
+mMand 14 mM, respectively. This model cell is permeable to K+ ions only. What is the RMP of this cell?
+a. Omillivolts
+b.-122 millivolts
+c. 61 millivolts 10
+d.-61 millivolts
+Solution:
+© E,=(+61/Z )x log, ([outside}/[inside])
+© E, =+61/(+1) x logi(14/140) = +61 x log(1/10) = +61 x log(10-*) = +61 x (-1) = -61 mV
+Ans. Option D (-61 mV)
+FMGE 2019
+Resting Membrane Potential (rmp) 00:25:40
+¢ Inthe resting state of acell, the electrical difference between the inside and outside of the cell membrane is
+called the Resting Membrane Potential (RMP).
+o Inside the cell: Total positive charges = Total negative charges
+o Outside the cell: Total positive charges = Total negative charges
+133
+Page 15
+
+## Page 16
+Nerve Muscle Physiology
+¢ Thus, both the inside and outside of the cell are electrically neutral (electroneutral).
+¢ However, a potential difference still exists across the membrane due to the selective permeability of the
+membrane through leak channels.
+e Relationship Between Equilibrium Potential and RMP
+o If thecell membrane contains only one type of leak channel:
+o Equilibrium potential of that ion = RMP
+o Example: If only K leak channels > RMP = -90 mV (E,)
+© InMammalian Cells (Multiple Leak Channels are Present)
+o 3 types of leak channels: K’, CI’, Na
+o Number of leak channels: K >>> CI > Na’
+¢ RMPis determined by the equilibrium potential of all three ions
+¢ RMPis mainly determined by K (Due maximum number of leak channels)
+¢ RMP will be close to the equilibrium potential of the K Ion
+Important Points Cell Type RMP Value
+¢ Theresting cell membrane is most permeable to Kion Neuron -70 mV
+¢ Permeability: K’>CI>Na .
+¢ RMP of almost all vertebrate cells is close to the equilibrium potential of K+ Myocardium “90 WV
+¢ RMP of neuronis equal to the equilibrium potential of CI- (-70mV) Skeletal Muscle -90 mV
+© RMP of myocardium is equal to the equilibrium potential of K (-90mV) Smooth Muscle -60 to -40 mV
+CTION POTENTIA 00:31:40
+¢ Action potential = sudden change in membrane voltage from RMP towards +35 mV
+Membrane voltage
+~ Spike Potential
+435 ; Overshoot { A p
+oe f 4 Repolarization Phase
+-55 ort aA Threshold voltage
+70 poe ae “ EN time
+ce al
+Phases Of Action Potential
+¢ Starting Point: RMP of neuron=-70 mV
+¢ Phase 1- Local Potential: Non-propagated potential that cannot travel from one part to the distal part
+© Gradual increase in membrane potential towards positivity
+o Leads to Gradual depolarization
+o Membrane Voltage rises towards threshold voltage = -55 mV
+¢ Phase 2-Depolarization Phase: local potential crosses threshold (-55 mV) and there is a sudden rise of potential
+to+35 mV
+o Cause: Influx of Na’ into the cell through voltage-gated Na’ channels
+¢ Phase 3: Repolarization Phase
+o Membrane voltage goes back towards RMP
+o Part of the membrane voltage goes below RMP, thenreturns to RMP
+o Cause:
+— Efflux of K from the cell
+— Na’ channels get inactivated and K’ channels open up
+134
+Page 16
+
+## Page 17
+Nerve Muscle Physiology
+¢ Phase 4: After-Hyperpolarization Phase
+o Part of repolarization, where the membrane voltage goes below RMP
+o Goes more negative than RMP
+o Cause: Efflux of K’ (same as repolarization)
+o Mechanism: Due to the slow closure of K’ channels
+— K channels are very slow to close > some channels still remain open when reaching RMP > extra K’ exits >
+membrane voltage goes more negative
+¢ Overshoot Phase:
+o Part of depolarization, where the membrane voltage goes above O mV
+© Spike Potential:
+o Part of the action potential above the threshold voltage
+o Includes both Part of depolarization + Part of repolarization (both above threshold)
+Ap & Ionic Permeability aNICED 2028
+¢ Voltage-Gated Na’ Channels (Na_y): Very fast innature c
+¢ Voltage-Gated K Channels: Very slow in nature wend Na* (Permeability)
+¢ Permeability Changes During Action Potential i \
+o Na’ Permeability Curve (Green curve): i 4 Y -
+— Initially: Very few Na’ channels open (during local potential) if “yp va me Femeeu
+— At threshold: Sudden huge increase in Na’ channel U A \ XM
+opening will happen B L fi é \ \ NN
+~ This increases the permeability of the Na’ channels Se Noe
+very high level Ai A;
+— Immediately after that, there will be Rapid inactivation oat
+(opening decreases to zero) Question (rsx
+o K’ Permeability Curve: Maximum Na’ permeability Point C
+~ Take along time to open Maximum K’ permeability Point D
+> Maximum K° channels open during middle . .
+part of repolarization Point where Vm close to E,Na (+63 mV) Point C
+— Take along time to close Point where Vm close to E,K (-90 mV) Point E
+Refractory Period 00:44:00
+RF is the inability to generate a new action potential when a different action potential is already in
+progress
+Types Of Refractory Periods /
+e Inactive channels must first convert to closed, then can be /
+opened. Direct opening from the inactive state is not
+possible.
+|
+oy R
+Lp
+P RRP
+135
+Page 17
+
+## Page 18
+Nerve Muscle Physiology
+Aspect Absolute Refractory Period (ARP) Relative Refractory Period (RRP)
+Definition It is the period during which a second action It is the period during which a second action
+potential can never be generated, no matter _ potential can be generated, but only witha
+how strong the stimulus is. higher strength of stimulus
+Duration —_ Entire depolarization + first 1/3rd of Later 2/3rd of repolarization
+repolarization
+Mechanism — Voltage-gated Na’ channels (Na V) are mostly Most voltage-gated Na’ channels have
+inactivated or already open from the first returned to the closed (resting) state. A
+action potential, so they cannot reopen to stronger stimulus can reopen them and
+generate a second action potential. generate a second action potential
+NERVE ER C SSIFI 00:49:42
+* AandB fibers are myelinated
+¢ Cfiber isnot myelinated
+Fiber Type Numerical Functions / Location Conduction Diameter
+Classification Velocity (m/sec) (um)
+A Alpha « Ia, ¢ Proprioception (Ia) 70-120 12-20
+e Ib ¢ Motor (Ib)
+Beta e IL ¢ Pressure 30-70 5-12
+© Touch
+Gamma ¢ Muscle spindles (efferent) 15-30 3-6
+Delta e III ¢ Temperature [Cold] 12-30 2-5
+© Pain[Fast]
+« [Myelinated fibers are fast in response]
+B © Preganglionic autonomic fiber 3-15 <3
+c e IV ¢ Pain [Slow] 0.5-2 0.4-1.2
+° Temperature (warm)
+¢ Postganglionic sympathetic fiber
+¢ [This property is due to non myelinated
+nature of C fibers]
+Important Points
+© Cold sensation: Carried by Ad
+¢ Warm, burning pain and freezing pain: carried by C
+e Localanesthetic: AyandA »A andA »B»C
+¢ Pressure: A>B>C
+© Hypoxia: BrA>C
+© Spike duration: C>B>A
+136
+Page 18
+
+## Page 19
+Nerve Muscle Physiology
+STIMULUS PARAMETERS 00:54:45
+¢ Rheobase:
+o Theminimum current (or voltage) intensity required to produce an action potential (AP) when applied for along
+duration
+o Wedonot consider the Duration of the stimulus
+¢ Utilization Time:
+o Theminimum time (duration) of stimulus which will produce an AP witha voltage of rheobase strength.
+¢ Chronaxie:
+o The minimum time of stimulus which will produce an AP witha voltage of double the rheobase strength
+Q. Find out the chronaxie and rheobase from the graph given: Voltage
+a. Chronaxie 0.15ms, rheobase 0.6V 35 A
+b. Chronaxie 0.6ms, rheobase 0.15V aati
+c. Chronaxie 0.6ms, rheobase 0.13V 28 ‘
+d. Chronaxie 0.1ms, rheobase 0.6V 21 +X
+XRh —— +
+07
+0.0 02 04 06 08 10 12
+Duration
+Clinical Application
+Voltage (Strength)
+Comparing Two Curves (a And B): ‘
+¢ Curve B has more chronaxie than Curve A |
+¢ Curve B has more rheobase than Curve A { \ \
+e Excitability Rule: | SS —_ Myocaratium
+o Less chronaxie = Less rheobase = More excitability ys t | Sk. Muscle
+o More chronaxie = More rheobase = Less excitability Rheobase ad —=———t-— Neuron
+° Example: cwone—__S ur (Duration)
+o Curve A (neuron) vs Curve B (skeletal muscle)
+o Neuronmore excitable than skeletal muscle
+e Excitability Order in Body: Neuron > Skeletal muscle > Myocardium > Smooth muscle
+¢ It shows the excitability of the tissue
+DHPR AND RYR COUPLING 01:01:35
+Skeletal Muscle Coupling NEET PG 2023
+¢ Structure
+o Sarcolemma (muscle membrane)
+o Invagination of sarcolemma= T-tubules Sercotemma by DHPR-Ca V1-1
+o Beside the T tubule, there is Sarcoplasmic rere) RyR1
+Reticulum (SR), aka LTT (Longitudinal tubules) +
+© DHPR (Dihydropyridine Receptor): * \,
+© Location: T-tubular membrane \ od |
+o Type: Voltage-gated calcium channel res
+o Subtype: CaV 1.1 (L-type calcium channel) Contresen
+137
+Page 19
+
+## Page 20
+Nerve Muscle Physiology
+e RYR (Ryanodine Receptor):
+o Location: Sarcoplasmic reticulum membrane surface
+o Subtype: RYRI (inskeletal muscle)
+¢ Mechanism:
+o Action potential onsarcolemma
+o Depolarization travels down the T-tubule
+o Depolarization reaches DHPR — DHPR is activated
+o DHPRundergoes conformational change
+o DHPRmechanically interacts with RYRI (physical interaction)
+o DHPR causes twisting of RYR1
+o RYR1 opens due to twisting force
+o Alarge amount of Ca2 enters the cytoplasm from the SR
+© Ca2' causes muscle contraction
+© Type of Coupling:
+o Electromechanical coupling (mechanical coupling in the presence of electrical activity) >» Mechanical coupling
+© Source of Ca** for Skeletal Muscle Contraction:
+© 100% from Sarcoplasmic Reticulum (intracellular source)
+Cardiac Muscle Coupling
+© Structure: Same as skeletal muscle DHPR CaV1.2
+e Channels Involved: reer ECF RyR2
+© DHPR: 1 |
+— Location: T-tubular membrane * Ay
+— Subtype: CaV 1.2 (different from skeletal CaV.1.1) % Mi
+o RYR: t+? ’
+— Location: SR membrane Ca” > Ca"
+— Subtype: RYR2 (different from skeletal ryr1)
+¢ Mechanism:
+© Action potential on the cardiac muscle membrane
+o Depolarization activates the T-tubular membrane
+o DHPRchannel activated
+o DHPRchannel opens (unlike skeletal, where it stays closed)
+o Asmall amount of Ca” trickles from ECF into cytoplasm (through DHPR)
+o This ECF Ca” stimulates RYR2 (not mechanical interaction)
+o RYR2 opens
+o A huge amount of Ca” enters from SR into the cytoplasm
+o Ca” causes contraction
+© Type of Coupling:
+© Electrochemical coupling (chemical coupling through Ca” in the presence of electrical activity)
+* Source of Ca** for Cardiac Muscle Contraction:
+o ECF calcium= 20%
+o SRcalcium(ICF)= 80%
+o Essential source = ECF calcium (without ECF Ca**, ICF Ca* won't release)
+¢ Calcium-Induced Calcium Release (CICR):
+o ECF calcium induces the release of SR calcium
+138
+Page 20
+
+## Page 21
+Nerve Muscle Physiology
+o Phenomenon specific to cardiac muscle
+© Clinical Significance:
+— Tf blood calcium decreases, + Cardiac muscle contraction is directly affected
+— Skeletal muscle NOT affected by blood calcium (100% SR calcium)
+Ryr 1 Mutation 01:11:00
+Malignant Hyperthermia Central core disease
+Gain of function mutation Loss of function
+Muscle rigidity, high fever, and rapid heart Hypotonia (decreased muscle tone) at birth, mild delay in child
+rate, rhabdomyolysis — high plasma K level development, weakness of the facial muscles
+Tx: dantrolene (antagonizes RyR1) No specific treatment.
+NEET PG 2023
+SARCOMERE STRUCTURE o1:1:59
+¢ Sarcomere: Distance between 2 Z-lines [—— Sarcomere 1
+o Z-line (Pink line in diagram) 7 zine Mine Zine
+o Actinis attached to the Z-line y “ eevee
+¢ Myosin: py SOT 7 q
+o Present betweenactin filaments : we oH en? oF
+e ABand: Ra me: —_
+o Length of myosin band xt es Bee ~
+o Thick filament band (where myosin is present) = a
+o Some parts overlapped with actin Iband H band
+¢ HBand:
+o Portion of the A band where Myosinis present, but without an actin overlap
+¢ IBand:
+o Thin filament band where no myosin is present
+o Only actin present
+¢ MLine:
+o At the center of the myosin filament
+o Center of A band
+© Titin:
+o Theelastic molecule of the sarcomere is present from the M line to the Z line
+o Function:
+Changes During Muscle Contraction
+Band/Line Change During Contraction
+A band length Remains SAME
+H band length Decreases
+I band length Decreases
+M line Becomes more prominent
+139
+Page 21
+
+## Page 22
+Nerve Muscle Physiology
+Mechanism Of Muscle Contraction
+¢ Myosin head attaches toa specific area onactin
+¢ Tropomyosin:
+o Normally prevents actin-myosin interaction
+o Blocks the myosin binding site onactin
+e Resting state / cocked state
+o Angle between myosin neck and head = 90°
+o ADP (Adenosine Diphosphate) & Inorganic phosphate (Pi) is attached to the myosin head
+o Myosin head NOT attached to actin
+o Tropomyosin causing hindrance
+¢ Cross-Bridge State
+© Ca**entry into muscle cytoplasm
+o Ca**binds with troponin
+© Calcium-troponin complex formation
+o Leads to tropomyosin movement
+o Myosin head attaches to actinata90° angle
+Cocked siate
+— ORF ARM
+~ zx Ww
+fo \
+/ \
+Cross bridge state Cross en
+‘ Gate Gere ate
+}
+\ /
+\ V4
+\ Power Stroke state J
+\ y,
+Ne ot
+| : ain —
+¢ Power Stroke State
+o Inorganic phosphate (Pi) is removed from the myosin head
+o Myosin head moves from90° —> 45°
+o This movement is known as Power stroke generation.
+o Result:
+~ Actual shortening of the sarcomere
+— Actual contraction of the muscle
+o Single power stroke = Only 1 nm shortening
+o Toshorten the muscle by 1-2 cm: The power stroke must be repeated again and again
+© Detachment State
+o ATP (Adenosine Triphosphate) attaches to the myosin head
+o ATPattachment causes the detachment of the myosin head from actin
+o ATP function: It causes detachment of the myosin head from actin.
+140
+Page 22
+
+## Page 23
+Nerve Muscle Physiology
+¢ Cross-Bridge Recycling
+— Cycle: Resting + Cross-bridge — Power stroke Detachment (by ATP) — Resting — Cross-bridge (if Ca”
+still present) > Power stroke > Detachment...
+— Continuation: The cycle continues as long as Ca” is present inthe cytoplasm
+— Result: Multiple cross-bridge cycling Actual muscle shortening
+Tetanic Contraction Of Muscle 01:22:00
+Q Graph below is showing simple muscle twitch recorded in the frog poistent Period
+gastrocnemius muscle, Calculate the tetanizing frequency of this ‘contraction Relaxation period}
+muscle, | period :
+a.25Hz s |, i |
+2 40 6 8 * 160
+Ans. 25Hz
+¢ Simple Muscle Twitch: A single contraction followed by relaxation.
+o Contraction Period: From the start of contraction to the peak
+o Relaxation Period: From the peak to the baseline
+¢ Treppe (Staircase Phenomenon):
+o Occurs whena second stimulus is given just after full relaxation.
+o Result: Step-by-step increase in contraction height.
+o Mechanism: Accumulation of Calcium. (New Ca++ release + residual Ca++ from previous twitch).
+¢ Tetanus:
+o Incomplete Tetanus:
+— Stimulus given during the relaxation phase (before full relaxation)
+— Result: Wavy, summation of contractions
+o Complete Tetanus (Tetanization):
+— Stimulus given during the contraction phase (before any relaxation starts)
+— Result: Smooth, sustained maximum contraction
+© Tetanizing Frequency Calculation
+o Formula:
+— Tetanizing Frequency = 1000 ms / Contraction period duration (ms)
+Or:
+— Tetanizing Frequency (Hz)= 1second/ Contraction period (seconds)
+o 1000MS/ 40MS = 25Hz
+SMOOTH MUSCLE 01:28:20
+Feature Skeletal Muscle Smooth Muscle
+T-tubules Present Absent (Equivalent structure: Caveolae)
+Z-line Present Absent ( Equivalent structure: Dense body)
+Actin & Myosin Present Present (causes contraction)
+141
+Page 23
+
+## Page 24
+Nerve Muscle Physiology
+Troponin Present (Ca binding) Absent (Calmodulin- Calcium-binding
+molecule is present)
+Tropomyosin function Prevents actin-myosin interaction Increases actin-myosin interaction
+Proteins preventing Tropomyosin Caldesmon + Calponin
+actin-myosin interaction
+Nebulin Present (surrounds actin, protects Absent
+actin length)
+Titin Present (M line to Z line, elastic) Absent
+UMMAR' 01:31:01
+Topic Answer
+Ion is most responsible for RMP of cell Potassium
+RMP of the nerve fiber close to potential of Potassium
+Slowest conducting fiber is C fiber (unmyelinated)
+L-type Ca” channel location T-tubules
+Absent dystrophin protein in muscle fibre causes Duchenne muscular dystrophy
+Partially present = Becker muscular dystrophy
+DHPR-RYR coupling in skeletal muscle Electromechanical coupling
+Detachment of the myosin head during muscle Adenosine Triphosphate (ATP)
+contraction
+142
+Page 24
+
+## Page 25
+CNS Physiology
+3. CNS PHYSIOLOGY
+CELLS OF CNS 00:01:16
+* Number of neurons: 100 billion
+« Number of glial cells (supporting cells): 2 to 10 times more than neurons
+TYPES OF GLIAL CELLS
+© Astrocytes:
+o Found in:
+— Fibrous (white matter)
+~ Protoplasmic (grey matter)
+o Functions:
+~ Growth factor production
+— Nutrition to neurons
+~ Maintains extracellular glutamate and potassium levels in interstitial fluid
+— Regulation of permeability of the Blood-Brain Barrier (BBB)
+* Microglia:
+o Role: phagocytosis of the CNS
+¢ Oligodendrocytes (CNS)
+o Function: Myelination inCNS
+o One cell — myelinates 30 neurons
+o Damage Multiple sclerosis (MS) NEET PG 2021
+Important Information
+¢ Schwann Cells (PNS)
+o MyelinationinPNS
+o One cell— myelinates one neuron
+o Damage Guillain-Barré syndrome (68S)
+¢ Formation of the BBB is by endothelial cells of blood vessels, along with tight junctions
+Q. Which cells are impacted in multiple sclerosis?
+A. Microglia
+B. Oligodendrocytes
+C. Astrocytes
+D. Ependymal cells
+Answer: B
+¢ Inmultiple sclerosis, the antibodies are directed against:
+o MBP/Myelin Basic Protein
+o MOG/Myelin Oligodendrocyte Glycoprotein
+« InMS,J Conduction velocity of AP
+Page 25
+
+## Page 26
+CNS Physiology
+SYNAPTIC TRANSMISSION 00:06:43
+Pre Synaptic Event
+« Pre-synaptic terminal
+o Axonterminals contain synaptic vesicles.
+o Vesicles containneurotransmitters.
+Mechanism of Neurotransmitter Release ap
+Action potential reaches the axon terminal
+L 70 | | se oun
+Saxit
+Opening of voltage-gated Na+ channels A ees
+Na .
+‘ “\ depolarization © Conotoxin
+Na’ influx into the neuron on? “a > ca”
+otk. + ie, ©
+‘ Ne +7 ca” + voltage-gated Ca®* channels
+Depolarization of the axon terminal i @ Mis PI
+l Y © YN@® &)
+| 7 = "Fe Nav
+Opening of voltage-gated Ca** channels (P/Q type susion > NI releese
+calcium channels)
+v
+Ca** enters the axon terminal
+Y
+Ca** binds to proteins on the vesicle membrane
+Y
+Synaptic vesicles move toward the presynaptic
+membrane
+v
+Fusion of vesicle membrane with presynaptic
+membrane
+v
+Vesicle ruptures
+v
+Neurotransmitter is released into the synaptic cleft
+Toxins Affecting Pre-Synaptic Transmission
+Toxin Target Channel Effect
+Tetrodotoxin Voltage-gated Na+ channel Prevents neurotransmitter release
+Saxitoxin Voltage-gated Na+ channel Prevents neurotransmitter release
+Omega-conotoxin P/Q type Ca?+ channel Prevents neurotransmitter release
+Dendrotoxin Voltage-gated K+ channel Enhances neurotransmitter release
+Post synaptic events
+Epsp (excitatory post-synaptic potential)
+¢ Local depolarization of the postsynaptic membrane
+* Mainneurotransmitter: Glutamate
+Page 26
+
+## Page 27
+CNS Physiology
+Mechanism of Action
+Glutamate binds with the post-synaptic receptor y\rP
+1 / ps ouamate
+¢ Metabotropic receptor > Ca** entry +, K* channel closure J 7 a
+« AMPA receptor > Na* entry —_ a ioe os
+© Kainate receptor > Na* entry car Kainate Co” N
+« NMDA receptor — Na’ entry +Ca** entry Nat
++
+Positive _ accumulates Depo! © BOGo ee
+Depolarization of the post-synaptic membrane ” \ EPSP
+4 ‘
+If the threshold (-55 mV) is reached
++
+Voltage-gated Na* channels open
+‘
+Action potential generated
+IPSP (Inhibitory Post-Synaptic Potential)
+« Local hyperpolarization of the postsynaptic membrane. Inhibitory
+¢ Mainneurotransmitters: a) hw ee
+o GABA- Inthe brain ares K
+o Glycine - In spinal cord Ba Bs 70
+— Similar to GABA-A a ae
+Mechanistn Of Action Hyperpoiatization
+No AP
+GABA / Glycine binds to the receptor ose
+4
+« GABA-Areceptor > Cl entry
+¢ GABA-Breceptor — K* channel opening — K* exit
+¢ Glycine receptor Cl entry
+4
+The membrane becomes more negative
++
+Hyperpolarization
++
+Action potential generationis inhibited
+SOMATOSENSORY RECEPTORS 00:20:58
+Classification Of Somatosensory Receptors FMGE 2020, INICET 2021
+. Receptor Type Stimulus Detected Examples
+Mechanoreceptors Mechanical deformation/stretch Tactile- Touch, pressure
+Thermoreceptors Temperature Cold and warm receptors
+Page 27
+
+## Page 28
+CNS Physiology
+Photoreceptors Light (electromagnetic stimulus) Rods, cones
+Chemoreceptors Chemical stimuli Smell and taste receptors
+Polymodal receptors Multiple stimulus modalities Nociceptors
+Mechanoreceptors
+¢ Mechanoreceptors respond to mechanical deformation or stretch.
+Mechanoreceptor Function
+Tactile receptors Detect touch and pressure
+Nociceptors Pain due to mechanical stimulus
+Proprioceptors Detect joint position (flexion or extension)
+Hair cell receptors Present in the organ of Corti
+Tactile Receptors (Touch & Pressure)
+« Detect touch and pressure
+¢ Pressure— sustained touch
+« Maximum tactile receptors — Fingertips >Lips
+« Divided into:
+o Rapidly adapting
+o Slow adapting
+Receptor Adaptation Key Function Important Features
+Pacinian Rapid Deep pressure and Largest tactile receptor
+corpuscles vibration Most rapidly adapting
+Located in the deep dermis
+Best stimulus: High-frequency vibration (~200 Hz)
+Meissner Rapid Moving touch and Most numerous touch receptors
+corpuscles vibration Present only in glabrous (hairless) skin
+Detect low-frequency vibration
+Hair end organ Rapid Movement on hairy Activated by the bending of hair follicles
+skin Detects first touch on hairy skin
+Merkel Slow Sustained touch and Best receptor for Sustained touch
+receptors point detection Only tactile receptor in the epidermis
+Detects edges, corners, and points
+Important for two-point discrimination & Braille
+reading
+Ruffini endings Slow Skin stretch Activated when the skin stretches during holding large
+objects
+Helps detect size and shape
+Free nerve Slow Itching and tickling Some also function as nociceptors
+endings
+Page 28
+
+## Page 29
+CNS Physiology
+Thermoreceptors
+« Thermoreceptors detect temperature changes.
+Receptor Activation Range Maximum Activation
+Cold receptors 10°C - 40°C 24°C
+Warn receptors 30°C - 49°C 45°C
+A. If the temperature is:
+0 <10°C or >49°C > nociceptors are activated — pain sensation
+¢ Distribution
+o Coldreceptors> Warm receptors
+o Maximum cold receptors are at the lips, followed by the fingertips
+Photoreceptors
+© AKA: Electromagnetic receptors.
+« Rods and cones.
+Chemoreceptors
+« Detect chemical sensations
+o Smell
+o Taste
+Q. Select the correct option regarding the function of receptors?
+A. Ruffini corpuscle - sustained pressure
+B. Merkel cells - stretching
+C. Meissner's corpuscle - deepresource
+D. Pacinian corpuscle - vibration
+Answer : D
+Q. Which sensory receptors are accountable for tactile discrimination among the options provided?
+1. Merkel disc
+2. Ruffini end organ
+3. Pacinian corpuscle
+4. Meissner's corpuscle
+A. Land 4 are correct
+B. 2iscorrect
+C. 3iscorrect
+D. None are correct
+Answer: A
+Adaptation Of Receptors 00:34:46
+¢ Receptive Field
+o Areaof skin from which one receptor detects stimulus.
+Page 29
+
+## Page 30
+CNS Physiology
+© Two-Point Discrimination Principle
+o If touches fall in TWO separate receptive fields > Brain perceives TWO points
+o If touches fall inthe SAME receptive field — Brain perceives ONE point
+© Smallest receptive field - Merkel receptor
+* Most densely packed receptors -Meissner corpuscles
+« Sustained touch: When skin indentation is maintained for a prolonged duration.
+« Receptor response: Measured as
+the frequency of action potentials Meissner Merkel Pacinian Ruffini
+generated by the sensory receptor Receptive
+« Adaptation Pattern filed oO . *
+o Merkel - Slow adapting
+o Ruffini - Slow adapting
+o Meissner - Rapid adapting AP Ne as ane ae LaLeILOnE
+© Pacinian - Most rapidly adapting Stimulus _/ / / 4
+NOEICE TONS NEET PG 2024, INICET 2024
+© AKA: Painreceptors ‘
+¢ Canbeactivated by
+o Mechanical stimuli
+o Thermal stimuli
+o Chemical stimuli
+Types of Pain
+Pain Type Fiber Description
+Fast pain / First pain A-delta fibers Activated by mechanical or thermal stimulus
+Slow pain / Second pain C fibers Activated by chemical pain
+Types of receptor
+Mechanical receptor
+Receptor Function
+TRPAI (Transient Receptor Potential Ankyrin 1) Mechanical pain
+ATP Activated by ATP released during tissue damage
+Act on P2X and P2y
+MRGPCR (Mas-related G protein-coupled receptors) Activated by sharp pain (cut by a blade, knife)
+Thermal receptor
+Cold pain
+Receptor Temperature Range
+TRPAL < 17°C
+TRPM (Transient Receptor Potential Melastatin) 8 - 28°C
+Page 30
+
+## Page 31
+CNS Physiology
+Wart Pain
+Receptor (Transient Receptor Potential Vanilloid) Activation
+TRPV1 Temperature > 43°C, H’ ion , Capsaicin
+TRPV2 Temperature > 52°C
+TRPV3 33 - 39°C
+TRPV4 25 - 34°C
+Chemical Receptor
+Substance Role
+Bradykinin Most potent pain-producing substance
+Serotonin Second most potent
+Histamine Pain mediator
+H+ ions
+Nerve growth factor
+Q. Mechanical nociceptors and their response to a probe with a peer] Aeron
+blunt object, pinprick, and toothed forceps with serrations 4 eee
+are recorded as an output of a force transducer coupled to the UW angen aN face
+30 ms)
+stimulator. What could be inferred from this? j spmpce r
+A, There are no responses from the nociceptors when stimulated - f ~ HHtt++ +4
+by blunt forceps. @' 4 Ore
+: s
+B. Pinching with toothed forceps causes stimulation of “a / 3
+mechanonociceptors but no pain. _A t- Soe sree rere
+C. Pricking with aneedle does not stimulate nociceptors Q »
+— a rs
+D. Sharp pain sensation is carried by C fibres y | squeeze —]
+——
+Answer: a.
+¢ Anincrease inthe intensity of astimulus leads to anincrease in the frequency of action potential.
+Important Information
+* Clinical Terms FMGE 2021, NEET PG 2024
+o Hyperalgesia - Exaggerated response to a noxious stimulus
+© Allodynia - Sensation of paininresponse to normally innocuous stimuli
+o Innocuous stimulus - Both signify increased sensitivity of nociceptive fibers
+Pain-insensitive structures inthe brain :
+o Brain parenchyma, Ependyma, Choroid plexus, Pia matter and arachnoid are insensitive.
+Q. Awoman who suffered a sunburn while enjoying a vacation on the beach now experiences pain when lukewarm
+water (40 C) touches her back during a shower. What type of receptors were activated by the lukewarm water,
+and why did she experience pain?
+Page 31
+
+## Page 32
+CNS Physiology
+A, Thermal nociceptors and nociceptive pain.
+B. Thermal nociceptors and allodynia.
+C. Innocuous thermal receptors and hyperalgesia.
+D. Innocuous thermal receptors and allodynia.
+Answer : D
+GATE CONTROL THEORY OF PAIN 00:51:19
+« By Meizack & Wall
+Pain Pathway Melzack & wall
+Peripheral nociceptor activation 3) Z aa
+‘ Touch/Pressure, aS K Thalamus:
+Pain carried by A-delta fibers and C fibers (9) ' Se, ; 7
+First-order neuron enters the spinal cord through dorsal root
+L
+Synapse with second-order neuron in the dorsal horn
+1
+Second-order neuron travels to the thalamus
++
+Thalamus sends signal to the cortex
++
+Pain perception
+¢ Fibers entering the dorsal horn
+o A-delta fiber- Fast pain
+o Cfiber - Slow pain
+o A-beta fiber - Touch and pressure
+Gate Control Mechanism
+¢ Location: Substantia gelatinosa
+¢ Contains G neuron (inhibitory neuron).
+GATE OPEN (PAIN PERCEIVED) GATE CLOSED (PAIN REDUCED)
+A-delta or C fiber stimulated Touch or pressure stimulus
+L 1
+G neuron not activated Activation of A-beta fiber
++ +
+Pain pathway remains active A-beta fiber stimulates G neuron
+4 +
+Pain perception occurs G neuron inhibits pain pathway
+1
+Gate closes at dorsal horn
+Y
+Pain perception reduced
+Page 32
+
+## Page 33
+CNS Physiology
+¢ Activationof A-beta fibers
+o Massaging
+o Acupuncture
+o Balm application
+o TENS (Transcutaneous Electrical Nerve Stimulation)
+PROPRIOCEPTORS 00:56:05
+« Detect the position of joints
+b Tendon-Muscle in (95%)
+(within tendon-5%
+yo t Tension at tendon
+10 to 15 fibres
+b
+Extra -fusal fibre
+Intra-fusal fibre
+Types of proprioceptors i
+Receptor Location Function
+Muscle spindle Inside the muscle belly Detects muscle length
+Golgi tendon organ Tendon-muscle junction (95%) Detects tension at tendon
+Within tendon (5%) 10 to 15 fibres
+Golgi tendon organ transmits signals to the spinal
+cord via Type Ib afferent fibers.
+Joint capsule receptor Joint capsule Detects joint position
+Muscle spindle fibres
+¢ Extrafusal fibers - Contractile muscle fibers responsible for muscle contraction
+« Intrafusal fibers - Form the muscle spindle (sensory receptor)
+o Nuclear bag fiber: 2-3 in number, Central bag-like region containing nuclei
+~ Dynamic bag fiber - Detects the velocity of muscle stretch
+~ Static bag fiber - Detects increased length
+o Nuclear chain fiber: 5-9 innumber, Nuclei arranged in chain form
+— Always static
+Muscle Spindle Afferent Fibres
+Afferent Type Name Function Origin
+Type Ia Primary ending / Annulospiral Detects velocity and Dynamic bag, static bag,
+ending muscle length nuclear chain fibers
+Type IT Secondary ending / Flower- Detects muscle length Static bag and nuclear chain
+spray ending only fibers
+Page 33
+
+## Page 34
+CNS Physiology
+STRETCH AND INVERSE STRETCH REFLEX 01:04:28
+: FMGE 2021
+ct ~~
+fe
+<< OF
+Mono-synaptic a Motor
+Sudden Stretch —» Contraction Inverse stretch _gisynaptic inhibit
+Sudden Contraction—» Relaxation ~ aytogenic
+Stretch Reflex Pathway
+© Mediated by Muscle spindle
+Sudden stretch of muscle
++
+Muscle spindle activated
+‘
+Ia afferent fiber carries signal to spinal cord
++
+Ta fiber synapses with Aa-motor neuron in spinal cord
++
+Aa-motor neuron activates extrafusal muscle fibers
+4
+Muscle contraction
+Synapses
+« Sudden stretch > Reflex contraction of the same muscle
+© One synapse in the spinal cord» Monosynaptic reflex pathway
+Inverse Stretch Reflex (Autogenic Inhibition)
+© Mediated by the Golgi Tendon Organ (GTO).
+« Prevents excess tension in the tendon — Prevents tendon rupture
+« Sudden strong muscle contraction leads to increased tendon tension
+¢ AKA: Autogenic inhibition
+Pathway
+Increased tendon tension
++
+Golgi tendon organ is activated
+L
+Ib afferent fiber enters the spinal cord
++
+Synapse with inhibitory interneuron
+Y
+Interneuron inhibits a-motor neuron
+4‘
+Page 34
+
+## Page 35
+CNS Physiology
+Extrafusal muscle fibers inhibited
++
+Muscle relaxes
+Synapses
+« Sudden contraction — Relaxation of the same muscle
+¢ Bisynaptic reflex:
+o Ibafferent— interneuron
+o Interneuron— a motor neuron
+NEET PG 2023
+ASCENDING TRACTS OF SPINAL CORD 01:09:12
+¢ Dorsal Column Pathway Fasciculus Fasciculus
+Cuneatus gracilis
+¢ Anterior spinothalamic pathway ae on
+« Lateral spinothalamic pathway s esha bration
+?/ Wa
+| fie eee
+° Uren
+\
+os
+4, is
+Dorsal Column Pathway %, %
+« Sensations Carried hy, Xue A
+o Fine touch “eg roe
+Tact
+o Vibration
+o Localizing pressure
+o Proprioception
+o Two-point discrimination
+* Organization of Fibers
+o Fasciculus gracilis - Lower body (sacral, lower thoracic)
+o Fasciculus cuneatus - Upper body (cervical, upper thoracic)
+¢ Spatial Arrangement
+© Sacral fibers — medial
+o Cervical fibers > lateral
+o If compression occurs from the lateral side
+~ Cervical fibers are affected first
+~ Sensory loss begins in the upper body
+Spinothalamic Pathway
+« Two components
+o Anterior spinothalamic - Carries Crude touch, pressure, tickling, itching, and sexual sensation
+o Lateral spinothalamic - Carries Pain and temperature
+¢ Spatial Arrangement
+© Sacral fibers > Outer part
+© Cervical fibers — Inner part
+Page 35
+
+## Page 36
+CNS Physiology
+Q. Which findings would be observed in a patient who has suffered a cervical spine injury due to road traffic
+accident, whereby the fracture fragment has penetrated the lateral aspect of the dorsal column tract?
+A. Absence of ipsilateral lower limb proprioception.
+B. Absence of fine motor movement of fingers.
+C. Absence of ipsilateral arm proprioception
+D. Absence of contralateral lower limb proprioception
+Answer: C
+Brown-Sequard Syndrome
+« Hemisectionof the spinal cord RRC CUEE rnenieel OEE
+Sensory Effects
+* Same side of lesion- loss of dorsal column sensations
+o Fine touch
+o Proprioception
+o Vibration
+© Tactile discrimination
+© Opposite side of lesion - loss of spinothalamic sensations
+o Pain
+o Temperature
+Motor Deficit
+¢ Damage to corticospinal tract on the side of the lesion:
+o LMN paralysis at the level of the lesion
+o UMNparalysis below the lesion
+Syringomyelia
+¢ Syrinx (Cavity): Lesion around the central canal of the spinal cord.
+¢ Disrupts the lateral spinothalamic fibers without affecting the
+fibers of the dorsal column
+* Sensory Findings
+o Loss of pain and temperature
+o Preservation of
+~ Fine touch
+— Proprioception
+~ Vibration
+~ Two-point discrimination
+« Dissociated sensory loss
+o Incervical syringomyelia — loss of pain & temperature in both arms, but touch is preserved.
+¢ Motor paralysis may occur due to anterior horn cell involvement
+Tabes Dorsalis
+¢ Tabes— Wasting away
+¢ Destruction of the dorsal root and dorsal column fibres
+Page 36
+
+## Page 37
+CNS Physiology
+«© Maybe B/L
+* Cause - Neurosyphilis
+« Effects
+o Loss of Position Sense and Vibration
+o Sensory ataxia
+o Numbness and Lightning pain
+o Diminished reflex & weakness
+Q. Which of the following is not characteristic of Brown-Séquard Syndrome ?
+A. Complete transection of spinal cord
+B. Ipsilateral loss of vibrationand touch
+C. Contralateral loss of painand temperature
+D. Ipsilateral loss of proprioception
+Answer: A
+Q. The patient exhibits symptoms depicted in the image provided below.
+1. Shows the site of the lesion
+2. Experiences decreased proprioception, vibration, and discriminative touch on :
+the affected side. ——e
+3. Has loss of pain and temperature beginning one or two segments below the a | ,
+side of the lesion on the contralateral side. 4 {
+What is the most likely diagnosis? , i
+A. Weber's syndrome
+B. Dejerine syndrome
+C. Brown-Sequard syndrome
+D. Wallenberg syndrome
+Answer: C
+Dejerine Syndrome
+¢ AKA: Thalamic pain syndrome
+¢ Damage to VPL/VPM nuclei of the thalamus — Agonising pain
+Weber's Syndrome
+¢ A/k/amidbrain stroke syndrome or superior alternating hemiplegia
+« Stroke affects the medial portion of the midbrain.
+* Characterized by an ipsilateral lower motor neuron type oculomotor nerve palsy and contralateral hemiparesis or
+hemiplegia
+Wallenberg Syndrome
+« A/k/aLateral Medullary Syndrome or Posterior Inferior Cerebellar Artery Syndrome
+¢ Stroke occurring in this region of the brainstem
+« Patients typically present with motor, sensory, cognitive, perceptual, speech, and language deficits
+Page 37
+
+## Page 38
+CNS Physiology
+DESCENDING TRACTS OF SPINAL CORD 01:20:33
+« Descending tracts are nerve fibers that descend from the Corticospinal Tract UMN
+brain to the spinal cord to control motor activity. eautey 09 Pate eas
+ten 9 estibules
+(Pyramidal Tract) ] Extra-pyramidal Tracts
+[gta Spinel Cord]
+LMN
+‘a-motor Muscle
+Corticospinal Tract (Pyramidal Tract)
+Cerebral cortex (Layer 5)
+v
+Fibers descend through the brainstem
+L
+Form elevation in medulla
+(Medullary pyramids)
++
+Continue to the spinal cord
+4‘
+Act on a-motor neurons
+¢ Controls voluntary movement of skeletal muscles
+« Because it forms medullary pyramids, it is called the pyramidal tract.
+Extrapyramidal Tracts
+¢ These tracts do not pass through the medullary pyramids.
+Origin Tract
+Red nucleus (midbrain) Rubrospinal tract
+Reticular nucleus (pons) Pontine reticulospinal tract
+Reticular nucleus (medulla) Medullary reticulospinal tract
+Vestibular nucleus Vestibulospinal tract
+¢ Alldescending tracts ultimately act on the a-motor neuron (lower motor neuron)
+o Lower motor neuron Final common pathway
+¢ The upper motor neuron includes
+© Pyramidal tract (corticospinal)
+o Extrapyramidal tracts
+Umn Vs Lmn Lesion INT CET 2022
+Feature Upper Motor Neuron Lesion Lower Motor Neuron Lesion
+Muscle atrophy None (disused atrophy) Severe (loss of trophic factor)
+Fasciculation None Present
+Tone Hypertonia (spasticity/rigidity) Decreased
+Page 38
+
+## Page 39
+CNS Physiology
+Stretch Reflexes Hyperactive Hypoactive /absent
+Muscle group affected Regional, Large muscle groups Segmental/ distal muscles
+Babinski sign Present Absent
+Q. The following clinical examination was performed. What lesion would cause an exaggerated reflex?
+A. Polyneuropathy
+B. Radiculopathy
+C. Upper motor neuron
+D. Lower motor neuron
+Answer: C
+« Deep tendon reflexes (DTRs) - Stretch reflex
+o UMNlesion— DTRexaggerated
+o LMNlesion— DTRdiminished
+Umn Lesions
+DECEREBRATE RIGIDITY DECORTICATE RIGIDITY
+¢ Upper pontine damage ¢ Upper midbrain lesion
+« Increased muscle tone ¢ Tracts Involved
+« Extension of both upper and lower limbs o Rubrospinal tract - Upper limb flexion
+* Cause: Activation of the pontine reticulospinal tract o Pontine reticulospinal tract - Lower limb
+extension
+De bration-t itine dé od
+<—_, Legs extended with plantar flexion
+4 Lypontine Reticulospinal Tract
+Decortication- upper midbrain damaged
+Flexor rubro-spinal tract
+wie : Arms adcuctos, flexed.
+Pontine Reticulospinal
+NEET PG 2024
+BRODMANN AREAS 13116
+Function Area
+Primary visual cortex 17
+Primary auditory cortex 41,42
+Somatosensory cortex 1-3
+Primary motor cortex 4
+Broca's area (motor speech) 44-45
+Wernicke's area (sensory speech) 42/22
+Page 39
+
+## Page 40
+CNS Physiology
+Primary motor cortex
+{BA 4)
+Premotor cortex: Central sulcus
+(BA 6) 7
+Frontal lobe 4, B if wy ! Parietal lobe
+ff, 40 ke Superior temporal
+Inferior frontal L nid y —~ 4 sulcus (STS)
+sulcus (IFS) Si Ae LAS
+i 4 Ne Occipital lobe
+Broca's area 1 as AAA 37 iG pt
+{BA 44/45) 2 4 ~ CO (3
+( 3 40) a+ Temporal lobe
+Frontal operculum (FOP! NJ |
+ZT Heschl's gyrus (HG)
+Wernicke's area Primary auditory cortex
+{BA 42/22) {PAC)
+Superior
+(dorsal)
+Anterior Posterior GB Inferior frontal gyrus (IFG)
+{rostral) {caudal) [Superior temporal gyrus (STG)
+Inferior [Middle temporal gyrus (MTG)
+(ventral)
+Plan Of Movement
+Basal ganglia
+Cortical NN
+Idea——> association ———» Premotor and Movement
+areas motor cortex
+\ Lateral a NN Spino- J
+cerebellum Cerebellum
+Role Of Brain Structures
+Structure Function
+Basal ganglia Planning and programming of movement
+Lateral cerebellum
+Spinocerebellum Smooth execution of movement
+BASAL GANGLIA NUCLEI 1:34:16
+¢ Striatum: Caudate nucleus & Putamen
+o 95%: GABA
+o 5%: Ach, Somatostatin
+¢ Globus pallidus: GABA
+Page 40
+
+## Page 41
+CNS Physiology
+o Externus (Gpe) rR
+=
+o Internus (Gpi) Z Vi »
+¢ Subthalamic nucleus: Glutamate (excitatory) 3 o~
+© Substantianigra a '
+> Putamen
+o Pars compacta: Dopamine hoy From mat)
+o Pars reticulata: GABA 72 Vy
+A s
+Hyperdirecy vee <<
+Pedunculo-
+pontine
+od
+GW Spinal cord
+Basal Ganglia Pathways a
+DIRECT PATHWAY INDIRECT PATHWAY
+Substantia nigra Striatum — Globus pallidus externus — Globus pallidus internus
+Y Putamen — Globus pallidus externus + Subthalamic nucleus > Globus
+Globus pallidus internus pallidus internus
+* Globus pallidus internus > ef ferent nucleus of the basal ganglia
+¢ Dopaminergic fibers from the Substantia nigra project to the Striatum of the basal ganglia
+Basal Ganglia Functions
+© Motor function:
+o Basal ganglia and motor cortex form a processing loop whereby the basal ganglia enable the proper motor
+programme (planning & programming).
+© Cognitive function:
+o Basal ganglia are thought to play a role in cognitive function.
+o Striatum is also involved in skill & procedural memory
+Basal Ganglia Disorders NEGEY e0ee
+Disorder Site of Lesion
+Parkinsonism Substantia nigra
+Hemiballismus Subthalamic nucleus
+Ipsilateral, sudden ballistic high-amplitude movements
+Huntington disease — Striatum (indirect pathway)
+Involuntary movement similar to Hemiballismus (chorea)
+Athetosis Globus pallidus (internus & externus)
+Slow writhing movement
+Q. Which is the site of the lesion that leads to the occurrence of hemiballismus in a patient displaying forceful,
+flinging movements?
+A, Putamen
+Page 41
+
+## Page 42
+CNS Physiology
+B. Subthalamic nucleus
+C. Caudate nucleus
+D. Globus pallidus
+Answer: B
+CEREBELLUM 01:38:15
+¢ From surface — interior Spinocerebellum
+o Cerebellar cortex —_,
+o Inner white matter 5 NOY
+o Deep cerebellar nuclei 3 \ ]
+~ Dentate nucleus 3 ! H
+~ Fastigial nucleus 5 d \
+— Interposed nucleus (globose + emboliform) ° t
+Vestibulocerebellum
+Region Formed by
+Vestibulocerebellum Flocculonodular lobe
+Oldest part
+Spinocerebellum Vermis and paravermis
+Cerebrocerebellum Newest part
+Functions Of The Cerebellum
+Division of Cerebellum Functions
+Vestibulo-cerebellurn ¢ Involved in vestibular reflexes
+* Maintenance of balance and posture
+Spino-cerebellum ¢ Integration of sensory input with motor commands to produce adaptive motor
+coordination
+* Coordinates & smoothens voluntary movements
+Cerebro-cerebellum « Planning and timing of movements (motor learning)
+« Involved in cognitive functions such as language
+Cerebellar Diseases (Danish)
+D __ Dysdiadochokinesia, Dysmetria, Decomposition of movement, and Delay in initiation of movement
+A Ataxia (drunken gait)
+N  Nystagmus
+I Intention tremor
+S$ — Slurring/ scanning speech (skilled movement)
+H — Hypotonia (same side of body)
+Page 42
+
+## Page 43
+CNS Physiology
+« Nosensory deficit
+* Noabnormalities at rest
+o Except for the changes in stretch reflexes
+HYPOTHALAMIC NUCLEI AND FUNCTIONS 01:41:50
+Nucleus Function
+Anterior nucleus Thermoregulation (in Hot)
+Sexual behaviour and osmoreceptors
+Posterior nucleus Thermoregulation (shivering)
+Suprachiasmatic nucleus Circadian rhythm
+Lateral nucleus Hunger & thirst center
+Ventromedial nucleus Satiety center
+Medial forebrain bundle, Ventral Reward centre
+tegmental area, Nucleus accumbens
+Periaqueductal gray (PAG) Punishment centre (rage centre)
+THALAMIC NUCLEI
+Nucleus Function
+VPL & VPM Part of the somatosensory system
+afferents from basal ganglia & cerebellum
+Receives most of its input from the basal ganglia
+Dorsomedial nucleus Controls eye movement (projection from frontal eye field) + olfactory pathway
+EEG WAVES 01:45:13,
+Agake, Aer ally hee YMA ilo yy a? rp [SQV INICET 202
+Eye open Beta wave sal e >
+14-30HZ
+Eye closed
+Alpha wave
+8-13HZ
+Light sleep, Uh aaa Egy HAM
+Drowsy
+Theta wave
+S-7Hz
+Deep sleep VAAN ne \ pa
+3
+Delta wave
+2-4Hz
+Page 43
+
+## Page 44
+CNS Physiology
+Wave Frequency Condition
+Beta 14-30 Hz Awake, alert, eyes open
+Alpha 8-13 Hz Awake, relaxed, eyes closed
+Theta 5-7 Hz Light sleep
+Delta 2-4 Hz Deep sleep
+¢ Brainactivity > Frequency v
+« Amplitude? indeeper sleep
+* Gamma Waves
+o Frequency: 30-80 Hz
+o Seenin
+— Meditation
+— High mental activity
+~ Intense concentration
+INT CET 2022
+POLYSOMNOGRAPHY 01:47:50
++ Combined recording of Awake Sleep Stage 1 REM
+o EEG
+o EMG
+o E06 foe
+o SpOz EMG
+o ECG
+o Nasal airflow EEG Ai | aR
+o Breathing movements
+¢ Used to study sleep physiology 50 w
+18
+Types Of Sleep
+« NREM Sleep (slow wave sleep): 75-80% time
+« REMsleep (paradoxical sleep): 20-25%
+Non-Rem Sleep
+Stages ‘% Duration EEG Pattern
+Ni 5% Alpha to Theta waves
+N2 55 % Sleep spindles: Spindle-shaped
+K complexes: Sudden polyspike wave
+|
+N3 15% Delta waves
+Page 44
+
+## Page 45
+CNS Physiology
+NREM disorder
+Sleepwalking (somnambulism) Stage III and IV (N23)
+Can occur during REM sleep
+Sleep talking (Somniloquy) Stages I (N2) and IT (N2) mainly, but possible in all
+Bruxism Stages II and I mainly
+Nocturnal enuresis All stages of NREM (N3 main) and REM except Stage I (max during stage IT)
+Night terrors Transition from Stage III to Stage IV
+Rem Sleep
+« Rapideye movements
+« Silent EMG (muscle atonia)
+« Beta-like EEG
+« Also called Paradoxical sleep (because EEG resembles awake state, but person is asleep)
+« REM Sleep Disorders:
+o Narcolepsy
+o Nightmare
+SS SEE
+Q. On performing polysomnography ina patient, the wavesof |. |. [........,..........
+E06, EEG, and EMG, from above downwards, are seen below. — f-rdo Aa Soma ere ree od Nol
+Which stage of sleep do the marked areas represent? Ia Weabuadis Unieaiblamnemmeienan
+aan Nerden namarncn tent sttetnian Mls
+« EQG-Electroculography meena partree been tAthatcntapert nantly ing
+« EEG -Electroencephalography OX ae ae ewe
+« EMG - Electromyography _— fp
+B. NREMTsleep .
+Cc. NREMIL
+D. NREMIIT sleep
+Answer: A
+Q. During the recording of the EEG, aresting and awake person was instructed to close his eyes and then open them.
+The dominant wave that decreases on opening his eyes is? Eyes open Eyes closed
+A. Alpha
+B. Beta a 8 co
+C. Theta
+D. Delta
+Answer : A
+Alphablock phenomenon:
+© Transitionof alphawaves to beta waves on the EEG when the eyes are opened.
+Page 45
+
+## Page 46
+CNS Physiology
+MEMORY 01:54:43
+Types Of Memory INICET 2021
+« Working Memory
+o Formof short memory
+o Duration: 18-20 sec (max ~30 sec)
+© Capacity: 7 +2 chunks of information
+o Centre: Prefrontal cortex
+« Short-Term Memory
+o Duration: Seconds — Hours
+o Centre: Ventral Hippocampus (CA1 neurons)
+« Long-Term Memory
+o Memories for years and sometimes for life
+o Centre site: Neocortex
+Q. What is the duration of short term memory?
+A. 3-6 hours
+B. 12-18 hours
+C. 30-300 seconds
+D. 3-4 seconds
+Answer: C
+INICET 2025
+Forms of Memory
+« Explicit or declarative memory
+o Memory of words, rules, and language
+o Requires conscious processing at hippocampus and medial temporal lobe.
+o Example: Recalling first day in college
+© Implicit or non- declarative memory
+o Doesnot require awareness or processing at hippocampus.
+o Example: Remembering how to brush your teeth
+« Riding a bicycle: Explicit initially, implicit once learned
+Q. Which of the following brain regions is primarily associated with the processing of explicit memory?
+A. Hippocampus
+B. Amygdala
+C. Insular cortex
+D. Prefrontal cortex
+Answer: A
+TONGUE PAPILLAE 01:58:36
+Papilla Location Taste Buds
+Circumvallate Posterior V-shaped region (posterior) ~100
+Foliate Lateral edges of the tongue ~100
+Page 46
+
+## Page 47
+CNS Physiology
+Fungiform Tip of tongue Up to 5
+Filiform Throughout tongue No taste buds
+Circumvallate
+Chorda tympani
+nerve
+Glossopharyngeal
+neve ae
+| \ Foliate
+\ bud
+A Serous glan
+Fungiform
+Taste DU n> 3
+Taste Receptors
+Tonotropic Receptor Metabotropic Receptor
+Salt taste: mediated by a Na’ selective channel All 3 tastes are mediated by TiR and T2R family of
+(ENac) GPCR.
+Sour taste: mediated by H’ ions (TRP-P3). ¢ Umami taste: TIRI and T1R3 family
+H’ also affects HCN and ASIC channels. Bitter taste: T2R family
+« Sweet taste: TIR2 and T1R3
+SUMMARY 02:00:40
+* Sensation detected by Pacinian Corpuscle: Deep pressure/Vibration
+« Discriminate touch sensation identified by: Merkel's > Meissner's
+¢ Vanilloid receptors are activated by: TRPVi— Painreceptor
+© Golgi tendon organ senses: Increased tension in the muscle tendon
+¢ Physiological mechanism behind transcutaneous electrical stimulation (TENS) to provide pain relief is: Gate
+Control Theory
+© The processing of short-term memory to long-term memory occurs at Hippocampus
+¢ Renshaw cell inhibition is a Feedback / Recurrent inhibition
+o In the spinal cord, a motor neuron activates Renshaw cells, which in turn inhibit the same motor neuron
+(recurrent inhibition).
+¢ Which tongue papillae do not have taste buds: Filiform Papilla
+© Sour taste is mediated by: TRP-P3
+¢ Endocochlear potential is +80 to +85mV
+¢ Neurotransmitter released by inner hair cells during depolarization: Dopamine
+« Without external cues, the duration of the sleep-wake cycle in humans will be: >24 (24.15) hours
+o Circadianrhythm = 24 hours
+¢ Cellbodies of Orexinergic neurons are located at Lateral hypothalamus.
+o Orexin— Hypocretin
+o Destruction of the orexin-producing neurons in the lateral hypothalamus > Narcolepsy
+Page 47
+
+## Page 48
+CVS Physiology
+CARDIAC ACTION POTENTIAL EAseSoIa Soi 3086/20 mee
+; - -MGE 2018, 2019, 2020, 2023, 2024,202
+Types Of Action Potential INICET 2018 2020, 2023, 2024
+NEET PG 2019, 2020, 2022, 2023, 2024
+FAST TYPE AP SLOW TYPE AP
+mV +35 +10
+Ni
+2 y oO 3
+on 43
+i } SAD sessseccsssisessy
+ry i “J
+Prase 4 | i t RMP an e
+t -65
+* Seenin Myocardium and Purkinje Fibers « Locations: SA Node, AV Node.
+« Resting Membrane Potential (RMP) ¢ Key Features:
+o Myocardium: -90 mV o NoPhase lor Phase 2
+o Purkinje Fibers: -80 mV o RMPisunstable
+« Phases « Phase 4 =Prepotential
+o Phase 4 RMP (-90 mV) o Also called: Pacemaker potential /
+~ Stable resting membrane potential Diastolic depolarization phase
+o Phase 0— Depolarization o RMP range: -65 mV > -40 mV
+— Rapid ¢ to+35 mV « Phase 0: Depolarisation phase
+o Phase 1— Initial Rapid Repolarization o Membrane Voltage (+ 10mV)
+~ Transient dip « Phase 3: RepolarisationPhase
+o Phase 2—PlateauPhase
+~— Membrane voltage stable
+o Phase 3—Repolarization
+~ Returnto RMP
+Tonic basis of action potential 00:06:30
+Fast type action potential (myocardium & purkinje fibers)
++35 1
+2
+0 3
+K RMP
+KK Kye
+oO. KK Oe Na
+Na’ Ca™Ca™Ca
+K
+Page 48
+
+## Page 49
+CVS Physiology
+PHASE NAME MEMBRANE POTENTIAL IONIC BASIS
+Phase 4 Resting membrane Stable at -90 mV ¢ Na’/K ATPase pump
+potential ¢ Na’-Ca?’ exchanger (NCX)
+Phase 0 Depolarisation Phase _ Rises rapidly to +35 mV « Rapid Na’ influx through Fast voltage-
+gated Na’ channels
+Phase 1 Initial rapid Slight fall from peak ¢ Transient K efflux
+repolarisation « Inactivation of fast Na’ channels
+Phase 2 —— Plateau phase Prolonged, near-stable © Ca? influx viaL-type Ca** channels
+potential « Balanced by K’ efflux
+Phase 3 Repolarisation Returns to -90 mV (RMP) — «Closure of Ca** channels
+¢ Continued K’ efflux
+Slow type action potential (nodal tissue) 0:11:00
++10
+0 3
+4
+-65
+Ki
+Ta pr
+HEE HE
+Na° Na‘e? Ca™Ca
+PHASE NAME / ALIAS IONIC BASIS
+Phase 4 Pre-potential « Na’ Entry
+o Via HCN channels (Hyperpolarisation-activated cyclic
+nucleotide-gated channels)
+~ Activated by hyperpolarisation, t cAMP (f: stimulation)
+~ Current: Funny current
+¢ Rapid entry of Ca** (T-type Ca** channels)
+* Closure of K’ channel
+Phase 0 Depolarisation  ¢ Ca** influx viaL-type Ca** channels
+Phase 3 Repolarisation ¢ Closure of Ca** channels
+« Kefflux
+¢ Fast Na’ channels are NOT involved innodal depolarisation
+Page 49
+
+## Page 50
+CVS Physiology
+¢ Ivabradine blocks HCN channels
+« Sympathetic stimulation} slope of phase 4 heart rate
+MCQ
+The pacemaker potential is due to:
+A) Fast Na* channel
+B) Decrease in K* permeability
+C) Slow Ca** channel
+D) Rapid repolarization
+Answer: B
+False about funny channel in heart:
+A. It is an Na-K channel
+B. It is responsible for spontaneous rhythm producing tissue of heart
+C. They are voltage dependent channel only
+D. They are responsible for diastolic depolarization
+Answer: C
+DEPOLARISATION & REPOLARISATION OF HEART 00:20:22
+¢ Atrial Depolarisation: Starts near SA node FMGE 2019, 2020
+* Arterial Repolarisation also starts near SA node NEET.P6 2023
+; an INICET 2024
+¢ Ventricular depolarization:
+o First part: left endocardial surface of the interventricular septum at the middle portion
+o Last part: uppermost part of the interventricular septum and the postero-basal epicardial surface of left
+ventricle
+¢ Ventricular repolarization:
+o Theapical epicardial surface is the first to repolarize; the base endocardial surface is the last to repolarize
+ATIMS 2020, FMGE 2019, 2025, NEET PG 2024
+NORMAL ECG - IMPORTANT NORMAL PARAMETER 00:23:04
+WAVES / INTERVAL PHYSIOLOGICAL CORRELATES AMPLITUDE DURATION
+P wave Atrial depolarization 0.1-0.3 mV <O.1 sec
+PR interval Time from start of atrial depolarization to 0.12 - 0.20 sec
+start of ventricular depolarization
+Q wave Septal depolarization 0.06 - 0.10 sec
+R wave Ventricular depolarization aimVv
+S wave Depolarization of base of ventricles
+ST segment Ventricular depolarization complete 0.08 - 0.12 sec
+(isoelectric line)
+Page 50
+
+## Page 51
+CVS Physiology
+T wave Repolarization of right and left ventricles 0.2 -0.3 mV
+QT interval Ventricular depolarization and repolarization 0.2 - 0.4 sec
+Tetanization is not possible due to long action
+potential
+PHASES IN CARDIAC CYCLE 00:26:00
+« Durationof Cardiac cycle=0.8s
+o V. Systole:0.3s
+o V.Diastole:0.5s
+o A.systole:0.1 (rest ie.7 is diastole)
+PHASE SUB-PHASE KEY FEATURES DURATION / SOUND
+Diastole Protodiastole Initial ventricular relaxation ~0.04 s
+Isovolumic Relaxation All valves closed 0.06s
+Begins with closure of semilunar valves Produces S2
+Rapid Filling Phase (FRFP) AV valves open O1s
+Passive ventricular filling Produces S3
+Slow Filling Phase (Diastasis) Minimal ventricular movement ~0.22 s(highest)
+70% filling occur in FRFP and Diastasis
+phase
+Atrial Systole (Last Rapid Active filling (25-30%) O1s
+Filling) Produces S4
+Systole  Isovolumic Contraction Begins with AV valve closure 0.05 s
+Produces Si
+Rapid Ejection (RE) 2/3 of stroke volume ejected O1s
+Slow Ejection (SE) Remaining 1/3 ejected 0.15 s
+Volumes
+« End-diastolic volume (EDV): ~130 mL
+© Stroke volume (RE + SE): ~90 mL
+¢ Remaining: End-systolic volume
+Page 51
+
+## Page 52
+CVS Physiology
+WIGGERS DIAGRAM 00:36:47
+2020, 2021, 2023
+8 § s 2 2 NEET PG 2018, 2019,
+8 ls] ¢ 5 g = = 2020
+a z Fe > i 5 $ 2 INICET 2021, 2022
+a 8| 8 = § | 3 8
+cy 2 o 8 S 2 2 g
+5 Fs 2 3 A 2 7 @
+* e| ¢§ & 5 8 5 3
+3 « = 3 2 B =
+120 g 3 e 8 +
+Aortic valve | 3 = « ° Aortic
+opens. ~ Ste ~ « pressure
+- ~s ~ -——— _-_=—
+== ~ Aortic valve
+doses
+a Mitral Yalve Atrium pressure
+\ 4 opens Ventricular
+; --. Ve ~ )/ presssure
+Re / EcG
+iced =
+1 ee
+Ventricular Pressure (solid Line)
+« Near zero in atrial systole
+Rises steeply during isovolumic contraction
+« When it surpasses aortic pressure, the aortic valve opens and ejection begins
+© During ejection:
+o Ventricular pressure rises and then falls
+o Aortic pressure rises and then falls with it
+¢ When ventricular pressure falls below aortic pressure — aortic valve closes
+¢ That closure marks beginning of isovolumic relaxation
+Aortic Pressure Curve (broken)
+* When no ejection, it stays around 80 mmHg (mentioned as diastolic BP)
+¢ During ejection, rises and then falls again
+« Dicroticnotch (Incisura): Sudden dip due to aortic valve closure
+« Dicroticwave: Small secondary rise from elastic recoil of the aortic arch pushing blood forward
+Atrial Pressure Curve
+¢ Right Atrial pressure tracing = same as Jugular Venous Pressure (JVP)
+o Positive pressure change: a-wave, c-wave, v-wave
+o Negative pressure change: x-descent, y-descent
+ECG - Heart Sound - JVP Correlation 00:43:34
+ECG and heart sounds
+ECG COMPONENT CORRESPONDING HEART SOUND
+P wave S4 (atrial contraction)
+Page 52
+
+## Page 53
+CVS Physiology
+R wave S1 (AV valve closure)
+End of T wave S2 (semilunar valve closure)
+TP segment $3 (rapid filling phase)
+IVP and heart sounds correlation
+JVP WAVE CORRESPONDING EVENT HEART SOUND
+A wave Atrial contraction $4
+C wave Tsovolumic contraction Si
+V wave Venous return $2 & $3 around V wave peak
+Important Information
+Wiggers Diagram
+¢ Pwave— atrial contraction — a wave in JVP > $4
+© QRS complex — onset of Ventricular systole > S1— c &x wave in JVP
+« Twave > S2- Dicrotic notch
+« Vwave in JVP — $3 — y wave in JVP
+« JVPrecords pressure changes within the Right Atrium (RA)
+« RAreceives blood from Inferior Vena Cava (IVC) and Superior Vena Cava (SVC)
+COMPONENT TYPE CAUSE MECHANISM CARDIAC CYCLE CORRESPONDENCE
+/ ASSOCIATION
+a-wave Positive Atrial Contraction causes Corresponds to Last Rapid Filling Phase
+contraction atrial pressure to peak Associated with 4th heart sound
+(Atrial Systole)
+x-descent Negative Atrial Atrial pressure falls
+(Early) relaxation during relaxation
+c-wave Positive Bulging of During isovolumic Occurs during Isovolumic Contraction
+tricuspid valve contraction: tricuspid
+cusp valve closes; high
+ventricular pressure
+pushes cusps into RA
+= slight t in atrial
+pressure
+x'-descent Negative Pulling of Ventricle contracts
+(Late / tricuspid valve strongly > tricuspid
+Principal) during ejection valve pulled downward
+= atrial volume t >
+pressure |
+Page 53
+
+## Page 54
+CVS Physiology
+v-wave Positive Venousreturn After x-descent: lowatrial Corresponds to Protodiastole +
+pressure draws blood from — Isovolumic Relaxation
+SVC/IVC — gradual t in
+pressure due to filling
+y-descent Negative Opening of Atrium full > tricuspid valve Corresponds to Ventricular
+tricuspid valve opens — blood flows from Filling Phase (First Rapid
+atrium to ventricle > atrial — Filling + Diastasis); Does not
+pressure drops include last rapid filling (which
+starts next a-wave)
+Pressure
+a
+rive Vv
+c
+aR FRFP
+& Ejection Diastasis
+SUMMARY TABLE
+CATEGORY WAVE DESCRIPTION
+Positive Wave a Atrial contraction
+c Bulging of the tricuspid valve (cusp) into the right atrium
+v Increase in volume of the right atrium (venous return)
+Descent Wave x Atrial relaxation
+x’ Right ventricle pulls the tricuspid valve downward during ventricular systole
+y Tricuspid valve opening
+JVP ABNORMALITIES 0:55:30
+JVP PATTERN CONDITION EXPLANATION
+Large / Prominent a- Tricuspid Stenosis Atrium contracts against a valve that does not open
+wave completely
+Pulmonary Difficulty releasing blood to the ventricle
+Hypertension
+Cannon a-wave (Very Complete Heart Block Atrioventricular dissociation (atrium contracts while
+Large a wave) ventricle is also contracting)
+Page 54
+
+## Page 55
+CVS Physiology
+Junctional Rhythm -
+Absent a-wave Atrial Fibrillation Rate is too high; improper contraction prevents pressure
+development
+Large v-wave Tricuspid Blood regurgitates from ventricle to atrium — positive
+Regurgitation pressure during venous return
+Sharp y-descent Constrictive -
+Pericarditis
+Sharp x-descent Cardiac Tamponade = —
+PRELOAD & AFTERLOAD 00:57:12
+PARAMETER PRELOAD AFTERLOAD
+Definition Load on the ventricle before onset of Load on ventricular muscle after onset of
+contraction (Diastolic load) contraction (Systolic load)
+Mechanism Blood fills ventricle during diastole Systolic Ventricular wall pressure
+stretches ventricular wall
+Best Index End-Diastolic Volume (EDV) > End- Mean Aortic Pressure (for Left Ventricle)
+Diastolic Pressure (EDP)
+Main Determinant Venous Return (t Venous Return > ft Total Peripheral Resistance
+EDV)
+Pressure Volume (PV) Loop
+¢ X-axis: Ventricular Volume
+¢ Y-axis: Ventricular Pressure Fee 2019, 2020, 2021, 2028
+NEET PG 2018, 2019 2020
+er INICET 2021, 2022
+Ejection
+Pressure
+D Opening of
+Aortic
+valve
+VC
+Closure of
+Mitral valve
+B
+A
+Volume
+EDV
+PHASE NAME EVENTS VOLUME PRESSURE HEART
+SOUNDS
+A—B Filling phase Ventricular Increases Rises minimally $3 & $4 may
+filling occur
+Page 55
+
+## Page 56
+CVS Physiology
+Bac Tsovolumic Mitral valve Constant Rises sharply St
+contraction closes
+cD Ejection phase — Aortic valve Decreases First rises then —
+opens falls
+DAA Isovolumic Aortic valve Constant (ESV) Falls S2
+relaxation closes
+Point Event
+B Mitral valve closes (S1)
+c Aortic valve opens
+Db Aortic valve closes (S2)
+A Mitral valve opens
+Heart sounds comparison
+1° HEART SOUND (S:) 2’ HEART SOUND (Sz)
+Loud Soft (low amplitude)
+Long duration Short duration
+Low frequency Sharp (high frequency)
+Pv loop in valvular disease
+Category Condition / Change PV Loop Shift Explanation
+End-Diastolic Volume Right shift
+(Preload)
+1 Afterload (Aortic Pressure) Upward shift
+t Contractility Left shift
+(Exercise/Digoxin)
+Valvular Diseases — Aortic Regurgitation Right shift + slight t EDV — right shift
+upward shift
+Mitral Regurgitation Pure right shift 7 EDV
+Aortic Stenosis (Acute) Upward shift High afterload
+Page 56
+
+## Page 57
+CVS Physiology
+Aortic Stenosis (Chronic) Upward + left shift Hypertrophy increases
+contractility
+Mitral Stenosis Left shift JEDV
+Dilated Cardiomyopathy Marked right shift EDV very high
+Restrictive Cardiomyopathy | Upward baseline shift Fibrosis prevents relaxation;
+high filling pressure
+Hypertrophic Cardiomyopathy Left shift } Contractility
+PHYSIOLOGICAL SHIFTS
+Change Effect on Loop
+t End-Diastolic Volume (Preload) Right shift
+} Afterload (Aortic Pressure) Upward shift
+} Contractility (Exercise/Digoxin) Left shift
+VALVULAR DISEASES
+Aoriic regurgitation Mitral regurgitation
+200 200
+B co)
+= =
+E Ee
+— E
+@ 100 @ 100
+a a
+a a
+° 0
+° eov 200 ° EDV 200
+Aortic stenosis Mitral stenosis
+200 200
+BD 3
+= =
+E E
+= E
+@ 100 100
+a a
+: :
+a a
+oO 0
+0 200 co 200
+EDV EDV
+Condition / Change PV Loop Shift Explanation
+Aortic Regurgitation Right shift + slight upward shift + EDV > right shift
+Mitral Regurgitation Pure right shift Ty EDV
+Aortic Stenosis (Acute) Upward shift High afterload
+Page 57
+
+## Page 58
+CVS Physiology
+Aortic Stenosis (Chronic) Upward + left shift Hypertrophy increases contractility
+Mitral Stenosis Left shift {EDV
+CARDIOMYOPATHIES
+Hypertrophic CM
+: “Tey Restrictive om
+! —
+2 ‘
+* H
+E : Dilated CM
+50 150 250
+End Diastolic Volume
+Condition / Change PV Loop Shift Explanation
+Dilated Cardiomyopathy Marked right shift EDV very high
+Restrictive Cardiomyopathy Upward baseline shift Fibrosis prevents relaxation; high filling
+pressure
+Hypertrophic Cardiomyopathy Left shift t Contractility
+01:12:06
+FRANK-STARLING CURVE FMGE 2019, 2020, 2021, 2023
+NEET PG 2018, 2019, 2020
+© Graph: X-axis = EDV (Preload); Y-axis = Stroke Volume / Contractility INICET 2021, 2022
+¢ Frank-starling Law: t Length (EDV) — t Contractility (up to a physiological limit) oe
+« Normal Curve: Shows proportional increase. 3 ottnal
+« Exercise (Sympathetic): Curve shifts Upand Left (tContractility). 5
+¢ Heart Failure: Curve drops/flattens (Low SV despite high EDV). e
+3 HF + Digoxin
+: HF
+Ventricular EDV(preload)
+Important Information
+¢ Frank-StarlingLaw: fEDVtContractility.
+« Bowditch Effect: t Heart Rate} Contractility.
+¢ Anrep Effect: t Afterload —t Contractility
+Page 58
+
+## Page 59
+CVS Physiology
+Heart Failure Management & Frank-starling Curve Shifts
+Treatment Mechanism Effect on Effect on Effect on Curve Shift
+Preload Afterload Contractility
+Digoxin Increases myocardial No change No change } Contractility Pure upward shift
+Therapy contractility
+Diuretics Excretes water > | Preload Nochange No change Pure leftward shift
+reduces circulating (J EDV) along the curve
+volume
+ACE Reduce preloadand |Preload | Afterload — Upward and leftward
+Inhibitors afterload shift (t Stroke
+Volume / Cardiac
+Output)
+01:17:38
+O n INICET 2018, 2019, 2020, 2022, 2023
+BLOOD PRESSURE REGULATION FMGE 2019, 2022, 2023, 2025 NEET PG 2022
+Time Frame Mechanism
+Rapid Acting (Seconds-Minutes) « Baroreceptor reflex (Most rapid)
+« Chemoreceptor reflex (2nd most rapid)
+« CNS ischemic response (2nd most potent)
+¢ Epinephrine from adrenal medulla
+Intermediate (Hours) ¢ Capillary fluid shift
+¢ Stress relaxation
+« Renin- Angiotensin vasoconstriction phase
+Long-Term (Days-Months) « Renin-Angiotensin-Aldosterone System
+o Most potent
+o Gainis infinity
+« ADH
+« ANP
+¢ Renal fluid regulation
+Baroreceptor and Chemoreceptor Reflex o12t:t
+Baroreceptor « Located in the adventitial layer of Carotid sinus and Aortic arch wall
+Reflex © Type: Stretch receptors (Mechanoreceptors)
+¢ Stimulus: t Blood Pressure (BP)
+© Sensitivity
+o Detects: Systolic, Diastolic, Mean Arterial Pressure (MAP), and Pulse Pressure
+© Most sensitive to: Pulse Pressure > MAP
+Page 59
+
+## Page 60
+CVS Physiology
+¢ Innervation (Afferent)
+© Carotid sinus + Glossopharyngeal nerve (9th CN)
+© Aorticarch > Vagus nerve (10th CN)
+¢ Center: Medulla
+« Effector: Sympathetic and Parasympathetic systems
+« Range of Activation: BP >50-200mmHg
+Mechanism of Action (High BP)
+* High BP
+o {BP Stretch — Activationof Nucleus Tractus Solitarius (NTS)
+o NTS — activates Caudal Ventrolateral Medulla(CVLM)
+o CVLM-— inhibits Rostral Ventrolateral Medulla(RVLM) (Vasomotor Center)
+o | RVLM— | Sympathetic outflow > | Heart Rate (HR) — | Contractility | Stroke
+Volume
+¢ Simultaneously:
+o NTS—stimulates Cardiac Inhibitory Center (CIC)
+o CIC} Parasympathetic outflow | HR
+¢ Result: Normalization of BP
+Chemoreceptor ¢ Location
+Reflex o Carotid body (small tissue near carotid sinus, outside vessel wall)
+© Aortic body (outside aortic arch wall)
+« Carotid and aortic body contain Glomus cell type 1
+o Glomus cell type 1 contains oxygen-sensitive potassium channels
+o Whenever there is | POz (Hypoxia), | PCOz (Hypercapnia), t H* (Acidosis) >
+stimulates it
+« Afferent and center same as Baroreceptor (9th/10th CN — Medulla)
+* Activation Range: Meanaortic pressure< 70 mmHg
+Mechanism of Action
+¢ Stimulates RVLM (Vasomotor Center) directly > | Sympathetic system— t BP
+« Effect onHeart Rate (Direct effect):
+o Stimulation of CIC—  Parasympathetic > | HR (Bradycardia)
+o Severe stimulation (Severe Hypoxia): t Ventilation + Lung stretch receptors
+activated > } HR (Tachycardia)
+Cns Ischemic Response
+* Activation: BP<50 mmHg
+¢ Mechanism
+o Massive activationof Sympathetic system
+o Result: 11 BP, tt HR
+Cushing Reflex
+¢ Type: Specialized CNS ischemic response
+Page 60
+
+## Page 61
+CVS Physiology
+¢ Mechanism
+} Intracranial Tension (ICT) / CSF pressure
+J
+Compression of brain microvasculature
+J
+Brain hypoxia
+J
+Activates CNS ischemic response
+J
+} BP (Hypertension), Reflex bradycardia (activates baroreceptors)
+© Cushing's Triad
+o Hypertension
+o Bradycardia
+o Irregular ventilation
+Other Reflexes 1:30:00
+Feature Bainbridge Reflex Bezold-Jarisch Reflex
+Receptors Stretch receptors of atria « Ventricular wall
+Activation / Stretch on RA (increased blood volume) ¢ Veratridine, serotonin, capsaicin,
+Activator nicotine, bradykinin, ANP
+Response Stimulates heart rate (t HR) ¢ Bradycardia, hypotension, coronary
+vasodilation
+« Apnoea followed by hyperventilation
+Clinical Scenario * Coronary angiography
+« Reperfusion therapy after MI
+VALSALVA MANEUVER 01:31:30
++40
+Esophageal
+pressure 0
+(cmH,0)
+“ t of
+Start Stop /~ 1084
+200
+Arterial
+pressure
+(mmHg)
+0
+« Forceful expiration against a closed glottis.
+« Effect: Sustained t intrathoracic pressure (10-15 seconds) followed by release
+Page 61
+
+## Page 62
+CVS Physiology
+Phases of Blood Pressure (BP) Change
+PHASE STAGE BP CHANGE REASON
+1 Onset of 1 BP Compression of aorta and pulmonary circulation cause extra blood to LV
+Strain
+2 Continued | BP Sustained compression — | venous return
+Strain Note: Murmurs are evaluated in this phase
+3 Release of Further | BP Sudden dilation of pulmonary vessels — blood pools in pulmonary
+Strain circulation > | left ventricular filling
+4 Recovery tt BP. Sympathetic activation — strong vasoconstriction > tt venous return
+(Overshoot)
+IMPORTANT FORMULAS 01:36:41
+Cardiac Output (FICK'S LAW)
+« Formula: CO= Oxygen Consumption / (Arterial O2-Venous Oz)
+* Normal Values
+o Oz Consumption: 250 ml/min
+o Arterial Oz: 20 ml/dl (0.2 ml/ml)
+o Venous Oz (Mixed venous / Pulmonary artery): 15 ml/dl (0.15 ml/ml)
+* Calculation
+o CO=250/(0.2-0.15) = 250/0.05 = 5000 ml/min=5 L/min
+Resistance (HAGEN-POISEUILLE LAW)
+Q. Calculate change of resistance in a vessel after 50% decrease in vessel radius.
+© Formula: R=8nb /nr*
+o n(Eta)= Viscosity
+o L=Length
+o r=Radius
+¢ KeyRelationship
+o Re«t/r'
+e Example
+o If radius decreases by 50% (becomes 1/2) — Resistance increases 16 times
+o Flow decreases 16 times (Flow is inversely proportional to resistance)
+Reynolds number (turbulence)
+« Formula: Re=pDv/n
+o p=Density
+o D=Diameter
+o V=Velocity
+o n= Viscosity
+¢ Interpretation
+o Re>3000— Turbulent flow
+o Re<2000— Laminar flow
+* Key Determinant of turbulence of blood flow: Velocity
+Page 62
+
+## Page 63
+CVS Physiology
+TYPES OF BLOOD VESSEL
+INICET 2018, 2019, 2020, 2022, 2023
+01:42:01 FMGE 2019, 2022, 2023, 2025
+Vessel classifications NEET PG 2022
+Vessel Type Description / Example
+Windkessel Vessels ¢ Containlarge elastic tissue (Aorta, major arteries)
+Conduit Vessels « Conduct blood
+« Eg.,Arteries
+Resistance Vessels = « Exert maximum resistance
+« Eg.,Arterioles
+Exchange Vessels ¢ Site of exchange
+« Eg.,Capillaries
+Capacitance Vessels * Store large amount of blood
+« Eg.,Veins
+Shunt Vessels « Present at arteriovenous anastomosis
+¢ Have thick muscular wall
+¢ Sympathetic innervation
+« Located in tip of finger and earlobe
+Important Table
+Organ Blood Flow Blood Flow Oxygen Oxygen A-V Oz ‘% of total
+(ml/min) — (mI/1009/min) Consumption Consumption difference Cardiac
+(ml/min) (ml/1009/min) (ml/min) Output (%)
+Liver 1500 57.7 51 2 34 28
+Kidney 1260 420 18 6 14 23
+Brain 750 54 46 3.3 62 14
+Heart 250 110 29 97 i14 47
+Skeletal 840 27.7 50 0.2 60 15.6
+Muscle
+Skin 462 12.8 12 0.3 25 8.6
+* Maximum total blood flow: Liver
+* Maximum blood flow per 100 g: Kidney
+* Maximum total Oz consumption: Liver
+* Maximum Oz consumption per 100 g: Heart
+* Maximum A-V O2 difference: Heart
+Page 63
+
+## Page 64
+CVS Physiology
+EXERCISE PHYSIOLOGY 01:44:40,
+MCQ
+Effect of isotonic exercise onblood flow in the calf muscle during strong rhythmic contractions is shown below. The
+blood flow was much less during contraction than between contractions. Rhythmic increase in blood flow is mainly
+caused by: ; Rhythmic i
+A. Increase in arterial blood pressure 3 i emma
+B. Metabolic vasodilation By |
+C. Sympathetic mediated vasodilation A |
+D. Cholinergic sympathetic system 2] | |
+Answer: B Time
+Isotonic exercise
+¢ Examples: Running, Cycling, Dumbbell curls
+Mechanism of Increased Blood Flow
+« Primary Cause:
+Metabolite-mediated vasodilation (Adenosine, K*, H*, ATP)
+J
+Dilation of arterioles + Opening of precapillary sphincters
+« Secondary Causes:
+o {BP pushing blood
+o Sympathetic e-mediated vasodilation
+© Note: Cholinergic sympathetic vasodilation occurs in animals (dogs/cats), not humans
+MCQ
+Recording of blood pressure (SBP, DBP, MAP, PP) during isotonic exercise is done in a normal healthy person. Curve
+A,BandC represent: 220
+ico
+Option CurveA Curve B Curve C 180
+a) MAP SBP DBP 5 160 A
+b) DBP MAP PP a ;
+°) PP SBP MAP 3 “ Coe
+7 100
+d) SBP MAP DBP 20 ¢—t— 42 5
+¢ During Isotonic Exercise u Rest 25 50 75 100
+o Heart Rate: t (Psychic stimulation, Sympathetic activity, EP/NE) wma
+o Stroke Volume: t (1 Contractility + | Venous return via vasoconstriction elsewhere)
+o Cardiac Output: t
+o Systolic BP: t
+© Total Peripheral Resistance (TPR): | (due to muscle vasodilation)
+o Diastolic BP: Same or | (never increases)
+o Mean Arterial Pressure (MAP): Slight t
+Page 64
+
+## Page 65
+CVS Physiology
+Isometric exercise 240
+« Example: Weightlifting (holding weight above head) 229) iy
+¢ Mechanism: Sustained muscle contraction compresses vessels 70° | systole .
+« Hemodynamics os a
+o Heart Rate: t 3 120 Mean
+o Stroke Volume: Constant (thoracic compression prevents z baad oe
+increased venous return) 3 nad a Diastolic
+o Cardiac Output: t (due to HR) ial oa
+o TPR: t (compression of vessels in contracted muscles) 80
+o Diastolic BP: t (never decreases) f..—_____,—
+o Systolic BP: tt oe CUO
+o Mean Arterial Pressure: tt
+SUMMARY 01:55:24
+¢ Resting membrane potential of cardiac muscle is: -90 mV
+« Normal AV nodal delay is: 100 ms (60 to 125 ms)
+¢ When the HRis 70 beats per minute, cardiac cycle durationis: 0.8 sec
+¢ Best index for preload is: EDV (EDP)
+¢ Best index for afterload is: Mean aortic pressure (MAP)> TPR
+¢ Carotid baroreceptor is most sensitive to: Pulse pressure > MAP
+¢ Main site of peripheral vascular resistance is: Arterioles
+¢ Highest total cross-sectional areain vascular system: Capillaries
+Page 65
+
+## Page 66
+Respiratory Physiology
+5. RESPIRATORY PHYSIOLOGY
+MECHANICS OF VENTILATION
+Weibel's Classification 00:00:40
+¢ Entire respiratory tree (Trachea — Alveoli) = 23 divisions
+we | io 16: Conducting Zone
+> CJ C + 1010"
+ws —~ l + 11t0 16"
+a : J
+; \ 17 to 23: Exchange Zone
+5 + 171819
+* 20,21,22
+* 235
+Conducting Zone Exchange Zone
+¢ DivisionO-16 © Division 17-23
+o Nogas exchange o Site of Gas exchange
+o Only conduction o Division 17-19: Respiratory Bronchioles (Gas
+o Contains Anatomical dead space exchange begins)
+— Volume #150 mL o Division 20-22: Alveolar Ducts
+— Measurement: Single breath nitrogen washout o Division 23: Alveoli
+method (Fowler's method)
+© Division 1-10: Bronchi.
+© Division 11-16: Terminal Bronchioles
+AIRWAY RESISTANCE
+© Maximum Resistance: #8
+o Occurs at weibel division 4-5 (Medium to large bronchi/Lobar
+& Segmental bronchi, 2-4mm diameter) Bz 06
+« Resistance at Alveoli: Minimal due to parallel arrangement. 2
+« FRC: Functional Residual capacity or Resting Lung volume z
+¢ TLC (Total Lung Capacity) & “ ; Respiratory
+8 Conducting Zone Zone
+o Lung volume after maximal inspiration from FRC &
+« RV (Residual Volume) 3 02
+o Minimumair remaining after forceful expiration from FRC
+to)
+0 5 10 15 20
+Airway generation
+Page 66
+
+## Page 67
+Respiratory Physiology
+« Airway Resistance vs Lung Volume RV
+o Maximum resistance — at Residual Volume (RV) H
+o Minimum resistance — at TLC g] i
+o Aslung volume increases fromRV— TLC: 3 H
+i
+~ Airway diameter t i c
+H
+~ Resistance | i :
+Lung volume
+Velocity of Airflow 00:07:20
+200% 600 FMGE 2020, 2021
+airways 2024, 2025
+| | NEET PG 2018, 2020, 2023, 2025
+; 400
+Velocity | Aggregate
+Relative air 100% cross-sectional
+velocity (-) | area (cm?) (-)
+Cross-
+sectional, 200
+area
+0% 0
+0 2 4 6 8 0 122 14 6 18 20
+Airway generation number
+¢ Velocity « 1/total cross-sectional area
+© Maximum velocity of airflow: Around Weibel division 3 (Bronchi)
+© Cross-sectional areais minimum at division 3
+Turbulence of Airflow 00:09:03
+« Determined by Reynolds number
+o Depends on velocity + diameter
+© Maximum turbulence: Trachea
+o Due tolarge diameter + high velocity
+PRESSURE CHANGES DURING NORMAL BREATHING 0:09:52
+Inspiration Expiration
+OmmHg fo 1AP
+-2.5 mmHg IPP
+Page 67
+
+## Page 68
+Respiratory Physiology
+Intra-pleural Pressure Intra-alveolar Pressure
+« Always negative during normal breathing ¢ Atrest:OmmHg
+© Atrest: -2.5mmHg/-5 cmH20 Inspiration:
+* Inspiration: becomes more negative o Becomes negative
+o Maximum negative value: -6 mmHg o Maximum negativity at mid-inspiration
+¢ Expiration: returns to resting value ¢ Expiration:
+* Never becomes positive innormal respiration o Becomes positive
+© Maximum positivity at mid-expiration
+* Maximum negative value: -1 mmHg (inspiration)
+* Maximum positive value: +1 mmHg (expiration)
+* Transpulmonary Pressure = Alveolar pressure - Intrapleural pressure
+o Itis always positive
+VENTILATION-PERFUSION (V/Q) 00:14:10
+¢ Pulmonary Ventilation (minute ventilation) = Tidal Volume « Respiratory Rate
+¢ Alveolar Ventilation = (Tidal Volume - Dead space) x RR
+o Normal * 4.2L/min
+¢ Perfusion = Cardiac Output # 5.4L/min
+« Normal V/QRatio— 4.2/5.4=0.8
+Distribution in Upright Posture
+¢ Ventilation max — Base
+¢ Perfusionmax— Base
+« V/Qratio max — Apex
+Zone Ventilation Perfusion V/Q
+Apex v We 3.3
+Middle Average Average 08
+Base t Mt 0.6
+Alveolar Gas Values (upright Position)
+Region P,Oz P,CO2
+Apex 132 mmHg 28 mmHg
+Middle 100 mmHg 40 mmHg
+Base 89 mmHg 42 mmHg
+¢ Apex has highest Oe tension
+« Explains TB preference for lung apex
+Page 68
+
+## Page 69
+Respiratory Physiology
+Extreme V/Q Conditions 00:19:59
+_ 8] Waz0
+2 V/Q = Normal
+3
+Be
+VW/Q = infinity
+40 Po. (mmHg) 0
+V/Q = 0 (No ventilation, perfusion present)
+« Example: airway obstruction
+« Alveolar gas = venous blood gas composition
+o PO2*40 mmHg
+o PCOe * 46 mmHg
+V/Q = © (Ventilation present, no perfusion)
+« Example: pulmonary embolism
+Alveolar gas * inspired air
+o PO2#150 mmHg
+o PCO2*0.3mmHg
+Perfusion Zones of Lung
+Arteries Capillaries Veins
+a Sen Se
+Zone 1
++ NoBlood flow
+ay + (doesnot exist in normal lung)
+2, J West zone 1:
+PPP,
+a Zone 2
+| + Intermittent Blood flow
+| >» © (@pex andthe hilum)
+West zone 2:
+i _—-: aad
+A \ Zone 3:
+= I >! i + Continuous blood flow
+Ne West zone 3: * (below the levelof the hilum)
+|= | mien
+Zone Pressure Blood Flow Key Feature Location Seen In
+Relationship
+Zone 1 PA > Pa> Py No blood flow Not present in Hypovolemia,
+normal lung Cardiogenic shock,
+Positive pressure
+ventilation
+Page 69
+
+## Page 70
+Respiratory Physiology
+Zone 2 Pa>PA>Py Intermittent flow "Waterfall effect" Apex > Hilum -
+Zone 3 Pa>Py>PA Continuous flow - Located below -
+the level of hilum
+COMPLIANCE CURVE 00:30:47
+COMPLEANCE CURVE 1 ATIMS 2018, 2019, 2021, eoceta0ed ee
+* Compliance = AV / AP NEET PG 2018, 2020,2023, 2025
+© Change inlung volume per unit change in pressure ;
+¢ Opposing forces preventing expansion of alveoli: 100 Saline Air
+1. Surface tension(2/3) § y
+2. Elastic recoil (1/3) &
+A . of Def
+¢ Inflation Curve (expansion of lung) EE 50 b a
+S
+o Initial flat (high surface tension) — Rapid expansion — Final plateau ge Inf
+¢ Deflation Curve 4
+o Lies above inflation curve 3
+o Because elastic recoil + surface tension assist deflation ~ 0 10. 20 30 40
+« Difference between inflation & deflation compliance curve = Hysteresis Pressure (cm H,0)
+o Maincause of hysteresis > Surface tension
+¢ Saline water-Filled Lung
+o Air-water interface removed
+o Surface tensions 0
+o Nohysteresis
+o Compliance higher than normal lung
+8 --— Emphysema
+COMPLIANCE CURVE 2 7
+« High Compliance = Nome
+o Seenwhenelastic tissue is destroyed— Emphysema 2 TT
+o Increased surfactant (Surface tension |) 2s Fibrosis
+* Low Compliance: 77}
+o 1 Surface tension — Hyaline membrane disease (| surfactant) or IRDS 4
+o Fibrosis of Lung (Restrictive disease) ° 10 20 30 40
+Transpulmonary pressure (cm H,0)
+COMPLIANCE CURVE 3 volume
+Passive
+Respiratory System
+Nl A Sn
+Chest Wall
+Lungs
+Ci Rvsusevansevi| fiessessuseoe A ccsenseee
+-40 -20 0 20 40
+Pressure (cmH,O)
+Page 70
+
+## Page 71
+Respiratory Physiology
+Structure Neutral Volume (Pressure = 0) Key Feature
+Lung alone ~500 mL (Minimal volume) Collapses
+Chest wall alone ~70% of TLE Expands outward
+Lung + Chest wall FRC Normal resting state
+SPIROMETRY 00:46:00
+Static Lung Volumes NEET PG 2019, 2023, 2025
+o Volume of air inhaled or exhaled during normal breathing Volume ‘
+2 500-750 ml IRV = 2to 3 litre
+¢ Inspiratory Reserve Volume (IRV):
+o Extraair inhaled forcefully after anormal inspiration Inspiration TANT TY Ti) * tv =500 to 750m!
+o 2-3L “VVUV | Vl
+¢ Expiratory Reserve Volume (ERV): ERV ERV = 1000mI
+o Extraair exhaled forcefully after anormal expiration
+2 1000 ml Expiration RV = 1000-1300 ml
+¢ Residual Volume (RV): E-
+o Air remaining in lungs after forceful expiration me
+© 1000-1300 ml
+o Cannot be measured by spirometry
+Residual Volume Measurement
+¢ Helium dilution
+¢ Nitrogen washout
+¢ Body plethysmography (Best)
+Lung Capacities
+¢ Inspiratory Capacity: IRV+TV
+« Vital Capacity (VC): IRV+ TV+ERV
+¢ Functional Residual Capacity (FRC): ERV + RV (Resting volume of lung)
+o Cannot be measured by spirometry
+* Total Lung Capacity (TLC): VC+RV
+o Cannot be measured by spirometry
+Dynamic Lung Volumes 00:50:54
+« Forced Vital Capacity (FVC): Total volume exhaled forcefully after deep inspiration
+e FEV1: Forced Expiratory Volume in 1 second Volume
+o FEV1/FVC=~80% m Xt Pt
+« FEV2: Volume exhaled in 2 seconds + \ [PR [Fev | Eve
+o FEV2/FVC=~95% :
+¢ FEV3: Volume exhaled in3 seconds hoiN
+o FEV3/FVC= ~99-100% a ae
+* Tiffeneau Index: FEV1/FVC ratio (Normal ~80%) o 1 7
+Time
+Page 71
+
+## Page 72
+Respiratory Physiology
+Obstructive Vs Restrictive Disease 00:55:54
+NEET PG 2019, 2023, 2025
+A. Normal B. Obstructive C. Restrictive INICET 2020,
+FMGE 2024, 2025
+FEV
+o FEV FYC FEV gyc
+£ FVC
+5
+|1sec| |Isec|
+|1sec|
+FEV =4.0 FEV =1.3 FEV =2.8
+FVC=5.0 FVC=3.1 FVC=3.1
+%=80% %=42 %=90
+Obstructive Disease (e.9., Asthma, Restrictive Disease (e.g., Fibrosis)
+COPD/Emphysema)
+¢ Pathology: Airway obstruction/collapse leads to slow » Pathology: Lungexpansionis restricted
+expiration. © FVC: Significantly Decreased (Hallmark)
+¢ FEVi: Severely decreased. ¢ FEV1: Decreased (proportionate to FVC).
+¢ FVC:Normalor slightly decreased. ¢ FEV1/FVC Ratio: Normal or Increased
+¢ FEVI/FVCRatio: Significantly Decreased (<70%).
+Parameter Emphysema Asthma (Obstructive)  Parenchymal- — Extra-parenchymal
+(Obstructive) Fibrosis ~ MG (Restrictive)
+(Restrictive)
+FEV: 1 | 35% (38% post-b.d) || 35%(75%post-b.d) | 75% 160%
+Fvc 160% 190% 1) 60% 11 60%
+FEV:/FVCRatio Reduced Reduced Increased Normal or Variable
+TLC 130% Normal (100%) 160% 175%
+RV tt 310% 7 120% 160% tt 120%
+e Reversibility Criteria
+o 210% increase in FEV: percent predicted 15 min after B2-agonist (new)
+o 12% increase in baseline FEV: with 2200 mL change (old)
+Page 72
+
+## Page 73
+Respiratory Physiology
+Diagnosis
+FEV,/FVC ratio
++ ‘
+Decreased (<70%) Normal Ratio (>70%)
+x
+Obstructive Pattern Restrictive or Normal
+v
+FVC <LLN FVC <LLN
+‘ ’
+Yes No Yes No
+Mixed pattern Pure Obstruction | | Restrictive pattern Normal findings
+FLOW VOLUME LOOP 01:05:57
+Normal Flow Volume Loop Flow
+¢ X-axis— Volume PEFR
+e Y-axis Flow
+Expiratory
+« Direction of Plotting:
+o Inspiration: Plotted in the downward direction. 5 i pt Volume
+o Expiration: Plotted inthe upward direction. me
+¢ Inspiration: Inspiratory Pe
+o Thesubject takes a deep breath — Flow increases to a peak Flow
+(Peak Inspiratory Flow) and then decreases
+o Lung volume increases from Residual Volume to Total Lung Capacity
+© Expiration:
+o From maximum inspiration, the subject exhales forcefully
+o Flow increases rapidly to a high peak (Peak Expiratory Flow Rate - PEFR) and then decreases linearly until the
+lungs are empty
+© Key Volumes:
+© TLC (Total Lung Capacity): The point reached at the end of deep inspiration (e.g., 5 Liters)
+o RV (Residual Volume): The volume remaining in the lungs at the end of forceful expiration (e.g., 1Liter)
+o FVC (Forced Vital Capacity): Calculated as TLC -RV(e.g., 5L-iL=4 Liters)
+Abnormal Flow Volume Loop 01:10:00
+orma NEET PG 2019, 2023, 2025
+2 RIE) RIP) INICET 2020
+8| 0 FMGE 2024, 2025
+a
+: [XS
+g
+x TLC Volume RV
+2
+2
+a
+2
+Page 73
+
+## Page 74
+Respiratory Physiology
+1. Obstructive Disease (e.g., COPD):
+o Shape: The expiratory portion shows a deep invagination or "scooped out" pattern.
+o Volume: TLC is typically higher than normal (hyperinflation).
+2. Restrictive Disease:
+o Shape: The loop appears narrow (low volume loop).
+o Differentiation:
+~ Parenchymal Restriction (e.g., Fibrosis): Narrow loop with decreased Residual Volume (lower than normal)
+— Extra-Parenchymal Restriction (e.g., Chest wall issues): Narrow loop with increased Residual Volume
+(higher than normal)
+3. Upper Airway Obstruction:
+Variable Extrathoracic Variable Intrathoracic Fixed Obstruction
+Obstruction Obstruction
+> > >
+6 2 2£
+8 8 8
+a 2 so
+x a a
+z TLC Es TLC BL etic
+2 ira a
+.. > RV > RV
+a a z
+2 £ &
+¢ Eg., Vocal cord paralysis, « E.g.,M/c caused by Tumors, ¢ Both inspiratory and expiratory
+Enlarged Lymph nodes, Flabby Tracheomalacia limbs are flattened (box-
+Pharyngeal muscle « The Expiratory limb is flattened shaped)
+© The Inspiratory limb is flattened. « Eg., Foreign bodies, Scarring of
+the airway, Enlarged Thyroid
+DIFFUSION-LIMITED & PERFUSION-LIMITED GASES 01:16:25
+¢ Gas transport from the alveoli to the pulmonary capillary is analyzed based on how partial pressure changes
+during the blood transit time (0.75 seconds)
+aveoter --> Perfusion limited gas
+° NO
+FA o
+E
+=
+© itfusion limited gas
+0 0.25 0.50 0.75
+Time in capillary (s)
+Diffusion Limited Gas (Example: Carbon Monoxide - CO)
+¢ COhasan affinity for Hemoglobin (Hb) 250 times higher than Oxygen.
+¢ AsCO diffuses, it immediately binds to Hb chemically. Because it binds, it does not exert partial pressure in the
+plasma
+Page 74
+
+## Page 75
+Respiratory Physiology
+¢ The partial pressure curve remains flat (near zero) across the capillary
+© Oxygen transport ina hypoxic patient behaves as dif fusion-limited
+Perfusion Limited Gas (Example: Nitrous Oxide - N20)
+¢ N2Oisaninert gas and does not combine with Hemoglobin; it stays dissolved.
+Partial pressure rises rapidly to equalize with alveolar pressure.
+¢ To transport more gas, you must increase blood flow (fresh blood).
+© Oxygen transport in anormal lungis perfusion-limited.
+OXYGEN-HEMOGLOBIN DISSOCIATION CURVE (OHDC) 01:20:57
+¢ X-axis = Partial Pressure of Oxygen(pO2) INICET 2021, 2022, 2024
+* Y-axis = Saturation of Hemoglobin. FMGE 2021, 2022, 2023, 2024, 2025
+© Shape: Sigmoid (S-shaped)
+o D/t Cooperative Binding (The binding of the first oxygen molecule facilitates the binding of subsequent
+molecules)
+e Key Values
+o P50: The partial pressure required for 50% Hb saturation.
+— Normal value: 23-26 mm Hg.
+o Venous Blood: At p02 of 40 mm Hg, saturation is roughly 75%
+o Arterial Blood: At pO2 of 98 mmHg, saturation is roughly 97%
+© Oxygen Carrying Capacity
+© 100% Saturation: 1 gram of Hb carries 1.34 ml of Oxygen.
+© 97% Saturation (Normal physiological state): 1 gram of Hb carries approx 1.29 ml of Oxygen
+Shifting of The Curve
+© The curve can shift right or left, changing the affinity of hemoglobin for oxygen
+RIGHT SHIFT (BOHR © Characteristics: Increased P50, decreased affinity for oxygen, increased unloading
+EFFECT): of oxygen at the tissues.
+© Causes:
+o ft Temperature
+o pc02
+o TH+
+© 12,3-DPG:
+— Chronic hypoxia
+— Exercise
+— Anemia
+— t Hormones like thyroid hormone, GH, and androgens
+~ Tnosine, Pyruvate & phosphate of RBC
+LEFT SHIFT: e Decreased P50, increased affinity for oxygen (hemoglobin holds onto oxygen
+tightly), decreased unloading.
+© Causes: Hypocapnia, Alkalosis, Hypothermia.
+Page 75
+
+## Page 76
+Respiratory Physiology
+© Special Pathological/Physiological Causes:
+o Fetal Hemoglobin (HbF):
+~ Contains Gamma chains instead of Betachains
+— Since 2,3-DPG binds to Beta chains, HbF cannot bind 2,3-DPG effectively,
+resulting in higher oxygen affinity.
+o Stored Blood:
+— Cold storage and acidic preservative solutions deplete 2,3-DPG, causing a left
+shift.
+o Carbon Monoxide (CO) Poisoning:
+~ CO binds to hemoglobin and forces the remaining oxygen binding sites into a
+high-affinity state, preventing oxygen release.
+o Methemoglobinemia
+REGULATION OF RESPIRATION 01:29:00
+¢ Regulation of respiration
+o Neural regulation
+o Chemical regulation
+Neural Regulation of Respiration
+« Respiration is controlled by two distinct neural mechanisms:
+Voluntary Control:
+© Mediated by the Cerebral Cortex
+Allows conscious control of breathing (e.g., holding breath).
+Important Information
+Clinical Condition: Ondine's Curse
+© AkaCongenital Central Hypoventilation Syndrome.
+¢ Pathology:
+o The automatic control center (Medulla) is damaged (via tumors, bulbar polio, or congenital defects), but
+voluntary control remains intact
+o Result: The patient breathes while awake but stops breathing immediately upon falling asleep
+Automatic Control:
+© Mediated by the Pons and Medulla
+¢ Functions during sleep and unconsciousness
+Pons (Modulation):
+© Pneumotaxic Center (Upper Pons): Controls the rate of respiration
+© Apneustic Center (Lower Pons): Controls the depth of respiration
+Medulla (Rhythm Generation):
+¢ Ventral Respiratory Group (VRG):
+o Has four subdivisions
+Page 76
+
+## Page 77
+Respiratory Physiology
+~» Botzinger complex
+~ Pre-Bétzinger Complex, which is the Pacemaker of Respiration
+— Rostral VRG
+~ Caudal VRG
+¢ Dorsal Respiratory Group (DRG):
+© Acts asa sensory integration center, receiving input from peripheral receptors (Vagus nerve) and relaying it
+to the VRG
+ATIMS 2019
+INICET 2024
+a m )) :
+Centre L VRG
+Parabrachial Complex N Botzinger Complex
+Q Os
+io] e, Pre-Botzinger Complex
+Nucleus tractus solitarius l Rostral VRG
+DRG ) V
+Caudal VRG
+Important Information
+Sectioning of Brain at different levels
+1. Cut Above Pons:
+o Vagus intact: Normal respiration (Voluntary control is lost, but automatic is intact)
+© Vagus Cut: Slow and deep breathing
+2. Cut at Mid-Pons (removing Pneumotaxic Center):
+o Vagus Intact: Slow and deep breathing
+o Vagus Cut: Apneusis occurs (Deep sustained inspiration followed by an inspiratory spasm/pause)
+3. Cut Above Medulla (removing all Pontine centers):
+o Result: Irregular respiration (Gasping). The medullary pacemaker works, but rate and depth are
+unregulated
+4. Cut Below Medulla:
+o Result: Instantaneous death A
+. —— pm JN"
+= y —=—=.._ 8
+x
+xl
+AS Ljfa x PA mwlnn
+IN ) Vagi intact Vagi Cut
+Page 77
+
+## Page 78
+Respiratory Physiology
+Chemical Regulation Of Respiration 01:41:08
+A. Peripheral Chemoreceptors
+Location: Carotid Bodies and Aortic Bodies
+© Mechanism: Glomus Type 1 cells contain oxygen-sensitive potassium channels.
+© Stimuli:
+1. Hypoxia (Decreased pO2) - Primary direct stimulus.
+2. Hypercapnia (Increased CO2) - Most sensitive stimulus.
+3. Acidosis (Increased H+).
+B. Central Chemoreceptors
+¢ Location: Ventral surface of the Medulla.
+© Mechanism: Stimulated only by H+ ions in the CSF/Brain Interstitial Fluid
+Important Information
+e H+inthe blood cannot cross the Blood-Brain Barrier (BBB)
+© However, CO2 crosses the BBB easily, enters the CSF, and produces H+ > Stimulus
+Chemical Regulation of Ventillation Ventilation 01:45:21
+CO: vs Ventilation pf
+}
+¢ Relationship is linear ff
+© }PaCOz— 1 Ventilation (strong respiratory drive). f
+« Apnea Point: If arterial pCO2 drops below 37 mmHg, A 200,
+the respiratory drive ceases, and breathing stops (apnea) jpnoea paint PCO, «27 mmiig
+until carbon dioxide levels rise again.
+Ventilation
+Oz vs Ventilation ‘
+Relationship is non-linear. \
+* PaQz 160-60 mmHg — minimal change in ventilation N
+¢ PaOz<60mmHg— steep t in ventilation NN
+(severe hypoxia activates peripheral chemoreceptors) Ma. 20,
+60 100 160
+Combined Effects on Ventilation
+Hypoxia + Hypercapnia 60 Byer
+¢ Progressive Hypoxia + t PaCOz — Left shift of ventilation curve pH=7.4 — =o
+© Slope t (ventilatory sensitivity increases). = 50-4PH=7.3 — 10 5060 190
+« Apnea point + (remains ~37 mmHg). § ‘0
+¢ Only sensitivity changes, not the apnea threshold s
+8 30
+Acidosis + Hypercapnia / Hypoxia 5 0
+« If Acidosis (low pH) is present (e.g., pH drops from 7.4 to 7.3), ‘a 20
+the Apnea Point shifts to the left. S10
+¢ The curves remain parallel to the non-acidotic curves, 3
+but ventilation starts at a lower pCO2 °o 40 20 30 40 a
+Alveolar PCO, (mmHg)
+Page 78
+
+## Page 79
+Respiratory Physiology
+HIGH ALTITUDE CHANGES 01:52:00
+Acclimatization
+e Whenascending to high altitude, the body faces Hypoxic Hypoxia. The body adapts through Acclimatization
+Physiological Changes
+o ft Ventilation
+o 1 Diffusioncapacity
+o tRBC count (EPO)
+o tCapillaries
+o t Mitochondria
+© 1 Cytochrome oxidase
+Change in Ventillation INICET 2019, 2020, 2022, 2023, 2024
+¢ Hypoxia— Peripheral chemoreceptor stimulation > Hyperventilation FMGE 2019, 2023
+¢ Hyperventilation + COz washout — Respiratory alkalosis INEETinwi2025
+¢ Alkalosis— t 2,3-DPG— Right shift of Oz-Hb dissociation curve — | Oz unloading
+¢ Renal compensation: Kidneys excrete HCO: > CSF acidic + Central chemoreceptor stimulation + Sustained
+hyperventilation at high altitude
+High Altitude Disease 01:56:40
+Condition Key Features Time of Onset INICET 2019, 2020, 2022,
+2023, 2024
+Acute Mountain Sickness Headache, Anorexia, Within 24 hours FMGE 2019, 2023
+, NEET PG 2025
+(AMS) Nausea, Alteration of Sleep
+High Altitude Cerebral AMS symptoms + Ataxia, Usually progression
+Edema (HACE) Mental changes of AMS
+High Altitude Pulmonary Cough, Dyspnea, Sputum 2-4 days
+Edema (HAPE)
+Treatment
+Condition Treatment
+HAPE & HACE (Most reliable » Immediate descent (21000 m) + Oxygenation (supplemental oxygen)
+treatment)
+AMS & HACE ¢ Corticosteroids
+¢ Sumatriptan (5-HT agonist)
+* Gabapentin
+HAPE ¢ Calcium channel blocker - Nifedipine (20 mg slow-release)
+¢ Phosphodiesterase inhibitors - Tadalafil / Sildenafil
+© Theophylline & Aminophylline
+Prophylaxis (Acclimatization) « Acetazolamide 125mg BD (Start 1-2 days before climbing)
+Page 79
+
+## Page 80
+Respiratory Physiology
+Decompression Sickness 01:59:00
+* Occurs in deep-sea divers who ascend to the surface too rapidly. INICET 2019, 2020, 2022, 2023, 2024
+¢ Mechanism: FMGE 2019, 2023
+o Under high pressure (deep water), Nitrogen dissolves in the blood NEE PG 2028
+o Upon rapid ascent (depressurization), Nitrogen forms bubbles in the blood, blocking small capillaries
+¢ Aka: Caisson's Disease / Disease of Bends / Dysbarism / Diver's Palsy
+¢ BENDS: 80-90% - pain in the joints and muscles
+« CNS: 5-10% - dizziness, unconsciousness, collapse, paresthesia, amnesia, paralysis, urinary incontinence and
+fecal incontinence
+* CHOKES: 2% - shortness of breath, dry cough
+¢ Cutaneous: marbled skin & pitting edema
+¢ Audiovisual: Hearing loss, Visual abnormalities
+DIFFERENT TYPES OF BREATHING 02:01:00
+Conditions Description Causes Recording
+Eupnea Normal breathing rate = — ; :
+and pattern FFA LS)
+Tachypnea Increasedrespiratory Fever, anxiety, exercise, a en
+rate shock YUUUUU UU
+Bradypnea Decreased respiratory Sleep, drugs, metabolic an ~ > a
+rate disorder, head injury, stroke ~ idl aaa
+Hyperpnea Normal rate, but deep — Emotional stress, diabetic _ - _ 7
+respirations (increased ketoacidosis \ VA XS VF
+depth)
+Cheyne-St Gradual increase and Severe cardiac failure, brain
+okes decrease in respirations damage, increasing Depth of AW A
+breathing with periods of apnea intracranial pressure, brain respiration +>
+stem injury Time
+Biot's Rapid, deep respirations Spinal meningitis, CNS —~ wn NN ra f-
+breathing (gasps) with short causes, head injury and vs.
+pauses between sets
+Kussmaul's Tachypnea and Diabetic ketoacidosis,
+breathing —hyperpnea uremia, sepsis, salicylates, AMAAKKAAAKAAAAAAAA
+methanol, aldehyde, lactic IVVVVVVVVVVVVVVVVV\
+acidosis
+Page 80
+
+## Page 81
+Respiratory Physiology
+EXERCISE PHYSIOLOGY 02:04:00
+MCQ
+Change in ventilation during exercise is graphically shown here. Ventilation increases abruptly with the onset of
+exercise, which is followed after a brief pause by a further, more gradual increase. The abrupt increase in
+ventilation is due to which of the following:
+a. Increased P,COz 5 a Exercise sRecovery
+b. Decrease P,O2 2 :
+c. Increased lactic acid in muscle A :
+d. Stimulation of proprioceptors z :
+Ans. D * Time ;
+Ventilation During Exercise
++ Abrupt increase (Phase 1) - Neural response:
+Due to psychic stimuli and afferent impulses from proprioceptors in muscles, tendons, and joints.
++ Gradual increase:
+During moderate exercise: {ft in body temperature & plasma K* — stimulate peripheral chemoreceptors
+[arterial pH, PCOz, and POz remain constant during moderate exercise]
+During severe exercise: Lactic acid buffered by HCOs" produces COz. (Also, t sensitivity of the respiratory
+centre to Coz). tt COz > stimulates ventilation.
+SUMMARY 02:08:36
+« FRCis the volume which remains in lungs after:— Normal Expiration (RV +ERV)
+¢ Anatomical dead space is calculated by— Nz washout (Fowler's)
+¢ If lung was allowed to recoil without the chest wall what would be the lung volume— Collapsed (Minimal vol. * 500
+tml)
+¢ Ventilation perfusion ratio is maximum at > Apex (3:3)
+¢ V/Qratio is infinity when — No blood flow to alveoli
+e Rhythmicity of respiration is maintained by > Pacemaker (Pre-Botzinger complex)
+Page 81
+
+## Page 82
+GIT Physiology
+6. GASTROINTESTINAL PHYSIOLOGY
+MOTILITY OF GIT 00:00:50
+(aarti) NEET PG 2019, 2020
+FMGE 2020
+INICET 2021
+~— Events Mechanical Events
+Basal or Basic Fed State Fasting State
+Electrical Rhythm (BER) Motility Motility
+ZoN |
+. . . Peristalsis Segmentation Migrating Motor
+1 Electrical events (electrical motility) Complex (MMC)
+2. Mechanical events (actual motility)
+o Fed state motility
+— Segmentation >Peristalsis
+o Fasting state motility
+—> MMC
+Electrical event (basic electrical rhythm — ber)
+¢ Rhythmic fluctuation of resting membrane potential (RMP) of GI smooth muscle
+¢ Notactual movement
+¢ Also called:
+o Basal electrical rhythm
+o Slow waves
+¢ Membrane Potential; Fluctuates between:
+o -65mV—>-45 mV («-40 mV)
+o Not stable unlike neuron (-70 mV)
+© Cause
+o Presence of pacemaker cells: Interstitial cells of Cajal
+o Marker -> Ckit
+¢ Mechanism:
+o BERalone > No contraction (Tension = 0)
+o BER crosses Threshold (-45 mV) > Spike Potentials appear + Contraction (Tension generated)
+© Stimulation: Cholinergic
+© Acetylcholine (Cholinergic): TSpike potentials > fT Adrenergic
+Contraction strength ‘Membrane / LA A Pp —
+o Adrenaline (Adrenergic stimulation): Disappearance of Potential “ {08 :
+spike potentials > Relaxation/Hyperpolarization ; ~INY
+* Contraction strength « frequency of spike potentials Tension 4 =
+200
+Page 82
+
+## Page 83
+GIT Physiology
+¢ Frequency of BER
+o Stomach 4/min
+o Duodenum— 12/min (maximum)
+o Jejunum— 11/min
+o Tleum— 8/min
+o Cecum— 2/min (minimum)
+o Sigmoid 6/min
+MCQ
+Q. A small segment of mammalian small intestine was mounted over Dale's tissue bath and movement was recorded.
+A substance was added at point 'x'. Which of the following will correspond to x?
+a. Acetylcholine
+b. Adrenaline
+c. Kel
+d, BaCl x
+Ans: (b) Adrenaline
+Mechanical events (actual motility) 00:14:40
+Fed state motility
+Peristalsis:
+¢ Type: Propulsive motility )—— @ ii
+© Speed: 2 to 25 cm/sec (High speed)
+© Mechanism (Law of Gut): )—_-  @ |
+o Proximal Contraction: Mediated by Acetylcholine and Substance P
+o Distal Relaxation: Mediated by VIP, NO, and ATP
+Segmentation (dominant):
+© Type: Non-propulsive (mixing movement)
+¢ Mechanism:
+o D/t circular muscle contraction, multiple contractile rings appear simultaneously > Food moves to and fro
+(Pendular movement)
+¢ Function: Mixes food with juices, aids digestion and absorption
+Fasting motility 00:20:15
+Migratory motor complex (mmc):
+¢ During the period of Fasting
+¢ Range:
+o Starts from Mid-Stomach
+o Endsat Terminal Ileum.
+¢ Start: 90-120 minutes after ameal
+¢ Interval between 2 MMC: 90 minutes Ml
+© Speed: ~5 cm/min (Slow) WA =k, — lh
+¢ Function: Housekeeping motility ily ill silyl
+© Clears residual food 7 " sai
+© Clears gastric & intestinal secretions Phase |
+201
+Page 83
+
+## Page 84
+GIT Physiology
+o Prepares GIT for next meal
+¢ Regulator: Motilin hormone
+o Secreted by MO cells of Duodenum/Jejunum
+Extrinsic git reflexes 00:24:40
+¢ Enterogastric Reflex:
+o Stimulus:
+— Acidity of content (pH<4)
+— High or low osmolarity of chyme (Fat/ Protein) in duodenum
+~ Distension of Duodenum
+o Response: { Gastric emptying (Pyloric contraction).
+o Mediator: Vagus nerve
+¢ Gastroileal Reflex:
+o Stimulus: Gastric distension.
+o Response: * Tleal motility + Relaxation of Ileocecal valve
+o Mediator: Vagus nerve
+¢ Gastrocolic Reflex:
+o Stimulus: Gastric distension (Post-prandial) — t Colonic motility (Mass movement — Defecation in infants).
+° Max Motility (post-prandial): Sigmoid colon> Transverse colon ey
+o Mediator: Vagus nerve, gastrin, CCK FMGE 2021, 2022
+INICET 2021
+GI HORMONES 00:28:20
+Hormone (Cell) Stimulus for Secretion Major Functions
+Gastrin (G cell- antrum © Peptides most potent stimulus « Tf Acid and pepsin secretion
+and duodenum) e Distensionof stomach & Ca++ ¢ TECL proliferation
+¢ GRP (gastrin releasing peptides) -
+parasympathetic
+e Fat &carbohydrate: NO effect
+CCK (I cell- duodenum «© Peptides most potent stimulus « Pancreatic enzyme secretion
+and jejunum) ° FA * Gallbladder contraction
+¢ Carbohydrate: NO effect
+Secretin (S cell- upper Acid most potent « 1 Pancreatic bicarbonate and HzO
+portions of the small» Protein digestive product secretion
+intestine) ° Fat: Minor role « tf Cholangiocyte HCOs- secretion
+¢ Carbohydrate: NO role
+¢ Secretin— acts onpancreatic duct
+o tT Bicarbonate secretion
+¢ CCK-acts onpancreatic acinar cells
+o TEnzymesecretion
+* Secretinalso f bicarbonate secretion from endothelial site
+202
+Page 84
+
+## Page 85
+GIT Physiology
+Other gi hormones
+Hormones Origin Major Actions
+Pancreatic polypeptide Pancreatic PP cell (F cell) « {Pancreatic bicarbonate secretion
+(36 AA) ¢ Inhibits gall bladder contraction
+Peptide YY (36 AA) L-cells of ileum and colon « Lacid secretion & motility of stomach
+¢ Decrease food intake
+NPY (36 AA) Neurotransmitter in CNS & PNS ¢ Potent stimulant of food intake
+(enteric neurons)
+GIP (Glucose dependent —_K cell of small intestine « Exocrine: 1 fluid absorption
+insulinotropic * Endocrine: f insulin release from pancreas
+polypeptide) Stimulus for secretion:
+Carbohydrate, Proteins, Fat
+Somatostatin D-cells of the GI tract and « Gastric acid secretion and gastric motor
+pancreas; hypothalamus activity
+« 4 Cholangiocyte HCOs secretion
+Q. Which of the following is an incorrect match?
+a. Gastrin-G cells from stomach
+b. Motilin- Mo cells from duodenum and jejunum
+c.CCK- D cells of duodenum and pancreas
+d. Secretin- S cells of duodenum and jejunum
+Ans: c. CCK - D cells of duodenum and pancreas NEET PG 2024
+INICET 2022
+GIT SECRETIONS 00:37:20
+Secretion Daily Volume (ml) pH
+Saliva 1000 6.0-7.0
+Gastric Juice 1500 to 2000 1,0-3.5
+Bile 500 to 1000 78
+Pancreatic Juice 1000 8.0-8.3
+Small intestine 1800 75-8.0
+Large intestine 200 7.5-8.0
+Brunner's gland 200 8.0-8.9
+Points to remember
+© Maximum Potassium (Amount): Salivary Secretion
+© Maximum Potassium (Concentration): Colorectal fluid
+203
+Page 85
+
+## Page 86
+GIT Physiology
+o High concentration, but low volume.
+© Maximum Sodium (Amount) and least K+ > Bile
+© Max K+ &least Nat — Saliva
+© Maximum Bicarbonate: Pancreatic Secretion
+* Maximum Chloride: Stomach Secretion
+cl
+¢ Primary Secretion (Acinar Cells): ge Wy duct 4 —-
+0 Contains Ptyalin (Alpha-amylase), Mucus, and Water. | swe 7 “a, oe
+o Isotonic to plasma € mes Wa Ke
+¢ Ductal Modification: Sane ~~ absorption Pte
+o Active Reabsorption of Na+ (High amount)
+o Active Secretion of K+ (Lesser amount than Na+ reabsorbed)
+o Passive Reabsorption of Cl- : Driven by negative luminal charge due to net cation loss
+o HCO3- (Bicarbonate) Secretion (partly Active and Passive)
+¢ Result: Final salivais Hypotonic to plasma (Exception: All other GI secretions are generally isotonic)
+MCQ
+Q. Second phase of salivary secretion involves modification of secretion at the salivary duct. Which of the
+following is true regarding second phase?
+a. Active Na’ absorption, Passive Cl absorption, Active K’ secretion, active & passive secretion of HCO3
+b. Passive Na’ absorption, Passive Cl absorption, Active K’ secretion, active & passive secretion of HCO
+c. Active Na’ absorption, Active Cl absorption, Active K’ secretion, active & passive secretion of HCOs
+d. Active Na’ absorption, Passive Cl absorption, Passive K' secretion, active & passive secretion of HCOs
+Ans: a. Active Na’ absorption, Passive Cl absorption, Active K’ secretion, active & passive secretion of HCOs”
+Summary (duct actions)
+¢ Na’ active reabsorption
+« K'—>activesecretion
+¢ Cl-->passive reabsorption
+¢ HCO: — active + passive
+Saliva
+Salivary secretion composition (flow dependent) 160
+140
+HIGH SALIVARY FLOW LOW SALIVARY FLOW < 120 Nat
+3 Z 100
+« 1 Sodium e + Sodium §2 80 -
+¢ * Chloride « Chloride gt 60 HCOs
+« t Bicarbonate « {Bicarbonate ° 0 a _—
+« 1 Potassium ¢ 1 Potassium (highest at very low flow) 20 ——————
+| 0 10 20 30 40
+Bottom line Flow (ml/min)
+High flow > everything t except potassium
+¢ Low flow everything 1 except potassium
+204
+Page 86
+
+## Page 87
+GIT Physiology
+Gastric secretion (flow changes) 160 _ cr
+e TFlow>7H' secretion «al - wane
+e *Flow—> 7 Cl-secretion— secretion becomes more acidic sa a
+* Slight potassium 32%
+© {Sodium ool
+[
+Nav
+Low Medium High
+Secretory Rate
+Pancreatic secretion 160 Pancreatic Juice
+¢ Sodium concentration —> constant 140: Ne
+* Potassium concentration constant g_\ a
+¢ Flow 7 bicarbonate af 80
+e 1 Flow chloride secretion becomes more alkaline gO NN cr
+40: —____—
+re cr
+° 10 20 30 40
+Flow (ul/min . g)
+ABSORPTION OF NUTRIENTS 00:47:23
+Nutrient Site of Maximum Absorption
+Carbohydrates, Proteins, Lipids Duodenum> Jejunum > Tleum.
+Tron & Folic Acid Duodenum (maximum) and proximal jejunum
+Vitamin B12 (Cobalamin) & Bile Salts Distal Tleum
+¢ Total Daily Fluid Load: ~9 Liters (Oral intake + Secretions)
+¢ Small intestinal absorption is: ~8.8 Liters
+o Jejunum: 5.5L
+o Tleum 2.0L
+o Colonic absorption 1.3L
+¢ Excreted in Stool: ~100 ml/day (1%)
+SUMMARY 00:48:49
+¢ Highest Frequency of BER is seenin: Duodenum> jejunum
+¢ Generator of Slow Waves (BER): Interstitial Cells of Cajal
+¢ Anterograde relaxation during gut peristalsis is caused by:
+o VIP
+o Nitric oxide
+o ATP
+© MMC reappear after an interval of > 90 minutes
+¢ Highest potassium concentration is seen in colon/rectal fluid
+¢ Late emptying of gastric content due to presence of hypertonic and acidic content in the duodenum is due to:
+Enterogastric reflex (vagus mediated)
+205
+Page 87
+
+## Page 88
+Renal Physiology
+7. RENAL PHYSIOLOGY
+GLOMERULAR FILTRATION BARRIER 00:00:55
+© Composed of 3 layers, wee 5 i oe,
+1, Endothelium:
+o First layer of the filtration barrier. | | )
+o Fenestrated in nature (70nm)
+. BEBE SSE
+o Coated by anegatively charged molecule: glycocalyx
+2. Glomerular basement membrane:
+o Composed of anegatively charged protein, _... jo
+heparan sulfate proteoglycans (HSPG).
+o Fenestrated (10nm).
+3. Podocyte's foot process
+o Thegap is 25nm,akaslit pore
+o The thin membrane in the slit pore k/a slit diaphragm (4-14 nm), composed of nephrin (Gene - NPHS1) and
+podocin (Gene - NPHS2)
+— Mutation in NPHS 1— Congenital nephrotic syndrome
+— Mutation in NPHS2 — steroid-resistant nephrotic syndrome
+o Covered by anegatively charged molecule, sialoglycoproteins such as podocalyxin and podoendin
+GFR ° 00:05:24
+¢ Freely filterable: molecular radius of <1.8 nm .
+o Na*,K*,H20, urea, Cl’, glucose, sucrose, inulin, polyethylene glycol 2s
+¢ Selectively permeable: molecular radium of 1.8 to 4.2 nm a. ‘
+o More favorable for positively charged particles > neutral > negative 2°
+charge Z Ps 8
+o Hemoglobin, lysozyme, myoglobin, lactoglobulin, egg albumin, é.
+Bence Jones protein, and serum albumin. °
+¢ Impermeable: molecular radius > 4.2 nm oie 22. 26 30 38 38 4b
+Effective molecular radius (nm)
+FILTRATION PRESSURE AT GLOMERULUS 00:10:48
+¢ Hydrostatic Pressure (Pc)
+o Pushes fluid from higher pressure to lower pressure
+o Glomerular capillary hydrostatic pressure (Pc) pushes fluid from ( 0
+capillaries into Bowman's capsule
+© Oncotic Pressure
+o Tends to retain fluid within capillaries. Ps Ts
+o Plasma oncotic pressure (1c) pulls fluid from Bowman's capsule back into
+capillaries
+o Depends on plasma protein concentration.
+¢ Net filtration pressure (NFP): [(Pc -P,) + (1, - ™1c)]= {(60 - 18) + (0 - 32)}= 10 mmHg
+206
+Page 88
+
+## Page 89
+Renal Physiology
+e GFR=NFPx Kf (Kf = filtration coefficient); GFR = 125 ml/min, NFP = 10 mmHg, thus Kf = 12.5 ml/min/mmHg
+o Kf depends on the surface area of the glomerular capillary and the permeability of the glomerular capillary.
+GFR AUTO-REGULATION 00:15:38
+© 70-180/220 mmHg: Between these two arterial blood pressures, renal blood flow is constant
+¢ This constant maintenance of renal blood flow irrespective of the change in arterial pressures is known as
+autoregulation
+¢ Thus, GFR is also autoregulated under these pressures and renal blood flow
+¢ >220mmHg, both the renal blood flow and the GFR rise
+Mechanism of autoregulation:
+1, Myogenic mechanism:
+o Stretch of smooth muscles of the afferent arterioles causes influx of Ca** ions, thus causing contraction,
+regulating the blood flow to the kidneys
+2. Tubulo-glomerular feedback mechanism:
+o Increased NaCl at macula densa causes contraction of afferent arterioles, mediated by adenosine
+3. Angiotensin II-mediated vasoconstriction: Due to the vasoconstriction caused by the angiotensin
+GFR REGULATION: 00:20:08
+RPF GFR Filtration Fraction
+Afferent — Constriction uy u Normal
+Relaxation it tt Normal
+Efferent — Constriction W tt (Normal/mild) Increased
+{| (Severe constriction)
+Relaxation tt W Decreased
+¢ Constriction of arterioles increases their resistance, thereby decreasing renal plasma flow (RPF).
+¢ Constriction of efferent arterioles reduces the forward flow, thus increasing the time for filtration, causing an
+increase inGFR.
+¢ FF=GFR/RPF = (125ml/min) / (625-700 ml/min) = 0.16 to 0.2 = 16 to 20% of the plasma is only getting filtered
+Regulation curves:
+RPF
+GFR
+GFR
+GFR
+Glomerular’
+fivation RPE RPF
+2 3 2 3
+Resistance of Afferent arteriolar
+Efferent arteriolar resistance
+207
+Page 89
+
+## Page 90
+Renal Physiology
+JUXTAGLOMERULAR APPARATUS 00:27:51
+¢ Junction formed by the uppermost portion of the thick ascending loop of Henle (TAL) and the distal convoluted
+tubule (DCT).
+© Composed of,
+o Juxtaglomerular cell:
+— Modified smooth muscle cells of the afferent arterioles. a %
+— Contains multiple granules that produce renin, thus called the granular y we
+cells of the kidney } Wy
+— Has intrarenal baroreceptors that detect a | in BP and produce renin. ? ¢ % }
+— Supplied by the sympathetic nerve fibers ip glee /
+o Macula Densa: fi
+— Cells of the TAL/DCT junction Es. at
+~ Contains chemoreceptors that sense the NaCl load in the nephron Ja N ‘
+o Lacis Cell (Extraglomerular Mesangial Cells) eae
+— Located in the triangular area between the afferent and efferent
+arterioles of the nephron
+— Anti-inflammatory cells.
+CLEARANCE: 00:32:56
+¢ Plasma volume is being cleared at the level of the glomerular capillary NEET PG 2023
+¢ C=UV/P= amount of substance in urine/plasma concentration
+o Uturine concentration of the substance (mg/mL)
+o Viurine flow rate (mL/min)
+o P: plasma concentration of the substance (mg/mL)
+¢ Amount in urine = Filtration + Secretion - Absorption
+© C (inulin) = Filtration / Plasma concentration = Filtration rate = GFR (125ml/min), as there is no secretion and
+absorption of inulin in our body.
+¢ If secretion predominates: C>GFR
+¢ If reabsorption predominates: C<GFR
+¢ Clearance of various substances: PAH (para-aminobenzoic acid) > K* > creatinine > inulin > urea> Na* > glucose
+¢ As the concentration of a substance increases, it falsely gives a low clearance value/renal plasma flow
+Clearance through the nephrons:
+¢ A:PAH (Para-aminohippuric acid)
+o Clearance * Renal Plasma Flow (RPF) because PAH is filtered 8
+and strongly secreted. = A
+e B: Creatinine £ 4
+o Clearance slightly higher than GFR (~100-125 mL/min) : ae
+because a small amount is secreted by the tubules s Cc
+¢ C:Inulin 3
+o Straight horizontal line on the graph because it is freely D
+filtered and neither secreted nor reabsorbed.
+o Therefore Clearance = GFR (~125 mL/min). Concentration of substance
+208
+Page 90
+
+## Page 91
+Renal Physiology
+¢ D:Glucose / Amino acids 2
+o Completely reabsorbed under normal conditions — Clearance = 0. a A
+3
+¢ A:PAH, as huge amounts are secreted as they move forward. Es
+¢ B: Inulin, as it is neither secreted nor reabsorbed. 8 8
+¢ C:Na*,HCOs,andH20, concentrations are getting decreased as 3 \
+they are reabsorbed, and only minimal amounts are excreted intheurine. 2
+¢ D: Glucose / amino acids, as all the substance has been § 7 c
+reabsorbed 100%. Bayar Pina Daal Une
+TUBULAR FUNCTIONS 00:44:20
+Proximal tubule A
+Isotonic ch aed
+isotonic » "
+H.0 solute >No 48 a : ao.
+HO * | | 3 > ADH-
+No Solute + |. NoHo
+E ATS .
+¢ Consists of PCT (proximal convoluted tubule) and PST (proximal straight tubule).
+¢ Proximal Convoluted Tubule (PCT)
+o Site of proportional reabsorption of solutes (mainly with Na*) and water
+© This maintains isotonicity of the tubular fluid (isotonic reabsorption)
+© Proximal Straight Tubule (PST): Cl" reabsorption occurs predominantly here
+Loop of henle
+¢ Descending Limb
+o Thinsegment
+o Highly permeable to water — water is reabsorbed
+o Minimal solute reabsorption
+o Tubular fluid becomes progressively hypertonic (concentrated)
+¢ Ascending Limb
+o Thin Ascending Limb
+— Impermeable to water
+— Some passive NaCl reabsorption
+© Thick Ascending Limb
+— Impermeable to water
+— Active reabsorption of solutes (Na*, K*, Cl’ via NKCC transporter)
+¢ Result
+© Tubular fluid becomes progressively diluted, reaching the early distal tubule as hypotonic fluid
+bCT
+¢ Due tocontinued reabsorption of more solutes, the tonicity here becomes hypotonic in this region.
+209
+Page 91
+
+## Page 92
+Renal Physiology
+Collecting duct:
+Primary site of action of ADH (vasopressin).
+¢ ADH increases water permeability (via aquaporin-2 channels) + more water reabsorption — urine becomes
+concentrated (hypertonic).
+In presence of adh
+¢ Increased water reabsorption in collecting duct
+¢ Maximum tonicity: End of collecting duct (maximally concentrated urine)
+© Minimum tonicity: Distal convoluted tubule (DCT)
+In absence of adh
+* Collecting duct is impermeable to water > minimal water reabsorption
+¢ Urine becomes dilute (hypotonic)
+© Maximum tonicity: Tip of loop of Henle
+© Minimum tonicity: End of collecting duct
+Major transporters
+PCT
+1. SGLT (Sodium-Glucose Cotransporter)
+o Reabsorbs Na* and glucose. -
+o Normally ~100% of filtered glucose is reabsorbed 5% sour —lyna’ 1} | nak
+ee ; «Pr clucose  < ATPase
+(majority via SGLT in PCT). i ; |
+2. Na*-Solute Cotransporters 45% Po-transporteg if > AA Clete |
+o Transport Na* with amino acids, citrate, and other solutes. 50% | NHE om Nat i
+3. Na*-H* Exchanger (NHE) g
+© Major mechanism for Na* reabsorption /
+o Nat enters the cell while H” is secreted into the tubular lumen Agi
+o Stimulated by angiotensin II
+Basolateral transport
+¢ After entering tubular cells, Na* is pumped into the blood via the Na*-K* ATPase pump on the basolateral
+membrane
+¢ This pump is the main driving force for Na* reabsorption in the proximal tubule.
+TAL
+¢ NKCC: Na*-K*-2Cl" Cotransporter
+© Location: Apical (luminal) membrane of TAL epithelial cells
+o Function: Simultaneously transports: 1 Na*,1K* and 2 Cl" from the tubular lumen into the tubular cell
+o Mutation Barter Syndrome
+o Itis blocked by loop diuretics
+¢ Basolateral Side: Na*-K* ATPase pump
+o Pumps Na’ into blood
+o Maintains low intracellular Na* — drives NKCC2 function
+¢ K* Recycling
+o K returns to the lumen via the ROMK channel
+o Creates a positive luminal potential (~+10 mV)
+210
+Page 92
+
+## Page 93
+Renal Physiology
+¢ Paracellular Reabsorption —
+o The positive luminal potential drives paracellular reabsorption of <>
+cations: Mg?*, Ca?* ce _ dow x Na’
+o Itis passive reabsorption Fe 21)
+o About 70-75% of filtered magnesium is reabsorbed in the TAL ROMK K'¢—__}_——7 °
+© Key Point Mg" : = ia > 70%
+o K* recycling is responsible for generating the positive lumen ca" °
+potential, which enables the paracellular reabsorption of divalent
+cations (Mg? * and Ca**)
+DCT
+¢ Major Transporter: NCC (Na*-Cl" cotransporter):
+o Reabsorbs Na‘ and Cl" from the tubular lumen.
+o Mutation of NCC — Gitelman syndrome
+© Thiazide diuretics inhibit the NCC transporter. qr ect >
+¢ Calcium Reabsorption . *
+NCC gid
+o Ca?* enters the cell via TRPV5 and TRPV6 channels >cl
+o This process is stimulated by parathyroid hormone (PTH) (Active) : .
+P . @ _ cpr a'e ».
+© Magnesium Reabsorption pry -[— TRPVSIB ce
+TRPM6 and TRPM7 channels facilitate Mg** reabsorption Log |
+Collecting duct: fewer?
+Principal Cells
+e ENaC (Epithelial Na* Channel) ANP Aldosterone
+o Reabsorbs Na’ from the tubular lumen in the collecting duct YT 7 Principal 7
+o Stimulated by aldosterone le i)
+o Inhibited by ANP (Atrial Natriuretic Peptide). EnaC >Na — Lal
+¢ Basolateral Transport ROM Kk’ kK “Tyke
+o Na*-K* ATPase pump moves Na’ into the blood H20
+o Ktis secreted back into the tubular lumen H <
+¢ Water Reabsorption wey
+© Occurs through Aquaporin channels (AQP2) healt
+o Regulated by ADH (vasopressin)
+¢ Clinical Correlation
+o Gain-of-function mutation of ENaC > Liddle syndrome
+Intercalated Cells
+¢ Intercalated cell alpha— Responsible for secretion of H* ions into the tubular lumen, causing acidification of the
+urine
+2n1
+Page 93
+
+## Page 94
+Renal Physiology
+GLUCOSE AND WATER REABSORPTION 01:04:02
+Glucose reabsorption
+¢ Occurs in the proximal convoluted tubule (PCT) and proximal straight
+tubule (PST). Ceet > =
+GLUT-2
+scLT-1 Ga” Na Glucose
+Per $04) B ciucose
+© SGLT2(Na*-glucose cotransporter) reabsorbs ~90% of filtered |
+glucose along with Na*
+¢ GLUT2 on the basolateral membrane transports glucose into the blood.
+Pst > ~
+PST SGLT- gy > 2Na"
+© SGLT1reabsorbs the remaining ~10% of glucose (with 2 Na‘ : 1 glucose) 10% (@., Glucose|| QLUT-1
+¢ GLUT1on the basolateral membrane transports glucose into the blood. lucose
+Water reabsorption
+PCT/DTS co
+> nl Ag.3/4
+© L>
+H,0 aa
+HO -
+, iq 497° camp, [AD
+Aq. Vv, J Va
+¢ ~65% of filtered water is reabsorbed in the PCT, independent of ADH.
+¢ ~20%of water is reabsorbed in the descending thin segment (DTS) of the loop of Henle
+AQUAPORINS
+¢ Aquaporin-1
+o Present in PCT (apical and basolateral membranes)
+o Facilitates water reabsorption into blood
+¢ Aquaporin-2
+o Present onthe luminal membrane of CD
+o Reabsorbs water from tubular fluid
+© Aquaporin-3:
+o Present onthe basolateral membrane of CD
+o Allows water to enter the blood
+Role of ADH
+¢ ADH acts on the basolateral surface of the V2 receptor that produces cAMP, which stimulates aquaporin-2, thus
+increasing water reabsorption.
+212
+Page 94
+
+## Page 95
+Renal Physiology
+COUNTERCURRENT MECHANISM 01:09:01
+* Theseare also found in
+o Intestinal villus <->,
+o Skin
+o Testes
+o Kidneys ! 4
+o Lung y I
+o Liver
+¢ Criteria,
+1. 2 parallel tubes ~ a
+2. Opposite direction of fluid movement.
+3. Close proximity of tubes.
+4. Selectively permeable.
+© The major goal of this system is to make the renal medulla hypertonic, which helps with water reabsorption and
+urinary concentration.
+o Countercurrent multiplier,
+~ Generation of hypertonicity of medulla.
+— Loop of Henle - ATS and TAL, responsible for NaCl reabsorption.
+~ Medullary collecting duct - responsible for ureareabsorption.
+~ Nat is 30% responsible, Cl is 30% responsible, and urea is 40% responsible for medullary hypertonicity
+o Countercurrent exchanger,
+— Maintenance of hypertonicity of the medulla by the slow blood flow through the vessels at the medulla, vasa
+recta, which is a peritubular capillary loop.
+CYSTOMETROGRAM 01:14:01
+¢ Bladder function assessment by plotting a relationship between intravesicular volume and intravesicular
+pressure
+¢ When the urine keeps getting collected in the bladder,
+o Theintravesicular pressure increases
+o The wall tension of the bladder is a force that is exerted through the £
+muscle layer $
+¢ Ia-pressure rises along with the rise in volume 2
+¢ Ib - considered the plateau part where volume increases but the 3
+pressure remains the same £
+o Plasticity is a property where the bladder changes shape with the = _—
+accumulation of more urine
+o The pressure remains the same due to the Laplace law, P = 2T/r (Tis Intravesical Volume
+tension, r is radius, and P is pressure) - With increasing urinary flow,
+the radius keeps increasing (due to stretching), and wall tension also
+increases proportionally; thus, the pressure remains constant
+¢ II- Beyond the 400 ml, the vesicular pressure increases, causing the onset of the micturition reflex
+SUMMARY 01:19:05
+¢ Glycoproteins found in the glomerular basement membrane are heparan sulfate proteoglycans.
+¢ Themaculadensa is formed by the TAL/DCT junction>> TAL» DCT.
+213
+Page 95
+
+## Page 96
+Renal Physiology
+¢ Inthe late PCT of kidney, luminal concentration increases for Cl
+¢ Reninis secreted by JG cells of the kidney.
+¢ Erythropoietin is secreted by
+o Peritubular capillary epithelium cells and NORN cells of the kidney (80-90%)
+o Perivenous hepatocytes of liver (15%)
+¢ Glucose reabsorption present on the apical membrane of the PCT is SGLT2
+¢ Impaired function of aquaporin 2 causes nephrogenic diabetes insipidus.
+214
+Page 96
+
+## Page 97
+Endocrine and Reproductive Physiology
+CELL SIGNALLING 00:01:33,
+NEET PG 2022
+Endocrine Signalling Substances secreted into blood + Transported to
+distant site > Acts onreceptors
+® “
+Lz
+a= xX
+Autocrine signalling Secretory products act onreceptors onthe same cell
+¢ Eg: Platelet-activating factor (PAF)
+SO «
+N@®® GB
+c\ ia)
+o%
+Paracrine signalling Secreted molecules act on nearby cells through the
+Nucleus process of Simple diffusion
+€) 2) 0 © Eg:
+jo teece,® o Histamine — (+) gastric parietal cells
+@) fe o Somatostatin — (-) B-cells of pancreas
+segaior
+Juxtacrine signaling Ligand from one cell is directly in contact with the
+other cell
+¢ Eg: Transforming growth factor-a (TGF-a).
+Q. Which of the following cell signalling is shown in the following picture:
+a. Autocrine secretion
+b. Paracrine secretion
+215
+Page 97
+
+## Page 98
+Endocrine and Reproductive Physiology
+c. Merocrine Secretory cell Adjacent target cell
+Nucleus
+d. Endocrine 4 © QO).
+Ans: b @) ‘a
+“Secretory vesicles
+CLASSIFICATION OF HORMONE RECEPTORS 00:05:30
+Intracellular receptors FMGE DEC 2021, INICET NOV 2024
+Cytoplasmic Nuclear
+(from cytoplasm —> nucleus) (Genomic action)
+¢ Glucocorticoid receptor ¢ Thyroid hormone receptor
+¢ Mineralocorticoid receptor ¢ Vitamin D receptor
+¢ Androgen receptor © Retinoic acid receptors (RAR, RXR)
+¢ Estrogenreceptor
+* Progesterone receptor
+Q. Thyroid hormone acts via which type of receptor?
+a. Cytoplasmic
+b. Tyrosine kinase
+c. Nuclear
+d. GPCR
+Ans: ¢
+Membrane receptors
+¢ G-protein coupled receptor (GPCR)
+¢ Guanylyl cyclase receptor
+¢ Tyrosine kinase receptor
+e Cytokine receptor
+¢ Serine kinase receptor
+GPCR 00:11:01
+© G-protein(heterotrimeric protein) consists of three subunits: a,B,andy
+¢ Activation of GPCR — a-subunit (regulatory subunit) dissociates and acts oneffector molecules.
+o 6s (stimulatory) > as subunit > stimulates adenylyl cyclase > T cAMP
+o Gi(inhibitory)—> ai subunit — inhibits adenylyl cyclase > 1 cAMP
+© 6q—aq subunit > activates phospholipase C > TIP3 / DAG 1 Ca*
+Effector Messenger Hormones
+Gs-AC cAMP ACTH, TSH, LH, FSH, CRH, PTH, MSH, Glucagon, Calcitonin, ADH (V2 receptor), B -
+adrenergic
+Gi- AC cAMP Somatostatin, a-2 adrenergic, Ach (M2,4), Ag II (AT2)
+216
+Page 98
+
+## Page 99
+Endocrine and Reproductive Physiology
+Gq-PLC ‘IP,/DAG TRH, GnRH, GHRH, Oxytocin, ADH (V1 receptor), a-1 adrenergic, Ach (M1,3, 5), Ag IT
+(AT1)
+Other types of membrane receptors
+Hormone Guanylyl Tyrosine (alegnes Serine
+oe cyclase kinase to TK) kinase
+GPR pretein cGMP a
+J WN JAK-STAT SMADs
+® @ & GH, PRL MIS, Activin
+AC AC PLC rina MAPK
+TAME LAMP DAG/Ca~ Raf MAPK
+\ J t EGF Insulin
+PKA PKA NGF IGF
+t 4
+Physiological effects
+Membrane receptors & associated hormones NEET PG 2018
+Type Messenger/Signalling Hormones
+Guanylyl cyclase receptor t cGMP ANP, EDRF, Nitric oxide
+Receptor tyrosine kinase MAP kinases-AKT Insulin, IGF-I
+Ras-Raf-MAPK EGF, NGF
+Cytokine receptor JAK-STAT GH, PRL, Leptin, EPO, TPO, GM-
+CSF, IL
+Serine kinase SMADs Activin, TGF-beta, MIS
+Q. Match the following Hormones with their receptors?
+A. Insulin-receptor 1, JAK/STAT
+B. Acetylcholine 2. Nuclear Receptor
+C. Growth hormone 3. Tyrosine Kinase
+D. Thyroxine 4. Ligand-gated
+a. A-1,B-2,C-3,D-4
+b, A-1,B-3,C-2,D-4
+c. A-3,B-4,C-1,D-2
+d. A-4,B-2,C-3,D-1
+217
+Page 99
+
+## Page 100
+Endocrine and Reproductive Physiology
+Ans: ¢
+CONTROL OF PITUITARY HORMONES 00:21:27
+FMGE 2020, 2023
+Hypothalamus GnRH TRH Dopamine on Re in ADH Oxytocin
+i Jou f
+H
+Pituitary Boa TSH T GH T
+Glands/ Gonads : Thyroid Breast Liver’ Adrenal istal paras
+targets ovaries cortex
+J nephron Breast
+mb t
+hormones, stregen i IGF-1 Cortisol
+ogesterone T IGF-8P3 Androgen
+Function — § y
+Reproduction Metabolism Lactation Growth Stress Water Parturition
+balance Lactation
+Growth hormone: feedback control
+ou
+i © al
+Poi “Anterior i}
+i Somatomedin
+Factors controlling gh
+Stimulus for GH Secretion Inhibitor of GH Secretion
+* Hypoglycemia (fasting, exercise) ¢ Hyperglycemia
+« 1 Amino acids in plasma (protein meal) e Somatomedins (IGF)
+© Stressful stimuli (surgery, trauma) ¢ Somatostatin
+© Sleep(NREMT,REML) © Obesity
+o REM-(+)PRL,LH, FSH © Pregnancy
+218
+Page 100
+
+## Page 101
+Endocrine and Reproductive Physiology
+Q. Serum level of one hormone X is recorded throughout the day. Identify the hormone X from the picture given
+below:
+a. Growth hormone 3 “wercse’ || sleep
+b. Cortisol 85
+c. Estrogen \
+d. Insulin
+8am 12 4am 8pm 12 4am 8am
+Noon Midnight
+Ans: a.
+¢ Pulsatile
+Functions of gh
+\ Glucose uptake Stimulates bone | 1 Protein synthesis T Na’
+? Insulin resistance & cartilage growth in all tissue K' & Water
+t Lipolysis t FFA (t Chondrogenesis) | (Tlean body mass. retention
+IGF
+Anti- 1 Protein synthesis 1 Protein synthesis
+Lipolysis in chondrocytes in muscles T
+? Linear growth Lean body mass
+THYROID HORMONES 00:33:16
+Feature T4 (Thyroxine) T3 (Triiodothyronine)
+In secretion More Less
+(80 pig/day; 93% of total) (4 g/day; 7% of total)
+Plasma concentration 8 ng/dL 0.15 ng/dL
+Half-life (+4) Longer (5-7 days) Shorter (1 day)
+Action Slower onset Faster onset
+Potency Less potent 3-5 times more potent
+Binding to thyroid hormone receptors Less More
+Q. A person presents with puffy skin and lethargy. His TSH levels are low and are improved on administration of
+TRH. What is the probable diagnosis?
+a. Hypothyroidism because of hypothalamus defect
+b. Diffuse thyroid enlargement
+c. Hyperthyroidism because of hypothalamus defect
+219
+Page 101
+
+## Page 102
+Endocrine and Reproductive Physiology
+d. Hypothyroidism because of pituitary defect
+Ans: a.
+Explanation:
+¢ The patient has symptoms of hypothyroidism.
+¢ After TRH administration, TSH increases, which means the pituitary gland is functioning normally and can
+release TSH when stimulated.
+o Therefore, the defect must be in the hypothalamus, which normally secretes TRH.
+¢ Hypothalamic defect > 4 TRH > 4 TSH > Hypothyroidism
+Hypothyroidism - subtypes 00:36:13
+Type Primary Defect Location T4 TSH TRH
+Primary Thyroid Gland + t t
+Secondary Anterior Pituitary + + t
+Tertiary Hypothalamus ‘ + J
+Hyperthyroidism - subtypes
+Type Primary Defect Location 14 TSH TRH
+Primary Thyroid Gland t v v
+Secondary Pituitary tT tT +
+Tertiary Hypothalamus t t t
+Hypothalamus &...
+a i ATIMS 2019, FMGE 2020
+~ ane Sarey 2 |
+i ~ Gland |
+Q. The effect of different thyroid hormones in plasma during starvation is shown in the following curve. Curve B
+indicates which of the following?
+a. DIT
+b. rT3
+c. T3
+d. T4
+220
+Page 102
+
+## Page 103
+Endocrine and Reproductive Physiology
+Ans: ¢
+240 Starvation rn
+Explanation: 2004 _ 10
+¢ T4is converted into two different forms. wo 177 azn 4 8
+o T3(Active)— Decreases to slow down metabolism (Curve B) _ “Hy A >
+o rT3 (Inactive) > Increases (Curve C) 32 I oe
+¢ During starvation, the body aims to lower the Basal Metabolic Rate 80 Ny
+(BMR) to conserve energy. wli Ss 2
+o Instarvation, the body shifts its conversion away from the active
+form and toward the inactive form. ° °
+420246 BM
+¢ T4 levels remain relatively stable or show a slight decrease as Days
+starvation prolongs (Curve A).
+NEET PG 2018, FMGE 2019, 2025, INICET 2024,
+DRENAL HORMONES 00:46:03
+Layers (weight) Hormone Production Main Regulator
+Cortex (72%) Z. Glomerulosa (15%) + Mineralocorticoids: Ag II
+o Aldosterone (main) (Angiotensin IT)
+o Deoxycorticosterone
+Z. Fasciculata (50%) + Glucocorticoids (main) ACTH
+© Cortisol
+© Corticosterone
++ Sexsteroids
+Z. Reticularis (7%) + Sex steroid (main) ACTH
+o DHEA (Dehydroepiandrosterone)
+o Androstenedione
++ Glucocorticoids
+Medulla (28%) « Epinephrine (90%) Sympathetic system
++ Nor-epinephrine (10%)
+Cortisol: feedback control
+*etioams Py 20) 4 — Sleep —> «Awake ————>
+CRH i =~ 6 ortisol
+: 3
+to i Sr
+Anterior Pituitary 2 H é
+| (5 8 50
+ACTH ii 64 25 ACTH
+Adrenal Cortex ii c
+| ii 2 4 8 2 4 8 2
+4 ij Midnight Noon Midnight
+Cortisol <= Time elapsed (hr)
+221
+Page 103
+
+## Page 104
+Endocrine and Reproductive Physiology
+¢ Suprachiasmatic nucleus controls the hypothalamus
+o Producing a circadian (pulsatile) rhythm of ACTH and Cortisol
+o Levels are highest around 8:30 AM & lowest around midnight, 12:15 AM.
+o Thedifference between the two peaks — 24 hours — Diurnal (Circadian) rhythm
+Q.A52-year-old woman with a chief complaint of snoring is referred for asleep study. As shown in the graph below,
+the concentration of a hormone varied over the 24-hour period of study. This diurnal variation in plasma level
+results from the secretion of which of the following hormones?
+a. Cortisol : 4 :
+b. Oestrogen 3 ; : d
+c. Insulin a| i : ;
+d. Thyroxine al H ;
+Sleep :
+‘48 Hours), :
+Ans: a. ———
+24 Hours
+Co INICET 2023
+PTH SECRETION 00:51:25
+Secretion Increased by Secretion Decreased by
+¢ —Hypocalcemia « Hypercalcemia
+¢ Decrease in plasma Mg** (mild) e  1,25(OH),D
+¢ Hyperphosphatemia * Severe hypomagnesemia
+© Catecholamines * Combined decrease in Mg** and Ca*~
+Actions of pth
+Ey
++ TBone resorption
++o (t Ca")
++ © (t Phosph.) Calcitriol
+“ca” + © Phosph, reabsorption (Active vit D)
+reabsorption + @ L-a- hydroxylase
+|, conversion
+© PTHdoes not act directly on the intestine. ‘< 25-(OH)-cholecaleferol
+* Neteffect on plasma t Calcium & 4 Phosphate 1,25-(OH),-cholecalciferol
+Actions of vitamin d
+INICET 2025, FMGE 2025
++ TBone resorption =f Absorption of:
++ OT Cart eter
++ t Phosphate +t Ca” @ t Phosphate
+reabsorption reabsorption
++ © NaPO4
+cotransporter
+222
+Page 104
+
+## Page 105
+Endocrine and Reproductive Physiology
+e At the level of the kidney > PTH & Vit Dact
+¢ At the level of the intestine > Only Vit Dacts
+Mechanism of action of pth & vitamin d
+Kidney: DCT Intestine
+Lumen
+TRPVSI6 i eo
+ca" ca" on Ca" ca
+a ( a p 8 Na’
+c
+Calbingin [| |NCX ® Nox
+@ °
+@) SAT Vit D,
+Q. Which of the following statements is/are true regarding the mechanism by which PTH elevates blood calcium
+levels?
+a) Increases renal absorption of calcium
+b) Stimulation of osteoclast activity
+c) Stimulates vitamin D synthesis
+d) Allare true
+Ans: d.
+Summary of calcium balance
+PTH Vitamin D Calcitonin
+Stimulus for secretion Serum Ca?* 4 Serum Ca?* t Serum Ca?*
+T Serum Phosphate 4 Serum Phosphate
+Action on:
+Bone fT Resorption tT Resorption + Resorption
+Kidney 4 P reabsorption t P reabsorption
+t Ca** reabsorption t Ca** reabsorption
+Intestine t Ca** absorption t Ca?> absorption
+1 P absorption
+Overall effect on blood
+Overall effect on blood: PTH Vitamin D Calcitonin
+Serum Ca?* t t L
+Serum Phosphate L t
+223
+Page 105
+
+## Page 106
+Endocrine and Reproductive Physiology
+PANCREATIC HORMONES 01:06:08
+Cell type Quantity Location Hormones
+A ~20% Peripheral Glucagon
+B ~10% Central Insulin, Amylin, C peptide
+DB <10% Variable Somatostatin
+F (PP cell) Rare Peripheral to central Pancreatic polypeptide
+¢ Insulin: Amylin ratio 100:1
+© Insulin: C-peptide ratio — 1:1
+¢ C-peptide — Helps differentiate between endogenous & exogenous insulin
+¢ Pramlintide:
+o Amylin analogue
+o Treatment of DM
+¢ Amylin— Promotes satiety, reduces gastric emptying — reduces blood glucose level
+Stimulators for insulin secretion
+e Glucose, Mannose > Increases ATP
+¢ AA(leucin,arginine), B-keto acids > Increases ATP
+¢ Intestinal peptides (GLP-1,GIP, Gastrin, Secretin, CCK)
+* Parasympathetic: Ach (M3 receptor) —> Gq— 17 insulin
+¢ Sympathetic: Jy insulin viaa-2 adrenergic stimulation (V cAMP).
+o After blocking a-2, sympathetic stimulates insulin via B2-receptor (t cAMP) — 7 insulin
+Theophylline, Glucagon (7 cAMP)
+Glucose & insulin secretion s
+¢ Sustained Blood Glucose Increased: 2
+o 1? Insulin within 3-5 min due to preformed insulin from the beta cells. A
+o Second rise (after 15 min) due to additional preformed plus new =
+synthesized insulin 0 10 20 30 40 50 60
+Time (min)
+Q. Which hormone binds to tyrosine kinase receptors and has 4 subunits and 2 units for receptor binding?
+a. Insulin
+b. Glucagon
+c. T3
+d. AD
+Ans: a.
+224
+Page 106
+
+## Page 107
+Endocrine and Reproductive Physiology
+Insulin receptor
+Insulin IGF IGF-I
+Physiological effects the GLUT-4
++4 | I I
+Phosphorylation Activation of
+BB BB Of RS P13-kinase
+IGF-2
+Insulin IGr-1 a)
+receptor receptor
+Tyrosine kinase domains
+Q. Which hormone has a permissive role in puberty?
+a. Leptin
+b. GnRH
+c. Insulin
+d. GH
+Ans: a
+¢ Leptin stimulates pulsatile release of GnRH
+INICET 2025
+LEPTIN 01:14:47
+¢ Leptinis released from white adipose tissue.
+© More adipose tissue mass > more leptin in blood (so, high levels in obesity).
+¢ Leptin sends anorexigenic (i.e., satiety) signals to the hypothalamus to decrease fat storage.
+© Leptinalso stimulates thermogenesis.
+¢ Play apermissive role in puberty onset (facilitates an action without directly causing it).
+HYPOTHALAMIC-PITUITARY-TESTICULAR AXIS 01:16:00
+©) |
+cone an) Ey
+iS) @ 7
+225
+Page 107
+
+## Page 108
+Endocrine and Reproductive Physiology
+Sertoli & leydig cells
+Sertoli cells
+© Sertoli Cells containreceptors for FSH and androgens.
+¢ Forms the blood-testis barrier
+* Nourish and protect the developing sperm.
+« Expresses aromatase enzyme (converts Testosterone to local estradiol).
+¢ They produce Inhibin, androgen-binding protein (ABP), and AMH (MIS) that causes regression of miillerian
+ducts.
+Leydig cells
+¢ Leydig cells containLH receptors.
+¢ They cansynthesise cholesterol de novo, as well as acquire cholesterol through LDL & HDL receptors
+¢ Testosterone diffuses into the seminiferous tubules.
+¢ Aromatase of Sertoli cells converts it into estradiol.
+Q. Which of the following hormones are secreted by Sertoli cells and Leydig cells, respectively?
+a. DHA and testosterone
+b. Testosterone and inhibin
+c. Testosterone and DHA
+d. Inhibin and testosterone
+Ans: d
+FEMALE REPRODUCTIVE PHYSIOLOGY 01:19:48
+Ovarian ¢ »)
+Events t] @ © @ 8 & @
+\ / Ovurn \
+Estrogen Progesterone. »€
+| -
+Endometrial | \ | ot tit) 4% A
+Events ‘ ‘ t x
+Recess tO BITSME ET WEED on
+uterine phase,
+Day 1 5 10 15 28
+Ovarian phase Follicular ete Fotticutar
+Ovarian events
+© Developing follicles > Granulosa cells > Estrogen > Negative feedback onLH
+o Estrogen — Proliferation of endometrium
+© Developing follicles > Granulosa cells > Inhibin 8B > Negative feedback on FSH
+226
+Page 108
+
+## Page 109
+Endocrine and Reproductive Physiology
+Hormonal changes
+_ Progesterone
+— i ff
+Bes N
+oO 4 8 10° 12 : 4 16 20 24 «28
+Days of female sexual cycle
+Proliferative phase
+e Estrogen (-)LH & Inhibin B > (-) FSH
+¢ High estrogen levels (3x thannormal) & persisting for 2 days — (+) LH LH surge
+o LH—Release of ovum & maintains corpus luteum
+Follicular phase/luteal phase
+¢ Corpus luteum — Secretes Progesterone — negative feedback onLH > (-) Corpus luteum — (-) Progesterone
+o +Progesterone > Shedding of endometrium — Menstruation
+o Half-life of corpus luteum: 14 days
+© InhibinA-(-)FSH
+Hypothalamic-pituitary-ovarian axis
+(Crone |
+ENO om |
+& Estrogens
+SUMMARY
+¢ IGF-Lacts through which type of receptors > Tyrosine Kinase receptor
+* Phospholipase C acts through» DAG/IP,—> tT Ca”
+¢ Damaged of pituitary stalk during surgery causes an increase in which of the following hormones — Prolactin
+¢ Hormones which is/are under inhibitory control of the hypothalamus — PRL, GH
+¢ Hormone witha permissive role in puberty — Leptin
+¢ After ovulation, the corpus luteum releases which of the following hormones — Progesterone
+¢ Inmale testosterone is secreted from — Leydig cells
+227
+Page 109
+

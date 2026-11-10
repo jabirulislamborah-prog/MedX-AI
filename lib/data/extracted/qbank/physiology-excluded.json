@@ -1,0 +1,47 @@
+[
+  {
+    "question_number": 8,
+    "source_page": 106,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 6,
+    "source_page": 153,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 6,
+    "source_page": 287,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 14,
+    "source_page": 398,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 3,
+    "source_page": 577,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 6,
+    "source_page": 716,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 20,
+    "source_page": 784,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 9,
+    "source_page": 843,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 21,
+    "source_page": 976,
+    "reason": "question depends on an omitted figure"
+  }
+]

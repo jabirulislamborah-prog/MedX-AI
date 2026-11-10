@@ -1,0 +1,5825 @@
+Pediatrics Rapid Revision study notes
+Source pages: 142
+Material: rapid revision
+PDF is not included. Selectable text is preserved; OCR was applied to pages with sparse text.
+
+## Page 1
+PREP XI RR
+S T U D Y   N O T E S
+PEDIATRICS
+11
+VIDEOS
+140
+PAGES
+P R E M I U M   S T U D Y   M A T E R I A L
+PREP XI RR
+APRIL 2026
+
+## Page 2
+INDEX
+Pediatrics
+#
+VIDEO / TOPIC
+PAGE
+RAPID REVISION
+1
+Growth
+3 – 12
+2
+Development and Puberty
+13 – 20
+3
+Nutrition, Malnutrition, Fluids and Electrolytes
+21 – 33
+4
+Infectious Diseases in Children Immunization
+34 – 46
+5
+Genetics
+47 – 53
+6
+Inborn Errors of Metabolism
+54 – 64
+7
+Immunodeficiency and Vasculitic Disorders in Children
+65 – 72
+8
+Pediatric Hemato-Oncology
+73 – 91
+9
+Neonatology
+92 – 109
+10
+Systemic Pediatrics Part 1
+110 – 118
+11
+Systemic Pediatrics Part 2
+119 – 142
+Prep Xi RR
+
+## Page 3
+Growth
+ANTHROPOMETRIC MEASUREMENTS 00:01:30
+Weight
+« Average birth weight of an Indian baby: 2.9kg
+¢ Birthweight:
+o Doublesat:5 months
+o Triples at: 1year
+© Quadruples at: 2 years
+Rate Of Weight Gain
+Age Group Weight Gain per Day Weight Gain per Month
+ist 3 months 30 g/day ~ 900 g/month
+3-6 months 20 g/day ~ 600 g/month
+6-9 months 15 g/day ~ 450 g/month
+9-12 months 12 g/day -
+1-3 years 8 g/day -
+Length / Height 00:03:42
+¢ Infantometer: Used for children < 2 years old to measure
+supine or recumbent length.
+* Stadiometer: Used for measuring standing height.
+Stadiometer Requirements
+¢ No footwear.
++ Noheadgear, Infantometer
+¢ Occiput, shoulder, buttocks, and hee! must touch the rod behind.
+¢ Looking at the Frankfurt plane.
+Important Information
+« Standing Height is 0.7 cm less than supine or recumbent length due to gravity.
+Usual Length Or Height NEET PG 2021, Neet PG 2023
+e Atbirth:50cm
+« Attyr: 75cm (Anincrease of 25 cm from birth)
+e At2yrs:90cm
+e At4-4.5yrs: 100 cm
+Page 3
+
+## Page 4
+Growth
+Percentage Increase
+« Length increases by 50% in the ist year of life.
+¢ Length increases by 100% in 4-4.5 yrs.
+© Maximum growth takes place in the Ist year of life, followed by puberty.
+Increase In Length With Age
+¢ 1st 3 months: 3.5 cm/month
+© 3-6months: 2 cm/month
+© 6-9 months: 1.5 cm/month
+¢ 9-12 months: 1.2 cm/month
+¢ 1-3years:0.8-1¢cm/month
+Body Segments 00:10:20
+Sitting height = Upper segment length
+¢ Height Prediction Formula:
+o The expected height of a child is calculated using ‘Arm span
+— 6x+ 77cm
+o xistheageinyears Upper
+« Alternative Parameter: Arm span ! in
+© Alsousedas a clinical indicator to estimate a child's height. ting
+« Achild typically reaches half of adult height at 2 years of age. height
+Lower
+segment
+length
+MCQ
+Q. Best sign of adequate infant growth in an infant with 2.8 kg birthweight?
+A. Weight gain of 300 gm per month till 1 year
+B. Increase inlength of 25cm in the first year
+C. Anterior fontanelle closure by 6 months
+D. Weight under 75th percentile and length under 25th percentile
+Answer: B. Increase inlength of 25cminthe first year
+SHORT STATURE 00:13:30
+¢ Definition:
+o Height of achild< 3rd percentile or<-2 z-score, according to the age & sex of the child.
+o Growth Chart Standards:
+~ <Byr—> WHO Growth charts
+— >5yr— TAP Growth charts
+Classification:
+o Proportionate: Upper Segment: Lower Segment ratio—» Normal.
+o Disproportionate
+Page 4
+
+## Page 5
+Growth
+Etiology Of Proportionate Short Stature
+Normal Variants Intrauterine Post-natal / Acquired
+¢ Familial Short « IUGR/SGA * Chronic systemic illness (Any)
+Stature ¢ Intrauterine infections ¢ Long-standing/chronic malnutrition
+© CDGP (Constitutional « Genetic Syndromes: ¢ Celiac disease
+Delay in Growth & o Turner Syndrome ¢ Endocrine:
+Puberty) o Down Syndrome o Type 1 Diabetes
+o Seckel (Bird-headed 0 GHdeficiency
+dwarfism) o Cushing syndrome
+« Psychosocial: Maternal deprivation
+Interpretation Of The Height Of A Child FMGE 2022, FMGE 2023
+ede tds tae eee Etre crete eed eee
+INICET 2021
+Who Growth Charts 00:21:35
+Basis MGRS (Multicentre Growth Reference Study)
+Year of Implementation 1st came into use in 2006
+Included Countries Brazil, Oman, Norway, Ghana, the US, and India (6 countries total)
+Feeding Standard Exclusively breastfed
+Exclusion Criteria Maternal smoking or Alcohol
+Page 5
+
+## Page 6
+Growth
+Case Scenario FMGE 2023, FMGE 2025
+« A7-year-old otherwise well child presents with short stature. His weight is appropriate as per his age. His bone
+age is less than his chronological age. The height of his parents is normal. What is the diagnosis?
+o Impression: CDGP
+Feature  CDGP (Constitutional Delay in Growth & Puberty) Familial Short Stature
+What is it? During childhood, there is short stature, but the The child has short stature, but his
+final adult height attained is normal. height is normal as per the height of
+his parents.
+Puberty H/o Delayed puberty Normal
+Family history No H/o Short stature H/o Short stature
+Bone age (BA) BA<CA (Chronological Age) BA=CA
+Age 2 to 20 years Boys
+Stature-for-age and Weight-for-age perecentiles
+oo es ee
+|__Date | Age Weight | Stature [NS 16
+EE a a a es = === === ==========2)
+ee ne Mes = = = == == SS = SSH: 4
+EE ee a a = == a
+ee
+i iccncs 5 <> essa —
+eee FE |
+ee es eR = = 7S SS == ig
+FE
+Wet =aeseesesies 722226727. 22s e2a=aeee=e=e aml ae
+Ea oe eee Fn i
+a SS eee oF
+0 SSS SS=as>~ 25 2S 2o 222 SSs===sSs===== 70
+00 Se a Ser Eo
+EE Wak ==2==>~ 20-222" =o =:================ ae ae
+PEGS -9 > —-25555555=S=2=2==============m
+WE ee 2-222 52227 === == =e=====2====2===== aa
+a ee a a ae
+Constitutional Delay in Growth & Puberty
+Mid Parental Height (mph) Formulas 00:28:28
+¢ MPH isused to calculate the target height of a child based on parental measurements
+o FH= Father's Height
+o MH= Mother's Height
+Page 6
+
+## Page 7
+Growth
+Boys Girls
+FH+MH+13 6, FH+MH-13 Gin
+2 2
+
+Growth Hormone (gh) Deficiency 00:30:20
+¢ At Birth: Normal weight and length at birth
+© Type of Short Stature: Proportionate
+¢ US:LS Ratio: Normal
+¢ Bone Age:BA<CA
+© Investigations: GH stimulation test (using Insulin, Clonidine)
+¢ Management: Recombinant GH Injection (s/c)
+
+o Adverse Effects: Pseudotumor cerebri
+Q. Which factor does not cause fetal growth in the uterus?
+A. Insulin
+B. GH
+C. IGF-1
+D. Thyroxine
+Answer: B.GH
+Upper Segment: Lower Segment (us: Ls) Ratio
+
+Age Normal Ratio
+Birth 17-191
+3 years 13:1
+7-10 years it
+Disproportionate Short Stature 00:33:40
+Short Trunk (US: LS ratio Decreases) Short Limbs (US: LS ratio Increases)
+
+« Mucopolysaccharidosis « Achondroplasia
+¢ Spondyloepiphyseal dysplasia « Osteogenesis imperfecta
+« Congenital vertebral defects (e.g., Hemivertebra, « Rickets
+
+Butterfly vertebra) ¢ Congenital Hypothyroidism
+
+o Butterfly vertebra associated with Alagille syndrome.
+« Caries Spine / Pott's disease
+Achondroplasia 00:37:00
+Q. A 10-year-old child presents with short stature. The upper segment to lower segment ratio is 1.4:1. He has
+
+adequate dietary intake. What is the most likely diagnosis?
+A. Achondroplasia
+B. Spondyloepiphyseal dysplasia
+C. Severe PEM
+D. Growth hormone deficiency
+Answer: A. Achondroplasia
+
+Page 7
+
+## Page 8
+Growth
+© Genetics: Autosomal Dominant eee
+o FGFR3 gene. <a
+© Clinical Features: 7
+} &
+o Large head. e
+© Short limbs ‘ \
++ US:LS ratio? 1 |
+© Trident hand.
+o Delayed motor milestones. yf a
+¢ Radiology: "Champagne glass" pelvis A B C
+HEAD CIRCUMFERENCE (HC) 00:39:22
+* Occipito-Frontal Circumference INICET 2024
+« At Birth: 33-35cm
+« Normal Rate of Increase:
+o 1st3 months: 2 cm/month
+o Next3 months: icm/month
+o Next 6 months: 0.5 cm/month
+o Next 2 years: 0.2 cm/month
+« IfHCincreases by >2 cm inany month, suspect Hydrocephalus or Intracranial Tumor.
+Microcephaly
+Definition: HC of a child <-3 z-score as per the age & sex of the child
+Etiology Of Primary Microcephaly
+« Edwards Syndrome: Trisomy 18
+« Patau Syndrome: Trisomy 13
+© Cri-du-chat Syndrome: 5p’ (deletion in short arm of chromosome 5)
+© Smith-Lemli-Opitz Syndrome: Deficiency of the enzyme 7-dehydrocholesterol
+« Farilial
+Etiology Of Secondary Microcephaly
+Maternal Factors + Maternal Infections: TORCH
+© Toxoplasmosis can also cause macrocephaly due to hydrocephalus
+¢ Maternal Drugs: e.g., Phenytoin
+* Maternal metabolic disorders: e.g. Phenylketonuria
+« Maternal Radiation
+* Maternal Alcohol: Fetal Alcohol Syndrome > ASD
+* Maternal Smoking
+Baby / Infant + Perinatal Asphyxia / HIE — Cerebral Palsy
+Factors + Severe Malnutrition
++ Meningoencephalitis during infancy
++ Acquired Causes (normal at birth)
+o eg.,Rett Syndrome, Angelman Syndrome
+Page 8
+
+## Page 9
+Growth
+Rett Syndrome INICET 2023
+¢ Inheritance: X-linked Dominant
+¢ M/cseeninGirls
+« M/caffectedgeneis the MECP2 gene
+¢ Head Circumference at birth: Normal
+* Clinical Features:
+o Developmental Delay
+o Intellectual Disability
+o Acquired microcephaly
+o Stereotypic hand wringing movements
+o May have Seizures or breathing irregularities
+© Treatment:
+o FDA Approved Drug: Trofinetide
+Macrocephaly (>+2sd) 00:48:07
+¢ Definition: HC>2 standard deviations above the mean.
+Etiology Of Macrocephaly
+¢ Increased thickness of cranial bones:
+o Rickets
+o Chronic hemolytic anemia (e.g., Thalassemia)
+o Osteogenesis Imperfecta
+¢ Subdural Effusion / Empyema
+¢ Megalencephaly
+o Increased size of the brain parenchyma
+« Hydranencephaly
+o Cerebral hemispheres are absent and replaced by fluid-filled sacs
+© Tranillumination +
+« Hydrocephalus
+o Increased size of the ventricles inside the brain
+Etiology Of Megalencephaly
+¢ Benign Familial Megalencephaly.
+¢ Amino acid disorders: Glutaric aciduria Type I.
+e Lysosomal Storage Disorders: Mucopolysaccharidosis.
+¢ Neurodegenerative diseases > Regressionof previously attained milestones
+o Alexander disease
+— GFAP gene mutation
+— Accumulation of Rosenthal fibers
+o Canavan disease
+~ Aspartoacylase deficiency > Accumulation of N-acetylaspartic acid (NAA) in the brain.
+—» Magnetic Resonance Spectroscopy (MRS) > NAA peak
+« Genetic Syndromes: e.g., Sotos syndrome (Cerebral Gigantism)
+Page9
+
+## Page 10
+Growth
+Craniosynostosis 00:53:00
+« Abnormal head shape due to the premature fusion of cranial sutures.
+Dolichocephaly Premature fusion of the Sagittal suture
+| Results in a long, narrow head.
+P
+Trigonocephaly Premature fusion of the Metopic suture
+A Results in a triangular forehead.
+Ip
+Turricephaly / Oxycephaly — Premature fusion of multiple sutures at the base of the skull
+Results in a tall, tower-like head.
+f) .
+Syndromes Associated With Craniosynostosis
+¢ Apert Syndrome: Characterized by "mitten" hands and feet (syndactyly)
+« Crouzon Syndrome
+¢ Carpenter Syndrome
+« Pfeiffer Syndrome: Often presents with a"cloverleaf skull."
+PATTERNS OF GROWTH 00:55:25
+CNS Growth Rapid early growth
+100% _
+2 8 12
+Age in Years
+Page 10
+
+## Page 11
+Growth
+Somatic Growth Rapid in infancy, slows in childhood, and surges again at puberty
+(Increase in stature)
+100%
+2 8 12
+Age in Years
+Lymphoid Growth — Rapid growth at 4-8 years, then undergoes involution
+100% / \
+2 8 12
+Age in Years
+Gonadal Growth Latent during childhood with a very sharp increase at puberty
+100% |
+2 8 12
+Age in Years
+DENTITION 00:56:30
+FMGE 2021
+Feature Primary (Milk / Temporary) Secondary (Permanent)
+Begins at 6-7 months 6 years
+1st Tooth Lower central incisor ist molar
+Last Tooth 2nd molar 3rd molar or wisdom tooth
+Completes by 2.5-3 years 12 years (except 3rd molar: 18-25 years)
+Dental Formula 2102 2123
+(Incisors, Canines, Premolars,
+Molars)
+Total Count 20 28-32
+Page 11
+
+## Page 12
+Growth
+« Mixed Dentition Period: 6-12 years.
+« Permanent Teeth Calculation: (Age -5)x4
+o 6 years: (6-5)x4=4 teeth
+o 10years: (10-5)x 4= 20 permanent teeth (plus 4 temporary).
+Delayed Dentition
+¢ Definition: When no tooth erupts by 13 months of age.
+¢ Etiology:
+o Familial, Idiopathic, Rickets, Down syndrome, Cleidocranial dysostosis.
+o Endocrine Causes:
+— Hypopituitarism
+— Hypothyroidism
+—> Hypoparathyroidism
+Cleidocranial Dysostosis
+¢ Autosomal dominant
+¢ Large anterior fontanelle with delayed closure
+« Absent clavicles
+« Supernumerary teeth.
+Hutchinson's Triad ‘
+« Late manifestation of Congenital Syphilis
+o Hutchinson's teeth (notched incisors) :
+o Interstitial keratitis a'a
+o Sensorineural hearing loss (SNHL) env? J
+Natal Teeth ‘
+© Seenin:
+o Pierre Robin Sequence
+o Ellis-Van Creveld syndrome
+o Sotos syndrome.
+Page 12
+
+## Page 13
+Development and Puberty
+
+DEVELOPMENT 00:00:07
+¢ Cephalocaudal direction
+¢ Certain milestones appear only after specific primitive reflexes are lost
+
+o Palmar grasp lost — Voluntary grasp
+
+o Asymmetric tonic neck reflex (ATNR) lost > Rolling over
+Major Gross Motor Milestones
+¢ OnVentral Suspension:
+
+o 1month— Head is below the plane of the rest of the body
+
+o 2months > Head isin the plane of the rest of the body
+
+o 3months > Head is above the plane of the rest of the body
+
+Neck holding:
+« Partial 3m
+* Complete 5m
+Rolls over: 5m (ATNR lost)
+Sitting:
+¢ With support 6m (Tripod position)
+« Without support 8m
+Pivoting, Cruising: 10-11m
+Standing:
+« Withsupport 9m
+« Without support 12m
+Walking:
+Walk with support 12m
+Walking without support 13m
+Creeps upstairs: 15m
+Rides Tricycle: : 3yr
+Page 13
+
+## Page 14
+Development and Puberty
+Upstairs & CCU 2021, INICET 2024, FMGE 2024, FMGE 2025
+
+* 2feet/step 2yr
+
+« Runsand Kicks aball
+
+« Upwithalternate feet & downstairs 2 feet/step 3yr
+
+« Alternate feet upstairs & downstairs 4yr
+
+Hops: 4yr
+Major Fine Motor Milestones INICET 2020, AIIMS 2020, INICET 2023, FMGE 2021, FMGE 2023, ovenes
+
+INICET 2024, FMGE 2024, INICET 2025, FMGE 2025
+Hand regard 3m
+>
+
+Reaches out for objects 4m
+
+Bidextrous grasp 5m
+
+Unidextrous / palmar grasp (Appears after the palmar grasp reflex disappears) 6m
+
+Transfers objects (Appears after the palmar grasp reflex disappears) 7m
+
+Pincer grasp (Immature) 9m
+
+® o®
+
+Pincer grasp (Mature) 12m
+
+Casting 12m
+
+Feeding self 18m
+
+Handedness (Appears) yr
+
+Handedness (Established) 3yr
+
+Dresses and undresses self 3yr
+
+Page 14
+
+## Page 15
+Development and Puberty
+Ties shoelace 5yr
+Tower Of Cubes
+¢ Formula: Tower of cubes= Age x3
+o 2years— tower of 6-7 cubes
+o 3years— tower of 9-10 cubes
+2yr Train without chimney maaas
+23 yr Train with chimney , :
+3yr Bridge ~
+4yr Gate ot
+5-6 yr Steps
+Copying
+2yr Horizontal & Vertical lines -
+3yr Circle °
+4yr Rectangle & Plus sign Band +
+5Syr Triangle & Cross Aand X
+6yr Diamond °
+Page 15
+
+## Page 16
+Development and Puberty
+Social Milestones 00:10:10
+INICET 2021, INICET 2024, FMGE 2024, FMGE 2025
+2m Social smile
+6m Mirror play | a
+7m Stranger anxiety
+9m Bye-bye
+10m Peek-a-boo VN
+12m Kisses / Plays a simple ball game “
+My, a
+15m Points to objects
+18m Domestic mimicry
+Dry during the daytime
+2yr Parallel play
+3yr Joins in play & Night-time continence
+3yr Knows name, age, and gender
+4yr Goes to the washroom alone
+5 yr Helps with household tasks
+Nocturnal Enuresis (ne) 00:11:53
+¢ Involuntary urination at night beyond 5 years of age, irrespective of beinga boy or agirl.
+« Gender Prevalence: Males > Females.
+Positive family history in>50% of cases.
+Page 16
+
+## Page 17
+Development and Puberty
+Treatment
+¢ ist line: Behavioral therapy
+o Lifestyle changes
+© Motivational therapy (e.g., Star Chart)
+¢ 2ndline: Bed and alarm technique
+© 3rdline: Drugs
+o Imipramine
+o Desmopressin
+FMGE 2023, INICET 2024, FMGE 2025
+Language Milestones 00:14:40
+2m Vocalises
+3m Cooing
+6m Monosyllables
+9m Bisyllables / Bisyllabic babbling
+lyr 2 to 3 words with meaning
+15m Jargon speech
+18 m Vocabulary of 10 words
+2yr Vocabulary of 50-100 words
+Forms 2-word sentences & uses pronouns
+3yr 3-word sentences
+Can repeat 3 digits
+4yr Tells a poem/rhyme/story or sings a song
+Developmental Quotient (dq) 00:16:10
+¢ DQ= (Developmental Age/Chronological Age) x 100
+¢ Example: If a 6-year-old child can only do the milestones of a 3-year-old
+o DQ=(3/6)x100=50%
+¢ DQ70% ~ Developmental delay
+o In2Zormore milestones — Global developmental delay
+Q.A 9-month-old infant is brought to the pediatrician due to concerns that the child cannot sit without support.
+The child is otherwise able to roll over, says "mama" and "dada", and demonstrates stranger anxiety. Which of
+the following is the most appropriate next step in management?
+a. Immediate referral for developmental assessment
+b. Order an immediate MRI
+c. Reassure the parents, as this is normal for the age
+d, Initiate physiotherapy
+Answer: c. Reassure the parents, as this is normal for the age
+Page 17
+
+## Page 18
+Development and Puberty
+Red Flag Signs Of Developmental Delay 00:19:00,
+INICET 2025
+Milestone Normal Red flag
+Sitting with support 6m om
+Walking with support 12m 15m
+Social smile 2m 3m
+Waves bye-bye om 12m
+Pincer grasp 9m 12m
+Meaningful words lyr 15- 16m
+Developmental Implications
+¢ Hand regard — Self-discovery of hands.
+¢ Reaches for objects + Visuomotor co-ordination.
+¢ Transfers objects > Comparison of objects.
+¢ Points to objects Interactive communication.
+¢ Uncovers hidden toy > Object permanence.
+ Pretends to drink from acup — Symbolic thought
+PUBERTY 00:21:54
+« Adolescent age group: 10-19 years of age
+¢ Tanner's staging or Sexual Maturity Rating (SMR):
+o Stageito5
+~ Stage 1: Prepubertal
+— Stage 5: Mature adult
+o Boys Development of Testes, Penis, Pubic hairs
+o Girls Breast, pubic hair
+Changes In Puberty In Girls 00:23:47
+Thelarche (Breast development): ist sign of puberty in girls
+L
+Pubarche (Pubic hairs)
+L
+Growth spurt (Peak in Growth velocity)
++
+Menarche
+Tanner Staging
+Stage Breast Development Pubic Hair Growth
+1 Prepubertal No pubic hair
+2 Elevation of the breast bud Sparse thin growth along the medial border of
+the labia.
+Page 18
+
+## Page 19
+Development and Puberty
+3 Further enlargement of the breast and areola Considerably coarser and curlier hair spreads
+sparsely over the mons pubis
+4 Projection of the areola and nipple to forma — Adult-type hair, but the area covered is
+secondary mound above the level of the breast. considerably smaller than in most adults.
+5 Areola flattens and merges with the rest of the Adult in quantity and type with spread to the
+breast and nipple projects medial surface of the thighs.
+Changes In Puberty In Boys 00:27:40
+Testicular Enlargement (ist sign of puberty in boys )
++
+Penile enlargement
++
+Pubic hairs
+L
+Peak increase in Growth velocity (Growth spurt)
++
+Axillary hairs
+1
+Facial hairs
+« Deepeningor ripening of the voice occurs inthe later part of puberty
+Orchidometer
+¢ Toassess testicular size
+¢ Gently pull the scrotal skin taut to isolate the testis, then hold the
+orchidometer beads side-by-side to the testicle to find the volume
+that most closely matches its size.
+Page 19
+
+## Page 20
+Development and Puberty
+Tanner Staging Q
+_
+Stage Physical Development Testicular size ° 4
+1 Prepubertal 3ce
+Testicular Volume: < 4 cc 2 8 Q
+2 Sparse hair at the base of the penis. 4cc
+Testicular size 2 4 cc (1st sign of puberty) i
+3 +
+3 Testicular enlargement, stretching of scrotal skin, and 10 ce
+increased penile length. al
+
+4 Coarser, curlier, abundant pubic hair; penis increases 16 cc 4
+
+in length and girth.
+
+5 Mature adult development. 25 cc 5 @
+Growth Spurt 00:33:01
+¢ The growth spurt occurs later and lasts longer in boys than in girls
+¢ Females: Occurs during SMR Stage 3
+
+© Growthrate: 8-9 cm/yr
+o Maximum growth occurs just 6 months before menarche
+¢ Males: Occurs during SMR Stage 4
+o Growthrate: 9-10 cm/yr
+¢ The earliest stage where sperm may be seen ina boy's urineis SMR Stage 3
+¢ Pubertal Gynecomastia:
+o Symmetrical bilateral breast tissue growth is seen in 40-65% of males during SMR Stage 3 and 4.
+© This is due to an excess of estrogenic stimulation.
+o Requires reassurance only ina normal child
+Head-ss Assessment 00:36:05
+© This psychosocial screening tool for adolescents covers the following areas:
+o Home
+o Education
+© Activities / Alcohol
+o Diet / Drugs
+o Self-esteem / Sexuality
+© Safety / Suicidal tendency/ Sleep
+Page 20
+
+## Page 21
+Nutrition, Malnutrition, Fluids and Electrolytes
+NUTRITION, MALNUTRITION,FLUIDS AND G
+3 ‘ ‘
+* ELECTROLYTES
+BREAST MILK AND BREASTFEEDING 00:00:20
+¢ Breastfeeding should be initiated within 1 hour of childbirth irrespective of mode of delivery FMGE 2020
+« Exclusive breastfeeding
+o Baby should receive only breast milk (not evenwater, except if medically indicated)
+o Recommended for the first 6 months of life
+« Pre-lacteal Feeds
+o Must be strictly avoided
+o Nohoney, water, or other feeds
+Human Colostrum 00:01:35
+« Breast milk produced in ist 72 hours after birth
+¢ Thickand yellowish in color
+¢ Richer inIgA ,proteins macrophages
+¢ Poor inlactose
+* Must be fed toall babies
+© Also called ist immunisation of the baby
+Important Information
+« Exclusive breastfeeding is recommended for the first 6 months of life
+« lt can be continued up to 2 years of age or beyond
+« Complementary feeding should be introduced after 6 months while continuing breastfeeding
+Q. Complementary feeding is initiated for a 7-month-old infant using the “katori method”. What is the
+recommended amount and frequency of food to be given in the first 24 hours?
+A. $-1 katori, 4 times a day
+8. 3-1 katori, 5 times aday
+C. 3-1 katori, 6 times a day
+D. 2-1 katori, 8 times aday
+Who And Unicef Recommendation
+¢ Early initiation of breastfeeding within ist hour
+« Exclusive breastfeeding for the first 6 months
+¢ Introduction of complimentary feeding at 6 completed months
+¢ 2-3 meals per day for infants 6-8 months of age
+¢ 3-4meals per day for infants 9-23months of age, with 1-2 additional snacks are required
+Important Information
+¢ Breastmilk can provide >50% of a child energy needs between 6-12months and one third of energy
+needs between 12 and 24 months
+Page 21
+
+## Page 22
+Nutrition, Malnutrition, Fluids and Electrolytes
+Storage of Expressed Breast Milk FMGE 2023
+« Atroomtemp-8hours
+¢ Inrefrigerator-24hours
+© Indeepfreezer-3 months
+© MAX breast milk output in mother is at around 5 to 6 months age
+Factors Affecting Breastmilk Output
+INCREASING OUTPUT DECREASING OUTPUT
+« Sight of baby ¢ Stressed out mother
+¢ Touch of baby * Baby on top feeds
+* Thought of baby « Pacifiers/feeding bottles(nipple confusion)
+¢ Night time feeds ¢ Nonight time feeds
+Signs of Good Positioning While Breastfeeding a
+¢ Entire body of baby should be well supported
+¢ Baby should be turned towards the mother
+* Occiput shoulder and buttocks of the baby ina straight line
+« Abdomen of baby should touch abdomen of mother
+Signs of Good Attachment While Breast Feeding
+* Mouth of baby should be wide open
+¢ Entire areola should be in baby mouth except sinall upper part which maybe visible
+Lower lip of baby should be everted
+* Chinof baby should touch mothers breast
+¢ Cheeks should appear full
+Q. Which of the following statements regarding breastfeeding technique is/are incorrect?
+A. The infant's lower lip should be inverted during latching
+B. The infant's cheeks should appear full during effective suckling
+C. A greater portion of areola should be covered above the breast than below
+D. The infant's chin should make contact with the breast during feeding
+a. A and C only
+b. B and D only
+c. B, Cand D only
+d. All of the above
+Contrainidications To Breastfeeding 00:12:28
+CONDITIONS IN BABY CONDITIONS IN MOTHER
+« Confirmed Galactosemia ABSOLUTE CONTRAINDICATIONS
+¢ Confirmed primary lactose intolerance ¢ Mother on chemotherapy/radiotherapy
+Page 22
+
+## Page 23
+Nutrition, Malnutrition, Fluids and Electrolytes
+RELATIVE CONTRAINDICATIONS
+¢ Maternal HIV
+¢ Maternal varicella
+¢ Maternal herpes lesion on breast
+¢ Maternal active TB
+o Treatment not started
+o Treatment given<3 weeks
+¢ Breast abscess
+Important Information
+Maternal HIV
+¢ Breast feeding Recommendation:
+o In developed countries / where replacement feeding is AFASS (Acceptable, Feasible, Affordable,
+Sustainable, Safe) — Avoid breastfeeding and give replacement feeds
+o IF AFASS criteria are not met > Continue exclusive breastfeeding (with appropriate maternal ART)
+Breastmilk V/s Cows Milk
+CONTENT BREAST MILK COW MILK
+CARBOHYDRATE © 7gm/dl © 4.5gm/dl
+PROTEINS © 1g/dL © 3-3.59/dL
+« Whey-rich (lactalbumin) « Casein-rich — difficult to digest
+« Adequate AA: cysteine, taurine, methionine >
+CNS development
+LIPIDS. * RichinPUFA
+¢ DHArich
+MINERALS * Ca:P ratio favors Ca absorption ¢ Richin phosphates
+« Ironhighly bioavailable « *Riskof hypocalcemia
+VITAMINS « Adequate except Vit D, K, B12 * Poor in Vit C—> Trisk of scurvy
+© All babies: 400 IU Vit D/day (Ist year)
+o Single 4mg Vit KIMat birth (prevent HDN)
+Antiinfective Substances In Breast Milk
+« TGF beta
+« Phagocytic macrophages
+«© PABA
+¢ Lactoferrin
+© Lysosyme
+« Antibodies especially IgA
+¢ Antistaphylococcal factor
+Page 23
+
+## Page 24
+Nutrition, Malnutrition, Fluids and Electrolytes
+¢ Bifidus factor
+¢ Bilestimulated ligase
+Breast Milk Protects Against
+NEONATES OLDER CHILDREN
+« Neonatal sepsis * Obesity
+¢ NEC (necrotizing enterocolitis) © Metabolic syndrome
+« Asthma
+¢ Allergies
+Preterm Breastmilk
+Richer in-
+o Sodium
+o Immunoglobulins
+o Proteins
+o Calories
+o Iron
+Foremilk V/S Hindmilk
+* Complete emptying of each breast is important
+« Baby gets benefit of both formilk and hindmilk
+FOREMILK HINDMILK
+« Thin and watery ¢ End of feeding session
+« Satisfies mainly thirst of baby « Thicker
+¢ Richer in fat
+¢ Calorie dense
+¢ Satisfies hunger
+Checking Adequacy of Breastfeeding In Baby
+Case scenario:
+A primigravida mother feels that her milk output is inadequate for her baby and the baby is remaining hungry. So,
+she is thinking of starting top feed for her 2-month-old baby. How will you know whether breastfeeds are adequate
+for ababy?
+Explanation
+¢ Baby sleeps > 1-2 hours after feeding
+« Passes urine > 6-8 times per day
+¢ Baby gaining weight
+e Reassure the mother if above present
+Page 24
+
+## Page 25
+Nutrition, Malnutrition, Fluids and Electrolytes
+MICRONUTRIENTS 00:25:22
+Vitamin A Deficiency FMGE 2024, FMGE 2026
+¢ Earliest symptom — night blindness
+¢ Earliest sign— conjunctival xerosis
+* Other signs
+o Corneal xerosis
+o Bitot's spots
+~ Foamy pearly white appearance on both sides of the cornea
+© Corneal scarring
+o Corneal ulcerations
+Therapeutic Dose Of Vitamin A
+« <6months— 50000IU/dose
+© 6M-lyr/<8kg > tLac IU
+¢ >lyear/>8kg— 2 lakhIU
+« Dosing schedule (Total 3 doses):
+© 1st dose— At diagnosis (0 hour)
+o énd dose — After 24 hours
+o 3rddose— After 2 weeks
+Vitamin A Prophylaxis
+« Total: 9 mega doses
+o 1st dose: Given with MR vaccine (at 9 months)
+Other Micronutrient Deficiencies 00:28:28
+THIAMINE (B1) © Risk factor: History of polished rice intake
+« Deficiency disease: Beri-beri
+* Types
+o Wet BeriBeri
+o Dry Beri Beri
+« Wet Beri Beri
+o M/Cchildren
+o Features of CHF (Edema, Tachycardia, Tachypnoea, Poor feeding) can be present
+¢ Dryberiberi
+o Mainly neurological feature (Irritability, Neurodefects, Peripheral nerve
+involvement)
+RIBOFLAVIN(B2) © Deficiency leads to
+o Oral ulcers (Aphthous stomatitis)
+o Angular chelitis
+o Glossitis
+o Seborrheic dermatitis
+o Conjunctivitis
+Page 25
+
+## Page 26
+Nutrition, Malnutrition, Fluids and Electrolytes
+NIACIN ¢ Deficiency leads to Pellagra
+¢ Features
+© Diarrhoea
+o Dermatitis (casal's necklace)
+o Dementia
+o Death
+PYRIDOXINE * Deficiency cause Neurological features
+(B6) o Peripheral neuropathy
+o Very Important cause of refractory seizures inneonate and infant
+¢ Drugs like INH may predispose to pyridoxine deficiency
+BIOTIN * Deficiency leads to
+o Skinrash
+o Alopecia
+o Neurological manifestations (Developmental delay, Seizures sometimes)
+¢ H/O raw egg consumption
+o Rawegg contains Avidin, binds with biotin and decrease bioavailability
+VITAMIN B12 « Deficiency leads to
+© Subacute combined degeneration of spinal cord
+© Megaloblastic anemia
+VITAMIN K * Deficiency leads to
+o Hemorrhagic disease of newborn
+o Vit Kisrequired for clotting factors 2,7,9,10
+VITAMIN C « Deficiency leads to
+© Scurvy (Collagen synthesis defect)
+VITAMIN D * Deficiency leads to rickets
+ZINC * Deficiency leads to
+é FMGE 2025
+© Diarrhea
+o Dermatitis
+o Hypogonadism
+© Poor wound healing
+o Recurrent infections
+ACRODERMATITIS ENTEROPATHICA
+* Pathophysiology
+Mutation in gene SLC39A4
++
+Defective intestinal zinc absorption
++
+Zinc deficiency
++
+Dermatitis (hands, feet, periorificial), Recurrent diarrhea
+¢ Treatment: High Dose zinc
+Page 26
+
+## Page 27
+Nutrition, Malnutrition, Fluids and Electrolytes
+MALNUTRITION 00:37:00
+© Best indicator tor NEET PG 2021, FMGE 2025
+o Acute malnutrition decrease in weight for height (wasting)
+o Chronic malnutrition decrease in height for age (stunting)
+Who Classification Of Malnutrition
+WEIGHT FOR HEIGHT HEIGHT FOR AGE
+Between -2 to -3 z score Between -2 to -3 z score
+Or Or
+Between 70%-79% of expected Between 85%-89% of expected
+SEVERE WASTING SEVERE STUNTING
+<-3z score <-3 Z score
+Or Or
+<70% of expected <85% of expected
+Q. A boy whose anthropometry found weight for age -1.8 SD and height for age -2.5 SD and weight for height
+is of -1.7 SD. What kind of malnutrition is this?
+A. Severe acute malnutrition
+B. Chronic malnutrition
+C. Acute on chronic malnutrition
+D. Moderate acute malnutrition
+FMGE 2020, Neet PG 2020, FMGE
+Kwashiorkar V/S Marasmus 2021, FMGE 2022, FMGE 2023
+KWASHIORKAR MARASMUS
+EDEMA Present Absent
+DEFECIENCY Protein Deficiency Calorie Deficiency
+APETITE ¢ Poor appetite ¢ Voracious / good appetite
+« Decompensated state * Good prognosis
+* Poor prognosis
+CNS INTERVAL Present (Apathy) Active and alert
+No CNS involved
+FATTY HEPATOMEGALY Present Absent
+SKIN AND HAIR Present Absent
+CHANGES
+Page 27
+
+## Page 28
+Nutrition, Malnutrition, Fluids and Electrolytes
+Marasmus Flaky Paint Dermatosis Flag Sign
+Severe Acute Malnutrition (SAM) INICET 2020, FMGE 2023, INICET 2024, FMGE
+Definition: ina child 6M-5yr of age presence of tor more of
+o Weight for height <-3 Z score /< 70% of expectant (severe wasting)
+Or
+o Mid upper arm circumference<11.5cm/<115mm
+Or
+o Symmetric bipedal edema of nutritional origin
+Shakirs Tape I]
+« Used to measure MUAC by field workers
+o RedZone— MUAC<11.5CM(severe malnutrition)
+o Yellow Zone 11.5cm to 12.5cm (borderline nutritional status) 5
+o GreenZone— 12,.5cm(normal nutritional status)
+Complication Of Sam
+¢ Mnemonic: SHIELDED
+o S-~ Sugar deficiency (Hypoglycemia)
+~ Blood glucose< 54 mg/dL
+o H-Hypothermia
+— Rectal temperature< 35.5°C
+o I-Infections
+o E,L-Electrolyte imbalance
+o D,E-Dehydration
+o D~ Deficiency of micronutrients
+Management of Sam
+Initial hospitalization of all patients
+« Especially those with Poor appetite or Medical complications
+HYPOGYLCEMIA © 10% dextrose orally/NG tube
+HYPOTHERMIA « Remove wet clothing
+* Warmup the child
+INFECTIONS * Oral antibiotics /IV antibiotics
+ELECTROLYTE IMBALANCE ¢ Supplement potassium
+Page 28
+
+## Page 29
+Nutrition, Malnutrition, Fluids and Electrolytes
+DEHYDRATION « ReSoMal is used (Rehydration Solution for Malnourished children)
+Different from ORS
+o + Sodium
+o 7 Potassium
+Clinical features:
+o Increased thirst
+o Decreased urine output
+MICRONUTRIENTS ¢ Supplement minerals and vitamins in adequate doses
+DEFECIENCY « Except iron— interferes with healing
+o Started later in rehabilitation phase
+Nutritional Rehabilitation
+¢ Start with low calories and proteins and build up gradually over i-2 weeks to prevent nutritional recovery
+syndrome /refeeding syndrome
+¢ Diets: F-75 (Initial diet) F-100 - RUTF
+o F-75 DIET
+~ Initial diet
+— 100ml of F-75 contains: 75 kcal, 0.9 protein
+o F-100 DIET
+~ 100ml contains 100kcal, 3g proteins
+o RUTF
+~ 100g of RUTF (Ready to use therapeutic food) contain 543kcal and 15g protein
+« Refeeding Syndrome
+o Sudden t blood glucose — Sudden ¢ insulin release
+~ | Regeneration of tissues (POs requirement) > Abrupt decrease in serum phosphate + Hypophosphatemia
+— t Thiamine use > features of beriberi
+— Uptake of Potassium and Magnesium by cells + Hypokalemia, Hypomagnesemia
+© Allthese will lead to features of HF
+— Worsening edema
+~ Tachypnea
+~ Tachycardia
+~ Poor feeding
+© Thiamine supplementationis given (prevents complications during refeeding)
+Discharging Criteria For Sam
+¢ Child should be accepting well orally
+¢ Should have lost edema and started gaining weight
+« Allinfections and micronutrient deficiencies should have been treated
+« Mother should be confident of taking care of child at home
+Treatment Failure In Sam
+PRIMARY FAILURE TO RESPOND IS INDICATED BY:
+¢ Failure to regainappetite by day 4
+Page 29
+
+## Page 30
+Nutrition, Malnutrition, Fluids and Electrolytes
+¢ Failure to start losing edema by day 4
+« Presence of edema onday 10
+Failure togain at least 5 g/kg/day by day 10
+Secondary Failure To Respond is Indicated By:
+¢ Failure to gain at least 5 g/kg/day for 3 consecutive days during the rehabilitation phase
+FLUIDS AND ELECTROLYTES 00:57:27
+¢ Calculation of 24 hour maintenance fluid required in children FMGE 2020,
+‘Ist 10 kg 100mI/kg INICEt 2024, FMGE 2024
+Next 10 kg 50ml/kg
+Beyond 20 kg 20mI/kg
+© Fluid of Choice: N/2 in5% dextrose or DNS with added potassium
+Intravenous Fluids in Neonates
++ Dailyrequirements during ist week of life
+BIRTH WT DAY 4 DAY2 DAY3 DAY 4 DAY 5 DAYS DAY7
+<1500g 80ml/kg/day 95 110 120 130 140 150ml/kg/dl
+>1500g 60mI/kg/day 75 90 105 120 135 150ml/kg/dl
+¢ Initial fluids:10% dextrose
+¢ Naand Kshould be added to IV fluid after 48 hours
+Management of Septic Shock In Children 01:02:07
+¢ Omin
+o Start high flow oxygen
+o Secure wide bore IV access
+o IfnoIVaccess with in 1min— interosseous access
+¢ Smin
+o Start IV fluid boluses
+~ Crystalloids /isotonic fluids
+> NS/RL
+~ 20imI/kg up to 3 times
+* Correct hypoglycemia/hypocalcemia
+¢ Start broad spectrum antibiotics
+¢ I/C/O child not improves > Fluid Refractory Shock — Start inotropes
+¢ Commonisotonic crystalloids
+o NS
+~ Sodium 154meq/L
+— Chloride 154meq/L
+Page 30
+
+## Page 31
+Nutrition, Malnutrition, Fluids and Electrolytes
+— No potassium
+~ Osmolarity > 308
+o RL
+— Sodium of 131meq
+~ Potassium 5meq/L
+— Osmolarity 280mmosm/L
+Treatment of Fluid Refractory Shock
+« Begin inotropes (dopamine)
+¢ Insert central lines and secure airway
+« Ifnot improving consider
+o Cold shock+normal BP epinephrine
+o Cold shock with low BP epinephrine +dobutamine
+o Warm shock norepinephrine (wide pulse pressure)
+¢ Notimproved— Catecholamine Refractory Shock
+o Start steroids (IV hydrocortisone)
+o Monitor CVP
+o Maintain Hb >10g/dl
+¢ Shockstill not reversed ECMO(Extra corporeal membrane oxygenation )
+Q. Fluid of choice for shock in a child with severe acute malnutrition
+A. Ringer lactate
+B. 10% Dextrose
+C. Normal Saline
+D. Ringer lactate + 5% dextrose
+Q. Children easily get dehydrated. What is the difference in ECF and ICF ratio when compared to
+adults?
+A. ICF is higher than ECF
+B. Total body water is high
+C. ECF is higher than ICF
+D. Total body water is low
+TOTAL BODY WATER 01:06:54
+¢ TBW=ECF+ICF
+e ECF Constitutes we TL] T 7
+o Plasma ECF>IcF gg |_ SI i i IcF >ECF
+o Interstitial fluid #70 | No i
+. ee
+« TBW Constitutes Feed a
+0 90% body weight in fetal life 3 golf racer Cg
+" . . @ yo) aN?
+o 75% of weight at birth ced al Egon ahead
+© 60% by the end of ist year, remains same till puberty 1oL | {fluid (Ecr) Y
+© In fetus and newborn: ECFoICF 0 as
+¢ Children and adults: ICFsECF Birth Years
+Months
+Page 31
+
+## Page 32
+Nutrition, Malnutrition, Fluids and Electrolytes
+FLUID RESUSCITATION IN CHILD WITH BURNS 01:09:20
+¢ Identify approximate surface area of the burns
+¢ Preferred fluid: Ringer lactate in 5% dextrose
+¢ Parkland formula:
+o 4mL/kg/% BSA involved in first 24 hours
+— ¢in first 8 hours
+— $innext 16 hours
+o Next 24 hours:
+~ Reabsorption of edema fluid & diuresis occurs
+— Give $ of fluid infused on 1st day
+MANAGEMENT OF FOREIGN BODY ASPIRATION IN AN INFANT 01:10:50
+Q. A 3-year child accidentally aspirates a peanut and suddenly starts coughing. He has been brought to the
+Pediatric Emergency in an unconscious state. What is the appropriate immediate management?
+A, Abdominal thrusts (Heimlich maneuver)
+B. Back slaps
+C. Chest compressions
+D. Endotracheal intubation
+Responsive Infant
+« Use 5 back slaps followed by 5 chest thrusts till the foreign (
+body is expelled or the infant becomes unresponsive
+¢ Donotuse abdominal thrusts (Heimlich maneuver) in infants
+“fl
+If The Infant Becomes Unresponsive ;
+¢ Stop back slaps immediately
+¢ Start CPR
+¢ Begin CPR with chest compressions
+Choking Relief Maneuvers For Children (2 lyear Age)
+Responsive Child
+¢ Abdominal thrusts / heilminch maneuvre
+Unresponsive Child
+« Start CPR
+e Asper PALS guidelines
+o Airway
+o Breathing
+© Circulation
+o Disability
+o Exposure
+Page 32
+
+## Page 33
+Nutrition, Malnutrition, Fluids and Electrolytes
+Q. A3-year-old child is on oxygen by nasal cannula at 3 L/min. What will be the FiOz delivered?
+A. 30%
+B. 35%
+C. 40%
+Db. 50%
+Explanation:
+« Fi02=21+3 x flowrate
++ 21+3x3=30%
+Important Information
+¢ Ratio of Chest compressions : Positive pressure Ventilation in a child
+o Resuscitation of a child with 1 rescuer» 30:2
+o Resuscitation of a child with 2 rescuers > 15:2
+Decreasing Order Of Cause Of Death In Under 5 Children
++ M/ccause: prematurity & LBW > Pneumonia> Birth Asphyxia and Birth trauma
+Decreasing order of cause of death in under 5 children:
+All Other Prematurity & low
+Remaining birth weight, 28.7
+Causes, 3.5
+Sepsis, 3.7 aS
+Diarrhoeal
+diseases, 4.1 SS
+Fever of unknown -Be
+origin, 4.6
+Injuries, 4.6
+lil-defined or
+Congenital 7 cause ned,
+anomalies, 5.3
+Other Non- Birth asphyxia&
+Communicable pirth trauma, 9.2
+Diseases, 8.6
+Page 33
+
+## Page 34
+Infectious Diseases in Children Immunization
+4. INFECTIOUS DISEASES IN CHILDREN &
+IMMUNIZATION
+INFECTIOUS DISEASES IN CHILDREN 00:00:08
+Measeles NEET PG 2021, Neet PG 2023, FMGE 2023
+Case Scenario
+Q. An 18-month-old unimmunized girl had fever with rash (as shown in the given picture), cough, and coryza. There.
+is ahistory of similar complaints in 2 other children in the neighborhood. The doctor also noticed a few red spots
+with white central parts in the buccal cavity of this child. Which vitamin has a role in the management of this
+child?
+© Clinical Presentation:
+© 18-month-old and unimmunized (high risk).
+o Fever, cough, coryza, and conjunctivitis
+o Erythematous maculopapular rash
+o "Red spots with white central parts in the buccal cavity" > Koplik spots
+« Diagnosis: Measles.
+Answer: Vitamin A is crucial inthe management of Measles
+COMPLICATIONS
+¢ M/c complication: Otitis media
+¢ M/c cause of death: Pneumonia
+« Long-standing complication: SSPE (Subacute Sclerosing Panencephalitis)
+o Occurring 7-10 years after primary Measles infection
+o Associated Symptoms of SSPE:
+~ Poor school performance
+~ Myoclonic jerks
+— Regression of milestones
+o Diagnosis:
+~ CSF and Anti-measles antibody
++ Warthin-Finkeldey giant cells on skin biopsy
+CASE SCENARIO
+Q. A 9-year-old child presents with myoclonic jerks and decreased performance in school. There is a history of
+fever at the age of 1year with rash. EEG shows burst suppression. Which investigation should be done?
+A. Measles IgG
+B. MRI Brain for Temporal Sclerosis
+C. Electromyography
+D. Anti-GQib Ab in CSF
+¢ Diagnosis: SSPE
+Answer: A. Measles IgG in blood & CSF
+Page 34
+
+## Page 35
+Infectious Diseases in Children Immunization
+
+Erythema Infectiosum 00:03:00
+¢ Feverwith ‘slapped cheek’ rash
+¢ Caused by Parvovirus B19
+Diseases Caused By Parvovirus B19
+¢ Transient Aplastic Crises
+¢ Papular Purpuric Glove & Socks Syndrome
+¢ Non-immune Hydrops Fetalis
+Hand Foot Mouth Disease 00:03:44
+© Causative Agents: Coxsackie A16 or Enterovirus 71
+* Clinical Course:
+
+o Mildand self-limiting
+
+o Infectious
+« Symptoms:
+
+o Low-grade fever
+
+© Oralulcers
+
+o Vesicles & blisters onpalms and soles
+¢ Treatment: Supportive care and isolation
+Varicella 00:04:50
+« AKA: Chickenpox
+¢ Incubation Period: 10-21 days
+¢ Characteristic Features: 2
+
+o Fever + Pleomorphic rash (macule, papule, vesicle, pustule, and crusted
+
+lesions appearing simultaneously)
+
+o Rash appearsin crops
+¢ Infectivity: Patient remains infective until all lesions have crusted
+* Complication: Ataxia
+Congenital Varicella Syndrome
+¢ History: Fever with rash during pregnancy Y 5)
+* Clinical findings in the baby: Z
+
+o Microcephaly
+
+© Cicatricial Scars of
+
+o Limb defects
+Rubella 00:06:54
+« AKA:German measles NEET PG 2021, Neet PG 2023,
+¢ Characteristics: Like Measles but milder INICET 2023, FMGE 2025
+¢ Associated with posterior auricular lymphadenopathy
+Congenital Rubella Syndrome
+e Risk: Maximum if acquired during the ist trimester
+
+o Should be vaccinated before pregnancy
+
+Page 35
+
+## Page 36
+Infectious Diseases in Children Immunization
+© Classic Triad:
+o Cataract.
+o Deafness.
+o Congenital Heart Diseases
+— M/c: Patent Ductus Arteriosus
+~ Least common: Atrial septal defect
+© Other Features:
+o Dermal erythropoiesis > Blueberry MuffinLesions
+o Hepatosplenomegaly
+o Jaundice
+o Microcephaly
+o Chorioretinitis
+Congenital Cmv Infection 00:09:10
+© M/ccause of non-syndromic SNHL in children
+« Asymptomatic cases: >80%. NEET PG 2021, INICEt 2023,
+« Symptomatic Findings: FMGE 2025
+o Microcephaly
+o Periventricular Calcifications
+o SNHL
+o CMV retinitis
+o CMV colitis
+o Hepatosplenomegaly
+o Thrombocytopenia
+o Jaundice
+Risk of transmission during pregnancy:
+o 1°CMVinfection— 30%
+o 2°CMVinfection 1% (M/cin India)
+« Best Sample for CMV PCR of the baby: Urine CMV PCR
+¢ DOC: Ganciclovir
+MCQ
+Q. Which of the following is least likely to be transmitted perinatally?
+A. Hepa
+B. HSV
+C.Rubella
+D.CMV
+Answer: A. HepA
+¢ Hepatitis A is primarily transmitted via the fecal-oral route
+o Presents as Acute Viral Hepatitis with highly elevated liver enzymes
+— SGOT/SG6PT in the thousands
+o Diagnosed by positive Anti-HAVIgM
+¢ HSV- Vesicular lesions on the genitalia of mother
+o Baby presents with encephalitis and seizures
+Page 36
+
+## Page 37
+Infectious Diseases in Children Immunization
+Congenital Toxoplasmosis 00:13:44
+* Findings: NEET PG 2024
+o Chorioretinitis
+o Hydrocephalus (leading to macrocephaly in baby)
+o Cerebral Parenchymal Calcification
+¢ Treatment:
+o For Exposure / Suspected Infection (Prophylaxis): Spiramycin
+o For Confirmed Fetal Infection:
+~ Sulphadiazine and Pyrimethamine with Leucovorin
+Mumps 00:15:00
+Q. A male child presents to you with swelling below the ear, but no systemic manifestations. There have been two
+other similar cases in the friends of this child in the same village. What will you do?
+* Diagnosis: Mumps
+* Management:
+o The conditionis self-limiting. }
+© Advise Isolation. R wid )
+o Provide symptomatic relief with PCM (Paracetamol) and plenty of fluids NJ =
+¢ Potential Complication: Aseptic meningitis —
+Dengue 00:16:00
+Dengue = warning signs Severe dengue
+warning signs 2.Severe haemorrhage
+3.Severe organ impairment
+Criteria for dengue = warning signs Criteria for severe dengue
+Probable dengue Warning signs 1. Severe plasma leakage
+Live in/travel to dengue « Abdominal pain or leading to:
+endemic area. Fever and 2 tenderness « Shock (DSS)
+of the following criteria: « Persistent vomiting e Fluid accumulation with
+« Nausea, vomiting * Clinical fluid respiratory distress
+« Rash accumulation 2. Severe bleeding as
+* Aches and pains « Mucosal bleed evaluated by clinician
+¢ Tourniquet test positive « Lethargy: restlessness 3. Severe organ involvement
+« Leucopenia ¢ Liver enlargement >2cm ¢ Liver: AST or ALT>=1000
+e Any warning sign e Laboratory: Increase in e CNS: Impaired
+Laboratory confirmed HCT concurrent with consciousness
+dengue rapid decrease in platelet « Heart and other organs
+count
+Page 37
+
+## Page 38
+Infectious Diseases in Children Immunization
+Management
+Obtain baseline Monitor fluid intake/output Monitor vital signs every 4
+(CBC) and encourage oral fluid hours or more frequently
+{ intake j
+¢ Continue monitoring vital signs Does child have « Check hematocrit (HCT)
+* Observe for early signs adequate oralnord No, * Give intravenous isotonic
+* Observe for warning signs of intake? crystalloid solution (NS, LR)
+severe dengue
+Give isotonic crystalloids in
+Clinically stable and No change or Stepwise manner:
+minimal change in HCT ¢ 5-7 mL/kg/hour for 1-2 hours
+Continue isotonic crystalloids at 2-3 « 3-5 mL/kg/hour for 2-4
+mL/kg/hr for 2-4 hours hours
+| « Recheck HCT
+« RecheckHCT « Reassess clinical status
+« Reassess clinical status of the child |
+oo _ Yes Is patient clinically stable and
+© If thechildisinshock— Admit inPICU has no change or minimal
+o IV fluids: 20mL/kg > 10mL/kg change in HCT?
+Case Scenario
+Q: A 10-year-old child, who was previously Anemic, presented with fever and abdominal pain and tested positive for
+Dengue on day 5 of fever. His BP was 108/70 mm Hg, Hb is 13 g/dl, hematocrit is 40, and platelet counts were
+30,000/mm?, but there were no bleeding manifestations. He has poor oral acceptance. What is the next step?
+A. Platelet transfusion
+B. 10 ml/kg/hr RL
+C. 7 ml/kg/hr RL
+D. 20 ml/kg/hr RL
+E. Paracetamol
+Answer: Cand E
+¢ Diagnosis:
+o ist3 days NS1Ag+
+o 25days — Dengue IgM +
+¢ SBP Formula=>70+2x (x— age)
+o SBP should be> 90 inthis case
+Platelet Transfusion:
+o Not indicated here because the count is>10,000/mm * and there is no mucosal bleeding
+¢ Because the child has "poor oral acceptance" and warning signs (abdominal pain), LV fluids are needed.
+o Therate of 7 ml/kg/hr is appropriate for initial stabilization in non-shock dengue with warning signs
+Page 38
+
+## Page 39
+Infectious Diseases in Children Immunization
+HIV 00:21:21
+Management
+Start nevirapine 2mg/kg/dose
+BABY BORN TO HIV-INFECTED MOTHER OD at birth
+(Both Nevirapine and Zidovudine
+if classified as a high-risk infant)
+CONSIDER NAT AT BIRTH (WITHIN 2 DAYS) Start cotrimoxazole at 4-6 weeks
+— OO F7 of age
+Positive Negative
+| , |
+Start ART and HIV 1 DNA PCR
+Repeat NAT to (DBS) at 6 weeks
+Confirm infection
+« If negative — Continue prophylaxis with Nevirapine
+o Until 3 months after breastfeeding has completely stopped
+High-risk Infant
+¢ Mother not on ART or received <4 weeks ART at delivery
+¢ Mother has unknown or high viral load (RNA > 1000 copies/ml) from 32 weeks of pregnancy to delivery
+¢ Mother newly identified during current pregnancy or within 6 weeks of delivery
+MANAGEMENT
+© Zidovudine + Nevirapine for the first 12 weeks if exclusively breastfeeding
+* Zidovudine + Nevirapine for the first 6 weeks of life if exclusive replacement feeding
+« Mothers should start or continue receiving ART
+CASE SCENARIO
+Q.An HIV-positive mother with a viral load of 1200 copies/mL delivers a baby. What is the most appropriate
+antiretroviral prophylaxis for the newborn?
+A. Nevirapine for 6 weeks
+B. Nevirapine + Zidovudine for 12 weeks
+C.Nevirapine for 12 weeks
+D. Zidovudine for 4 weeks
+Answer: B. Nevirapine + Zidovudine for 12 weeks (High-risk)
+Treatment of HIV in Children
+¢ ART should be given to all children with HIV, irrespective of CD4 count or WHO stage
+¢ High Priority Groups:
+o Children<2 years age
+o WHOstage3or4
+o Children<5 years with CD4 count < 25% or < 750mm’
+¢ Cotrimoxazole prophylaxis is indicated against Pneumocystis jiroveci for all children
+Page 39
+
+## Page 40
+Infectious Diseases in Children Immunization
+Age Preferred 1st line treatment
+Infant < 2 weeks Zidovudine + Lamivudine + Raltegravir
+Beyond 2 weeks Abacavir (or Zidovudine) + Lamivudine + Lopinavir / Ritonavir
+Diphtheria 00:25:55
+Case Scenario : sot .
+Q. An unimmunized 8-year-old girl presented with fever, sore throat, 4 x “y Bee
+and swelling of the neck. The examination of the throat revealed a ig ag rg \
+, _— . i : ~ BEAD
+lesion (shown in image . The picture seen on Albert stain of the >a Sy VAs,
+swab taken from the lesion is shown in image 2. What is the probable \ eX wae oe
+diagnosis? "A a
+¢ Diagnosis: Diphtheria.
+o Grayish white adherent pseudomembrane.
+— Bleed onremoval
+o Albert stain Characteristic metachromatic granules of Corynebacterium diphtheriae
+Management
+Isolation
+e Anti-Diphtheritic Serum (ADS)
+¢ Antibiotics and supportive care
+* May require intubation and mechanical ventilation (MV)
+Complications
+© Early:
+o Myocarditis > often presents with disproportionate tachycardia
+o Multiple cranial nerve palsies
+~ Weak gag
+~ Extroocular muscle weakness
+~ Palatal palsy
+¢ Long Term: Post-Diphtheritic Quadriparesis
+Care of Close Contacts of Diphtheria Case
+¢ Isolation & Monitoring:
+© Monitor close contacts fora 7-day incubation period
+¢ Chemoprophylaxis:
+o Administer antimicrobial prophylaxis irrespective of immunization status
+o Usinga single dose of Inj. Benzathine Penicillin, Erythromycin, Azithromycin
+¢ Vaccination:
+o Adults: If not received diphtheria-containing vaccine in the last 5 years > Tdap or Td
+o Children: If < 3 doses of diphtheria-containing vaccine received -» Complete immunization against
+Diphtheria
+Page 40
+
+## Page 41
+Infectious Diseases in Children Immunization
+Pediatric Tuberculosis 00:32:00
+* Ghon Focus:
+o Primary TB: Lungs
+o Congenital TB: Liver
+© Treatment: 2HRZE + 4HRE
+Isoniazid Prophylaxis:
+o Forallchildren< 5 years old exposed to an infectious case of TB
+o Dosage: 10 mg/kg/day for 6 months (+ Pyridoxine)
+o After ruling out active TB
+Tetanus 00:33:38
+Case Scenario
+Q. A 4-year-old child presents with difficulty in opening the mouth following a recent ear infection. The child also
+had an episode of painful tonic spasm of limbs. What is the most likely diagnosis?
+A. Meningitis
+B. Sigmoid sinus thrombosis
+C. Tetanus
+D Bezold abscess
+Answer: C. Tetanus
+Presentation And Treatment
+¢ Inunimmunised older Children
+o Secondary toa dirty penetrating injury or anear infection
+¢ Clinical Features:
+o Difficulty in opening the mouth: Lockjaw or Trismus.
+o Risus Sardonicus
+o Painful spasm of limbs
+« Management: Tetanus Ig + Antibiotics + Diazepam
+Neonatal Tetanus
+¢ Occurs inbabies born to unimmunised mothers
+¢ ist 2-3 days: Normal
+e Day 3-Day 10:
+o Poor feeding
+o Lethargy
+o Irritability
+o Opisthotonic posturing
+« Couldbe fatal
+IMMUNIZATION 00:37:00
+National Immunization Schedule of India
+Age Vaccines Given Route / Notes
+Birth BCG, OPV-0, Hepatitis Bbirth dose © BCG: Intradermal (Left upper arm)
+Page 41
+
+## Page 42
+Infectious Diseases in Children Immunization
+« If the mother is a known case of Hep B >
+Hepatitis B immunoglobulin is also given
+6 Weeks OPV-1,RVV-1, Pentavalent-1, fIPV- « OPV-1, RVV-1: Oral
+1,PCV-1 « Pentavalent & PCV: Intramuscular;
+« fIPV: Intradermal
+10 Weeks OPV-2, RVV-2, Pentavalent-2
+14 Weeks OPV-3, RVV-3, Pentavalent-3, fIPV-
+2,PCV-2
+9-12 Months MR-1 , PCV-Booster, fIPV-3, JE-1 « MR-1: Subcutaneous
+(in endemic districts only), Vitamin A « JE:
+(1 Lakh IU) o Live: SC
+o Killed: IM
+16-24 Months MR-2, DPT-Booster-1, OPV-Booster,
+JE-2
+5-6 Years DPT-Booster-2
+10 & 16 Years Td
+¢ Pentavalent vaccine (Intramuscular) provides protection against five specific diseases:
+o D: Diphtheria
+o P: Pertussis
+o T: Tetanus
+o Hepatitis B
+o Haemophilus influenzae
+Site and Route of Vaccines
+Oral Administration
+Oral Polio = Rotavirus Vitamin
+® vaccine vaccine*» A.
+Se oe 466
+ay ry ed
+Upper Arm-Right 7 ~ Upper Arm-Left
+IPV Measles/MR™ BCG Je*
+(intra-dermal) (Sub-cutaneous) Es / LE —_ \ (intra-dermal) (Subcutaneous)
+~~
+%  % oe ) ff #
+GIDE GED of mid-thigh-Right x ) \ ( oa a8 of ok Ip Lae
+Pov* \ \ Z, Birth Dose Penta DPT Booster
+Catch-up Vaccination in An Unvaccinated Child At 1st Visit
+¢ BCG: For children<1 year old
+« OPV: For children< 5 yearsold
+Page 42
+
+## Page 43
+Infectious Diseases in Children Immunization
+« DPT: For children<7 years old
+© Tdap for the ist dose in children> 7 years old
+¢ Td for the 2nd and 3rd doses in children>7 years old
+¢ MMR: 2-3 doses at 6-monthly intervals (any age)
+© Hib:
+0 6-12 months: 2 doses + 1 Booster
+o 12-15 months: 1 dose +1 Booster
+o >15 months: i dose
+Adverse effects
+Anaphylaxis can occur with any vaccine Neat 76-2024
+Vaccine Important Adverse Effects
+BCG BCG lymphadenitis, Osteitis, Disseminated BCG infection
+DPT (Pertussis) Persistent inconsolable cry, Hyperpyrexia, Hypotonic Hyporesponsive Episodes,
+Seizures, Encephalopathy
+« Avoid DPT vaccine in progressive encephalopathy
+MMR Thrombocytopenia, Measles-like rash
+OPV VAPP (Vaccine-Associated Paralytic Poliomyelitis)
+Rotavirus Intussusception
+« Not given beyond 8m IAP
+* Can be given up to 12m —NIS
+Case Scenario 00:47:50
+Q. A child with steroid-dependent nephrotic syndrome has been on daily oral steroids for 3 weeks. All of the
+following are true about the vaccination of this child EXCEPT?
+A. Give all immunization according to schedule
+B. Sibling should not be given with OPV
+C. Give killed vaccines
+D. Pneumococcal vaccine should ideally be given before commencing the treatment
+Answer: A. Giveall immunization according to schedule
+« Live vaccines should be avoided (immunocompromised)
+¢ Thesibling of sucha child should not be given OPV
+o OPVisaliveattenuated vaccine
+© OPVvirus is excreted in stool
+o Risk of vaccine-derived infection to immunocompromised contacts
+© Give Killed vaccine:
+o Inactivated (killed) vaccines are safe
+o They donot contain live organisms
+o Canbegiven even during immunosuppression
+~ Response may be reduced, but vaccine is safe
+¢ Pneumococcal vaccine should be administered before starting steroid treatment.
+Page 43
+
+## Page 44
+Infectious Diseases in Children Immunization
+o Streptococcus pneumoniae is a leading cause of Spontaneous Bacterial Peritonitis (SBP) in children with
+Nephrotic Syndrome
+¢ Inhaledor topical steroids are not a contraindication to vaccination.
+Vaccine Guidelines 00:49:47
+« Vaccines that can only be given beyond 2 years of age: Any Polysaccharide vaccine
+« Vaccine that should be given beyond 9 years of age: HPV vaccine
+o 9-14 years: 2 doses
+o >14years: 3 doses
+* Vaccines that canbe given to adolescents:
+o Td, Tdap
+o MMR
+o HPV
+o Rabies Vaccine
+© Influenza Vaccine
+« Vaccines contraindicated in egg allergy: Influenza vaccine, Yellow fever vaccine
+¢ Vaccines causing Thrombocytopenia: Measles vaccine
+¢ Vaccines that act faster than the incubation period of the disease they prevent:
+o Varicellavaccine
+o Measles vaccine
+o Rabies vaccine
+MCQs 00:52:08
+Q. Hepatitis B subunit vaccine is derived from which antigen?
+A. HBeAg
+B. HBcAg
+C.HBsAg
+D.HBxAg
+Answer: C. HBsAg
+¢ Anti HBs Ab>10 mIU/ml — Protective against Hep B
+Q. Which is not true regarding the Rotavirus vaccine?
+A. It is given orally
+B. It isnot givenafter 6 months of age
+C. Live vaccine
+D. Both monovalent and pentavalent variants are available for use
+Answer: B. Itisnot givenafter 6 months of age
+¢ Canbegiven till 8 months of age
+¢ Currently used in NIS:
+o Monovalent (Rotavac — 116E)
+o Pentavalent (Rotateq)
+Q. Protection given by the Yellow fever vaccine is valid for?
+A. Lifelong
+Page 44
+
+## Page 45
+Infectious Diseases in Children Immunization
+B. 10 years
+C.5years
+D.20 years
+Answer: A. Lifelong
+« Yellow Fever (YF) Vaccine:
+o Itisgivento all unvaccinated travelers aged > 9 months traveling to at-risk or endemic areas.
+o InMay 2014, the World Health Assembly adopted an amendment stipulating that the period of protectionand
+validity of the certificate changed from 10 years to the duration of life of the person vaccinated.
+© Since 11 July 2016, the certificate of vaccination against YF is valid for the life of the person vaccinated,
+beginning 10 days after the date of vaccination.
+Q. Shanchol vaccine is:
+A. Monovalent 2 doses
+B. Monovalent 1 dose
+C. Bivalent 2 doses
+D. Bivalent i dose
+Answer: A. Monovalent 2 doses
+¢ Oral Cholera Vaccines (OCV):
+o Currently, there are three WHO pre-qualified oral cholera vaccines: Dukoral, Shanchol, and Euvichol.
+o Allthree vaccines require two doses for full protection.
+Q. Which of the following is the recommended dose for HPV vaccination in girls aged 9-14 years according to the
+WHO-SAGE Protocol?
+A. 1dose
+B. 2 doses
+C.3 doses
+D.1or2 doses
+Answer: D. Lor 2doses
+Q. Allof the following vaccines are recommended to be given before splenectomy except?
+A. Typhoid vaccine
+B.H. influenzae vaccine
+C. Meningococcal vaccine
+D. Pneumococcal vaccine
+Answer: A. Typhoid vaccine (not mandatory)
+e Vaccines against encapsulated organisms should be given at least 2 weeks before the procedure.
+Open Vial Policy 00:54:58
+Allows reuse of partially used multidose vials of certain vaccines, provided:
+o Expiry date has not passed
+o VVM(Vaccine Vial Monitor) No damage
+Page 45
+
+## Page 46
+Infectious Diseases in Children Immunization
+o Asepsis maintained
+o Date of opening of the vial mentioned
+¢ The vaccine that follow open vial policy canbe reused for up to 4 weeks
+o Prevent vaccine wastage
+* Vaccines that do not follow open vial policy: (use within 4 hours)
+o BCG
+o Measles-containing vaccines
+Vaccine Vial Monitor (VVM)
+* Toensure that no thermal damage has occurred toa vaccine
+¢ Shake Test — To identify if certain vaccines have been damaged by freezing.
+o If sediments develop — Do not use
+¢ VVM30 means:
+o Canremain stable in room temperature (37 °C) up to 30 days
+The vaccine vial monitor...
+Inner square lighter than outer ring.
+v4 If the expiry date has not been passed,
+USE the vaccine.
+Ata later time, inner square still lighter than
+outer ring.
+v4 If the expiry date has not been passed,
+USE the vaccine.
+Discard point:
+*% Inner square matches colour of outer ring.
+DO NOT use the vaccine.
+Beyond the discard point:
+x Inner square darker than outer ring.
+DO NOT use the vaccine.
+0 0
+Before heat After excessive
+exposure heat exposure
+Page 46
+
+## Page 47
+Genetics
+
+5 GENETICS
+TYPES OF GENETIC DISORDERS 00:00:28,
+© Chromosomal Disorders: abnormality in ENICET 2023
+
+o Number of chromosomes
+
+o Structure of chromosomes
+¢ Single gene disorders / Mendelian
+
+o Autosomal Dominant
+
+o Autosomal Recessive
+
+o X-Linked
+« Non-Mendelian disorders:
+
+o Forexample:- Mitochondrial, Genetic Imprinting, or Trinucleotide Repeat
+© Multifactorial:
+
+o Forexample:- Neural Tube Defects, Hypertension, and Diabetes
+Aneuploidy
+« Definition: Chromosome number is not an exact multiple of the haploid number
+« Examples:
+
+o Down Syndrome: 47 chromosomes
+
+o Turner Syndrome: 45 chromosomes
+Q. Which of the following genetic conditions is not classified as an aneuploidy?
+A. Trisomy 21
+B. Trisomy 13
+C. Bloom syndrome
+D. Klinefelter's syndrome
+Answer: C. Bloom syndrome
+Down Syndrome 00:04:05
+¢ Basic Defect: 3 copies of Chromosome 21 FMGE 2020, 2021, 2023, 2025
+¢ Underlying Mechanisms: SNISET Ces
+
+o Trisomy 21: 95% of cases
+
+© Translocation of chromosome 21 with other chromosomes: 3% of cases
+
+o Mosaicism: 1-2% of cases
+
+~ Acondition where an individual has more than one cell line
+~ Usually, less severe clinical features
+« Risk: Increases with increased maternal age
+¢ M/ccause: Maternal meiotic non-disjunction
+Page 47
+
+## Page 48
+Genetics
+Clinical Features
+¢ Flat occiput
+¢ Protruded tongue <
+¢ Epicanthic folds
+¢ Simian crease
+o Single transverse palmar crease SS
+¢ Sandal gap
+© Clinodactyly
+© Congenital hypothyroidism
+Commonly Associated Problems
+¢ Stature: Short stature
+¢ CNS: Intellectual Disability, Global Developmental Delay
+e Eye: Brushfield spots on the iris, refractive errors
+« Ear: Deafness
+¢ Neck: Short neck, Hypothyroidism, atlanto-axial instability
+© CVS: Increased risk of Congenital Heart Disease (CHD)
+o Most commonly: Endocardial Cushion Defect or AVSD
+o VSD,PDA,ASD, and TOF canalso be present
+¢ Hematology:
+o Transient Myeloproliferative Disorder
+o Thrombocytopenia
+o Increased risk of Acute Leukemia
+> <3years > AML
+> >3years— ALL lo ee 8B .
+a of GP OT
+Karyotype 1 2 3 4 5
+© 47XX(+21)>Girl
+“ veo af te ab ae at
+6 7 8 9 10. n 12
+oh #8 68 88 88 88
+13 4 1 6 vB
+5@ 8 ase 88 if
+19 20 a 2 x Y
+Antenatal Screening
+Radiological Markers Increased nuchal thickness
+e Increased nuchal thickness (>3 mm)
+¢ Timing: Typically assessed at 11-13 weeks of gestation >
+Biochemical Markers . PX 4 a P
+¢ Tt: Dual Markers \ > =~
+o Beta HCG +PAPP-A (Pregnancy-Associated Plasma Protein A) oo
+° T2: “my XS =
+o Triple test: Beta HCG, Unconjugated Estriol, AFP -
+© Quadruple test: Triple test + Inhibin Down syndrome
+¢ InDownsyndrome, Beta HCG and Inhibin are elevated
+Page 48
+
+## Page 49
+Genetics
+Integrated Test
+© Combines:
+o Maternal age
+© Timarkers (NT +PAPP-A)
+o T2 Quadruple test
+¢ Todetermine composite risk
+Nips
+* Non-Invasive Prenatal Screening
+¢ Detects cell-free fetal DNA in maternal blood after 10 weeks of gestation
+Confirmatory Tests
+¢ Fetal Karyotype:
+© Chorionic Villus Sampling (11-13 weeks)
+o Amniocentesis (14-16 weeks)
+o Cordocentesis (17-20 weeks)
+¢ If anyof the parent is acarrier of at(21;21) translocation, there isa 100% risk of recurrence
+Turner Syndrome 00:14:10
+¢ Karyotype: 45,XO FMGE 2024
+* Always seenin females jj Ir x if ir
+¢ Absent Barr body 1 2 : tos
+o Thenumber of Barr bodies is calculated as X - 1 {i Wun wb aoe
+o Anormal female (XX) has 1 6 7 8 9 » 8 w
+o Turner (XO) has O " oi it 7 uo
+ie “(be aa
+20 al a 2
+Clinical Features
+¢ Short stature and webbed neck
+© Shield-shaped chest with widely spaced nipples
+¢ Cubitus valgus
+¢ Streak ovaries and rudimentary uterus, leading to primary amenorrhea and infertility
+¢ Intelligence: Usually normal
+Noonan Syndrome 00:17:30
+« Noonan syndrome shares several similarities with Turner syndrome:
+o Short stature
+o Cubitus valgus
+o Webbedneck
+Page 49
+
+## Page 50
+Genetics
+Feature Turner Syndrome Noonan Syndrome
+Gender Always seen in females Males or females
+Genetics 45, XO; Absent Barr body (X-1=0) PTPNi11 mutation (Autosomal Dominant inheritance);
+Normal karyotype
+Intelligence Usually normal Often associated with Intellectual Disability
+Dysmorphism No facial dysmorphism Antimongoloid slant of eyes; depressed nasal bridge
+Fertility Infertility due to streak ovaries and Normal fertility, though puberty may be delayed
+rudimentary uterus
+M/c CHD Bicuspid Aortic Valve > Coarctation of the Pulmonary Stenosis
+Aorta
+Single Gene Disorders 00:21:24
+Autosomal Dominant Inheritance eo oe
+« D:Ehlers-Danlos syndrome (Collagen defect > hyperextensibility)
+* 0: Osteogenesis imperfecta.
+« M:Marfansyndrome.
+¢ I: Intermittent Porphyria.
+« N: Noonan syndrome.
+« A: Achondroplasia.
+« N: Neurofibromatosis.
+« T: Tuberous sclerosis
+Marfan Syndrome ef
+¢ Physical Signs: Tall stature, Arachnodactyly (long 63
+fingers), Pectus excavatum, and a positive thumb sign ‘*
+¢ EyeFindings: Lens dislocation oa”
+o Superolateral direction a?
+* Fibrillin-1 gene (FBN1) )
+Q. Anabnormally tall boy presents with subluxation of the lens, long limbs, and arachnodactyly. Mutation in which
+of the following genes is most commonly associated with this condition?
+A. Fibrillin-1 gene (FBN1)
+B. Collagen Type I gene
+C. Elastingene
+D. Dystrophin gene
+Ans. A, Fibrillin-1 gene (FBN1)
+Autosomal Recessive Inheritance
+¢ A: Alkaptonuria
+« B: Beta Thalassemia and Sickle Cell Disease
+* C: Cystic fibrosis and Congenital Adrenal Hyperplasia
+Page 50
+
+## Page 51
+Genetics
+¢ 6: Gaucher disease
+¢ H: Homocystinuria
+¢ I:Inbornerrorsof metabolism
+o Except Hunter syndrome and Fabry's disease
+Q. A child with coarse facial features, hypercalcemia, and cardiac findings/murmur suggestive of supravalvular
+Aortic stenosis, is most likely suffering from?
+A. William syndrome
+B. Prader-Willi syndrome
+C. Angelman syndrome
+D. Down syndrome
+Ans. A. William syndrome
+X-linked Dominant FMGE 2020
+¢ Rett Syndrome NEET PG 2021
+o Acquired microcephaly
+« X-linked Hypophosphatemic Rickets
+© Associated with the PHEX gene
+PEDIGREE ANALYSIS 00:26:14
+¢ Ifallchildrenof anaffected female have the disease — Mitochondrial inheritance
+¢ If atleast one parent of anaffected child has the disease + Dominant.
+¢ Father-to-son transmission:
+o Rules out X-linked inheritance
+o If father-to-son transmission is present > Autosomal
+\
+Autosomal Dominant i 2
+¢ Notall children of the affected mother have the disease 1
+o Rules out Mitochondrial 7 an rar 3
+© One parent of anaffected child has the disease — Dominant.
+« Father-to-son transmission present > Autosomal u
+1 2 3 4 5 6
+Mitochondrial Inheritance
+Q. The pedigree diagram of a family is shown below. Affected
+individuals present with progressive external
+ophthalmoplegia, pigmentary retinopathy, and cardiac
+conduction defects. Based on the pedigree and clinical
+features, what is the most likely diagnosis?
+A. Duchenne Muscular Dystrophy
+B. Kearns-Sayre Syndrome
+C.Prader- Willi syndrome
+D. William syndrome i i |
+Ans. B. Kearns-Sayre Syndrome
+Page 51
+
+## Page 52
+Genetics
+« Kearns-Sayre Syndrome:
+o Amitochondrial disorder presenting with progressive external ophthalmoplegia, pigmentary retinopathy, and
+cardiac conduction defects.
+¢ Other Mitochondrial Disorders:
+o Leber's Optic Neuropathy
+o Leigh disease
+o MERRF
+o MELAS (characterized by recurrent strokes)
+X-linked Recessive Inheritance
+* Most commoninmales
+« Mothers are carriers
+¢ Family history of maternal uncles affected
+© None of the parents is affected — Recessive
+¢ No father-to-son transmission
+« Examples:
+o DMD (Duchenne Muscular Dystrophy)
+o BMD (Becker Muscular Dystrophy).
+o Chronic Granulomatous Disease
+o Bruton's X-linked Agammaglobulinemia
+o Hunter syndrome
+o Fabry disease
+o Hemophilia A &B
+o G6PD deficiency
+o Wiskott-Aldrich syndrome
+Q. Anormal couple has a son with Hemophilia, but their daughter is normal. The father's family has no history of
+Hemophilia, while the mother's family has a positive history of Hemophilia. Which of the following is true?
+A. All males affected
+B. All females affected XY xX
+C. Half of males are affected, and 50% females are carriers xe x
+D. Allof males are af fected, and half of the females are carriers x xX X
+Y x°Y XY
+Ans. C. Half of the males are affected, and 50% females are carriers
+TRINUCLEOTIDE REPEAT DISORDER FMGE 2020
+Fragile X Syndrome 00:35:28,
+* Genetics: Mutation in the FMR1 gene on the X chromosome
+« Mechanism: Increase in CGG repeats to >200
+o Normal:<40 repeats
+o Premutation: 40-200 repeats
+¢ Anticipation: Worsening of clinical features with each successive generation
+* Clinical Features:
+o Large head
+Page 52
+
+## Page 53
+Genetics
+
+o Elongated face
+
+o Large jaw
+
+o Macro-orchidismm (large testes) in post-pubertal males
+
+o LowIQ
+¢ Carrier Females may have low IQ and premature ovarian failure
+GENOMIC IMPRINTING DISORDERS 00:37:40
+¢ Defect inchromosome 15q (long arm)
+
+Prader-Willi Syndrome Angelman Syndrome
+
+Mechanisms: Mechanisms:
+« Defective paternal imprinting ¢ Defective maternal imprinting
+« Paternal gene deletion « Maternal gene deletion
+« Maternal disomy « Paternal disomy
+Clinical Features: Clinical Features:
+« Infantile feeding problems ¢ "Happy Puppet Syndrome"
+© Obesity ¢ Intellectual Disability
+« Hypotonia « Microcephaly
+« Hypogonadism Episodes of inappropriate laughter
+« Dysmorphism: Almond eyes & tapering fingers * Seizures
+¢ Recurrent pneumonias « Dysmorphism
+Q. Which genetic syndrome is caused by a deletion of the short arm of chromosome 5 (5p deletion)?
+A. Edward syndrome
+B. Patau syndrome
+C.Cri-du-chat syndrome
+D. Turner syndrome
+Answer: C. Cri-du-chat syndrome
+« Edward syndrome - Trisomy 18
+
+o Microcephaly, Rocker bottom foot, Congenital Heart Disease
+¢ Patau syndrome- Trisomy 13
+
+o Scalpdefects, Holoprosencephaly, CHD, Renal malformations, polydactyly
+
+o Incompatible with life
+¢ Cri-du-chat syndrome
+
+© Cat-like cry
+
+o Microcephaly
+
+o IQ
+
+o Seizures
+
+Page 53
+
+## Page 54
+Inborn Errors of Metabolism
+GLYCOGEN STORAGE DISORDER 00:00:19
+Liver Glycogenoses
+Type Disease Enzyme Deficient Clinical features
+I Von Gierke disease Glucose 6 phosphatase « Hypoglycemia
+* Hyperuricemia
+« Hypertriglyceridemia
+o Doll-like facies
+« Lactic acidosis
+« Hepatomegaly
+IIT Cori disease Debranching enzyme « Alongwith the liver, the muscle is also involved
+« CPKenzymeselevated
+« Whenglucagongiven
+o Fed state - Blood glucose rises
+o Fasting state - Blood glucose does not rise
+IV Anderson disease Branching enzyme
+VI Her's disease Hepatic phosphorylase
+Von Gierke Disease 00:03:20,
+Glycogen
+; PPP '
++*Ribose-5-P <——— M6 lucose-6-P ———————> Glucose
+Muric Acid Glyceraldehyde-3-P Glycerol . .
+Dihydroxyacetone-P 3 phosphate —
+Pyruvate ————> Acetyl COA Hyperlipidemia
+Lactate Alanine Fatty Acids Cholesterol
+« Deficiency of glucose-6-phosphatase
+© Glucose 6-phosphate is not converted to glucose
+« Hypoglycemia produced, leads to early morning seizure and lethargy
+« Accumulation of glycogen in the liver causes hepatomegaly
+Page 54
+
+## Page 55
+Inborn Errors of Metabolism
+« Increased Glucose-6-phosphate is directed to other pathways
+o Pentose phosphate pathways
+— Increased uric acid produced leads to hyperuricemia, which manifests as Gout and renal stones
+~ Treatment - Allopurinol
+o Glycolytic pathway
+~ Increased glyceraldehyde 3-phosphate and Dihydroxy acetone production
+- Glycerol 3 phosphate is formed, producing hypertriglycerides and hyperlipidemia, characteristics of
+Doll-like facies
+~ Increased pyruvate production
+— Leads to increased lactate causes Lactic acidosis
+~ Leads to increased acetyl-CoA and fatty acids production
+Muscle Glycogenoses 00:06:30
+Type Disease Enzyme Deficient Clinical features
+II Pompe disease Alpha 1,4 glucosidase / e Affects both skeletal and cardiac muscle
+Acid maltase « Enzymereplacement therapy is available
+Vv McArdle disease Muscle phosphorylase ¢ Common in adolescents
+« Easy fatiguability
+* Calf pain
+« Muscle breakdown causes myoglobinuria
+VII Tarui disease Phosphofructokinase
+Q.Match the following
+Column A Column B
+A. Cori disease 1. Branched structure in liver biopsy
+B. McArdle disease 2. Accumulation of glycogen in lysosomes
+C. Pompe disease 3. Exercise intolerance
+D. Von Gierke disease 4. Hypoglycemiawith lactic acidosis
+A. At, B-2, C-3, D-4
+B.A-1, B-3,C-2,D-4
+C.A-3,B-2,C-4,D-1
+D.A-4, B-3,C-2,D-1
+Ans: B
+Page 55
+
+## Page 56
+Inborn Errors of Metabolism
+GALACTOSEMIA 00:09:25
+NEET PG 2024
+FMGE 2024
+Enzyme ¢ GALT (Galactose 1-phosphate uridyl transferase )
+deficient ¢ Galactokinase
+« Epimerase
+Clinical ¢ Milkand milk products contain lactose, which breaks down into glucose and galactose
+features ¢ Asymptomaticat birth
+¢ Develops clinical features within days to weeks of starting breastfeeding or any milk
+¢ Galactose metabolism does not occur
+© Galactose converts to
+© Galacito] + accumulates cause
+~ B/Loil drop cataract
+© Galactose 1-phosphate — accumulates causes
+~ Hepatomegaly
+~ Jaundice
+> Voniting
+— Seizures
+~ Developmental delay
+Investigations  * Benedict's Test
+o Galactose is areducing substance that is present inurine
+o Onthe addition of Benedict's reagent
+o The color of the urine changes to green, orange, and red
+« GALT assay
+o Demonstrate the enzyme deficiency
+o Sample collected from agreen vial that contains HEPARIN
+* Genetic diagnosis
+o Gene mutation demonstrated
+o Autosomal recessive inheritance
+Management « Life-long lactose-free diet
+« Lactose-free soy-based formulae
+¢ Absolute C/I to breastfeeding
+HEREDITARY FRUCTOSE INTOLERANCE 00:14:16
+Enzyme deficient ¢ Aldolase B/ Fructose 1,6 bisphosphate aldolase
+Clinical features ¢ Sweet food contains sucrose, which is converted to glucose and fructose
+¢ Inability to metabolize fructose, so fructose and fructose 1 phosphate accumulates
+* Clinical features develop beyond 6 months of age when started on complementary
+feeding
+© The child develops anaversion to sweets
+Page 56
+
+## Page 57
+Inborn Errors of Metabolism
+Investigations * Benedict's Test
+o Positive for reducing substance
+« GALTassay
+o Demonstrate the enzyme deficient
+© Genetic diagnosis
+Management « Lifelong fructose free diet
+PHENYLKETONURIA 00:16:17
+NEET PG 2021
+Enzyme deficient ¢ Phenylalanine hydroxylase
+Clinical features ¢ Phenylalanine accumulates Phenylalanine —> Phenylacetate,
+o Cause brain damage lead: Phenyl pyruvate
+ge leads to Phenylalanine
+— Intellectual disability hydroxylase
+ji Tyrosinase
+> Seizures DOPA <— Tyrosine
+— Hypertonia i
+* Phenylalanine is converted to Melanin Enzyme deficient??
+phenylacetate and phenyl pyruvate Substances accumulated??
+o Causes amousy or musty odor in the urine
+* Tyrosine isnot synthesized
+o Asaresult Melaninis reduced
+~ Hypopigmentation, fair skin, blue iris
+© So tyrosine becomes anessential amino acid in the diet
+Management « Low phenylalanine diet
+* Supplement tyrosine
+ALKAPTONURIA 00:18:51
+INICET 2023
+Enzyme deficient * Homogentisic acid oxidase
+Clinical features Polymers of homogentisic acid accumulate
+o Urine turns black on standing
+© Oochronosis- Black spots on the scleraand eye cartilage
+© Arthritis
+¢ Cardiac vasculitis
+Management ¢ Low phenylalanine diet
+¢ Adietrichin Vitamin c
+« Nitisinone which blocks excess of homogentisic acid
+Page 57
+
+## Page 58
+Inborn Errors of Metabolism
+HOMOCYSTINURIA 00:20:50
+Enzyme deficient —¢ Classical
+o Cystathionine B synthase ( pyridoxine is a cofactor)
+* Others
+o Defect inmethylcobalamin formation
+o Deficiency of MTHFR (Methylene tetrahydrofolate reductase )
+Clinical features Similar to Marfan syndrome
+¢ Tallstature
+¢ Skeletal abnormalities
+o Pectus carinatum
+o Pectus excavatum
+© Arachinodactyly
+¢ Subluxation of the eye lens- Inferomedial
+¢ Hypercoagulable state- Produce recurrent stroke
+Management Pyridoxine ( Vitamin B6)
+Important Information
+¢ Marfansyndrome - Supero-temporal dislocation of the lens
+Inborn errors of metabolism with a peculiar odour
+Inborn error of metabolism Urine odour
+Multiple carboxylase deficiency (Biotin is used as a treatment) Tomcat
+Glutaric aciduria Sweaty feet
+Tyrosinemia Boiled cabbage
+Phenylketonuria Mousy/musty
+MSUD Burnt sugar or Maple syrup
+HYPERAMMONEMIA 00:24:15,
+CEE)
+Any specific amino acid level ted No specific amino acid elevation
+* Citrullinemia J
+* Argininemia Obtain Urine Orotic acid
+« Arginino succinic acidemia >——_
+i “nt or low
+OTC deficiency Plasma Citrulline
+t Normal i ted
+CPS deficiency — Transient Hyperammonemia of newborn
+Page 58
+
+## Page 59
+Inborn Errors of Metabolism
+¢ Management of hyperammonemia
+o Toreduce the level of ammonia and to prevent encephalopathy
+— Phenylacetate
+— Arginine
+— Benzoate
+o Inrefractory cases
+~ Peritoneal or hemodialysis is used
+HARTNUP DISEASE 00:25:48
+* Mutationin SLC6A19 gene mutation
+¢ Defect inthe transport of neutral amino acids
+© Clinical features
+o Intmost patient it is asymptomatic
+o Inasymptomatic individual
+~ Photosensitivity
+~» Pellagra-like rash - Casal's necklace
+¢ Autosomal recessive
+© Investigation
+o Elevation of amino acids like tryptophan, valine, and tyrosine in the urine
+¢ Treatment
+o Supplement with Niacin or nicotinamide
+o High protein diet
+MAPLE SYRUP URINE DISEASE 00:27:11
+¢ Deficiency of Branched Chaina ketoacid dehydrogenase (BCKD)
+« Accumulation of amino acids like leucine, isoleucine, and valine causes intellectual disability
+* Management
+o Dietary restriction of leucine, isoleucine, and valine
+SCREENING TEST FOR INBORN ERROR OF METABOLISM 00:27:55
+« Tandem mass spectroscopy
+o Dried blood spot collected on filter paper after the heel prick
+o Detect nearly 50 metabolic disorders
+¢ Gas chromatography mass spectroscopy
+o Performed on the urine sample
+¢ High-performance liquid chromatography/electrophoresis
+¢ Definitive diagnosis is genetic
+GAUCHER DISEASE 00:28:51
+Deficiency of glucocerebrosidase NEET PG 2024
+1 a
+Accumulation of glucocerebroside
+Garr am
+J encifitiein, itI-
+In the cytoplasm of a macrophage Je
+\ ra
+Page 59
+
+## Page 60
+Inborn Errors of Metabolism
+GAUCHER CELL
+(Crumpled tissue paper appearance)
+J
+Gaucher cell infiltrates in various organs
+Bone Marrow Spleen Bone CNS
+© Anemia * Massive ¢ Erlenmeyer flaskdeformity © Seizures
+o Easy fatigability splenomegaly o Lytic lesions of ends of Intellectual disability
+« Leucopenia long bone
+o Recurrent infection « Pathological fractures
+¢ Thrombocytopenia
+o Bleeding manifestations
+« OnBMaspiration
+o Gaucher cell isseen
+¢ Treatment for Gaucher disease
+o Enzyme replacement therapy
+Important Information
+* Other diseases where enzyme replacement therapy is used
+o Pompe disease
+o Mucopolysaccharidosis
+o TypeI-Hurler disease
+o Type II-Hunter disease
+o Type VI - Marateaux lamy syndrome
+o Fabry disease- o-galactosidase deficiency, presents with angiokeratomas
+LYSOSOMAL STORAGE DISORDER 00:31:40
+Disease Cherry red spot _—_ Visceromegaly Skeletal involvement
+Gaucher disease be Hepatosplenomegaly Present
+Niemann pick disease + Splenomegaly May or may not be present
+GMI Gangliosidosis + Splenomegaly Present
+(beta - galactosidase -1)
+Tay-Sachs disease/ GM2 + . May or may not be present
+Gangliosidosis (Hexosaminidase A)
+Page 60
+
+## Page 61
+Inborn Errors of Metabolism
+Q.A child presents with neurodegeneration and a cherry red spot on fundus examination. Enzyme assays
+reveal Hexosaminidase A deficiency. What is the most likely diagnosis?
+a. GM1 Gangliosidosis
+b. GM2 Gangliosidosis
+c. Niemann Pick disease
+d. Gaucher disease
+Ans: b
+MUCOPOLYSACCHARIDOSIS 00:33:41
+NEET PG 2023, 2024, 2025
+Type Name Enzyme deficiency Clinical feature
+I Hurler disease - a-L-Iduronidase  * Accumulation of substances like heparan and dermatan
+severe sulfate
+Scheie disease - ¢ Clinical features
+mild © Coarse facies
+© Global developmental delay
+o Intellectual disability
+o Hepatosplenomegaly
+o Protruded tongue
+o OSA
+o Cardiac involvement :
+o Corneal opacity al ne
+o Excessive nasal discharge * @i : sai
+Nar
+o Dysostosis multiplex L KAJ
+II Hunter disease — Iduronate 2- « Features similar to Hurler disease, but no corneal opacity
+sulfatase « X-linked recessive inheritance
+Important Information
+¢ All Mucopolysaccharidosis have AR inheritance except Hunter disease, which has X-linked recessive
+inheritance
+Q.A child presents with developmental delay and coarse facial features. Enzyme assay reveals a deficiency of
+a-L-Iduronidase. Which of the following substances is accumulated?
+a. Dermatan sulfate + chondroitin sulfate
+b. Only Dermatan sulfate
+c. Heparan sulfate + Dermatan sulfate
+d, Heparan sulfate + chondroitin sulfate
+Ans: ¢
+Page 61
+
+## Page 62
+Inborn Errors of Metabolism
+WILSON DISEASE 00:37:54
+© Pathogenesis
+Defect in ATP7B gene, Chr 13q
+t
+Defective incorporation of copper in apo-ceruloplasmin
+J
+Copper is not excreted
+J
+Excess copper is deposited in the liver, eyes, CNS, and other organs
+© Clinical features
+o Liver
+~ Acute/chronic hepatitis, hepatomegaly, jaundice, liver failure, portal hypertension
+o Eye
+~ Kayser Fleischer ring
+— Copper deposited in descemet membrane of the cornea
+- Correlate with neurological feature
+~ Sunflower cataract
+o Neurology
+~» Copper is deposited in the basal ganglia
+~ Chorea, tremors, dystonia, dysarthria
+© Gonads
+~» Delayed puberty, hypogonadism, hypothyroidism, hypoparathyroidism, growth failure, and short stature
+o Hemolytic anemia
+« Investigations
+o Screening test
+— Urinary 24-hour copper (Best) — elevated
+~ D-penicillamine challenge test
+~ Serum Ceruloplasmin— low
+o Confirmatory test
+~ Liver biopsy- >250 g/g of dry weight of liver
+— Genetic analysis
+¢ Management
+o Zinc— Competes with the absorption of copper
+o D-pencillamine
+o Trientine
+LESCH NYHAN SYNDROME 00:42:58
+¢ Deficiency of Hypoxanthine Guanine Phosphoribosyl Transferase (HGPRTase)
+« X-linked recessive
+¢ More commoninmales
+« Increased metabolism of xanthine and increased levels of uricacid in the blood
+¢ Clinical features
+o Asymptomatic at birth
+o Developmental delay, intellectual disability
+o Neurological features
+Page 62
+
+## Page 63
+Inborn Errors of Metabolism
+
+5 Dystonia ¥— TTHypoxanthine ———=3-—> inosine monophosphate
+
+¥ . 41 Xanthine ae “
+
+— Dysarthria Xanthine) A
+
+> Spasticity Savese| touring eS Guanosie monophosphate
+
+o Self-injury/self-mutilation 1 Uric acid
+© Diagnosis
+o Increased levels of uric acid Build up of uric acid Increased uric acid
+Renal stone. levels in blood
+o Deficient HGPRT enzyme *\
+© Treatment
+© Allopurinol IN
+© Alkalinization Gout
+0 High fluid intake
+MENKE DISEASE 00:44:25
+© Pathogenesis
+Mutation in ATP7A gene
+Gene encoding copper transporting ATPase
+Copper levels decrease Copper levels increase in
+in liver & brain fibroblasts & enterocytes
+© Clinical features
+o Hair abnormalities
+o Seizures
+o Feeding difficulties
+o Failure to thrive
+o Hypothermia
+o Apneas
+o Poor prognosis - Death usually by 3 years of age
+Hair Abnormalities
+Fuzzy hair Trichorrhexis nodosa: Splitting of the hair Pili torti: flattened and twisted hair
+shaft r
+P /
+
+\ 7
+WOLMAN DISEASE 00:45:32
+e Pathogenesis
+
+Page 63
+
+## Page 64
+Inborn Errors of Metabolism
+Mutation in the LIPA gene
+J
+Deficiency of lysosomal acid lipase
+J
+Accumulation of TG & cholesterol esters in cells
+¢ Clinical features es
+o Hepatosplenomegaly tea ‘a
+o Jaundice ; }
+© Vomiting
+o Diarrhea -_
+o Bilateral adrenal gland calcification
+B/L adrenal gland calcification
+Page 64
+
+## Page 65
+Immunodeficiency and Vasculitic Disorders in Children
+IMMUNODEFICIENCY DISORDERS 00:00:13
+Severe combined immunodeficiency (SCID)
+Q. A 6-month-old infant presents with fever, recurrent infections, and failure to thrive. Laboratory investigations
+reveals a deficiency of both T cells, B cells, and adenosine deaminase (ADA). Which of the following immunodeficiency
+disorders is most likely associated?
+A. Severe Combined Immunodeficiency (SCID)
+B. Bcell defect
+C. DiGeorge Syndrome
+D. Wiskott-Aldrich Syndrome
+Ans. A
+Basic defect
+X-linked Autosomal recessive
+
+« IL7 defect -Tcellaffected ¢ Adenosine deaminase deficiency -
+
+« IL15 defect -NKcellaffected o Loss of common precursors of B & T cells due to
+accumulation of deoxyadenosine in immature
+lymphocytes
+
+« JAK-3defect
+
+¢ IL-7receptor defect
+Clinical features
+« Present in the 1° few months of life. aa
+¢ Recurrent diarrhea, pneumonia, sepsis, and otitis media
+« Persistent mucocutaneous candidiasis S =
+¢ BCG vaccine canlead to disseminated BCG infection ‘a
+
+> Avoidall live vaccines Muco-cutaneous candidiasis
+Diagnosis
+« Absolute Lymphocyte count <2500/mm*
+« Antibody levels are low
+« Lymph node Biopsy - depleted T & B cell zones
+¢ Thymus underdeveloped - devoid of Lymphoid cells
+¢ Confirmation - Demonstration of the underlying genetic defect
+Page 65
+
+## Page 66
+Immunodeficiency and Vasculitic Disorders in Children
+
+Management
+* HSCT (Hematopoietic stem cell transplant)
+¢ Gene therapy
+« PEG-ADA (specifically for the ADA-deficient type)
+© Treatment of infections and avoidance of live vaccines (BCG, OPV, Rota Vaccine, MR)
+Q. Which of the following vaccines is contraindicated in a patient diagnosed with Severe Combined
+
+Immunodeficiency (SCID)?
+A. Hepatitis B
+8. Tetanus, Diphtheria, and Pertussis (Tdap)
+C. Inactivated Poliovirus (IPV)
+D. Measles, Mumps, and Rubella (MMR)
+Ans. D
+Wiskott aldrich syndrome 00:04:10
+Q. A 5-year-old male child presented with H/O recurrent infection. O/E the child has rashes as shown below.
+
+Routine blood investigation reveals the patient has low platelets. Which of the following diagnosis is possible?
+A. Job syndrome
+B. Wiskott Aldrich syndrome
+C. Measles
+D. Henoch Schonlein purpura
+Ans. B [
+Genetics
+¢ Inheritance: X-linked recessive (XLR) — most common in males
+¢ Genetic Defect: Mutation in the WASP gene (located on Chromosome Xpi1)
+Clinical features
+¢ Recurrent infections
+¢ Eczema-like rash
+¢ Thrombocytopenia and small-sized platelets
+Laboratory and diagnostic findings
+¢ Microthrombocytopenia
+¢ Immunoglobulins:
+
+o IgM-Low
+
+o IgA &IgE - Elevated
+¢ Definitive Diagnosis: Genetic study to confirm WASP gene expression
+Management
+¢ IVIg
+¢ Treatment of infection
+¢ Symptomatic management
+
+Page 66
+
+## Page 67
+Immunodeficiency and Vasculitic Disorders in Children
+
+Bruton's x-linked agammaglobulinemia 00:07:18
+Q. A 9-month-old child was admitted in ICU with a history of recurrent sinusitis and otitis media caused by
+
+Staphylococcus aureus. Blood test shows decreased serum IgA, IgG, IgM, IgE, and plasna B cells. What is the
+
+diagnosis?
+A. Ataxia telangiectasia
+B. Chronic granulomatous disease
+C.Bruton's X-linked Agammaglobulinemia
+D. DiGeorge syndrome
+Ans. C
+« Ataxia Telangiectasia:
+
+© Autosomal recessive
+
+o Presents with cerebellar ataxia and telangiectasia in addition to combined immune defects
++ Chronic Granulomatous Disease (CGD):
+
+o X-linked recessive
+
+o Itis diagnosed by the NBT or Dihydrorhodamine assay
+Genetics and pathophysiology
+© Genetic Defect: BTK gene mutation on Chromosome Xq21
+@ Mechanism: Defect in Tyrosine kinase prevents the maturation of Pre-B cells into Immature B-cells
+
+| Tyrosine kinase
+|
+BTK gene
+X-Chromosome |
+Pro B cell Pre B cell Immature B cell
+
+Clinical features ;
+¢ Usually presents at 6-18 months of age @
+
+o After maternal antibodies wane
+© Morecommoninmales Absent Tonsils
+© Tonsils and adenoids are absent
+¢ Lymph nodes are not palpable (hypoplastic) cs) Q
+
+@
+Diagnosis and management LN not palpable
+¢ B-cells: Decreased or absent mature B cells (CD19, CD20)
+¢ T-cells: Normally present
+¢ Plasma cells: Absent
+¢ Antibodies: Low Immunoglobulin (Ig) levels across all classes
+Page 67
+
+## Page 68
+Immunodeficiency and Vasculitic Disorders in Children
+© Treatment:
+o IVIginfusion
+o Treatment of infections
+Common variable immunodeficiency (CVID) 00:11:00
+© Autosomal recessive
+¢ Both males and females are affected
+Pathophysiology
+¢ Inability of B cells to differentiate into plasma cells + CD19, CD20+
+e Due to defects in BAFF (B cell activation factor for TNF-R) or LCOS (Inducible Co-Stimulator)
+o Immunoglobulins are not produced
+Diagnosis and complications
+© Hypogammaglobulinemia (Low Ig levels)
+¢ Normal B cells (CD20 positive)
+e Lymph nodes may be palpable (normal or enlarged)
+¢ Tonsils and adenoids are present
+e Complications: Increased risk of B-cell lymphomas and autoimmune diseases
+Q. Allof the following are contraindications for vaccinations except:
+A. Digeorge syndrome
+B. Wiskott Aldrich syndrome
+C. Ataxia telangiectasia
+D. Complement deficiency
+Answer: D
+Digeorge syndrome 00:13:11
+Q. Case scenario with Facial abnormality, thymic hypoplasia, and Tetralogy of Fallot. Identify the syndrome:
+A. Digeorge syndrome
+B. Down syndrome
+C. Turner syndrome
+D.Klinefelter syndrome
+Answer: A
+Basic defect
+¢ Also known as: Velocardiofacial syndrome
+¢ 22qlideletion— Failure of development of 3° and 4” pharyngeal pouches
+o Thymic hypoplasia— Decreased T-cells
+o Parathyroid hypoplasia Hypocalcaemia
+o Ultimobranchial body not formed
+o Defect inthe heart & blood vessels
+Page 68
+
+## Page 69
+Immunodeficiency and Vasculitic Disorders in Children
+Clinical features
+© Mnemonic: CATCH-22
+Cc Conotruncal/cardiac abnormalities Tetralogy of Fallot, Truncus arteriosus
+A Abnormal facies Hypertelorism, antimongoloid short abnormal
+nose, short philtrum, mandibular hypoplasia
+T Thymic hypoplasia Absent thymic shadow on chest X-ray
+c Cleft palate
+H Hypocalcemia
+Diagnostics
+« FISH (Fluorescence In Situ Hybridization)
+* MLPA (Multiplex Ligation-dependent Probe Amplification)
+VASCULITIC DISORDERS 00:15:20
+Henoch-schénlein Purpura NEET PG 2021, FMGE 2021
+Case scenario (se y 4
+Q. Achild presents with abdominal pain, hematuria, and palpable purpura over the = \ te
+leg as shown in the image. Skin lesions show IgA deposition on biopsy. What is the diagnosis? Se) _
+* Diagnosis: HSP (3 Ley
+Diagnostic criteria \
+¢ Palpable Purpurawith at least 1 out of 4 of the following criteria:
+o Abdominal pain
+o Joint involvement: Arthritis/arthralgia
+o Renal involvement: Hematuria, Proteinuria
+© Any biopsy showing IgA: Skin/ Kidney
+¢ Palpable Purpura is due to the dilatation of blood vessels
+¢ Glomerulonephritis: Occurs in 1/3 of cases
+¢ Thrombocytopenia: Absent
+Management
+© Self-limited
+¢ Symptomatic management
+¢ Corticosteroids: Used insevere cases, suchas:
+© Severe abdominal pain
+o G6Ibleeding
+NEET PG 2023
+Kawasaki disease 00:17:49
+Clinical presentation
+« A4-year-old child presenting with fever and rash for 6 days, with any 4 of these 5:
+o Eyes: Bilateral non-purulent conjunctivitis
+o Mouth: Mucosal involvement — Strawberry tongue
+Page 69
+
+## Page 70
+Immunodeficiency and Vasculitic Disorders in Children
+o Extremities: Edemaand erythema of extremities, followed by peeling of fingers
+o Skin: Polymorphous rash
+o Lymph Nodes: Adenopathy (often cervical) bay e ee
+Conjunctivitis Rash Edema & erythema
+of extremitres
+W
+*
+Adenopathy Mucosal involvement
+Treatment
+© Drug of Choice: IVIg (Intravenous Immunoglobulin) + Aspirin (High dose followed by low dose)
+Complications
+« Coronary Artery Aneurysm
+Management of coronary artery aneurysm
+© Continue Long-term prophylaxis
+Severity Treatment Regimen
+Mild Aspirin
+Moderate Aspirin + Clopidogrel
+Large Aspirin + Warfarin / LMWH
+© Thrombolytic therapy if required
+Juvenile dermatomyositis 00:21:33
+Q. Identify the given condition seen in a child with these rashes on the hand and bilateral proximal muscle
+weakness:
+A. Scabies
+B. Juvenile dermatomyositis
+C. Osteoarthritis
+D.RF
+Answer: B
+Diagnostic criteria for jdms
+Classic Rash Heliotrope rash of the eyelids
+Gottron papules
+Page 70
+
+## Page 71
+Immunodeficiency and Vasculitic Disorders in Children
+Plus any 3 of the following:
+Weakness Symmetric
+Proximal
+Muscle Enzyme Elevation (21) Creatine kinase (CK)
+Aspartate transaminase (AST)
+Lactate dehydrogenase (LDH)
+Aldolase
+Electromyographic (EMG) Changes = Short, small polyphasic motor unit potentials
+Fibrillations
+Positive sharp waves
+Insertional irritability
+Bizarre, high-frequency repetitive discharges
+Muscle Biopsy (MRI of muscles is Necrosis
+currently done) Inflammation
+Systemic lupus erythematosus 00:23:13
+Q. A 12-year-old child is diagnosed with systemic lupus erythematosus (SLE) and presents with nephrotic-range
+proteinuria. Renal biopsy reveals "wire loop lesions". Which of the following is the drug of choice in this case?
+A. IV Steroids only
+B. LV Steroids + Cyclophosphamide
+C. Mycophenolate mofetil
+Db. Cyclophosphamide only
+Answer: B
+Diagnosis of sle in children (EULAR 2019)
+Clinical Domains Immunologic Domains
+Constitutional Antiphospholipid Ab
+Neuropsychiatric (seizures) Low Complement factors
+Musculoskeletal (non-erosive arthritis) SLE-specific Ab (e.g., anti-dsDNA or anti-
+Hematologic (pancytopenia) Sm)
+Renal
+Mucocutaneous (alopecia, oral ulcers, butterfly rash)
+Serosal (pleuritis, pericarditis)
+© Total Score: 210 points
+o Atleast one clinical criterion must be present.
+o ANA21:80
+Page 71
+
+## Page 72
+Immunodeficiency and Vasculitic Disorders in Children
+Classification and management of sle
+Severity Clinical Presentation Recommended Treatment
+Mild SLE No renal or other life-threatening organ Weekly Methotrexate / HCQS
+involvement
+Mod. SLE Clinically significant but no life-threatening Steroids / Immunomodulators
+involvement of the kidneys or other organs
+Severe SLE Major organ-threatening disease High-dose corticosteroids &
+immunomodulators
+Who classification of lupus nephritis
+Class Type Histological Findings
+Class I Minimal mesangial lupus LM: Normal; EM/IF: Mesangial immune deposits
+nephritis
+Class II Mesangial proliferative LM: Mesangial hypercellularity & increased matrix; EM/IF:
+nephritis Mesangial deposits containing immunoglobulin and complement
+Class IIT Mesangial and endocapillary | EM/IF: Immune deposits in mesangium and subendothelial
+lesions areas;
+¢ Class IIL affects <50% of glomeruli
+¢ Class IV affects 250% of glomeruli
+Class IV
+Class V Membranous lupus nephritis Resembles idiopathic membranous nephropathy with
+subepithelial immune deposits
+Signs of active disease
+¢ Capillary walls that are thickened secondary to subendothelial deposits (wire-loop lesion)
+* Necrosis
+¢ Crescent formation
+Important Information
+« WHO class IV nephritis is associated with poorer outcomes but can be successfully treated with
+aggressive immunosuppressive therapy
+Page 72
+
+## Page 73
+Pediatric Hemato-Oncology
+ANEMIA IN CHILDREN 00:00:07
+Who's Definition Of Anemia For Children Neer Heetes
+AGE Hb CUT OFF
+6 months-5 years <11 g/dl
+5 years-i1 years <11.5 g/dl
+12 years-14 years <12 g/dl
+Clinical Approach To Anemia In Children INICET 2023
+HEPATOSPLENOMEGALY
+Absent Present
+No petechiae— Petechiae — No LN enlargement — LN enlarged >
+Iron deficiency pancytopenia w/o Chronic hemolytic Acute leukemia,
+hepatosplenomegaly —_anemias like Thalassemia lymphoma
+— Aplastic anemia
+@, WRPO 0 0
+OM POLO,
+Microcytic Hypochromic Anemia "86 8. 4 Se. f
+¢ Increased central pallor-Pale cells S59 28 a
+¢ Smaller RBC cells Be FE 9S 290 re
+»~. UWF 9. 68
+D/D Of Microcytic Hypochromic Anemia “eo 09 %0 06
+YP! INICET 2025
+Parameter Normal value Iron deficiency B-thalassemia trait Anemia of chronic disease
+Rdw 12-15 t normal normal
+S.iron 60-170 ug/dL J normal/t t
+S.ferritin 15-300 ng/ml J normal/t normal/t
+Tibe 250-400 ug/dl t normal J
+Mentzer Index
+oy MCV (fl)
++ Mentzer index= RBC count (million/uL)
+Page 73
+
+## Page 74
+Pediatric Hemato-Oncology
+Mentzer index Diagnosis
+>13 Iron deficiency anemia
+<13 Beta thalassemia trait
+¢ Iron deficiency anemia, the RBC count is low— index is high
+« RBC count is normal inbeta thalassemia trait— index is less
+Megaloblastic Anemia 00:06:40
+« Hypersegmented neutrophils axr~ 0 ~o.
+¢ RBC large/macroovalocytes ‘3 280.0, 3. of
+* Cause Bo SO Omrpe 4
+oa - £02,090 & 0l%
+o Vitamin B12 deficiency rote o eo ae
+a . Oo 00 6
+
+o Folicacid deficiency 0.2.2,088 0 No,
+Beta-Thalassemia 00:07:40
+¢ Basic defect: Quantitative decrease in b-globin production FMGE 2019
+¢ Autosomal recessive
+« Common mutations in India
+
+o IVS1-565C
+
+o IVS1-165T
+
+o Codon 41/42
+Clinical Features
+¢ Chronic hemolytic anemia
+¢ Unconjugated hyperbilirubinemia— icterus
+¢ Hemolytic facies
+
+o Frontal bossing
+
+© Parietal bossing
+
+o Depressed bridge of the nose
+
+© Maxillary prominence
+
+o Teeth prominence
+¢ Hepatosplenomegaly
+¢ Huge/massive splenomegaly
+Iron Overload Complications
+¢ Due to repeated transfusions
+¢ Arrhythmias and heart failure
+¢ Stunted growth and delayed puberty
+¢ Hypothyroidism and diabetes ean eee
+« Hepatitis and fibrosis J
+Radiological Features \ :
+¢ Crew cut appearance/Hair on end appearance 3 ai }
+¢ Increased thickness of skull bone f ee
+¢ Canbeseeninany chronic hemolytic anemia att (EF
+
+Page 74
+
+## Page 75
+Pediatric Hemato-Oncology
+Q. Achild with Thalassemia on regular blood transfusion goes into an aplastic crisis. The virus responsible attaches
+toareceptor onerythroblasts. Which is the organism responsible?
+a. Parvo B19
+b. EBV
+c. CMV
+d. HIV
+Ans: a. Parvo B19
+Investigations
+« Hblevels are low
+« TLCand Platelets are usually normal
+* Microcytic hypochromic, Anisopoikilocystosis, target cells on PS
+« Unconjugated/indirect bilirubin rises
+* Increased LDH
+* Coomb's test negative
+© Nestroft
+o Screening test previously used for thalassemia
+o Nakedeye single tube red cell osmotic fragility test
+¢ HbHPLC
+o HbA (a8, decreased)
+o HbA, (a,6, increase)
+o HbF (a,y, increased)
+o Betathal trait HbA, 3.5 to7%
+¢ Globingene mutation
+o Confirmatory test
+o Prenatal diagnosis
+FMGE 2023
+Management
+¢ Regular PRBC transfusions
+o Pretransfusion Hb maintained between 9.5-10.5 g/dl
+¢ Ironchelation- Started S.ferritin>1000 ng/ml
+o Desferroxamine parenterally
+o Deferiprone- oral drug
+o Deferasirox- oral drug
+Definitive therapy
+o Hematopoietic stem cell transplant
+Sickle Cell Disease 00:18:25
+¢ MCstructural hemoglobinopathy
+* Basic defect: 6” position of f-globin gene glutamate replaced valine— Formation of HbS
+¢ Autosomal recessive
+Page 75
+
+## Page 76
+Pediatric Hemato-Oncology
+Pathophysiology INICET 2025
+HbS formed with different physicochemical properties
+J
+On deoxygenation, HbS forms long polymers
+J
+Shape of RBC entered
+Microvascular obstruction Hemolysis
+
+Clinical Features
+© Anemia
+
+o Jaundice
+
+o Initially splenomegaly— splenic infarcts— autospenectomy
+« CNS- Stroke
+« Eye- Retinitis, Vascular occlusion
+« Fingers- Dactylitis
+¢ Spleen- Splenic infarcts, Immunisation against capsulated organisms
+© Kidneys- Acute papillary necrosis
+* Males- Priapism
+Crisis Situation
+* Acute chest syndrome
+
+o Sudden chest pain
+
+o Breathing difficulty
+« Vasoocclusive crisis
+« Splenic sequestration
+
+o Pancytopenia
+
+o Increase inanemia
+« Aplastic crisis
+
+o Due to parvovirus
+
+060 Boge ‘
+
+Diagnosis J epleo” 6 3.
+« PSshows abnormal, elongated sickle-shaped RBCs 987% 9 ty 808.
+© Sickling test oe, 8 ete % oe.
+
+o Add sodium metabisulfite ong ee = &u
+
+o Sickling gets precipitated a) oe of
+« Hemoglobin electrophoresis M93 of WF .
+
+HB Epacrionsl % | 25 (204 21S | Z2_—_ | ZI) ZIA)|ZIB} | ZF) Peel a
+HbA 29.0 H
+HbF or Hb variant 8.3
+[HOA]
+HbS zone 59.8
+Page 76
+
+## Page 77
+Pediatric Hemato-Oncology
+¢ Confirmatory diagnosis
+o Genetic analysis
+© f-globingene analysis
+Treatment FMGE 2019
+« Hydration
+¢ Avoid/treat infections
+© Analgesia
+« Hydroxyurea- Increases HbF levels
+Newer Drugs
+¢ Voxelator
+o Increases oxygen affinity
+o Decreases HbS polymerization
+¢ L-Glutamine
+o Increases the level of antioxidants
+o Decreases oxidative stress in sickle RBC
+o Decreases frequency of painful crisis
+¢ Crizanlizumab
+o BlocksP selectin
+o Reduces vaso-occlusion
+* Casgevy
+o CRISPR-Cas9 edited autologous gene therapy
+o Curative treatment
+Hereditary Spherocytosis 00:26:14
+Q. A2-year-old boy is brought in with episodes of icterus & pallor. On examination, splenomegaly is present, family
+history of similar illness in father; PS is shown below. What is the diagnosis? 4 s Besos
+« Autosomal dominant inheritance 102 So 09.9%
+« RBCSare spherical shaped "Se, ee oe <8
+o Loss of central pallor 2 Cat ead ° &3
+o Atmutationin the coding region of proteins for the RBC membrane . , | ee, 900%
+« H/O pigment gallstones present 3 %e ee 33%
+oe 8 oe ©
+Q. A child with severe pallor presents with bleeding manifestations. On examination, no hepatoplenomegaly. His
+bone marrow aspiration revealed a dry tap, and the bone marrow biopsy showed that the marrow is full of fat
+globules. What is the probable diagnosis?
+> e™.
+Ans: Aplastic anemia ——~ ay aes
+tsk SRO
+* Bone marrow shows fat globules ™ varie
+- wr
+Page 77
+
+## Page 78
+Pediatric Hemato-Oncology
+Immunothrombocytopenic Purpura
+Q. An otherwise well child presented with generalised petechiae & gum bleeding. There is h/o viral URI 2 weeks
+back. What is the diagnosis?
+Ans: Immunothrombocytopenic purpura
+« Lowplatelet count
+¢ Bone marrow is normal
+« Increased megakaryocytes
+Treatment Of Acute Thrombocytic Purpura
+© Wait and watch in children with no/mild bleeding
+« Start treatment for moderate/severe bleeding
+o Oral corticosteroid- Prednisolone 2-4 mg/kg/day for 5-7 days
+o IVIg
+¢ Inrefractory cases— Splenectomy
+¢ Platelet transfusion avoided
+o Antibodies present in the body
+o Only inlife threatening bleed
+Hemophilia A 00:30:37
+Q. A mile child presented with recurrent episodes of knee/ankle swelling following trauma. There is a similar
+history in one of the maternal uncles. What is the diagnosis?
+Ans: Hemophilia A
+* Deficiency of clotting factor 8
+o Hemophilia B- Deficiency of factor 9
+¢ X-linked recessive inheritance
+Clinical Features
+« Deepbleeding
+o In joints
+o Inabdomen
+o Intracranial
+© Following surgery/trauma
+o Inspontaneous and severe disease
+¢ Superficial bleeds are not usually seen
+¢ Muscle hematomas
+Investigations
+¢ Elevated apTT
+¢ Normal PT
+¢ Factor 8assay
+¢ Genetic analysis
+Page 78
+
+## Page 79
+Pediatric Hemato-Oncology
+Treatment
+« Recombinant factor 8 concentrates as replacement therapy
+« FFP/cryoprecipitates (cannot use in Hemophilia B d/t lack of factor 9)
+« Avoid IM injections
+o Prefer the SC route
+o Schedule IMif necessary after factor replacement therapy
+Q. A2-year-old came with h/o epistaxis, recurrent rectal bleed, and bleeding from umblicus/. Platelet count and
+PT/APTT are normal, clot urea solubility test is positive. What is the deficient factor?
+a. 10
+b. 11
+c. 12
+d. 13
+Ans: d. 13
+Acute Leukemia 00:34:18
+¢ MChematological malignancy in children
+© MCtype pre B cell type
+© Tcell type is usually associated medicastinal mass
+FMGE 2020
+Clinical Features
+« Fever
+e Pancytopenia
+o Pallor
+o Leucopenia— infections
+o Thrombocytopenia— bleeding manifestations
+« Lymphadenopathy
+¢ Splenomegaly
+¢ Joint pains
+ALL AML
+¢ Lymphadenopathy M3
+¢ Joint involvement « DIC
+« CNSinvolvement « Bleeding
+M4/M5
+© Gum hypertrophy
+* chloroma
+Diagnostic Criteria INICET 2025
+¢ BlastsinPS or BM220%
+¢ ALL— lymphoblast
+¢ AML- auer rods (myeloblast)
+* Cytochemistry
+Page 79
+
+## Page 80
+Pediatric Hemato-Oncology
+Stain All Ami
+Myeloperoxidase (mpo) Negative Positive
+Sudan black b Negative Positive
+Periodic acid schiff stain Block positivity Diffuse/negative
+Tdt (terminal deoxynucleotidyl transferase) Positive Negative
+Non specific esterase Negative Positive inm4/m5
+« Flowcytometry
+o Blasts- Cd34
+o BCells- Cdi9
+© Tcells-Cd3
+o NkKcells-CD16,Cd56
+o MYELOID- MPO
+Management Of All FMGE 2023
+« Induction
+o Vincristine
+o Prednisolone
+o Anthracyclines
+o L-asparaginase
+© CNS prophylaxis
+o Intrathecal methotrexate
+o Intracranial irradiation
+* Consolidation
+o High-dose methotrexate
+* Mantainence
+o 6-MP
+o Methotrexate
+Prognostic Markers In All
+Characteristics Good Bad
+Age 1-10 years <dyr, >10yr
+Gender Female Male
+Cytogenetics +(12:21), hyperdiploidy (9:22), t(4:11)
+Immunophenotype pre-B cell T cell ALL
+Response to steroids (Day 8) Present Absent
+Measurable residual disease <0.01% >0.01%
+Page 80
+
+## Page 81
+Pediatric Hemato-Oncology
+Management Of Aml
++ M3 type
+o ATRA(All trans retinoic acid)
+o Arsenic
+¢ Other types
+o Ara-c
+o Anthracyclines
+o Tripleintrathecal therapy
+Hodgkin Disease 00:41:30
+Clinical Features = NEET PG 2024
+° Fever GAS ax " ‘ .
+© Generalised lymphadenopathy MS CHAO W
+¢ Pancytopenia m | 4 "Su DN,
+¢ Hepatosplenomegaly cuae <4 <4 AS
+* Reed-Sternberg cells on lymph node biopsy Pathe 4 9)
+Treatment —
+¢ Adriamycin
+¢ Bleomycin
+e Vinblastin
+¢ Dicarbazine
+Langerhans Cell Histiocytes 00:42:34
+* Due tothe clonal proliferation of Langerhans cells INICET 2023
+o Coffee bean-shaped nuclei
+Clinical Features
+¢ Single site- Bone/Skin/Lymph nodes
+¢ Multiplesites
+¢ Risk of organ involvement-Liver/Spleen/Bone marrow
+NEET PG 2024
+Diagnosis INICET 2024
+¢ Punched out lesion in the skull
+* CDia positive
+© Langerin positive Cd207
+¢ Tennis racquet-shaped birkbeck granules
+tee po F ey
+* eee "ihe
+» aoe Ys
+Page 81
+
+## Page 82
+Pediatric Hemato-Oncology
+Treatment
+« Prednisone
+¢ Vinblastine
+PEDIATRIC GASTROENTEROLOGY
+Acute Diarrhea In Children 00:44:55
+© MCCause is rotavirus FMGE 2023
+« MCmetabolicabnormality- Metabolic acidosis
+o Nobicarbonate given
+© Correct dehydration
+Classification
+Parameter No dehydration Some dehydration Severe dehydration
+Sensorium Active and alert Irritable Lethargic
+Thirst Normal Excessive thirst Not able to drink and breastfeed
+Skin punch Goes back quickly Slowly <2 sec Very slowly >2sec
+Mucosa Moist Dry Very dry
+Eyes Normal Sunken Very sunken
+Tears Present Absent Absent
+Q. Best indicator of some dehydration in SAMis?
+a. Sunkeneyes
+b. Thirst
+c. Lethargy
+d. Skin pinch
+Ans: b
+How Much Fluid Is To Be Given To A Child With
+« NO DEHYDRATION
+o WHOORS
+o 5-10 ml/kg/loose stool
+« SOME DEHYDRATION
+o WHOORS
+o 75ML/gover4hrs
+« SEVERE DEHYDRATION
+o IVRLin5 % dextrose
+o IVRLalone
+© 100m! /kg
+© Hospitalise the child
+Page 82
+
+## Page 83
+Pediatric Hemato-Oncology
+Fluid Rx In Severe Dehydration
+* Total- 100m!/kg
+AGE 1° 30 ml/kg NEXT 70 ml/kg TOTAL (100 ml/kg)
+<1 yr thr 5 hr 6hr
+>1 yr 1.5 hr 2.5 hr 3 hr
+e RLin5 % dextrose-fluid of choice
+« Give IV fluids I/C/O shock
+Composition Of The Who Ors NEET PG 2023
+FMGE 2023
+Composition Quantities(mmol/l)
+Na’ 75
+glucose 75
+ct 65
+K 20
+Citrate 10
+Total 245
+Management Of Acute Diarrhea In Children INICET 2022, 2025
+¢ Treatment /prevention of dehydration
+© Zinc-oral
+o 2M-6Mage
+o >6M20 mg/day
+o Foratotal of 14 days
+¢ Continue anormal diet in children
+Q. A child with 3 days of watery diarrhea, vomiting, and altered sensorium presented to the pediatric OPD. All of
+the following can be included in the dif ferential diagnosis, except:
+a. Hyponatremia
+b. Severe dehydration
+c. HUS
+d. Cerebral veinocclusion
+Ans:¢
+Persistent Diarrhea 00:52:48
+¢ Adiarrheaof acute onset lasting for >14 days
+Page 83
+
+## Page 84
+Pediatric Hemato-Oncology
+Management
+Dietary modifications Supplementation
+¢ PLAN A - Low lactose diet © Zinc
+¢ PLAN B- Lactose-free diet ¢ Vitamin A
+« PLAN C- Elemental diet
+Q. A neonate presents with excessive frothing from the mouth & difficulty in feeding. There is also a h/o
+polyhydramnios in the antenatal period. What is the diagnosis?
+Ans: Esophageal atresia with tracheo-esophageal fistula
+¢ X-ray shows coiling of the feeding tube in the upper part of the oesophagus
+© MCtype- Typec
+o Esophageal atresia with distal tracheo-esophageal fistula
+Congenital Hypertrophic Pyloric Stenosis 00:55:05
+Q. A 5-week-old baby presents with recurrent episodes of non-bilious, projectile vomiting and hard pellet stools.
+O/E, visible peristalsis is seen in the abdomen. and a small olive-shaped mass is intermittently palpable in the
+abdomen. What electrolyte abnormality is expected in the child?
+Ans: Hypochloremic metabolic acidosis with paradoxical aciduria
+¢ Presents at 2-8 weeks
+¢ 1*bornmales are more commonly affected
+¢ Risk factors- Macrolide exposure
+Clinical Features
+¢ Non-bilious projectile vomiting
+¢ Thickened pylorus— olive shaped lump in the abdomen
+¢ Left to right visible peristalsis
+¢ Hypochloremic metabolic acidosis with paradoxical aciduria
+o Treatment fluid of choice: NS
+Q. A 6-week-old baby with repeated non-bilious vomiting after feeds. The USG image given shows antral nipple sign
+or target sign. Diagnosis?
+a. Congenital hypertrophic pyloric stenosis -
+b. Duodenal atresia = 4
+c. Annular pancreas 4 2
+d. Jejunal atresia r a “
+5
+7
+Ans:a : 2
+= Sa
+Page 84
+
+## Page 85
+Pediatric Hemato-Oncology
+Q. A 6-week-old baby is brought by her mother with a complaint of vomiting. The X-ray showed a single bubble
+appearance. Diagnosis? ’ =
+
+a. Duodenal atresia aS
+b. Annular pancreas —
+c. Congenital hypertrophic pyloric stenosis ~
+
+d. Jejunal atresia s
+ANS: ¢
+« X-rays show asingle bubble appearance- Congenital hypertrophic pyloric stenosis
+* Double bubble appearance- Duodenal atresia
+¢ Tripple bubble appearance- Je junal atresia
+Treatment
+© HydrationwithNs
+« Ramstedt'spylorostomy
+Celiac Disease 01:00:40
+Q. A 3-year-old girl presents with recurrent episodes of loose stools, failure to thrive, short stature, and anemia.
+
+Duodenal biopsy reveals villous atrophy. What is the probable diagnosis?
+
+Ans: Celiac disease
+© Gluten-containing products, suchas wheat and wheat products, are not easily digested.
+« Avoid BROW- Barley, Rye, Oats, Wheat
+Clinical Features
+¢ Recurrent episodes of loose stools
+¢ Anemia
+© Short stature
+© Sensitivity to wheat products
+¢ Failure to thrive
+¢ Duodenal biopsy reveals villous atrophy
+
+Recommended Screening Test For Celiac Disease
+
+Anti ttg iga Total iga Inference
+Positive (210 times ULN) N Anti-EMA (most specific)
+No biopsy diagnosis of celiac disease
+Positive (<10 times ULN) N UGI endoscopy
+Duodenal biopsy
+Negative low IgG-based test
+Negative Normal Followup with the patient
+Page 85
+
+## Page 86
+Pediatric Hemato-Oncology
+
+Duodenal Biopsy Findings
+¢ Villous atrophy
+« Crypt hyperplasia
+© Increase in intraepithelial lymphocytes
+Treatment Of Choice
+« Lifelong gluten-free diet
+Intususseption 01:04:50
+Q. An 11-month-old baby was brought in with a H/o incessant crying and abnormal stool with blood & mucus. A
+
+tender mass palpable in the right lumbar region. Diagnosis?
+Ans: Intususseption
+© Telescoping of bowel into the adjacent segment
+Clinical Features
+« Incessant crying
+© Sausage-shaped abdominal mass
+« Redcurrant jelly stools —
+« Recurrent severe abdominal pain
+¢ Abnormal stool with blood and mucus
+* Atender mass palpable in the right lumbar region
+Radiological Signs
+* Claw Sign ve
+¢ Coiled Spring Sign-On Barium Studies
+Omphalocele 01:05:40
+Q. Aneonate is found to have a swelling in the abdomen as shownin the picture. What is the diagnosis?
+a. Omphalocele
+b. Gastroschisis |
+c. Ectopiacordis
+d. Umbilical hernia
+Ans: a
+¢ Gastroschisis- Swelling usually to the right side of the umbilical cord, not covered with cord.
+¢ Ectopia cordis- Heart is exposed outside
+¢ Umbilical hernia- Protrusion of bowels in the umbilical or paraumbilical region
+Clinical Features
+* Swellinginthe abdomen
+
+© Sac containing bowel loops
+
+© Present in midline
+
+Page 86
+
+## Page 87
+Pediatric Hemato-Oncology
+© May contain part of the liver, bowel loops
+© Tipof the umbilical cordis attached
+* Commonly associated with congenital abnormalities
+Treatment
+¢ Definitive treatment is surgery
+Hirschsprung Disease 01:07:13,
+Q. Which of the following is a cause of Hirschsprung's disease ina patient?
+a. Failure of migration of neural crest cells
+b. Excessive peristalsis of the affected part of the gut
+c. Failure of involution of the vitelline duct
+d. Obstruction secondary to an infectious agent
+Ans:a
+¢ AKA, Congenital aganglionic megacolon
+¢ MC cause of lower intestinal tract obstruction in neonates and infants
+¢ Defective migration of neural crest cells to the intestine
+o Absence of ganglion cells in the bowel
+« Theaffected part of the bowel is not able to relax
+o The proximal part gets distended
+¢ Limited to the rectosigmoid area in 80% of patients
+Pathophysiology
+Neonatal period with feed intolerance, bilious emesis, or failure to pass meconium
+J
+Dilation of the proximal bowel and abdominal distension
+J
+Intraluminal pressure goes on increasing
+J
+Decreased blood flow
+J
+Deterioration of the mucosal barrier and stasis
+J
+Proliferation of bacteria
+t
+enterocolitis
+Diagnosis
+¢ Rectal suction biopsy is the gold standard
+¢ Acetylcholinesterase nerve bundles to show the hypertrophied nerve bundles
+¢ Anorectal manometry— internal anal sphincter fails to relax
+* Contrast enema
+o Abrupt narrow transition zone between the normal dilated proximal and a smaller-caliber obstructed
+aganglionic segment
+Page 87
+
+## Page 88
+Pediatric Hemato-Oncology
+Q. Which of the following is/are seen in Hirschsprung disease?
+1. Failure of migration of ganglion cells
+2. Child will not pass meconium
+3. Proximal segment constricted
+4, Non-coordinated peristalsis
+a. 1,2,3
+b.1,2,4
+c. 1,2
+d. 3,4
+Ans: b
+Poisoning In Children o1:t0:12
+«© MCage group- under 5
+* MCroute- oral NEET Pe 2024
+INICET 2024
+Poison Antidotes
+Organophosphates Atropine
+Paracetamol N-acetylcysteine
+BZD Flumazenil
+Opioids Naloxone
+Tron Desferroxamine
+Heparin Protamine sulphate
+RESPIRATORY DISORDERS IN THE PEDIATRIC AGE GROUP 1:11:20
+¢ MCcause of stridor ininfants-Laryngomalacia INICET 2020
+* MCcause of common cold- Rhinovirus
+¢ MC cause of bronchiolitis- RSV
+* MC cause of bacterial pneumonia- Streptococcus pneumoniae/Pneumococcus
+e Pneumonia in HSV positive child-pneumocystis jerovici
+© MC cause croup-Parainfluenza virus
+© MCcause of Acute epiglottitis-
+o Immunized- Streptococcus
+o Unimmunised- H.influenzae
+Croup Vs Acute Epiglotitis
+Croup Acute epiglotits
+Clinical features Low-grade fever ¢ Bacterial infection
+* Malaise * Toxic-looking child
+¢ Corrhyza ¢ Drooling of saliva
+Page 88
+
+## Page 89
+Pediatric Hemato-Oncology
+* Stridor © Stridor NEEL TE ee en
+¢ Respiratory distressismildtomoderate ¢ Upper airway infection INICET 2024
+* X-ray- Steeple sign ¢ Thumb sign on X-ray
+Treatment * Dexamethasone-DOC ¢ IV third-generation cephalosporins like
+Single dose ceftriaxone
+¢ Nebulised epinephrine
+Imnci Guidelines (Integrated Management Of Neonatal & Childhood Illnesses) 01:15:50
+© Approach toachildwitha cough and/or difficulty in breathing
+Fast breathing General danger signs
+<2 months ¢ Convulsions
+« RR>60 bpm ¢ Lethargy
+Inability t d
+etemonine : oerscten vomit
++ RR>50 bpm 9
+1-5yrs
+¢ RR>40 bpm
+Classification
+¢ Inchildren 2 months -5 yrs
+Fast Breathing Chest Indrawing General Danger Signs Category Rx
+t t + or stridor ina calm Severe 1° dose inj ampicillin and
+child pneumonia/very gentamycin
+severe disease
++ + . Pneumonia Oral amoxicillin for 5
+days
+Follow up after 2 days
+- - - No pneumonia Home-based supportive
+cough/cold only care
+Page 89
+
+## Page 90
+Pediatric Hemato-Oncology
+Bronchial Asthma In Children 01:20:20
+Diagnosis NEET PG 2021
+¢ H/o cough nocturnal
+« H/owheezing/rhonchi
+« H/o Chest tightness
+« H/onoisy breathing
+¢ H/odifficulty breathing
+Positive family history
+On Examination
+¢ Pulmonary function test
+o PFT: FEV1/FVC- Decreased
+o Increase in FEVi by 12% after bronchodilator
+o Exercise decreases FEV1
+o Diurnal PEFR variability increases
+Latest Change In Gina Guidelines
+« Never use SABA MDTinhalersalone NEET PG 2019
+o Alwaysadda steroid FNGE 2022
+© Inchildren>6 years of age
+o Foracort inhaler (formoterol (LABA)+ budesonide)
+~ Metered dose inhalers ; 4
+— Components are
+- Blueis for SABA ~
+- Mask ‘
+~ Spacer
+Management Of Status Asthmaticus NEET P6 2024
+; INICET 2022, 2024
+* Severe exacerbation of asthma
+Hospitilise the patient
+J
+Take care of airway/breathing/circulation
+J
+Start oxygen humidification if required
+J
+Continuous nebulisation with salbutamol + ipratropium bromide
+J
+Still severe inj steroids
+J
+Inj magnesium sulphate if still severe
+J
+Theophylline may be used- narrow therapeutic index
+J
+Mechanical ventilation and intubation if no improvement
+Page 90
+
+## Page 91
+Pediatric Hemato-Oncology
+MCQs 01:24:50
+Q. A 2-year-old girl is brought in with a sudden onset of cough & difficulty in breathing. There is no history of
+fever. On probing, there was ah/o choking while feeding. This is her CXR. What is the probable diagnosis?
+Ans: Foreign body aspiration
+¢ X-ray shows U/L hyperinflation of the lung
+Q. A 20-month-old girl presents with foul-smelling, bulky, greasy stools, intermittent rectal prolapse, and
+recurrent episodes of pneumonia. What is the diagnosis?
+Ans: Cystic fibrosis
+¢ Recurrent pneumonia
+¢ Recurrent diarrhea
+¢ Steatorrhea
+¢ Failure to thrive
+¢ Pathognomic- Infection of Burkholderia cepacia
+Diagnostic criteria of cystic fibrosis
+Clinical criteria Laboratory criteria
+* Clinical features © Sweat chloride->60 mEq/L
+¢ Family history- 1" degree affected ¢ CFTR gene- Deletion in AF508
+* Newborn screening- +ve Immuno reactive trypsinogen 0 2ormore pathogenic variants
+« Nasal membrane potential difference- abnormal
+Q. Sweat chloride and pancreatic levels of chloride in cystic fibrosis are:
+a. Cl concentration increases in sweat and increases in pancreatic secretion
+b. Cl concentration decreases in sweat and decreases in pancreatic secretion
+c. Cl concentration increases in sweat and decreases in pancreatic secretion
+d. Cl concentration decreases in sweat and increases in pancreatic secretion
+Ans: ¢
+Management of Cystic Fibrosis
+¢ Supplement pancreatic enzymes
+¢ Fat-soluble vitamins in high dose
+¢ TreatLRTI & chest physiotherapy
+¢ Ivacaftar- CFTR gene potentiators
+Q. Which of the following is associated with congenital absence of vas deferens and seminal vesicle?
+a. Tuberous sclerosis
+b. Cystic fibrosis
+c. Kallman syndrome
+d. Testicular feminizing syndrome
+Ans: b
+Page 91
+
+## Page 92
+Neonatology
+IMPORTANT TERMINOLOGIES 0:00.50
+Baby Born At * <37 completed weeks of gestation: Preterm Neonate
+© 37-42 weeks gestation: Term Neonate
+© 242 weeks gestation: Post-term Neonate
+Birth Weight * <2500g: LBW (Low Birth Weight) baby
+« <1500g: VLBW (Very Low Birth Weight)
+« <1000g: ELBW (Extremely Low Birth Weight)
+Birth weight percentile of « <10” percentile of expected- SFD (Small for date) or SGA (Small for
+gestational age Gestational Age)
+o Associated with LUGR
+« 90" percentile of expected -LFD (Large for date) or LGA babies
+o IDM(Infant of a Diabetic Mother)
+© Soto's syndrome
+o Constitutional
+NORMAL TERM NEONATE 00:03:55
+¢ HR:120-140/min
+« RR: 40-60/min
+ Peripheral/Acrocyanosis: +ve at birth
+¢ Short systolic murmur: +ve
+o Infetal life, pulmonary vascular resistance is very high, but after birth, it goes down, and there is an increase
+in pulmonary blood flow, giving rise to a short systolic murmur
+Assessment of gestational age
+¢ Using the ENBS (Expanded New Ballard Score) for infants between 20 and 44 weeks
+« Thescore consists of two main categories:
+o Physical Maturity
+o Neuromuscular Maturity
+~ Scarf sign
+~ Square window
+~ Popliteal angle
+— Heel toear
+PRETERM NEONATE 00:07:08
+GENERAL HEAD TO TOE
+¢ Small/emaciated- Hypothermia, Hypoglycemia ¢ Head appears tobe relatively large
+Page 92
+
+## Page 93
+Neonatology
+¢ Skinis thin, fragile- Neinatal sepsis « Anterior fontanel large & wide open
+¢ Generalized Hypotonia- Extended posture « Ear cartilage- poorly formed
+¢ Abundant Lanugo ¢ Breast buds <5imm
+¢ But little vernix caseosa « Soles- Absent deep creases onsoles
+¢ Genitalia
+o Males- Undescended testes & poorly formed
+scrotum
+o Female- Labia majora widely separated, labia
+minora clearly visible
+CONDITIONS IN NEONATE NOT REQUIRING ANY SPECIFIC TREATMENT 00:10:49
+SKIN / MUCOSA OTHER CONDITIONS
+« Erythema toxicum- Days 3-5 ontrunk « Mastitis neonatorum- Days 1-3 of life - B/L breast
+* Mongolian spots- bluish-black; lower back, buttocks engorgement, in both male/female; + milky discharge
+« Stork bites- Capillary hemangioma « Vaginal bleeding- Days 5-7, in female neonates due
+« Epstein pearls- pearl-like lesions on the palate; to withdrawal of maternal hormones
+epithelial inclusion cysts « Physiological phimosis
+« Hymenal tags
+PHYSIOLOGICAL WEIGHT LOSS IN NEONATES 00:15:00
+CATEGORY LOSE UP TO IN HOW MANY DAYS. REGAINED BY
+Term Neonates 10% 3-5 days Day 10
+Preterm Neonates 15% 5-7 days Day 15
+CEPHALHEMATOMA CAPUT SUCCEDANEUM
+What is it due to? Subperiosteal hemorrhage involving Edema in layers of the scalp
+cranial bones
+Does it cross sutures? No Yes
+Appears in 24-48 hrs Immediately at birth
+Disappears in 5-7 weeks 48-72 hrs
+Predisposes to Jaundice? Yes No
+Important Information
+¢ Subgaleal hematoma
+o Collection of blood under the muscle aponeurosis
+o The baby appears pale, features suggestive of shock are present, and tender swelling
+Page 93
+
+## Page 94
+Neonatology
+PRIMITIVE NEONATAL REFLEXES 0:19.38,
+PRESENT AT BIRTH APPEARS AT DISAPPEARS AT
+Rooting Reflex 32 wk Starts disappearing at 1 mth
+Moro's Reflex 28 wk - 37 wk 5-6 mths
+Palmar Grasp Reflex 28 wk 3 mths- Leads to Voluntary grasp
+Asymmetric Tonic Neck Reflex 35 wk 5-6 mths- roll over occurs
+(ATNR)
+APPEARING AFTER BIRTH APPEARS AT DISAPPEARS AT
+STNR (Symmetrical Tonic Neck 4-6 mths 8 - 12 mths
+Reflex)
+Parachute 7-8 mths Never disappears
+Moros reflex/embrace equivalent 00:22:52
+« Symmetrical extension of extension and abduction with opening of hands followed by flexion and adduction, along
+with extension of head and trunk, movement of lower limbs, and cry
+« Begins to appear: 28 wk gestation
+¢ Completely appears: 37 wk
+¢ Disappears: 5-6 mths
+« Persistent beyond 6 mths -Cerebral damage
+« Absent Moro's Reflex:
+o Generalised Hypotonia- Downsyndrome
+o Stage 3 HIE
+¢ Asymmetric Moro's reflex is seen in:
+o Erb'spalsy
+© Cong. Hemiplegia
+o Fracture Clavicle (MC bone to fracture in aneonate)
+o U/L Shoulder joint dislocation
+NEONATAL RESUSCITATION PROTOCOL 00:25:20
+¢ Ideal temperature of delivery room: 25°C
+¢ Suction during Neonatal resuscitation:
+o Routine suctioning is no longer recommended
+o Mouth followed by Nose
+© Gentle suction- suction pressure 80-100 mmHg
+* Indications of PPV during N. resuscitation
+o Apnea
+o Gasping
+o HR<100/min
+¢ PPV doneusing aself-inflating bag
+Page 94
+
+## Page 95
+Neonatology
+Team briefing
+Equipment check
+Initate card management
+Skin to skin with parent
+Tose toner NES "Routine care
+Breathing or crying? Maintain pommel temperature
+No
+‘Warm and maintain normal
+‘Stimulate and clear airway
+if needed
+‘Apnea or gasping No / labored Breathing or
+HR < 100/min? Persistent cyanosis?
+Yes Yes
+Ventricie Pulse oximeter
+Pulse oximeter Oxygen if needed
+Consider Cardiac monitor Consider CPAP
+No Yes
+Fcrennecin re
+Yes Communicate with family
+Team debriefing
+Ventilation corrective steps
+Consider Intubation or laryngeal
+N
+° ‘Target Oxygen Saturation Table
+2min 60%-65%
+Lise ent wlth 3 min 70%-75%
+inate 3:1 with
+ventfation UVC orl 4min 75%-B0%
+: 5 min 80%-85%
+10 min 85%-95%
+Yes LU
+UVC or epineptine every 3-5 minutes
+ItHR remains <60/min
+© Consider hypovolemia
+© Consider pneumothorax
+o Initial oxygenis not connected, but if the baby continues to have HR —
+<60/min, oxygenis added bi d t Bs
+o PPVisdoneat 40-60 breaths/min = an
+o Pressure for 1" breath- 30-40 cm/H,O; subsequent breaths- 15-20 a y % ghee
+i
+cm/H,O oo 2
+« Absolute contraindication to Bag & Mask Ventilation: Congenital a
+diaphragmatic hernia
+Cdh (congenital diaphragmatic hernia)
+¢ Herniation of bowel loops into the thorax
+* X-ray findings
+o Absent diaphragmatic border
+o Gaseous bowel loops in the thorax
+o Mediastinal shift to the right
+o Lungs not visible d/t pulmonary hypoplasia
+Page 95
+
+## Page 96
+Neonatology
+¢ Bag and mask ventilation is contraindicated, as the air passing through the oesophagus leads to expansion of the
+stomach and bowel loops, leaving no space for the lungs to expand
+¢ Posterolateral or Bochdalek type- MC (Most Common)
+« MConthe left side
+« Insert an NG tube (Nasogastric tube) for PPV
+o Bag& Tube ventilation (Endotracheal intubation is preferred over Bag & Mask)
+© Clinical Presentation at Birth
+~ Respiratory distress
+~ Scaphoid abdomen
+~ Mediastinal shift
+o Complications
+— MC cause of Death: Pulm. Complication -Pulmonary Hypoplasia
+Chest compressions inn. Resuscitation
+¢ Indication HR<60/min
+¢ Ratioof CC: PPV=3:1
+Site Midline on the lower 1/3” of the body of the sternum
+« Use of Oxygen 100%
+Injection adrenaline
+¢ Indication: Heart Rate (HR)<60/min despite effective ventilation& Chest Compressions (CC) for 60 sec
+e Theearliest indicator is improvement inHR
+¢ Dose: 0.02 mg/kg/dose or 0.2 ml/kg/dose of 1:10,000 Adrenaline
+¢ Preferred route:
+o UVC/IO (Umbilical Venous Catheter / Intraosseous)
+© Through an endotracheal tube- requires ahigher dose
+Resuscitation of a baby born through meconium-stained liquor (msl)
+« Previously Recommended (No Longer Routine)
+o Intrapartum suction of mouth and nose
+o Routine ET intubation and tracheal suction
+¢ Current Protocol
+o NRP (Neonatal Resuscitation Program): Follow the standard NRP algorithm regardless of meconium presence.
+o Atleast 1 person trained inET intubation should be available at the resuscitation
+Essential new born care 00:41:25
+« Keep baby warm & dry
+¢ Resuscitation, if required
+¢ Care of eyes
+¢ Care of the cord
+¢ Initiation of breastfeeding within 1 hr of delivery
+¢ Nocareof theear
+¢ Nobathing immediately
+Major changes in the neonatal resuscitation 2025 guidelines by aap
+¢ Forall term or preterm newborn infants who do not require immediate resuscitation, delayed cord clamping for
+at least 60 seconds canbe beneficial.
+Page 96
+
+## Page 97
+Neonatology
+¢ Fornon-vigorous term and late preterm infants (35 weeks or more), intact cord milking may be reasonable when
+compared to immediate cord clamping.
+¢ Fornewborn infants bornat less than 28+0 weeks of gestation, cord milking should not be performed.
+Latest changes in the neonatal resuscitation 2025 guidelines by aap for use of oxygen
+¢ Prior neonatal guidelines have used the term positive-pressure ventilation to refer to providing ventilation.
+¢ Inthis update, we generally use the term ventilation or assisted ventilation inorder to simplify terminology.
+¢ Initial Oxygen Concentration for Ventilation
+o Ventilation may be initiated with:
+~ Air (21% oxygen) in term and late preterm newborn infants
+> 21% to 30% oxygen in preterm babies, 32 to 35 weeks of gestation
+~ 30%-100% in very preterm infants <32 weeks of gestational age
+o Target Oxygen Saturation
+Time Pre-ductal SpO, Target
+2 min 65%-70%
+3 min 70%-75%
+Amin 75%-80%
+5 min 80%-85%
+10 min 85%-95%
+Q. Free flow oxygen can be given in a neonate by all EXCEPT? 1 ~*~ 1
+A. Self-inflating bag and mask i/ al
+B. Tail/reservoir of self inflating mask : =‘
+C.Face mask over mouthand nose
+D. Tubing over the mouth and nose -
+\ /
+aul hed
+FEEDING OF PRETERM NEONATE 00:46:04
+GESTATIONAL AGE RECOMMENDED INITIAL MODE OF FEEDING
+«28 weeks IV fluids only/ TPN
+MEN- Minimal enteral nutrition can be tried (10-15 ml of expressed breast
+milk fed
+28-31 weeks OG tube feeding (Gavage feeding)
+32-34 weeks Katori spoon / Paladai feeding
+234 weeks Direct breastfeeding
+Page 97
+
+## Page 98
+Neonatology
+NEONATAL SEPSIS 0:48:47
+* Most commonorganism responsible for Neonatal sepsis:
+o InIndia: Acinetobacter > Klebsiella
+o Inhospitals of India: Acinetobacter > Klebsiella
+o Inhospitals across the world: E. coli
+© Overall, throughout the world: Group B Streptococcus
+o Early Onset Sepsis: Group 8 Strep
+¢ Most important method to prevent Neonatal sepsis: Proper handwashing of caregivers
+© Sepsis Screen:
+o Asepsis screen is considered positive if two or more of the following parameters are met:
+~ Total Leukocyte count: <5000/mm*
+— Absolute Neutrophil count: <1800/mim’
+— Immature: Total Neutrophil ratio is >0.2
+~ Micro ESR: >15 mm (in the first hour)
+— C-Reactive Protein: +ve
+¢ Confirmatory test to diagnose N. Sepsis: Blood culture
+¢ Rxof choice for N. Sepsis:
+o Supportive care
+o IVAmpicilline Gentamicin
+o IVCefotaxime (If meningitis is suspected)
+¢ Duration of Antibiotic Therapy
+SEPSIS SCREEN BLOOD C/S CSF S/O Meningitis | DURATION
+- - - 3 days
++ - - 1 week
++ + - 2 week
++ + + 3 week
+Q. A neonate born at full term, normal vaginal delivery, presents at 14th day of life with B/L conjunctivitis,
+and her chest x ray show B/L opacities present. What is the probable underlying cause?
+A, Streptococcus agalactiae
+B. Streptococcus pneumoniae
+C. Chlamydia pneumoniae
+D. Hemophilus influenzae
+Answer: C
+ETIOLOGY OF NEONATAL MORTALITY IN INDIA 0:52.31
+¢ Prematurity and low birth weight (48%)
+« Birth asphyxia and birth trauma (13%)
+¢ Neonatal infections (12%)
+¢ Congenital anomalies (7%)
+Page 98
+
+## Page 99
+Neonatology
+NEONATAL HYPOTHERMIA 00:53.10
+¢ Definition: Axillary temperature<36.5°C in aneonate
+¢ Classification based on axillary temperature
+o Coldstress: 36 -36.4°C
+~ Clinical definition- Abdomen of the baby is warm, but the soles are cold
+o Moderate Hypothermia: 32 - 35.9°C
+o Severe Hypothermia: <32°C
+© Most important mechanism for protection against hypothermia in neonates:
+o Shivering is absent in neonates
+o Non-Shivering Thermogenesis
+— Due to Brown fat - Mitochondria-rich lipid deposits
+~ Located in: Axilla, Groin, Nape of neck, Interscapular
+Kangaroo mother care (kc) 00:56:00
+¢ Indication:
+o All Stable LBW (Low Birth Weight) babies
+¢ Components:
+o K.position (Kangaroo position)
+o K nutrition (Kangaroo nutrition)
+o Early discharge from the hospital
+e Advantages:
+o Higher wt gain/improvement in anthropometry
+o Increase in exclusive breastfeeding rates
+o Lesser N. sepsis- Lesser N. mortality
+o Early discharge from the hospital
+Devices used to keep neonates warm:
+1. Radiant Warmer
+¢ Mechanism of Heat Transfer: Radiation -_ ‘|
+* Mechanism of Heat Loss: Convection I hppa
+2. Incubator 4 = =
+¢ Mechanism of Heat Transfer: Convection ial =
+* Mechanism of Heat Loss: Radiation ace > ——
+, e .
+Warm chain
+¢ Warm delivery room
+¢ Warmresuscitation
+¢ Immediate drying
+¢ Skin-to-skin contact between the baby and the mother
+¢ Breastfeeding
+¢ Postpone bathing
+¢ Appropriate clothing and bedding
+¢ Keepmother and baby together
+¢ Warm transportation
+« Awareness-raising of healthcare provider
+Page 99
+
+## Page 100
+Neonatology
+NEONATAL HYPOGLYCEMIA 01.00.00
+¢ Definition
+o Blood glucose: <40 mg/dl
+o Plasma glucose: <45 mg/dl
+* Clinical Features
+o Most common: Jitteriness/tremors
+o Others: Apnea, seizures
+« Treatment
+o Asymptomatic (or BG >20 mg/dl):
+~ Offer a feed & recheck blood glucose after 1/2 hr
+o Symptomatic (or BG<20 mg/dl):
+~ IV 10% Dextrose bolus, then start continuous IVF (Intravenous Fluids) & BG monitoring
+Important causes of persistent hypoglycemia during infancy
+Endocrine cause Metabolic disorders
+* Cong. Hypopituitarism * GSD (Glycogen Storage Disease)
+¢ Cong. Adrenal Insufficiency ¢ HFI (Hereditary Fructose Intolerance)
+¢ Cong. Hyperinsulinemia or PHHI (Persistent © Galactosemia
+Hyperinsulinemic Hypoglycemia of Infancy) « FAOD (Fatty Acid Oxidation Disorders)
+¢ Mitochondria diseases
+PROBLEMS IN INFANT OF DIABETIC MOTHER 01.04.23,
+¢ Core Mechanism: Excess insulin is secreted in the fetus/baby
+¢ Large for date/Macrosomia
+o Birthtrauma
+o Difficult labour leading to Perinatal asphyxia
+¢ Metabolic
+o Hypoglycemia
+o Hypocalcemia
+o Hypomagnesemia
+o Polycythemia
+o Hyperbilirubinemia
+« Respiratory
+o Respiratory Distress Syndrome d/t delayed maturation of surfactant
+¢ Cardiovascular System
+o Most common CHD: VSD
+o Most specific CHD inIDM: TGA
+¢ Neurologic
+o Most Common: Neural Tube Defects
+* Most specific congenital abnormality in IDM: Sacral agenesis / Caudal Regression Syndrome
+Q. A neonate was born to a diabetic mother. At the time of birth, he was fine; 4 days later, he developed
+dyspnea with SpO, 80%. What is the initial management?
+Page 100
+
+## Page 101
+Neonatology
+A. Give O, 21% to 30%
+B. Give 100% O,
+C. Give 50% 0,
+D. Observation
+Answer: B
+© Hyperoxia test- Used to distinguish between hypoxia caused by pulmonary or cardiac causes
+o Give 100% O, for 10-15 mins and observe
+o If saturation improves- Pulmonary cause
+o If saturation does not improve- Cardiac cause
+PERINATAL ASPHYXIA 01.08.44
+© Inability to initiate or sustain breathing
+¢ Parts of the brain affected due to asphyxia:
+
+NEONATAL STATUS MCINVOLVED AREA TYPE OF CEREBRAL PALSY
+Term neonates Parasagittal area Spastic Quadriparesis
+Preterm neonates Periventricular area Spastic Diplegia
+
+¢ Diagnosis of severe birth asphyxia:
+o APGAR score: 0-3 for >5 minutes
+o Cord blood pH: <7
+o CNS dysfunction: e.g., seizures, Tone abnormalities
+o Dysfunction of other organs: e.g., AKI, liver injury
+« APGAR Score Interpretation
+o >7:Normal
+o 0-3: Severely depressed
+FEATURE 0 1 2
+Appearance Completely blue or pale Body pink, extremities blue Completely pink
+Pulse rate Absent <100/min > 100/min
+Grimace No response Grimaces Coughs/cries
+Activity Limp and flaccid Some flexion + Flexed posture with normal
+movements
+Resp. effort Absent Slow 4 irregular Good & strong
+STAGING OF HIE 01.12.46
+Clinical Feature Stage 1 (Mild) Stage 2 (Moderate) Stage 3 (Severe)
+Sensorium Hyperalert Lethargic Comatosed
+Page 101
+
+## Page 102
+Neonatology
+Tone Normal Mild Hypotonia Severe Hypotonia
+Moro's reflex Exaggerated Depressed Absent
+Seizures Absent Present Absent
+Heart rate & Pupils Sympathetic overactivity- Parasympathetic Both systems depressed-
+Tachycardia; mydriasis overactivity- Variable HR & mid-dilated
+Bradycardia; miosis pupils
+© Monitoring: an EEG (amplitude integrated Electroencephalogram) oa] 1
+© Management: Supportive i} ) \ it
+© Newer modality: Therapeutic Hypothermia PM E | bs
+Wu
+NEONATAL SEIZURES 01.16.39
+© MCtype: Subtle
+* MCcause: Hypoxia
+© Type with worst prognosis: Myoclonic
+¢ Best outcome: Focal clonic seizures
+¢ Preferred 1" line neuroimaging in neonates: Transcranial Ultrasound
+¢ Drug of choice:
+o 1*:Phenobarbitone
+o 2": Levetiracetam
+RESPIRATORY DISTRESS SYNDROME 01.17.30
+* MCcause of respiratory distress ina: Preterm Newborn —
+¢ Basic defect: Deficiency of mature surfactant 2
+¢ Surfactant: s + j ‘ 4
+o Produced by: Type 2 Alveolar cells P _——
+o Synthesis begins in fetal lungs at: 20 weeks _—
+o Begins to appear in Amniotic fluid: 28 weeks z -
+o Mature & adequate amount: 35 weeks , .
+o Most important component of surfactant: DPPC or Lecithin e
+o Most important surfactant protein: Surf. protein Type B :
+¢ Functionof surfactant: Reduce surface tension of alveoli & improve lung compliance
+¢ When mature surfactant is deficient:
+© Alveolar collapse during expiration
+o Interstitialedema
+o Diffuse alveolar damage
+o Fibrin deposition
+« X-ray findings
+o Ground glass haziness of the lungs
+Page 102
+
+## Page 103
+Neonatology
+o Air bronchograms
+o Lung collapse
+Q. A Preterm newborn is found to have respiratory distress at birth. The most probable reason for this is?
+A. Increased compliance and surface tension
+B. Decreased compliance and surface tension
+C. Decreased compliance and increased surface tension
+D. Increased compliance & decreased surface tension.
+Answer: C
+Ways to detect the adequacy of mature surfactant in amniotic fluid
+« L:Sratio (Lecithin: Sphingomyelin)> 2:1
+¢ Nile blue sulfate test
+¢ Shake test
+¢ Direct estimation of Phosphatidy! glycerol
+Silverman-anderson score
+« Inapreterm neonate with respiratory distress syndrome
+© 0-3: Normal / Mild distress
+o >7: Severe respiratory distress
+ASSESSMENT CRITERIA SCORE 0 SCORE 1 SCORE 2
+Upper Chest Retractions Chest and abdomen move Chest wall lags behind + See-saw / Paradoxical
+equally with respiration — the abdomen breathing
+Lower Chest Retractions None Minimal Marked
+Xiphisternal Retraction None Minimal Marked
+Nasal Flare None Minimal Marked
+Grunt No grunt Audible ona Audible without a
+stethoscope stethoscope
+Downe's score
+¢ Inatermneonate for respiratory distress
+o 0-3: Normal
+o »7: Severe Respiratory Distress
+COMPONENTS 0 1 2
+Cyanosis No cyanosis Present on room air Present at FiO, > 40%
+Air entry Normal Decreased Barely audible
+Page 103
+
+## Page 104
+Neonatology
+Respiratory rate <60/min 60-80/min >80/mmin
+Grunt Absent Loud, Audible with a Audible without a
+stethoscope stethoscope
+Retraction None Mild Moderate-Severe
+Treatment of RDS
+© Mild: CPAP (Continuous Positive Airway Pressure)
+* Moderate to severe:
+© Intratracheal Surfactant +Resp. support (CPAP / mechanical ventilation)
+o Key Procedures:
+— INSURE: Intubate - Surfactant - Extubate
+~ LISA: Lesser Invasive Surfactant Administration
+Prevention of RDS
+© Antenatal Corticosteroid
+o Indication: Pregnant ladies expected to deliver at 24-34 weeks of gestation
+© Contraindication: Clinical Chorioamnionitis
+o Dosage Regimen
+MEDICATION EACH DOSE NO OF FREQUENCY Total Dose
+DOSES
+Betamethasone 12 mg 2 Every 12 hrs 24 mg
+lesser side effects
+Dexamethasone 6 mg 4 Every 6 hrs 24 mg
+Cheaper and easily available.
+Recommended by GOT
+¢ Benefits: Antenatal Corticosteroids decrease the risk of -
+o RDS (Respiratory Distress Syndrome)
+o IVH (Intraventricular Hemorrhage)
+o NEC (Necrotizing Enterocolitis)
+o Neonatal mortality
+MECONIUM ASPIRATION SYNDROME (MAS) 01.31.28
+« Case Scenario- SGA/IUGR baby born through meconium-stained liquor
+with respiratory distress appearing soonafter birth ast ee
+oye = i Hyperinflated
+¢ CXR Findings a y Lungs
+o Patchy opacities: Representing areas of atelectasis. Z Z 4 3
+o Hyperinflation: Seenas flattened diaphragms or increased lung volume. i > a Flattering of
+© Snowstorm appearance: Coarse, irregular densities scattered throughout rg Orem
+the lung fields. F
+7
+Page 104
+
+## Page 105
+Neonatology
+Q. Greenish black stool in a neonate is due to?
+A. Amniotic fluid
+B. Bilesalts
+C.Lanugo
+D. Bile pigments
+Answer: D
+¢ Meconium also contains
+o Mucus
+o Denuded intestinal epithelial cells
+o Water
+TRANSIENT TACHYPNEA OF NEWBORN (TTNB) 01.32.45,
+« Due to: Delayed clearance of lung fluid
+¢ MCinbabies born through: Caesarean section Perinar Streaking Z ~~
+« C/F: Term baby born by LSCS with mild to mod distress soon (Sunburst Pattern) é .
+after birth that improves by 48-72 hrs Fluld in Interlobar Fissure z ha +
++ OR : o-
+o Perihilar streaking f tegot
+o Interlobar fissure fluid Pleural Effusion Fas
+¢ Management: Supportive
+NEONATAL APNEA 01.34.18
+¢ Definition: Cessation of breathing for at least 20 sec or for any duration inthe presence of either Bradycardiaor
+Cyanosis ina neonate
+¢ Etiology:
+o N. Hypothermia
+o N. Sepsis
+o N. Hypoglycemia
+o Polycythemia
+o N.Hypocalcemia
+oN. Hyperbilirubinemia
+¢ Drug of choice for Apnea of Prematurity:
+o Inj. Caffeine citrate
+Q. A newborn is noted to have constriction rings around the fingers and indentations over the superior aspect
+of the knee at birth. What is the most likely diagnosis?
+A. Congenital Constriction Band
+B. Amniotic Band Syndrome
+C. Congenital Talipes Equinovarus ;
+D. Arthrogryposis Multiplex Congenita 7 Lo
+Answer: B
+Page 105
+
+## Page 106
+Neonatology
+AMNIOTIC BAND SYNDROME 01.37.38
+Fibrous bands from the amniotic sac constrict the body parts of a developing fetus
+J
+Deformities, including constriction rings around digits or limbs & indentations/amputations
+NECROTISING ENTEROCOLITIS (NEC) 01:38:19
+¢ Important risk factors:
+o Prematurity
+o Use of formula feeding / Lack of breastfeeding
+« Stages of NEC (Bell's Staging)
+Ia Occult blood +ve in stool
+Ib Fresh blood in stool +ve
+Ila Pneumatosis intestinalis
+IIb Portal vein gas
+IIIa  Peritonitis
+IIIb = Pheumoperitoneum
+e Rx: —
+o Supportive + NPO and start IV fluids and IV antibiotics s + |
+o Supportive-O,/mechanical ventilation, blood products, lonotropes oo
+o IIIb-requires surgery ;
+NEONATAL JAUNDICE 143.46
+¢ Clinical Jaundice in newborns: Bilirubin level >5mg/dl
+PHYSIOLOGICAL JAUNDICE PATHOLOGICAL JAUNDICE
+Icterus never seen in the ist 24 hrs May appear on the ist 24 hrs
+Palms & soles are never yellow Palms & soles may be yellow
+Always Unconjugated May be conjugated or unconjugated
+Jaundice does not persist beyond 3 weeks May last longer
+Q.Choose the correct option. Physiological jaundice findings are:-
+A. Increased direct bilirubin, increased urobilinogen & increased urine bilirubin
+8. Increased direct bilirubin, decreased urobilinogen, decreased urine bilirubin
+C. Increased indirect bilirubin, & Increased urine bilirubin & decreased urobilinogen
+D. Increased indirect bilirubin, & increased urine urobilinogen & decreased urine bilirubin
+Answer: D
+Page 106
+
+## Page 107
+Neonatology
+© Inphysiological jaundice (a type of unconjugated hyperbilirubinemia):
+o Indirect (unconjugated) bilirubin is elevated because the liver is not yet fully processing it.
+o Urine bilirubin is absent (decreased/negative)
+o Urine urobilinogen increases because the liver eventually conjugates some bilirubin, which then enters the gut
+and is recycled.
+BREASTFEEDING JAUNDICE BREASTMILK JAUNDICE
+¢ Due to inadequate breastfeeding « Due to (d/t) substances in breast milk like pregnanediol & Free
+Fatty Acids that interfere with the conjugation of bilirubin
+¢ Breastfeeding is continued unless bilirubin levels are >20 mg/dl
+Etiology of unconjugated hyperbilirubinemia 01:47:34
+Increased production of bilirubin Decreased Conjugation of Bilirubin
+Hemolytic Causes Non-hemolytic causes This primarily involves genetic
+deficiencies of the UDPGT
+enzyme:
+
+« Rh or ABO incompatibility (Erythroblastosis * Cephalhematoma © Crigler-Najjar Syndrome:
+fetalis)- In severe cases, Hydrops fetalis « Polycythemia Type I: Complete deficiency of
+(Immune Hydrops) the UDPGT enzyme.
+
+¢ Thalassemia Type II: Partial deficiency of
+
+«© G6PD deficiency the UDPGT enzyme.
+
+« Hereditary Spherocytosis ¢ Gilbert Syndrome
+
+Q.Causes of non-immune hydrops fetalis are all EXCEPT:
+A. ABO incompatibility
+B. Congestive cardiac failure
+C. Parvovirus infection
+D. Chromosomal anomalies
+Answer:A
+Etiology of non-immune hydrops fetalis 01:51:05
+¢ Anemia: Alpha-thalassemia
+¢ Bone: OI (Osteogenesis Imperfecta), skeletal dysplasia
+¢ CNS: NTD (Neural Tube Defects)
+© Cardiac: HLHS (Hypoplastic Left Heart Syndrome), Congenital heart block, CCF
+¢ Flow-related: Twin-twin transfusion
+* Genetic causes: Trisomy 13, 18,21; Noonan
+¢ Hepatic causes: Congenital hepatic Fibrosis
+¢ Infections: Toxo, Rubella, CMV, Parvovirus
+¢ Inborn Errors of Metabolism: Gaucher, Niemann-Pick Disease, MPS (Mucopolysaccharidosis)
+Kidney: Congenital Nephrotic Syndrome
+Page 107
+
+## Page 108
+Neonatology
+Conjugated bilirubinemia 01:52:35,
+¢ Criteria: Unconjugated Bilirubin>2mg/dl or >20% of total bilirubin
+¢ Non-obstructive Infection
+o Urinary Tract Infection
+o Metabolic-
+— Alpha1-AT deficiency
+— Cystic Fibrosis
+> Galactosemia
+~ Idiopathic Neonatal Hepatitis
+¢ Obstructive
+o Intrahepatic
+~ Congenital Hepatic Fibrosis
+> Caroli's disease
+~ Progressive Familial Intrahepatic Cholestasis
+~ Dubin-Johnson syndrome
+~ Rotor syndrome
+o Extrahepatic
+~ Extrahepatic Biliary Atresia
+Biliary atresia
+¢ Screening test for EHBA: HIDA Scan/ Hepatic Scintigraphy
+¢ Surgery: Kasai procedure
+¢ Poor prognosis if done>8 wkage
+¢ Most common indication for liver transplantation in children- Biliary atresia
+Modified kramer's rule 01:55:23
+¢ Cephalo-caudal progression
+BODY REGION LEMON YELLOW (Mild)-mg/dl ORANGE YELLOW-mg/dl 57 maid
+Face 5-7 7-9 7-9 maid
+Chest 7-9 9-11
+9-11 mg/dl
+Lower abdomen & thigh 9-11 13-15
+Arms & legs 11-13 15-17 11-13 mgldl
+Palms & Soles 13-15 >17 215 mg/d
+Cns manifestations Mealfied Krammers rue
+¢ Hyperbilirubinemia: Kernicterus
+Part of the brain MC (most commonly) involved: Basal ganglia
+© Type of Cerebral palsy seen: Extrapyramidal type
+¢ Features of acute Bilirubin Encephalopathy:
+o Early: Poor feeding, Lethargy, Hypotonia
+© Late: Seizures, Shrill cry, Hypertonia (Opisthotonic posturing)
+¢ Features of chronic Bilirubin Encephalopathy:
+o SNHL (Sensorineural hearing loss)
+o Athetosis
+o Intellectual Disability
+Page 108
+
+## Page 109
+Neonatology
+o Upward gaze palsy
+o Dental enamel changes
+Rx of neonatal jaundice
+¢ Phototherapy
+¢ Exchange transfusion
+« IVIg
+Phototherapy
+« Most effective wavelength: 450-460 nm
+¢ Most important mechanism: Structural isomerization (Bilirubin > Lumirubin)
+« Woys to increase the effectiveness of Phototherapy:
+o Decrease the distance between the baby & Phototherapy unit
+o More Surface area exposed
+o LED lamps
+¢ When to start phototherapy- Otherwise well-termneonate
+AGE PHOTOTHERAPY CUT OFF (MG/DL) EXCHANGE TRANSFUSION CUT OFF
+24-48 hrs. 215 mg/dl 220 mg/dl
+48-72 hrs 218 mg/dl 225 mg/dl
+272 hrs. 220 mg/dl
+Preterm Neonates 1% of birthweight in grams. Phototherapy cut-off + 5.
+Example: For a 1200g baby >12 mg/d] Example: 12 + 5 = 17 mg/dl
+Adverse effects of phototherapy
+¢ Retinal toxicity
+* Gonadal toxicity/mutation defect
+¢ Dehydration
+¢ Watery diarrhea
+« Hypocalcemia
+© Impaired maternal-child bonding
+¢ Bronze baby syndrome
+Exchange transfusion
+¢ Indication of Exchange Transfusion ina baby with Rh incompatibility:
+© Cord blood bilirubin >5 mg/dl
+© Cord blood Hb<10g/dl
+o HCT<30
+Q. A term neonate, with a birth weight of 2700 g, who is otherwise well, and is exclusively breastfed, presents
+for routine evaluation. His total serum bilirubin is found to be 14mg/dl on day 3. What is the management?
+A. Phototherapy
+B. Exchange transfusion
+C. Stop breastfeeding for 2 days
+D. No active treatment required
+Answer: D
+Page 109
+
+## Page 110
+Systemic Pediatrics Part 1
+10. SYSTEMIC PEDIATRICS PART 1
+PEDIATRIC CARDIOLOGY 00:00:24
+Fetal Circulation 00:00:30
+Placenta INICET 2020
+J
+Umbilical cord
+(2 Arteries + 1 Vein)
+J
+Portal vein
+J
+Ductus venosus
+J
+IVC
+J
+Right atrium = — Right ventricle
+J J
+Foramen Pulmonary
+ovale artery
+J J
+Left atrium Ductus arteriosus
+J J
+Left ventricle Descending aorta
+J J
+Aorta Supplies all other organs
+J J
+Branches of arch of aorta Umbilical artery
+J J
+Supplies: Brain, Head, and neck Placenta
+U
+Percentage of oxygen saturation v7 = —]
+Umbilical vein 80% —
+Ive 70% (0 aS &S
+Left ventricle 65% _
+Right ventricle 55-60% ii
+Page 110
+
+## Page 111
+Systemic Pediatrics Part 1
+Structure In Fetal Circulation With Decreasing Oxygen Saturation
+Umbilical vein
+J
+Ductus venosus
+J
+Ive
+J
+Left ventricle
+t
+Ascending aorta
+J
+Descending aorta
+J
+Umbilical artery
+J
+sve
+Changes In Fetal Circulation After Birth INICET 2020
+« Lung become the source of oxygen
+« Pulmonary vascular resistance decreases — Pulmonary blood flow increases
+© Systemic vascular resistance increases
+¢ The foramen ovale closes
+« Ductus venosus closes
+« Ductus arteriosus closes
+o Functional closure > Immediately after birth
+o Anatomical closure — Day 10 to Day 21 of life
+Pressure In Different Chambers Of The Heart In Adult Circulation
+¢ Established by the age of — 2 to 3 weeks
+« Inthe presence of heart disease (like VSD or PDA) — 6 to 10 weeks
+Heart chambers Pressure (mm Hg)
+Right atrium 0-6
+Right ventricle 25
+e SBP 0-6
+« DBP
+Pulmonary artery 25
+e SBP 10
+« DBP
+Left atrium 6-10
+Page 111
+
+## Page 112
+Systemic Pediatrics Part 1
+Left ventricle 80-120
+¢ SBP 6-10
+« DBP
+Aorta 80-120
+« SBP 60-80
+« DBP
+Nada's Criteria INICET 2023
+« Used for the assessment of the presence of CHD
+Major criteria Minor criteria
+* Any diastolic murmur ¢ Systolic murmur < grade 3
+Systolic murmur 2 grade 3 ¢ Abnormal BP
+* Cyanosis « Abnormal S2
+¢ Heart failure « Abnormal ECG
+« Abnormal CXR
+CLASSIFICATION OF CHD 00:11:47
+¢ Left Right shunt (systemic — pulmonary circulation) INICET 2020
+© Acyanotic heart disease
++ ASD
+> VSD
+PDA
+¢ Right Left shunt
+o Eisenmenger syndrome — irreversible changes in pulmonary circulation
+o Tetralogy of Fallot
+¢ Complete mixing of blood of the left and right sides
+o Truncus arteriosus
+~ Pulmonary artery and the aorta arise froma single trunk
+o TAPVC
+~ SVC, IVC, and Pulmonary veins drain into the right atrium
+¢ Parallel circulation
+o TGA vu
+¢ Ductus dependent CHD
+o Ductus-dependent systemic circulation — Obstruction at the level of porta —p The
+systemic circulation RA LA
+~ Coarctation of aorta
+— Interrupted aorticarch RV Ww
+— Severe or Critical Aortic Stenosis
+o Ductus-dependent pulmonary circulation > Obstruction at the level of
+pulmonary circulation
+~ Severe pulmonary stenosis
+— Pulmonary atresia
+Page 112
+
+## Page 113
+Systemic Pediatrics Part 1
+— Severe ToF
+— Ebstein anomaly
+~ Tricuspid atresia
+Q. Increased pulmonary blood flow is seen in which of the following congenital heart diseases?
+a. Tetralogy of Fallot
+b. Ebstein anomaly
+c. Transposition of great arteries + Ventricular septal defect
+d. Tricuspid atresia
+Ans: ¢
+Tapve 00:18:03
+© Supracardiac NEET PG 2024, FIMGE 2020, INICET 2024
+o Complete mixing of the blood of both sides of the heart / , '
+o Alprostadil > PGE1 analogue is not useful ee
+o OnC€XR- Snow man or Figure of 8 appearance a
+¢ Infracardiac type .
+o Obstructive
+Q. Inwhich heart disease, all 4 chambers have equal Oxygen saturation? “ °
+Ans : TAPVC w
+Transposition Of Great Arteries 00:20:10
+¢ M/ccongenital heart disease in infancy
+© OnCXR- Egg on side appearance noe a
+© TGAwith intact ventricular septum
+o No communication between the systemic and pulmonary circulation 4
+o Medicalemergency 2
+o Treatment :
+— Balloon atrial septostomy / Rashkind procedure
+~ Alprostadil or PGE1 can be used
+— Definitive > Arterial switch operation / Jatene's repair
+Coarctation Of Aorta 00:21:23
+¢ Narrowing of aorta INICET 2022
+¢ Juxtaductal
+« Decreased blood flow to the lower limb presents as absent or feeble lower limb pulse
+* Clinical presentation a
+o Severe oe
+~ Present in the neonatal period ”
+— Heart failure with feeble or absent lower limb pulse
+o Moderate
+— Hypertension present
+o Mild :
+~ Intermittent claudication of the lower limb ‘
+* OnCXR :
+Page 113
+
+## Page 114
+Systemic Pediatrics Part 1
+o Notching of the inferior margins of rib > collaterals formed between the
+anterior and posterior intercostal arteries
+o Figure of 3 orE sign pre-and post-stenotic dilatation
+Ebstein Anomaly NEET PG 2021
+© Tricuspid valve is abnormal a ee oe a
+« Downward displacement of the tricuspid valve - _
+© Atrialization of Right ventricle ge eg a2 a wd os
+¢ Cardiomegaly — mainly the Right atrium aan : |
+© OnCXR- Box-shaped heart NY Ny WJ
+¢ OnECG— HimalayanP wave ANN USN. k ab 4
+: : 00:23:50
+Ventricular Septal Defect FMGE 2020
+¢ M/c CHD inchildren
+¢ M/c Congenital acyanotic heart disease in children
+¢ M/c Congenital heart disease affected by Infective Endocarditis
+¢ Part of the ventricular septum most commonly involved > Membranous
+¢ Hemodynamics
+o Abnormal Communication betweenLV and RV
+© Blood flow from LV > RV
+o More pressure gradient during Systole
+* Clinical presentation
+o Presents around the age of 6-10 weeks RA A
+o Pan-systolic murmur
+o Tachypnea RV
+© Tachycardia W
+o Recurrent respiratory tract infection Right Let
+© Heart failure — failure to thrive
+o Enlargement of LA andLV
+e OnCXR
+© Cardiomegaly with LV type Apex
+* OnECG
+o Left axis deviation
+o Features of LVH NEET PG 2024
++ Management INICET 2024
+Medical Surgical
+* Treatment of heart failure * Closure of VSD before puberty
+o Frusemide * Indication
+o Enalapril o Refractory heart failure
+o Digoxin o Op: Qs>2:1
+* Treatment of LRTI
+¢ Nutritional rehabilitation
+Page 114
+
+## Page 115
+Systemic Pediatrics Part 1
+© Complication of VSD NEET PG 2024
+o Infective endocarditis INICET 2024
++ VSD +Fever
+o Eisenmenger syndrome
++ VSD +Cyanosis + Clubbing
+Atrial Septal Defect 00:28:35
+¢ Hemodynamics NEET PG 2024
+o Abnormal Communication betweenLA and RA FiNeGe0G0, 6065
+INICET 2024
+o Blood flow fromLA >RA
+o Nopressure gradient — Silent Shunt inASD
+o Wide fixed split of S2
+© Types
+o Ostium primum — Lower part of the septum involved
+o Ostium secundum — Upper part of the septum involved
+¢ OnECG
+o Ostium primum — Left axis deviation mA ‘A
+o Ostium secundum — Right axis deviation
+¢ Clinical presentation RV
+o Asymptomatic throughout life W
+o Severe ASD > Similar to VSD
+Patent Ductus Arteriosus 00:30:25
+ Ductus arteriosus ein
+o Connects the pulmonary artery to the aorta (distal to the origin of Se
+the left subclavian artery ) Aorta | Pulm.A
+¢ Factors predisposing to PDA RA tA
+o Hypoxia
+o Prematurity Ry w
+* Clinical presentation
+o More pressure difference between the aorta and pulmonary artery during both systole and diastole
+— Continuous machinery murmur
+o Recurrent respiratory infection
+o Heart failure — Failure to thrive
+o InPreterm: presents during the ist week of life with heart failure, bounding pulses
+o InTerm: presents during 6-8weeks of life, like VSD
+* Management
+o Drugof choice for medical closure of PDA in preterm neonates — PG inhibitors
+— Ibuprofen vu
+— Indomethacin Ye
+— Paracetamol Aorta —p| Puma
+RA LA
+Differential Cyanosis
+¢ SeeninPDAwithreversal of the shunt RV lv
+o Nocyanosis in the upper limb
+Page 115
+
+## Page 116
+Systemic Pediatrics Part 1
+© Cyanosis is present in the lower limb
+Tetralogy Of Fallot 00:34:48
+¢ Components INICET 2020
+o Large VSD
+© Pulmonary stenosis
+o Overriding of aorta RA La
+o RVH
+¢ Clinical presentation
+o Cyanosis RV Lv
+o Clubbing
+o Polycythemia
+o Ejection systolic murmur — Pulmonary area
+o Single heart sound — because P2 is soft and inaudible
+‘Severe Severe Less blood __, { More
+TOF PS going to cyanosis
+| lungs
+Less blood
+crosses pulmonary,
+Less murmur
+¢ OnCXR NEETPG 2021
+o Boot-shaped heart
+o Apex upturned and formed by the right ventricle
+o Pulmonary oligemia
+© Cyanotic spell “
+o IncreasedR->Lshunt due to:
+— Pulmonary infundibular spasm — increased right-sided pressure
+— Systemic vasodilation > decreased left-sided pressure
+© Clinical features
+— Severe hypoxia
+— Hypercarbia
+~ Acidosis
+— Murmur decreased or absent
+o Respiratory centre inthe brainis stimulated > Hyperpnea—>R >L shunt
+o Management
+— Oxygen
+— Inj. Sodium Bicarbonate
+— Inj.Morphine — depress respiratory centre
+Page 116
+
+## Page 117
+‘Systemic Pediatrics Part 1
+— Increasing systemic vascular resistance
+— a agonist — Phenylephrine
+— Bblockers — Propanolol
+- Ketamine
+— Squatting position
+~» Knee chest position NEET PG 2021
+~ Shunt surgeries FMGE 2024, 2025
+INICET 2020, 2021, 2022, 2024, 2025
+Name of the shunt surgery Pulmonary artery is connected to
+Blalock- Taussig surgery Subclavian artery
+Waterson's shunt Ascending aorta
+Pott's shunt Descending aorta
+ACUTE RHEUMATIC FEVER 00:41:13
+¢ High-risk countries > India EET P6202
+. . . FMGE 2024
+o AcuteRheumatic fever Incidence > >2/1 lakh school-going children
+o Rheumatic heart disease Prevalence > 21/1000 population
+Major criteria Minor criteria Essential criteria
+ Clinical/subclinical Carditis e Fever « Any evidence of streptococcal
+¢ Polyarthritis / Monoarthritis/ ¢ Monoarthalgia infection
+Polyarthalgia « Elevated CRP/ESR o ASOtitre
+* Chorea Prolonged PR interval on ECG o Throat swab
+« Erythemamarginatum o Rapid antigen detection test
+¢ Subcutaneous nodule (extensor orculture
+surfaces)
+¢ Forinitial diagnosis
+o 2 Major or 1 Major + 2Minor + essential criteria
+¢ For the diagnosis of recurrence
+0 2 Major or 1 Major + 2Minor + essential criteria or 3 Minor
+¢ Management
+o Inj.Benzathine Penicillin
+o Aspirin: High dose > Low dose
+o Steroids Moderate to severe carditis
+o Diuretics, Bedrest > CCF
+¢ Secondary prophylaxis — Inj.Benzathine Penicillinevery 3 to 4 weeks IM
+o <27kg— 6lakh IU
+© »27kg— 12lakhIU (OR)1.2 million IU
+© Allergic to penicillin Azithromycin or Sulfadiazine
+o Duration— Whichever is later
+Page 117
+
+## Page 118
+Systemic Pediatrics Part 1
+Clinical presentation Fornext___yrs Till the age of (AHA) Till the age of (WHO)
+Without carditis 5 ai 18
+With carditis but no residual 10 ai 25
+heart disease
+With residual heart disease 10 40 40
+Important Information
+¢ Tricuspid atresia Cyanotic Congenital heart disease with left axis deviation
+MATERNAL DRUG AND ITS EFFECT ON FETUS 00:48:24
+Maternal drug Defect in child
+Lithium Ebstein anomaly
+ACE inhibitors Renal failure, oligohydramnios, pulmonary hypoplasia
+Carbamazepine Neural tube defect
+Carbimazole Cutis aplasia, Omphalocele, choanal atresia
+Warfarin Nasal hypoplasia, Epiphyseal stripping, limb defects
+Phenytoin Cleft lip/palate, dysmorphism, microcephaly, growth
+restriction
+Thalidomide Phacomelia
+PYQ 00:50:22
+Q.What is the earliest time of surgery in cleft lip?
+a. 3 months 5
+b.6 months aoe
+c.lyear :
+d. 18 months P
+Ans: @ = -
+Time for surgery
+¢ Cleft clip— 3 to6 months of age
+* Cleft palate 9 to 12 months of age
+Page 118
+
+## Page 119
+‘Systemic Pediatrics Part 2
+11. SYSTEMIC PEDIATRICS PART 2
+PEDIATRIC NEPHROLOGY 00.00.21
+Nephrotic Syndrome 00.00.30
+* Massive proteinuria NEET PG 2021
+o Early morning single spot urine sample
+o Urine protein: Urine creatinine >2
+o Urine proteinz3+— Dipstickmethod
+© Hypoalbuminemia
+¢ Generalizededema
+© Hyperlipidemia
+« M/ccause of Nephrotic syndrome in children: Minimal change disease
+o Light microscopy > no changes detected
+o Electronmicroscopy — ef facement of the podocytes
+Drug of Choice For Nephrotic Syndrome arti eh
+¢ ist episode — Oral prednisolone
+2mg/kg/day for 6weeks (Maximum: 60mg/day)
++
+1.5mg/kg alternate days for 6weeks
+o High protein diet
+o Salt-restricted diet
+o Preventing infections — administering Pneumococcal polysaccharide and Influenza vaccine
+¢ Relapse — Urine protein: Urine creatinine 22 for 3 consecutive days ina child who is a K/C/O nephrotic syndrome,
+who was in remission
+o Oral prednisolone
+2mg/kg/day daily till remission
+Y
+1.5mg/kg alternate days for 4weeks
+Terminology Definition Management
+Steroid-dependent ¢ Relapse happens on « Low-dose alternate-day steroid for 9-18 months
+nephrotic syndrome alternate days of steroids o S/E of steroid
+or - Prone to infection
+¢ Within 15days of stopping - Cushing syndrome
+steroids - Obesity
+- Cataract
+- Hyperglycemia
+- Hypertension
+- Osteoporosis
+- Psychotic changes
+Page 119
+
+## Page 120
+‘Systemic Pediatrics Part 2
+¢ Oral levamisole
+¢ Oral cyclophosphamide
+¢ Mycophenolate Mofetil
+Frequently relapsing « 2 or more relapses in first
+nephrotic syndrome 6months or
+¢ 4 or more relapses in lyears
+Steroid-resistant + Absence of remission ¢ Calcineurin inhibitors
+nephrotic syndrome despite 4weeks of daily o Cyclosporine
+steroids ( 2mg/kg/day ) © Tacrolimus
+¢ Rituximab (anti-CD20)
+
+Q. A 12-year-old child presents with generalized edema. Urinalysis shows 3+ proteinuria, and 24-hr urine protein is
+more than 3.5g/day. There is no hypertension or hematuria. Serum albumin is low. Kidney biopsy shows segmental
+sclerosis and hyalinosis. The child shows no response to steroids. What is the most likely diagnosis?
+
+A. Minimal change disease
+
+B. Focal segmental glomerulosclerosis
+
+C. Membranous glomerulopathy
+
+D. Iga nephropathy
+
+Answer: B
+
+¢ Thechildhas steroid-resistant nephrotic syndrome
+
+Indications Of A Kidney Biopsy In Nephrotic Syndrome
+
+* Age of onset<lyear or >10year
+
+¢ Hypertension
+
+¢ Hematuria
+
+* Azotemia— Deranged urea and creatinine levels
+
+¢ Steroid-resistant nephrotic syndrome
+
+¢ Before starting calcineurin inhibitor — because calcineurin inhibitors are nephrotoxic
+o Thestatus of kidney should be checked before starting the calcineurin inhibitor and after 2 years
+
+Nephritic Syndrome 00.16.04
+
+¢ M/ccause in children— Post-streptococcal glomerulonephritis
+
+¢ Agegroup— 5-12 years
+
+Clinical features
+© Oliguria
+o Hypertension
+o Edema (less than nephrotic syndrome)
+
+o Colacolouredurine
+o H/0 preceding streptococcal sore throat or skin infection
+
+¢ Investigations
+o Nephritic range proteinuria
+o Urine protein: Urine creatinine 0.2 - 2
+
+Page 120
+
+## Page 121
+‘Systemic Pediatrics Part 2
+— Urine protein 1+ or 2+— Dipstick method
+o ASOtitres elevated
+o Anti-DNAse B+ in the presence of skin infection
+© C3 level low
+~ Gets normalized by 6 - 8weeks of onset of infection
+— If not normalized — Kidney biopsy
+o Hematuria, RBC casts, Granular casts, Active sediments
+Important Information
+¢ Hematuria begins
+o 2-3 weeks after URI PSGN
+o 2-3days after URI > IgA nephropathy
+¢ Treatment
+o Supportive treatment
+— Low salt diet
+— Antihypertensive
+o Monitor kidney function
+QA 3-year-old child with diarrhea presents with a history of epistaxis and not passing urine for the last 12 hours.
+The child is irritable, and there are petechial spots all over the body. His serum urea is 240mg/dl, and creatinine
+is 2.8mg/dl. His Hb is 5g/dl, TLC is 10,800cells/mm’ and platelet count is 36,000cells mm’. The peripheral smear
+shows the following picture. What is the probable diagnosis?
+Answer: HUS
+Hemolytic Uremic Syndrome 00.2157
+¢ Triad
+o Microangiopathic hemolytic anemia
+o Thrombocytopenia w eNx
+o AKI 8 {09,00 0.2%, ©
+* Classification i Bo% ° eee of
+© Classical HUS: Follows diarrhoea/dysentery > called D+HUS > dw e 3° °
+— E.coli > produce shiga toxin 80 - of” per Schistocyte
+~ Shigella hae : ‘ e s $59 4
+— Pneumococcal
+o Atypical HUS
+~ Defect in alternate complement pathway
+« Peripheral blood smear
+o Schistocyte
+« Management
+o Supportive treatment
+~ Renal replacement therapy — Dialysis ( Hemodialysis/Peritoneal dialysis )
+o Atypical HUS
+~ Plasma exchangers
+Page 121
+
+## Page 122
+‘Systemic Pediatrics Part 2
+— Immunomodulators > Steroids, azathioprine
+~ New drugsa Eculizumab - targets terminal portion of the complement
+QA 2year old child presented witha history of diarrhea, now comes with anemia, thrombocytopenia, and hematuria.
+What is the most common organism likely causing this?
+A. E.coli 0157: H7
+B. Salmonella
+C. Shigella
+D. Yersinia
+Answer: A
+Kdigo Staging For Acute Kidney Injury ( Aki) In Children FMGE 2020
+Stage Serum Creatinine Urine Output
+(Normal: > 1ml/kg/hr)
+Stagei « Rise in serum creatinine by >50% within 7days 0.5 - 1 ml/kg/hr
+« Rise in serum creatine >0.3mg/dL within 48hrs
+Stage2 «¢ Rise in serum creatinine by >100% 0.3 - 0.5 ml/kg/hr
+Stage 3 Rise in serum creatinine by >200% <0.3 ml/kg/hr or Anuria for >12hrs
+« Serum creatinine >4mg/dL
+« Treatment
+o Renal replacement therapy Dialysis (Hemodialysis / Peritoneal dialysis )
+0 Sick child with shock —» Continuous renal replacement
+« Schwartz formula for calculating estimated Glomerular Filtration Rate
+o Usedin AKI and CKD
+o Formula
+0.413 X Height (cm)
+eGFR = ———————.
+Serum creatinine (mg/dL)
+© Unit > ml/min/1.73 m’
++ Eg Ht=100cm, S.creatinine = img/dl
+4
+eGFR = 04 X 100 * 100 = 40 ml/min/1.73 m’
+o Normal GFR in children>90
+Q.A 5year old child with chronic kidney disease presents with bow legs. Laboratory investigations reveal serum
+calcium: 8.9mg/dL, serum phosphat: 6.9mg/dL, alkaline phosphatase: elevated, 25(OH) Vitamin D: low. What is
+the most appropriate next step in management?
+A. Calcium supplementation +Phosphate binder
+B. Hemodialysis
+C. Oral calcium + Vitamin D3
+D.Growth hormone therapy
+Answer: A
+Page 122
+
+## Page 123
+‘Systemic Pediatrics Part 2
+Q.A 6month old male infant is brought witha history of recurrent urinary tract infection and straining while passing
+urine. MCU image is shown alongside. What is the probable diagnosis?
+Posterior urethral valve
+¢ M/ccause of lower urinary tract obstruction in males
+¢ MCU Distended bladder & dilated posterior urethra
+¢ USGabdomenand pelvis — keyhole sign
+¢ Leads to bilateral hydronephrosis & deranged kidney function
+¢ Management > relieve the obstruction
+o Endoscopic fulguration of the posterior urethral valve
+o Opensurgery
+Q. Regarding urinary tract infection in children, all of the following are correct, except?
+A. Most common cause is Streptococcus pneumoniae
+B. Bladder and Bowel dysfunction increases the risk of UTI
+C. Allchildren with recurrent UTI should get MCU
+D. Ultrasound abdomen must be done inall children with urinary tract infection
+Answer: A
+Q. A child with a History of recurrent UTI presented to OPD.X ray finding is given below. What is the probable
+diagnosis?
+A. Vesico-ureteric reflux
+B. Bladder diverticulum
+C.Ectopic kidney
+D. Vesico-coli fistula
+Answer: A
+¢ Indications for antibiotic prophylaxis in VUR
+o Children< 1 year with febrile UTI
+o Recurrent UTI
+© Associated with bowel and bladder dysfunction
+o Severe VUR > Grade 3,4 and5
+¢ Surgery Ureteric Re-implantation
+Potter's Syndrome 00:36:30
+¢ Cause: B/L autosomal recessive PCKD or
+severe renal congenital malfunction
+B/L renal agenesis or dysfunction
++
+Fetal urine decreased
+‘
+Oligohydramnios
+i
+Page 123
+
+## Page 124
+Systemic Pediatrics Part 2
+Pulmonary hypoplasia
+L
+Death
+FACIAL DYSMORPHISM
+¢ Flat facies y om
+¢ Depressed nasal bridges G SG ;
+¢ Washerman's hand C f
+Q. Which is the neonatal anomaly shown in the image?
+A.Omphalocele
+B.Gastroschisis
+CPatent Vitello intestinal duct
+D.Exstrophy bladder
+Answer: BD
+¢ Defect in the anterior abdominal wall
+¢ Theanterior wall of the bladder is missing
+¢ The mucosaof the posterior bladder wall is seen
+Renal Tubular Acidosis 00,39.22
+« Non-aniongap metabolic acidosis
+o Another cause of Non- anion gap metabolic acidosis > Diarrhoea
+¢ Arise from renal tubular impairment
+¢ Normal GFR
+o Serum ureaand creatinine are normal
+° Types
+Features Type 1 Type 2 Type 4
+(Distal RTA) (Proximal RTA) (Hyperkalemic)
+Basic defect 4H secretion in the distal | HCO3 reabsorption in 4 Aldosterone effect in
+tubule proximal tubule cortical collecting duct
+Serum kK’ v ‘ t
+Associations ° SLE « Fanconi syndrome © Drugs like ACE
+© Drugs like 0 Global proximal inhibitors
+Amphotericin B tubule dysfunction « CAH: 21-hydroxylase
+o Defect inabsorption deficiency
+
+of albumin, amino
+
+acids, phosphate,
+
+and bicarbonates
+
+¢ Wilson disease
+Page 124
+
+## Page 125
+‘Systemic Pediatrics Part 2
+Renal stones Common Rare No
+(nephrolithiasis,
+nephrocalcinosis )
+Bone disease Rickets Rickets (Fanconi) No
+Q.Allare true about Renal Tubular Acidosis in children except?
+A. Rickets and phosphaturiaare seen in Fanconi syndrome.
+B. Hypokalemia is seen in type 4RTA
+C.RTA-2 has abnormal bicarbonate excretion
+D. Type 4 is aldosterone deficiency
+Answer: B
+PAEDIATRIC NEUROLOGY 00.44.33
+Neural Tube Defects 00.44.37
+* M/ccongenital abnormality of the neurologic system in children
+© Multifactorial
+¢ Antenatal markers
+o Maternal serum Alpha-fetoprotein (AFP): Most sensitive test
+o Amniotic fluid acetylcholinesterase level: Most specific confirmatory test
+o Bestscreeningtime—> 16-i8weeks
+o Antenatal USG
+Iniencephaly FMGE 2020
+* Anencephaly + Defect of the upper part of the cervical spine
+¢ Head is hyperextended
+¢ Absent neck
+¢ Incompatible with life
+Anencephaly ,
+* Occur due to defective closure of the anterior neuropore \
+¢ Anterior neuropore closes by Day 25 of life Ch pie hs
+¢ Scalpand cranial bones are absent 4 We
+¢ Thebrainis exposed to outside
+Craniorachischis
+¢ Entire spinal cord is exposed to the outside
+Q.Anencephaly occurs due to inability of the neural tube to close in intrauterine life at?
+A. 3rdweek
+B. 4thweek
+C.5thweek
+D. 2ndweek
+Answer: B
+Page 125
+
+## Page 126
+‘Systemic Pediatrics Part 2
+Myelomeningocele
+* Swelling in the lower part of the back ina child
+¢ Skin absent
+* Asac of meninges with aneural component is present »/
+¢ M/cinthe Lumbosacral region ~~
+« Associated with Arnold Chiari malformation type 2
+¢ Treatment — surgery
+« Incase of rupturedsac — surgery with culture of CSF
+¢ Prophylaxis of NTD NEET PG 2023
+o Dose of folic acid
+~ For all women of childbearing age -» 400mcg/0.4mg of folic acid per day
+~ For high-risk women — H/O previous child being born with NTD, women onantiepileptics  4000mcg/4ing
+of folic acid per day
+o Tobestarted at least 1 month before conception
+Hydrocephalus 00.50.08
+¢ Enlargement of the ventricles inside the brain
+« Dueto
+o Increased production
+o Impaired drainage of CSF
+¢ Etiology
+Communicating / Non - obstructive Non - Communicating /
+(All ventricles are uniformly enlarged) obstructive
+* Choroid plexus papilloma (Some ventricles are enlarged
+o Excess production of CSF and some are not enlarged)
+* Meningeal malignancy / e ICSOL (Tumor, mass, hematoma,
+metastasis abscess)
+o Decreased draining through « Arnold chiari malformation
+arachnoid villi o Herniation of cerebellar tonsil in
+e Post hemorrhagic -Post SAH foramen magnum
++ Achondroplasia « Aqueductal stenosis
+o Lateral and third ventricle
+Enlarged
+o Fourth veniricle remains normal
+¢ Dandy walker malformation
+o Fourth ventricle dilated
+o Cerebellar hypoplasia
+e Vein of galen malformation
+« Infection
+o Mumps, TB, Neurocysticercosis
+Page 126
+
+## Page 127
+‘Systemic Pediatrics Part 2
+Q.A7 year old male baby presents with tense bulging fontanelle, bounding pulse, and features S/O heart failure. On
+auscultation over the anterior fontanelle, a cranial bruit is heard. What is the probable diagnosis?
+Vein of Galen Malformation
+© Median prosencephalic veinof Markowsky is affected
+o Precursor of the vein of Galen
+© This malformation occurs around 11 - 13 weeks
+¢ Cerebralangiography — dilated vein seen posteriorly
+© Management of hydrocephalus
+o Medical management — decrease the intracranial pressure
+~ Acute LV Mannitol, 3% Hypertonic saline
+~ Chronic — Oral glycerol, Oral Acetazolamide
+o Surgical management
+~ V-P shunt/Ventriculoperitoneal shunt
+~ Treat the underlying cause
+Q.A child with hydrocephalus underwent V-P shunt. He developed fever and irritability. A dose of paracetamol was
+given. What should be the next step?
+A. Blood culture with CSF culture via LP
+B. Blood culture with CSF culture via shunt
+C. Radionuclide scan
+D. Imaging
+Answer: B
+© Shunt infection— M/c cause is Coagulase negative staphylococcus aureus (CONS)
+Febrile Seizures 00.57.03
+« M/ccause of seizure inunder 5 children FMGE 2022, INICET 2022
+Seizure ina child between 6 months - 5 years of age with significant fever ( Temp 2100.4°F ) without any evidence
+of CNS infection
+© Typesof febrile seizures NEET PG 2025
+Simple febrile seizure Complex febrile seizure
+« GTCS * Focal
+« <15min « 215min
+« Single episodes during a fever episode ¢ Recurrent episode
+¢ No long-term antiepileptics required ¢ Start intermittent Clobazam prophylaxis
+o Start Clobazam during first three days of the next
+fever cycle
+¢ Management of febrile seizure:
+o min
+~ Left lateral position / Recovery position
+— NPO
+o >5imin
+Page 127
+
+## Page 128
+‘Systemic Pediatrics Part 2
+~ Home > Rectal Diazepam or Rectal / Nasal Midazolam
+~ Hospital Status epilepticus guidelines
+¢ Factors increasing recurrence risk ina child with febrile seizures INICET 2021
+o Age< 18months
+o Durationof fever<thour
+o Temperature<39°F
+o Family H/O febrile seizure
+o Complex febrile seizure
+o Lowserum Na at presentation
+Risk factor for epilepsy in febrile seizures
+Risk factor Risk of epilepsy
+Simple febrile seizure 1%
+Complex febrile seizure 6%
+Fever for < ihr before seizure 11%
+Family H/O epilepsy 18%
+Focal seizures 29%
+Preexisting neurodevelopmental abnormalities 33%
+Q. Which of the following is not true about febrile seizure?
+A. 54% recurrence
+B. months - 5years
+C. Simple febrile seizure last <15minutes & tepisode in 24hour
+D.No need for long-term anti-epileptics in simple febrile seizures
+Answer: B
+Q.A 6year old child is brought to the emergency room with a generalized seizure following a high-grade fever. What
+is the first-line drug of choice for seizure control in his acute febrile setting?
+A Diazepam
+B.Valproate
+C.Fosphenytoin
+D.Ethosuximide
+Answer: A
+¢ Other short-acting drugs
+o Lorazepam
+o Midazolam
+Status Epilepticus 01.03.43
+¢ Seizures lasting for >5min
+¢ Any child presenting with ongoing seizures to a medical facility
+¢ Multiple episodes of seizures without gaining consciousness
+¢ Management:
+Page 128
+
+## Page 129
+‘Systemic Pediatrics Part 2
+Airway , Breathing , Circulation
+1
+IV/TIO access
+4
+IV Lorazepam , Midazolam , Diazepam
+L
+Rule out Hypoglycemia , Hypocalcemia
+t
+IV phenytoin or Fosphenytoin ( 20 mg/kg)
+7
+IV Valproate / Levetiracetam
+1
+IV Phenobarbitone
+Q.A Ymonth old infant presents with H/O salaam attacks daily, more frequent during morning hours. On taking a
+detailed history, the baby is also found to have developmental delay. His EEG picture is provided in the image.
+What is the probable diagnosis?
+Infantile spasm aN WA ai hy Ne ty Ny Wy i
+© Global developmental delay i iA N Nay Wy nt W va
+¢ Hypsarrhythmiaon EEG Ait a mh ANCE NG aii
+Sha | 1 Ray W PUMA MATa Ait BA
+© Treatment at mi, ey ah Wd ane He a
+© Inj, ACTH > DOC ri i VON it Hah i yea
+o Corticosteroids i SL CAMA CAI aL
+Q.A premorbidly developmentally normal, unimmunized child presents with gradually deteriorating performance in
+school and frequent falls. There is a past H/O measles during childhood. O/E the child has myoclonic jerks and
+EEG shows burst suppression. Diagnosis?
+Answer: SSPE - Subacute SclerosingPanencephalitis
+¢ Develops after 7 to 10years of measles infection
+Type of seizure Drug of choice
+Absence seizure ¢ India — Valproate
+* Vacant stare, blank-looking face, daydreaming « West — Ethosuximide
+« EEG — 3Hz spike and wave
+Juvenile myoclonic epilepsy ¢ Valproate
+West syndrome ¢ Inj.ACTH
+Infantile Spasm in Tuberous Sclerosis . Vigabatrin
+Status epilepticus . IV Lorazepam — phenytoin
+Q.A 7month old boy presents with H/O fever for 3days along with irritability, poor feeding, and 2 episodes of
+seizures. On examination, the baby has a tense, bulging fontanelle. What is the probable diagnosis?
+Answer: Acute Bacterial Meningitis
+Page 129
+
+## Page 130
+‘Systemic Pediatrics Part 2
+Acute Bacterial Meningitis 01.09.15,
+* Etiology
+o Children
+~ Streptococcus pneumoniae - M/c
+~ Neisseria meningitidis
+— Haemophilus influenzae
+o Neonates
+— Group B streptococcus
+~ Acinetobacter
+— Klebsiella
+~ Listeria
+* Clinical features
+o Young children — non-specific
+o Older children
+~ Headache
+— Irritability
+~ Seizures
+~ Photophobia
+¢ Examination findings
+o Neckrigidity
+o Meningeal sign
+~ Kernig sign Extension of knee when hip and knee are flexed causes pain
+~ Brudzinsky's sign— Flexion of neck causes involuntary hip flexion
+o Papilledema
+¢ Treatment
+o IVbroad-spectrum antibiotics
+o Guided therapy based on CSF study
+Guillain-Barre Syndrome o11147
+¢ Prsents with quadriplegia
+¢ Diagnostic criteria in children:
+Features required for diagnosis Features that strongly support diagnosis
+¢ Progressive weakness in > 1 limb (usually « Progression of symptoms over days to 4 weeks
+starts in the leg) « Relative symmetry of symptoms
+« Areflexia (or decreased tendon reflex) « Autonomic dysfunction
+in weak limbs ¢ Cranial nerve involvement
+« Mild sensory symptoms or signs
+« Absence of fever at the onset of neurological symptoms
+« NCV > Typical Electrophysiologic findings
+« CSF Study > Albumino-cytologic dissociation
+o High concentration of protein in CSF
+o Mononuclear cell counts <50/mm*
+Page 130
+
+## Page 131
+‘Systemic Pediatrics Part 2
+Q.Which of the following is not included in the criteria for diagnosing Guillain-Barré Syndrome (GBS) in children?
+A. Areflexia
+B. Albumino-cytologic dissociation in CSF
+C.IVIG or Plasmapheresis in refractory cases
+D. Weakness
+Answer: C
+Q.Tongue fasciculations are a feature of which among the following?
+A, Myasthenia gravis
+B. Spinal muscular atrophy
+C. Guillain-Barré Syndrome
+D. Duchenne's muscular dystrophy
+Answer: B
+Spinal Muscular Atrophy 0114.28
+* Autosomal recessive
+¢ Pathology:
+SMN 1 gene on Chr 5q13
+‘
+Homozygous deletion in survival motor neuron
+J
+Loss of motor neurons in the spinal cord
+
+Clinical presentation
+
+o Generalized hypotonia Floppy child (Frog-like posture )
+
+o Areflexia
+
+o Delayed motor milestone
+
+o Recurrent LRTI
+¢ Types
+
+o Type - fetal presentation, lethal
+
+o TypeII- Infant presentation, child cannot sit
+
+o TypeIII- children presentation, child cannot stand
+¢ Management
+
+o Nusinersen(Spinraza)— Intrathecal
+
+o Onasemnogene abeparvovec (Zolgensma) > IV
+
+~ Gene therapy
+
+o Risdiplam (Evrysdi)— Oral
+Brain Death in Children 01.16.43
+¢ Irreversible cessation of the function of entire brain, including the brainstem
+¢ Diagnosis
+
+o Demonstration of irreversible coma
+
+o Absence of brainstem reflexes
+
+Page 131
+
+## Page 132
+‘Systemic Pediatrics Part 2
+o Apnea
+« Finding should remain consistent, at least 2 times, 24-48 hours apart
+¢ Features incompatible with the diagnosis of brain death
+o Seizures
+o Decerebrate or Decorticate posturing
+o Motor response to painful stimuli
+QJ Identify the neurocutaneous syndrome in a family with the father as well as the son having features as shown in
+the image:
+Neurofibromatosis
+* Autosomal dominant FR eT  ”
+* Clinical presentation ¢ ae: S|
+o Caféau lait spots ae
+o Lisch nodules ; 7; & :
+o Axillary freckling nm bo b “
+o Neurofibroma coisas , al
+o Increased risk of tumor
+NEET PG 2019
+QA child with Intellectual disability and seizures has the following features, as shown in the image. What is the
+diagnosis?
+Tuberous sclerosis snagieenpeie
+¢ Autosomal dominant
+© Clinical presentation
+o Adenoma sebacum
+o Shagreen patch
+o Ashleaf macules Ash leaf macules
+MUSCULOSKELETAL DISORDERS IN CHILDREN 01.1922
+Q.A 4year old boy presents with difficulty in climbing stairs. There isa family history of similar illness in the child's
+maternal uncle. The child's CPK level is 12,400 U/L. What is the probable diagnosis?
+Answer: Duchenne muscular dystrophy
+Duchenne Muscular Dystrophy 01.20.14
+¢ X-linked recessive > Males are commonly affected NEET PG 2020, 2021
+¢ Mutation inthe Dystrophingene
+© Clinical presentation a. Q
+o Proximal muscle weakness > y > \\
+Difficulty in getting up from the : N
+position > Gower sign ¢ “= ’ \
+o Exaggerated lumbar lordosis eff ee, Ww 3
+o Pseudohypertrophy of calf muscles ¢ Ny - mf >
+o Valley sign— positive ‘££ yp =
+o Nonambulatory
+o Recurrent lower respiratory tract infection
+Page 132
+
+## Page 133
+‘Systemic Pediatrics Part 2
+o Becker's Muscular Dystrophy
+~ A variant of Duchenne muscular dystrophy
+— Present in later age group
+« Diagnosis
+o CPK>10,000 U/L
+o Muscle biopsy > Muscle degenerationand fatty deposition
+o Deficient Dystrophin gene staining
+o Genetic studies > MLPA (Multiplex ligation dependent probe amplification)
+* Management
+o Supportive — Physiotherapy
+o Alternate days steroids — slow down disease progression
+o Newer drugs
+~ Exon skipping antisense oligonucleotide
+- Exondys 51 (Eteplirsen)
+- Amondys 45 (Casimersen)
+- Vyondys 53 (Golodirsen)
+~ Gene therapy > Elevidys
+~ Novel anti-inflammatory: Vamorolone, Givinostat
+Rickets 01.24.02
+¢ Adisease of growing bone FMGE 2020, 2021
+¢ Defective mineralization of the bony matrix
+© Child with SAM — Changes of rickets not seen
+e Etiology
+o Vitamin D deficiency/ Nutritional (M/c cause)
+o Calcium deficiency
+o Phosphate deficiency
+o Renal disease
+~ Renal Tubular Acidosis
+— CKD
+o Hypophosphatemic rickets
+~ X-linked dominant inheritence
+— PHEX gene is affected
+Vitamin D Metabolism Sunlight
+Dietary Vit D 7 dehydrocholesterol (skin)
+Cholecalcifero| p
+| 25 hydroxylase Liver oa
+VADR 1
+25 (OH) Cholecalciferol kidney
+. . ta Hydroxylase
+Active form of Vit D 1,25 (OH), cee Resistance «— VADR2
+Vit D atentor
+Ca & P absorption Feedback inhibition of PTH
+Page 133
+
+## Page 134
+‘Systemic Pediatrics Part 2
+« Vitamin D-Dependent Rickets
+o Typet
+~ Defect in the Liver and Kidney
+o Type2
+— Resistance at Vitamin D receptors
+Clinical features of Rickets
+Chest « Rachitric rosary
+¢ Harrison's sulcus
+Limbs ¢ Genu varum (bow legs)
+¢ Genu valgum (knock knees)
+« Wrist deformity
+¢ Wind-swept deformity > Genu varum in
+one leg and Genu valgum in another leg
+¢ Double malleoli
+Abdomen « Pot belly
+NEET PG 2023
+« Radiological features
+o Density of bone is decreased — Radiolucent
+o Cupping > Concavity
+o Fraying— Irregular border on
+o Splaying > widening of the ends of long bone swe ae
+o Following treatment with Vitamin D — white line of sing
+healing > appears after 6 to 8Sweeks ‘
+$.Ca  S.PO4 ALP 25(OH)Vit.D3 1,25(OH)2 Vit.D3 PTH Diagnosis
+NAL NAL t Y v t Nutritional vitamin deficiency
++ a t N + t VDDR - 1
+‘ 4 t N Mt t VDDR - 2
+N L t N N N/t —__ Hypophosphotemic rickets
+N/V t t N NA N/* Renal rickets due to CKD
+Q.A 6 year old female with joint deformities had received multiple courses of vitamin D with no improvement. Her
+lab values revealed: Serum calcium -9.5mg/dl, phosphorus -1.6mg/dl, Alkaline phosphatase -814IU/L, with
+normal serum parathormone and vitamin D3, and normal serum creatinine. What is the probable diagnosis?
+A. Vitamin D Dependent Rickets 1
+B. Vitamin D Dependent Rickets 2
+C. Hypophosphatemic rickets
+D. Chronic renal failure
+Answer: C
+Page 134
+
+## Page 135
+‘Systemic Pediatrics Part 2
+Q.A lyear old exclusively cow milk-fed boy presented with crying with touching of limbs, gum bleeding, and inability
+to move the right lower limb. Probable diagnosis?
+Answer: Scurvy
+Scurvy 01.33.37
+Vitamin C deficiency
++
+Defective collagen synthesis
+v
+Blood vessel becomes fragile
+4
+Gum bleeding
+Subperiosteal haemorrhage in long bone —> painful limbs > Pseudoparalysis NEET PG 2021
+INICET 2020
+Clinical features: ie . xs
+© Scorbutic rosary — enlarged [SSE ad
+costochondral junction w
+o Gum bleeding } ae A
+o Painful swelling of the lower limb
+Important Information
+* Scorbuticrosary— sharp,angulated, and tender
+« Ricketic rosary > Rounded
+¢ Radiological features Pencll-thin cortex
+o Subperiosteal hemorrhage Subperiosteal hemorrhage
+o Pencil-thincortex
+o Wimberger sign — ring-shaped epiphysis Pelkan spur
+o White line of Frankel ‘Wimberger sign
+© Trummerfeld zone White line of Frankel
+o Pelkan spur
+Trummerfeld zone
+* Treatment
+o Ascorbic acid therapy
+QA 1i month old girl presented with pancytopenia and Hepatosplenomegaly. An Dare,
+X-ray of her limb showed the following picture. Diagnosis? *
+Sie *
+Answer: Osteopetrosis
+-
+« A/K/A marble bone disease eo ?
+¢ Defect inosteoclast leads to defective resorption of the bone 2
+o Foramina occluded — neurological features i)
+o Medullary cavity obscured — pancytopenia
+o Extramedullary hematopoiesis > Hepatosplenomegaly
+Page 135
+
+## Page 136
+‘Systemic Pediatrics Part 2
+¢ Radiological features
+o Increased density of bone
+o Bonewithin the bone appearance
+Q.A Baby was born with a limb defect shown in the picture below. There is a H/O
+Thalidomide ingestion by the mother during her pregnancy. Diagnosis?
+Answer: Phocomelia
+¢ Proximal limb defect
+QA 15 month old boy presented with multiple bony deformities and deafness. On enquiring, there was a recurrent
+H/O limb fracture following trivial trauma in the child. On close examination, the child has blue sclera. What is
+the probable diagnosis?
+Answer: Osteogenesis Imperfecta
+¢ A/K/A Brittle bone disease
+¢ Defect of TypeI collagen
+¢ Autosomal dominant
+© Triad .
+o Multiple bony deformities _
+o Deafness
+o Bluesclera
+¢ Treatment
+o Bisphosphonates
+Q.Multiple fracture detected in antenatal ultrasound scan. What could be the diagnosis?
+A. Achrondoplasia Femur
+B. Osteogenesis imperfecta a
+C. Marfan syndrome —
+D.Cretinism Humerus
+Answer: B af :
+QA Byear old girl presented with pain and swelling in the right knee for 3months. There is also a history of pain in
+the right eye on & of f. What is the probable diagnosis?
+Answer: JIA ( Juvenile Idiopathic Arthritis)
+Juvenile Idiopathic Arthritis 01,39.40
+* Diagnosis
+o Arthritis of Lor more joints
+o Lasting for at least 6weeks
+o Child< l6years of age
+« Types
+Page 136
+
+## Page 137
+‘Systemic Pediatrics Part 2
+© Oligoarticular JIA
+— <A joints are involved
+~ Associated with uveitis
+> M/C ingirls
+o Polyarticular JIA
+— 25 joints are involved
+o Systemiconset JIA
+~ Fever, Hepatosplenomegaly, Rash
+« Treatment
+o NSAIDs
+o Weekly Methotrexate and Folic acid therapy
+o Steroids
+Q. A Ayear girl presented with pain in the left knee and ankle, along with some swelling and restriction of
+movements. There isa history of fever and blood in stool 4weeks ago. Probable diagnosis?
+Answer: Reactive arthritis
+Reactive Arthritis 01.41.32
+¢ Joint inflammation due to sterile inflammation reaction following
+o Enteropathic infection
+~ Salmonella
+— Shigella
+~ Yersinia
+~ Campylobacter
+o Urogenital infection
+~ Chlamydia
+* Clinical presentation
+o Preceding H/O enteric or genitourinary infection 3days to 6weeks before joint symptoms
+o Fever, malaise, fatigue, sterile pyuria, conjunctivitis
+o Asymmetric oligoarthritis
+o Enthesitis
+o HLA B27 positive in most patients
+PAEDIATRIC ENDOCRINOLOGY 01.42.31
+Q.A5 year old boy presents with recurrent hypoglycemia, short stature, and micropenis. His bone age is found to be
+2.5years. His serum cortisol was low. What is the probable diagnosis?
+« Panhypopituitarism — short child (BA<CA) + hypothyroidism + hypoglycemia + hypogonadism
+B/D
+* GH deficiency Short child (BA<CA) + normal genitalia + normal glucose, thyroid, & cortisol
+¢ Craniopharyngioma — child with visual defects + short stature
+Page 137
+
+## Page 138
+‘Systemic Pediatrics Part 2
+Isolated GH Deficiency 01.45.09
+© Clinical features NEET PG 2021
+o Short stature with Bone age< chronological age
+o Normal birth weight andlength
+© Diagnosis + GH stimulation test (Dynamic test) — because GH is pulsatile
+o Doneusing — Insulin / Clonidine / Arginine
+o Cutoff GHlevel :<10ng/ml — GH deficiency
+¢ Similar clinical features, but level of Growth hormone is high & IGF-1 is low — GH Resistance
+¢ Treatment
+o Recombinant Inj.GH givenas Subcutaneous
+Q. A 12-year-old child presents with progressive enlargement of hands and feet, coarse facial features, prominent
+enlarged jaw, and frontal bossing. What is the most definitive test to confirm the diagnosis?
+A. Increased IGF-1
+B. Increased IGF-1 with oral glucose challenge test
+C. Increased GH
+D. Increased GH with oral glucose challenge test
+Answer: B
+Gigantism 01.48.44
++ Excess GH before epiphyseal closure Excess GH after epiphyseal closure —» Acromegaly
+© Screening test
+o IGF-ilevel Increased
+¢ Definitive test
+o Oral glucose tolerance test with GH measurement
+o Normally: Oral glucose — suppresses GH to <ing/ml
+o InGigantism / Acromegaly — GH fails to suppress
+Q.A 4month old male baby presents with puffy looking face, abdominal distention, umbilical hernia, constipation,
+and prolonged neonatal jaundice. There is also hoarse cry and hypotonia. What is the probable diagnosis?
+Answer: Congenital Hypothyroidism Crxc
+Congenital Hypothyroidism O15
+¢ M/ccause of congenital hypothyroidism — Thyroid Dysgenesis FMGE 2019
+« M/c cause of congenital hypothyroidism in a child with goitre > Thyroid Dyshormonogenesis
+¢ M/cpreventable cause of intellectual disability in children Hypothyroidism
+« Newbornscreening for Congenital Hypothyroidism can be done using > TSH NEET PG 2022, 2025
+: a FMGE 2020, 2024
+o TSH>20mIU/L > screening positive eeu pa
+Page 138
+
+## Page 139
+‘Systemic Pediatrics Part 2
+~ Cord blood after birth
+~ Dried blood spot fromheel prick > >48-72hrs after birth — to avoid TSH surge
+o The most sensitive is both T4and TSH
+Q.A neonate was found to have TSH >100mIU/L on day 4 of life.USG shows eutopic thyroid gland. What should be
+the next investigation?
+A. Urinary Iodine concentration
+B. TSH receptor antibody
+C. Thyroid nuclear scan
+D. Anti- TPO antibody
+Answer: C
+« Investigations
+o TSH
+TSH >20mIU/L
+Y
+Screening positive
+v
+Repeat the test or Repunch
+Y
+Recall the baby
+1
+Repeat on another sample
+Y
+T3,T4 - low
+TSH - High
+Y
+Congenital hypothyroidism
+o USG-Thyroid
+o I-123 or Tc-99m thyroid scan
+— of Thyroid gland
+Absent gland - Small gland - Enlarged gland Normal size
+Agenesis Dysgenesis
+Thyroid nuclear scan - Dyshormonogenesis
+T4 - low, TSH - High, thyroid gland is eutopic, and thyroid scan is normal
+\
+Possibility of temporary CAH
+a
+Reassessment should be done after the age of 3years after stopping treatment for 4weeks and repeating the
+thyroid function test
+Page 139
+
+## Page 140
+‘Systemic Pediatrics Part 2
+Disorders of Adrenal Gland 01.56.32
+« Adrenal cortex of the fetus releases:
+o Inearly pregnancy — cortisol
+o 2nd trimester > DHEA
+« M/ccause of Cushing syndrome in children
+o Latrogenic / Exogenous steroid
+* Clinical features of Cushing syndrome in children:
+o Obesity
+o Buffalo hump
+o Striae
+o Hypertension
+o Hyperglycemia
+o Moon facies
+o Cataract
+QA 10 day old baby is brought with severe dehydration. O/E the baby has ambiguous genitalia and feeble
+peripheral pulse. On investigation, there is metabolic acidosis, and serum Na level is 130meq/L and serum K'level
+is 7.2 meq/L. Possible diagnosis?
+Answer: CAH due to 21 a Hydroxylase deficiency
+Cholesterol
+| 17a-hydroxylase 17,20 Lyase
+Pregnenolone ———» 17 hydroxy pregnenolone —--—————» DHEA
+| 36-HSD |3e-sp | 39-HsD
+Progesterone” —‘17-OH progesterone ——-» Androstenedio]
+| 21-Hydroxylase | 21-Hydroxylase | 17B-HSD
+Deoxycorticosterone 11-Deoxycortisol Testosterone
+| 116-Hydroxylase | up Hydroxylase | Reduces Aromatase
+~ Cortisol Dihydrotestosterone —_ Estradiol
+Aldosterone
+Mineralocraticoids Glucocorticoid Sex steroid
+Congenital Adrenal Hyperplasia 01.58.30
+21 ahydroxylase deficiency
+¢ Clinical presentation
+o Low Aldosterone — dehydration and hyperkalemia
+o LowGlucocorticosteroids — shock
+o Increased testosterone
+— Female > virilization > Ambiguous genitalia
+~ Normal genitalia in males
+Page 140
+
+## Page 141
+‘Systemic Pediatrics Part 2
+© Investigations
+o Hyperkalemia
+o 17 OHprogesterone > elevated
+o Genetic analysis to demonstrate gene defect
+« Treatment
+o Hydrocortisone
+© Fludrocortisone
+o Pregnant womenwith H/O previous child with CAH
+— Antenatal Dexamethasone
+— Prenatal diagnosis
+o Extrasalt indiet
+11 6 Hydroxylase Deficiency
+© Clinical presentation
+o High deoxycorticosterone > has mineralocorticosteroid action > Hypertension
+o Low Glucocorticosteroids — shock
+o Increased testosterone
+~ Female — virilization—> Ambiguous genitalia
+3B HSD deficiency
+© Clinical presentation
+o Low Aldosterone — dehydration and hyperkalemia
+o LowGlucocorticosteroids — shock
+o Low testosterone
+~ Male > under virilized
+17 Hydroxylase deficiency
+* Clinical presentation
+o High Aldosterone — Hypertension
+o Low Glucocorticosteroids > shock
+o Low testosterone
+~ Male under virilized
+Ambiguous genitalia in female Under virilization in males
+Salt wasting present 21 a Hydroxylase deficiency 3 HSD deficiency
+Hypertension present 11 Hydroxylase deficiency 17 Hydroxylase deficiency
+Q.A 10 year old boy presents with SMR -5, BP -150/90mmHg with hyper-testosteronism, the enzyme deficient is
+A. 11 B Hydroxylase deficiency
+B. 216 Hydroxylase deficiency
+C.3 B Hydroxylase deficiency
+D. Cholesterol side chain cleavage enzyme deficiency
+Answer: A
+Page 141
+
+## Page 142
+‘Systemic Pediatrics Part 2
+
+Q.A 12 year old child presented with tachypnea and severe dehydration. He had a random blood glucose of
+
+550mg9/dl, and urine ketones are 3+. The blood gas showed pH 7.1, Bicarb of 7mmol/L. What is the appropriate
+
+management?
+A. Stabilize , NS 10ml/kg followed by insulin 0.1U/kg/hr
+B, Stabilize , NS 10m|/kg followed by insulin0.2U/kg/hr
+C. Stabilize ,NS 20mI/kg followed by insulin 0.1U/kg/hr
+D. Stabilize ,NS 20mI/kg followed by insulin 0.2U/kg/hr
+Answer: C
+Diabetic Ketoacidosis 02.05.08
+« Hyperglycemia (blood glucose >200mg/dl) NEET PG 2023
+« Venous pH <7.3 or serum bicarbonate <18mmol/L
+¢ Ketonemia (blood 6 Hydroxybutyrate23mmol/L or moderate or large Ketonuria (22+)
+Severity of Dka
+
+pH Bicarbonate Dehydration
+
+Severe 71 <Simmol/L Assume 10% dehydration
+Moderate 71-72 5-10 mmol/L Assume 7% dehydration
+Mild 72-73 10 - 18 mmol/L Assume 5% dehydration
+Treatment of Dka
+¢ IV fluid» NS in first hour
+
+o Mild 10mI/kg
+
+o Moderate/Severe— 20mI/kg
+¢ Insulin therapy + dehydration correction
+
+o Start insulin infusion 1 hour after initiation of LV fluid
+
+o Dose: 0.05 -0.1U/kg/hr of regular insulin
+
+o IVinsulinbolus should not be used at the start of therapy
+
+o Infusion tubing should be flushed with the insulin solution before administration
+
+Page 142
+

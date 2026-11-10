@@ -1,0 +1,17 @@
+[
+  {
+    "question_number": 3,
+    "source_page": 383,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 3,
+    "source_page": 419,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 4,
+    "source_page": 420,
+    "reason": "option boundaries ambiguous"
+  }
+]

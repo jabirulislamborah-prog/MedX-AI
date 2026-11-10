@@ -1,0 +1,5322 @@
+Radiology Rapid Revision study notes
+Source pages: 140
+Material: rapid revision
+PDF is not included. Selectable text is preserved; OCR was applied to pages with sparse text.
+
+## Page 1
+PREP XI RR
+S T U D Y   N O T E S
+RADIOLOGY
+12
+VIDEOS
+138
+PAGES
+P R E M I U M   S T U D Y   M A T E R I A L
+PREP XI RR
+APRIL 2026
+
+## Page 2
+INDEX
+Radiology
+#
+VIDEO / TOPIC
+PAGE
+RAPID REVISION
+1
+Basics of Radiology
+3 – 21
+2
+Respiratory Radiology
+22 – 34
+3
+CVS Radiology
+35 – 44
+4
+Neuroradiology
+45 – 60
+5
+Head and Neck Imaging
+61 – 66
+6
+Gastrointestinal Radiology
+67 – 78
+7
+Musculoskeletal Radiology
+79 – 94
+8
+Nuclear Medicine
+95 – 100
+9
+Hepatobiliary and Pancreas
+101 – 111
+10
+Urinary Tract Imaging
+112 – 124
+11
+OBGY and Breast Imaging
+125 – 134
+12
+Radiotherapy
+135 – 140
+Prep Xi RR
+
+## Page 3
+Basics of Radiology
+TYPES OF RADIATION 00:00:46
+© 2 types
+o Electromagnetic radiations
+o Particulate radiations
+Electromagnetic radiations Particulate radiations
+¢ Travelsas photons ¢ Ithas subatomic particle
+¢ Eg Light, X-rays, Gamma rays « Eg >a rays, Brays, neutrons
+o Light has no energy. As a result, penetration 0 arays: nucleus of helium — positively charged
+doesnot occur, and an image is not formed. o arays: electrons — negatively charged
+Damage And Penetration
+« Damage is inversely proportional to Penetration.
+1
+Damage « retration
+« Decreasing order of Penetration of various radiations
+o Gammarays>X rays> B rays >a rays
+« Decreasing order of Damage of various radiations
+© arays> Brays>X ray>Gammarays
+Important Information
+« USGand MRI have no radiation effect
+o USGuses sound waves
+o MRLuses radio waves
+¢ X-ray, CT, Fluoroscopy has radiation effect
+* Gamma rays used in nuclear medicine has radiation effect
+IMAGING MODALITIES 00:03:29
+X Ray / Radiography 00:03:50
+¢ AnX-ray tube produces X-rays i
+* Components of Xray tube yin
+o Cathode Itactsasafilamentandproduceselectrons .,,_—© 22) A > hence
+nme Cally
+o Anode
+¢ Composition
+© Cathode— Tungsten (W)+ Thorium aS
+o Anode Tungsten (W) +Rhenium
+Page 3
+
+## Page 4
+Basics of Radiology
+Thermionic Emission
+Filaments heated upto high temperature
+4‘
+Electrons are produced
++
+Hit the anode
+Y
+Kinetic energy of moving electrons converted.
+4
+1% of X-rays and 99% of heat are produced
+Mechanism
+¢ BasedonBremsstrahlung radiation / Braking radiation
+Electrons having energy move towards nucleus of anode, which is positively charged
+a
+Electrons hit and deflected from the anode.
+v
+Energy produced
+4
+X-rays are formed
+Fate Of X-Ray
+* X-ray comes out from X-ray tube, passes through the patient, and has the following fate:
+o X-ray with high energy — penetrates and forms images
+o X-ray with low energy > stays in the body and causes more damage
+o X-ray deviates likeascatter radiation > Compton effect
+Important Information
+* Photoelectric effect — Effect produced due to contrast
+Digital Radiography
+¢ X-ray film holder > holds the X-ray _~ F a
+* Component of X-ray film holder a= i MAN
+o Silver halide = _ H\
+o Silver bromide J
+¢ Advantages 4
+o Durationis fast
+o Communicationis possible
+o Picture archiving and communication system (PACS) i «|
+|
+Principles In X-Rays
+¢ Black and white principle: | me i]
+o Air— Image is black (maximum penetration) | i
+o Water — Image is grey
+o Bone Image is white (maximum attenuation) | r & Pai
+; ~
+Page 4
+
+## Page 5
+Basics of Radiology
+¢ Density is inversely proportional to Transmission.
+Density « ——! __
+Transmission
+ome ALUMI AUSUUUNY SSMU ULI LIU WU . } )
+sone
+eedo0 (| mm WU 5
+~ ~ ft
+« Decreasing order of Density
+o Metal> Bone > Water > Fat> Air
+« Decreasing order of Transmission of X-ray
+o Air>Fat> Water > Bone> Metal
+Ct (Computated Tomography) 00:12:08
+© 3DX-ray INICET May 2025
+« Parts a on
+o X-ray tube — Rotating _ vy,
+o Detector a a
+« CTwas invented by Godfrey Hounsfield _ yy
+« IOCinemergency conditions r
+¢ C/Tinpregnancy
+¢ Ltincludes Non-contrast CT and Contrast-enhanced CT
+NccT cECT
+Identification * Blood appears grey * Blood appears white because Iodinated
+contrast given is radiodense and appears
+white.
+f \
+, %
+‘ i *s 0
+' j \ « ]
+Page 5
+
+## Page 6
+Basics of Radiology
+Uses « Conditionswhere calcificationisseen » Anyspace-occupying lesions
+o Renal and ureteric stones * Infective and Inflammatory Pathology
+« Acute hemorrhage + RBC appears ¢ Contrast used — Iodinated (Iohexol)
+hyperdense o Lowosmolar
+o Head trauma o Non-ionic
+« Administered through the LV route
+« RFTisdone before giving contrast
+o Serum urea
+o Serum creatinine
+Hu Value INICET May 2024
+© Units inCT— HU units (Hounsfield units) calsun
+¢ Depends onthe electron density / Attenuation coefficient anon Fartao Wer 7750" 200-000 Meta1000+
+« Increased density > Increased HU value > appears white on CT
+© Positive HU value
+o Bone-»+1000 &% = Blog
+© Zero HUvalue— Water
+« Negative HU value
+o Air—-1000
+o Fat-»-50 to -100 ‘CT number ranges inHounsfield units (HU)
+Bone +1000
+White marter 120020
+Muscle +20t040
+Gray matter +30t040
+Homonthage +65%095
+CSF (water) 0
+Fat 2010-70
+Air 1000
+Structure HU value Appearance
+Bone +1000 White
+Hemorrhage +65 to +90 Not white as bone
+White matter Myelin +20 to +30
+Muscle +20 to +40
+Gray matter — cell body +30 to +40
+CSF (Water) 0 Dark
+Fat -30 to -70 Dirty black
+Air -1000 Jet black
+Page 6
+
+## Page 7
+Basics of Radiology
+Ct Findings
+Image Findings
+A. ¢ Metallic foreign bodies
+(2) o Appears white
+= o MRTisC/I
+\
+¢ Acute hemorrhage
+C © Appears white
+* Angiomyolipoma
+6 Xe o Fat deposition in kidney
+\ C3 o Appears black
+pace ¢ Pneumothorax
+e 9 o Air appears black
+Serene
+Magnetic Resonance Imaging (Mri) 00:23:44
+© Appears like a Tunnel FMGE June 2021
+¢ Strength of the magnet measured in Tesla INICET July 2021
+« Principle + Gyromagnetic properties of protons in the body
+© C/Lof MRI i
+o Pacemaker \
+o Aneurysm clip YS
+© Cochlear implant ” a 4
+o Metallic foreign bodies ey N
+¢ Bone cortex and fibrous tissue appear black in the MRI T2 sequence
+© Fat appears white in MRI ——
+* Sequence inMRI PN 7" TN
+© T1—> White matter white, Gray matter black, Fluid black / \ ~ = 2
+o T2->Fluid appears white | oe
+o FLAIR (Fluid attenuation inversion recovery) > White matter : \ ] \ ix j
+black, Gray matter black, Fluid black X Yo yy f
+© Incondition to find out edema, Flair sequence is used. ‘
+Page7
+
+## Page 8
+Basics of Radiology
+Usg 00:27:37
+Principle — Piezoelectric effect
+¢ Crystal material present is Lead zirconium titanate
+Electric signal
++
+Vibrates the crystal
+v
+Electric signal is converted to sound waves.
+J
+Enters the patient's body
++
+Sound waves converted back to electric signal.
++
+Image is formed
+¢ Noriskof radiations -
+* Sound is not audible because the frequency of sound is high le] Ic
+and is outside the audible range of the human ear. Hl
+es | I
+=
+Types Of Probes
+« Different-sized probes are present, which indicate different penetration into tissues.
+* Convex probe
+o Low frequency, High penetration
+o Usedinthe abdomen —
+¢ Linear probe “J
+o High frequency, Low penetration 7
+© Used inorgans like the breast and thyroid a = So
+¢ Probe used in cavities
+o TVS
+o TRUS
+Post Acoustic Shadow
+« Itappears black
+« Pathogenesis me
+Sound waves strike structures like stones, Bones,Air ¥ j
++
+Sound is not transmitted
++
+No echoes are produced
+4
+No signal is seen
+v
+Appears black
+¢ IOC for Gallstones USG
+Page
+
+## Page 9
+Basics of Radiology
+¢ IOC for Renal stones > NCCT
+Post Acoustic Enhancement
+¢ Itappears white
+* Pathogenesis
+Sound waves pass through Fluid
+Y
+Sound is transmitted more
+Echoes are produced
++ soon See
+Signals are seen : 4 - “ete ae
+Appears white
+Posterior acoustic enhancement seen in cystic lesions
+Modifications Of Usg
+USG M-mode USG DOPPLER
+« Assess the motionof structure ¢ Sound passes through the moving blood — cause
+« Used for moving structures like Diaphragm and __ shiftinthe frequency of sound
+Fetal cardiac activity * Color in the doppler produced indicates direction of
+blood
+¢ ist investigation in vascular pathology
+= i]
+| =
+fe Noah" Nt
+Investigations For Vascular Pathologies
+Vascular doppler CT Angiography MR Angiography DSA
+Radiation No Yes No Yes due to presence
+of Fluoroscopy
+Contrast No Todinated contrast No (vascular structure Iodinated contrast
+injected Intravenously identified through injected Intrarterially
+Time of flight
+sequence )
+Therapeutic No No No Yes , to remove
+advantages embolus
+Page
+
+## Page 10
+Basics of Radiology
+Images = a
+| ° \ Vote N
+= ROR ph ay
+i SEK £2, gay.
+Zz \ ek oP Whos |
+fo ey ia .¢ Kt i ae |
+SUMMARY OF INVESTIGATIONS 00:38:07
+Black White
+X ray Radiolucent Radio opaque
+cT Hypodense Hyperdense
+Us6 Hypoechoic Hyperechoic
+MRI Hypointense Hyperintense
+MRI sequence Fat
+e Whiteinboth Tiand T2 sequences
+Fluid
+«© WhiteinT2
+¢ Darkin Ti
+EQUIPMENT IDENTIFICATION 00:39:30
+Fluoroscopy ou F
+« VideoX-ray FS) i g , \
+« Includes 74 =\/ },
+o Barium studies- More radiation than X-ray | \@ am hi ei eee .
+o Carmusedin Orthopaedics OT | , ie i 2 ea
+o DSA : =
+Orthopantomography 7 bhi
+oe ne
+¢ Evaluates the temporomandibular joints ‘| ase OT ey
+« TM is best evaluated by MRI | 5 uss if
+« Panoramic radiography: Broad-view X-ray of the = : a wand q
+entire mouth, including both upper and lower jaws, 2 abs ‘
+teeth, and surrounding bone — -
+Mammography ‘
+¢ X-ray Breast with compression "
+¢ Used in females over 40 years with mass in the breast
+¢ Carcinoma hasa feature of microcalcifications, which appear white oo
+Page 10
+
+## Page 11
+Basics of Radiology
+© 3views A ye . y~
+© Cranio caudal ae) “ Rie
+° Mediolateral oo AR. ’ es (eee),
+o Mediolateral oblique > helps in visualization of the axilla ln ae |e Bayt = a
+wee 7 Se / ms £7
+Anatomy Of Breast
+* Young females — presence of gland in breast and appears white
+o Difficult to differentiate glandular breast from microcalcifications
+« Elder female — presence of fat and appears black
+Investigations In Various Breast Pathologies
+« Painless lump
+o Young female
+> Ist investigations in young female USG
+> IOC MRI
+o Elder female
+> Mammography
+¢ Breast abscess > USG
+* Acute mastitis
+¢ Breast implant > MRI
+« DCIS MRI
+IDENTIFYING INVESTIGATIONS 00:44:32
+Investigations Description
+cT * Bone is white
+* Bone marrow > contains fat appears black
+¢ Bone cortex — White
+10)
+’
+ae)
+MRI * Boneis black
+¢ Bone marrow — contains fat appears white
+* Bone cortex — black
+/ ]
+a
+\
+Page 11
+
+## Page 12
+Basics of Radiology
+PET CT ¢ Orange CT
+« Example of Hybrid / Fusion Imaging
+e PET—Nuclear medicine
+o Radiation from body
+¢ CTRadiodiagnosis
+o Radiation from the machine
+7
+Contrast - ———
+enhanced Bese aN
+Elastography * Measuresof strains
+¢ Unitis kPa
+¢ Tells about the fibrosis in the lesion
+¢ Used in thyroid nodules, Liver cirrhosis, and breast
+lumps
+Doppler * Unitsis cm/s ;: j
+=
+Pa FO PR, Yeni on
+FAST scan «_ Focused assessment sonography in trauma
+¢ Sites Ss \
+o Xiphisternum— Pericardium ‘< —
+o Right hypochondrium os 8 F ic}
+o Left hypochondrium , fle s , |
+o Pelvic area j a i Je (1) FF:
+¢ Detects free fluid in the dependent area K -
+Free fluid FAST positive — .
+o Patient stable—> CECT = / |
+o Patient unstable — Exploratory laparotomy ~or |
+Page 12
+
+## Page 13
+Basics of Radiology
+eFAST scan « Extended Focussed assessed sonography in trauma
+« Sites
+o Pericardium
+o Right upper quadrant
+o Left upper quadrant
+o Suprapubic area
+o Right anterior thoracic
+o Leftanterior thoracic
+« Detects pneumothorax and Hemothorax
+« Pneumothorax— Barcode sign is seen
+« Whole body CT Limbs are not included
+INVESTIGATIONS OF CHOICE 00:49:46
+General Principles
+Structure Investigations
+Air « CT-sappears black
+Fluid « USG~ appearsas Black
+Calcification ¢ CT- appears white
+Soft tissue (nerves, muscles, ligaments, IVD,and * MRI
+cartilage)
+Bone cortex «CT
+Bone marrow « MRI(STIR)
+Medical device position (eg, Pacemaker) « Xray
+Vascular pathologies ¢ ist Investigations is Doppler
+¢ Other investigations: CT/MRA and DSA
+Metallic foreign bodies e CT
+Gallstones « USG
+Renal stones « NCCT
+Regional Wise FMGE Jan 2024
+Structure Investigations
+Brain « MRI
+« Head injury > NCCT
+o Except DAL, where SWI MRTis done
+Page 13
+
+## Page 14
+Basics of Radiology
+Chest ° CT
+« Anterior mediastinal mass > CECT
+« Posterior mediastinal mass > MRI
+Upper abdomen « Gallbladder + USG
+« Pancreas > CT
+« Liver — Triple phase CT
+Pelvis * USG> TVS
+© MRI
+Perineum ¢ Perianal fistula MRI
+CONTRAST MEDIA 00:52:33,
+INICET May 2024
+Contrast Features
+Iodinated contrast + Iohexol « Usedinall X-ray-based modalities
+o CECT
+= o HSG
+o IVP
+— o ERCP
+0001 NM « Sideeffect
+= g o M/Cis Anaphylactoid reaction— non-IgE mediated
+See E| o Contrast-induced nephropathy, as a result, kidney function is checked
+toms before giving contrast
+Omniscan * Component — Gadalonium
+A « Ithasa paramagnetic compound
+me
+Contrast-induced ultrasound * Component — Microbubble sulfur hexafluoride (SF6) gas
+« Itis excreted via the lungs
+ean = | ¢ Ltissafe to use inrenal failure
+Page 14
+
+## Page 15
+Basics of Radiology
+Microbar « Component — Barium sulphate
+rq ») ¢ Used to visualize GIT
+« C/T in perforated because it is insoluble and can cause peritonitis
+ucronat i * To detect perforation, iodinated dye canbe used
+, = o Tohexol>Gastrograffin
+a o Tohexol has low osmolar properties
+RADIATION UNITS 00:55:10
+Dose Conventional units ST units
+Exposure Dose — unit of charge Roentgen Coulomb/ KG
+Radiation Absorbed Dose RAD Gray
+16y = 100Rad
+Equivalent Dose REM Sievert
+1Sievert = 100REM
+Effective Dose - Sievert
+RADIATION IN VARIOUS INVESTIGATIONS 00:56:54
+Examination Effective dose (mSv) Number of chest X-rays Length of background exposure
+X- Ray
+Limbs and joints <0.01 <0.5 <1.5 days
+(except hip)
+Chest (singlePA) 0.02 1 3 days
+Skull 0.07 3.5 11 days
+Lumbar spine 1.3 65 7 months
+Hip 0.3 15 7 weeks
+Pelvis 07 35 4 months
+Abdomen 10 50 6 months
+Ivu
+IVU 25 125 14 months
+Barium studies
+Page 15
+
+## Page 16
+Basics of Radiology
+Barium meal 3 150 16 months
+CT studies
+CT head 2.3 115 1 years
+CT chest 8 400 3.6 years
+CT abdomen or pelvis 10 500 45 years
+Radionuclide studies
+Kidney (Tc) 1 50 6
+Thyroid (”"Tc) 1 50 6
+Bone (”"Tc) 4 200 1.8 years
+PET head (F-18FDG) 5 250 2.3 years
+RADIATION EFFECTS 00:57:36
+¢ Radiation produces 2 effect
+o Deterministic effect
+o Stochasticeffect
+Deterministic effects
+Deterministic Effect
+© Occurs due to the killing of cell Seveity
+« Haveadose threshold
+o Occurs at severe Gy.
+¢ Specific to particular tissues J
+© Severity of harm is dose-dependent. Threshold Dose
+Stochastic Effect Stochastic effects
+¢ Occurs due to cell changes (DNA) and proliferation towards
+amalignant disease Probebilty
+« Nodose threshold of eect
+o Occursat very small doses
+* The probability of effect increases with dose
+* Severityis independent of the dose Dose
+Acute Radiation Syndrome
+¢ Sudden exposure to ahigh dose of radiation> ito 26y
+¢ Itincludes
+o Prodromal phase
+o Incubation phase
+o Onset phase
+© Convalescent phase
+Page 16
+
+## Page 17
+Basics of Radiology
+Sl eee
+Time eo ‘Time when acute radiation syndrome appears
+Lapse of Time
+(ie ELIS Cee wileaa) Onset phase a
+‘* Nausea and vomiting Skin injury (3 Gy or more)
+(Gy or more) © Hematopoietic disorder
+* Headache (4 Gy or (infection, bleeding) (3 Gy or more) Death
+real No symptoms * 628tointestinl tract disorder (8
+‘© Diarrhea (4 Gy or more) Gy or more)
+© Disturbance of ‘+ Nerve and blood vessel disorders
+consciousness (8 Gy or (tens of Gy or more)
+more)
+Phase Clinical features
+Prodromal phase - 48 hrs ¢ Nausea and vomiting: 1 Gy or more
+« Headache: 4 Gy or more
+¢ Diarrhoea: 4 Gy or more
+« Disturbance of consciousness: 8 Gy or more
+Incubation phase - 0 to 3 weeks « Nosymptoms
+Onset phase « Hematopoietic disorder — Infection and bleeding
+o First tobeaffected
+o 3Gyormore
+© Skin injury
+o 36yormore
+© Gastrointestinal tract disorder
+o 86yormore
+« Nerveand blood vessel disorder
+o Last to affect
+Convalescent phase e Death
+RADIATION SAFETY AND PROTECTION 01:00:11
+« ALARA principle
+o Radiation exposure must be as low as reasonably achievable
+« 10-dayrule
+o Investigations involving radiation exposure should be done during the first 10 days of the menstrual cycle in
+women
+« TDSprinciple
+o Time of radiation exposure should be minimal
+o Distance of radiation exposure should be more
+o Shields
+« Inverse square law
+o As distance increases, radiation intensity decreases by the square
+Page 17
+
+## Page 18
+Basics of Radiology
+Aerb Guidelines FMGE June 2024
+« AERB has laid down recommendations for personal protection of radiation workers.
+¢ The protective barrier between the operator and X-ray tube should have a minimum lead equivalence of 1.5mm.
+¢ Protective aprons and gloves should have a minimum lead equivalence
+o 0.25mm — Ideal
+o 0.5mm — MC
+* Gonadal shields should have a minimum lead equivalence of 0.5 mm
+* Any additional radiation protection devices that would be necessary for specialized radiological investigations
+should have a minimum of 0.5 mm lead equivalence
+Dose Limitations 01:02:31
+¢ For pregnant radiationworkers, radiation should not exceed INICET May 2024
+o 2mSvonfemale
+o imSvon the embryo/fetus
+Part of the body Occupational Exposure Public Exposure
+Whole body « 20mSv/year average over 5 consecutive years ¢ imSv/y
+(Effective dose) ¢ 30mSvinany single year
+Lens of eyes « 150mSvinayear « 15mSv/y
+(Equivalent dose)
+Skin « 500 mSvinayear « 50mSv/y
+(Equivalent dose)
+Extremities (Hands and Feet) « 500mSvinayear
+Equivalent dose
+Tid Badge
+« Thermoluminescent dosimeter =a =
+* Measure the radiation dose the occupational worker gets
+« Component @
+© India— Calcium sulphate and Dysprosium miiecen |
+o Others Lithium fluoride Revoy |
++ Itischangedevery 3 months Oct - Dec 2010
+« Itis worn below the lead apron ”
+« Principle
+Absorbs radiation
+4
+Keep as latent dose
++
+After a period of 3 months, it is evaluated
+v
+The badge is heated, which emits lights
+‘
+Based on the amount of light, the dose of radiation is calculated
+Page 18
+
+## Page 19
+Basics of Radiology
+PYQs 01:04:47
+Q. The principle of Linear accelerators is utilized in the production of? FMGE July 2023
+a. Protons
+b. X-rays
+c.Gammarays
+d. Neutrons
+Ans: b
+Q. Which of the following is the best investigation for detecting ureteric calculi? INICET May 2025
+a. NCCT
+b. Ureteroscopy
+c. X-ray
+d.CT scan
+Ans: a
+Q. Which of the following is true regarding CT scan? INICET May 2024
+a. CT score of water isO
+b. CT consists of unfiltered X-ray beams
+c. Lt is the investigation of choice for Gallstones
+d. The typical ef fective dose for anNCCT head scan is 20mSv
+Ans: a
+¢ CTisa filtered X-ray beam, which is a low-energy ray, and causes more damage
+« USGis IOC inGallstones
+* The typical effective dose for an NCCT head scanis 2mSv
+Q. The magnetic field in MRI machines is measured in which of the following units? FMGE June 2021
+a. Tesla
+b. HU
+c.Khz
+d.Hg
+Ans: a
+Q. What type of MRI image is given below? INICET July 2021
+a. Proton density image on
+b. Susceptibility weighted image ae 4
+c. Gradient echo image K/ eh
+d. Inversion recovery image g 4) we,
+Page 19
+
+## Page 20
+Basics of Radiology
+Q. Identify the imaging modality given below? INICET Nov 2021
+a. USG
+b. Fluoroscopy |
+c. X-Ray ->.
+d. MRI ; ha
+——
+
+Ans: a
+Q. During the procedure shown below, which one of the following substances is uptaken by the cancer cells?
+a. Alanine FMGE Jan 2024
+b. Glucose \ aN
+c. Sodium ve 2 cm. )
+d. Calcium i XK Asx DB
+Ans: b ts ea
+Q. Whole-body CT scan protocol for a trauma patient includes all, except? \ ‘ 4 ~ 8 FA
+a. CT Head Ale
+b. CT Cervical spine FMGE Jan 2023
+c.CT Limbs
+d. CT Abdomen
+Ans: ¢
+Q. Which of the following contrast agents is safe to use inrenal failure patients?
+a. Gadolinium
+b. Iodinated ionic contrast
+c. Iodinated non-ionic contrast
+d. USG contrast
+Ans: d
+Q Ideal thickness of lead aprons to be worn by workers working in the radiology department?
+a. 0.5mm
+b. Imm
+c.0.75mm
+d. 2mm
+Ans: a
+
+Types Of Radiation 00:00:46
+
+Damage And Penetration
+
+X Ray / Radiography 00:03:50
+
+Page 20
+
+## Page 21
+Basics of Radiology
+Principles In X-Rays
+Ct (Computated Tomography) 00:12:08
+Hu Value
+Ct Findings
+Usg 00:27:37
+Investigations For Vascular Pathologies
+Summary Of Investigations 00:38:07
+Equipment Identification 00:39:30
+Identifying Investigations 00:44:32
+Investigations Of Choice 00:49:46
+Contrast Media 00:52:33
+Radiation Units 00:55:10
+Radiation In Various Investigations 00:56:54
+Radiation Effects 00:57:36
+Radiation Safety And Protection 01:00:11
+Dose Limitations 01:02:31
+Tld Badge
+Pyqs 01:04:47
+Page 21
+
+## Page 22
+Respiratory Radiology
+CHEST X-RAY VIEW 00:00:20
+« Routine View > PA (Posterior-Anterior)
+o Erect position
+© Fullinspiration for optimal lung visualization
+o PA view importance > Heart is seenintrue size
+o AP (Antero-Posterior) view — Results in false cardiomegaly (enlarged heart appearance)
+* Pneumothorax — Expiratory view
+¢ Pleural Ef fusion > Ipsilateral decubitus view (horizontal beam of xray)
+* Right Middle Lobe Collapse — Lordotic view (Apical view)
+NORMAL ANATOMY
+* Trachea: black central shadow , 4
+« Spinous processes: white shadows overlapping trachea
+¢ Hilum mainly formed by pulmonary artery
+* Inferior pulmonary vein does not contribute to hilar shadow
+¢ Costophrenic angle : between diaphragm and ribs
+¢ Cardiophrenic angle : between heart and diaphragm a |]
+CT Thorax Anatomy
+* Trachea: black air-filled structure in centre ae | , \ Aacendine|20rtm
+¢ Bronchi: black air-filled structures ) / ve i pal
+¢ Vascular markings + White structures ° 4 >a ™ Esophagus
+within the lung \ ss: A Vj Descending Aorta
+RIB COUNTING
+= +S "Anterior Rb rt 1 Posterior ib
+= 2 y- e pee / SI 7
+} S Bes 4
+. [aero ae | 5 Posterior Rib
+% q
+- v7 v [em Posteror Rb]
+= » [Anterior Rib \2 oe
+18 ~ 8 —
+a, [(*AnteiorRD ba
+ea i <2 oy
+Page 22
+
+## Page 23
+Respiratory Radiology
+¢ Rib Orientation:
+o Posterior end Attached to vertebrae; horizontal
+o Anterior end — Oblique; contains costal cartilage <
+¢ Visualization:
+© Cartilage + Not seen on X-ray unless calcified. 4
+o Midline > Posterior ribs reach the midline; anterior ribs do not. ’
+* Counting Sequence:
+o Start from the anterior end of the ist rib
+o Note- Posterior ends of ist and 2nd ribs of ten overlap :
+© Cervical rib
+© Vertically oriented rib above the Ist rib ae
+© Association Thoracic Outlet Obstruction Syndrome .
+« Azygous fissure seen in: right upper lobe
+o Azygous fissure forms: azygous lobe
+FMGE Jan 2024
+WHITEOUT HEMITHORAX
+* Causes: a. y V
+© Consolidation(no tracheal shift) ‘K i
+o Pleural effusion (trachea shifted to opposite side) } .
+o Collapse (trachea shifted to same side) v
+Consolidation . Pleural ef fussion Collapse :
+BLACKOUT HEMITHORAX
+« Causes - 7
+o Pneumothorax wr. : Sen | & a S “
+o Emphysema
+o Pulmonary embolism 7
+o Mastectomy 4a |
+¢ Pneumothorax: \ ;
+o Hyperlucent hemithorax Left- Mastectomy Pneumethorax Emphysema/ COPD Pulmonary embolism
+o No vascular markings
+o Collapsed lung visible
+¢ Emphysema:
+o Flat diaphragm
+o Hyperexpanded lungs
+o Tubular heart
+¢ Pulmonary embolism: decreased vascular markings
+¢ Pneumonectomy: whiteout hemithorax with same side shift
+PATHOLOGIES 00:10:16
+Bronchiectasis
+¢ Bronchiectasis: dilated bronchi
+* Commonly affects: lower lobes Pes:
+¢ H/oelderly patients presenting with cough pete °
+* CTsigns: Ee
+© Tram track sign —
+Page 23
+
+## Page 24
+Respiratory Radiology
+© Signet ring sign (dilated bronchus with adjacent artery)
+« IOC: HRCT chest >
+© Kartagener syndrome:
+o Bronchiectasis &)
+o Situsinversus
+o Infertility = _
+Coin In Trachea Vs Esophagus INT CET May 2023
+° AP view: a 2
+o Coin appears circular in esophagus ‘el BO
+o Coin appears slit-like in trachea ‘
+« Lateral view: ~
+o Esophageal coin becomes slit-like ws “ma 4
+© Tracheal coin becomes circular
+Button Battery : —
+« Button battery shows double ring sign = = Vv
+« Lateral view: sloping edge ot \
+Fo
+¢ Button battery must be removed even if asymptomatic es 3a BS
+Pleural Pathologies
+Pleural effusion  Hydropneumothorax Pneumothorax
+HYDROPNEUMOTHORAX ¢ Air-fluid level is horizontal
+o Horizontal level seen in: hydropneumothorax
+PLEURAL EFFUSION woteh % ry FMGE June 2022
+Normal ‘Abnormal
+¢ Earliest sign: blunting of costophrenic angle
+« Pleural effusion gives: meniscus sign or Ellis curve
+* Trachea shifts to opposite side 7
+« Percussion note: dull \ = —
+* Most sensitive chest X- # 1,
+ray view: en ‘Climo -
+jugular CR
+—
+Page 24
+
+## Page 25
+Respiratory Radiology
+PLEURAL EFFUSION © Ipsilateral decubitus view with Horizontal beam
+¢ Most sensitive investigation: ultrasound
+« Pleural effusion Vs Empyema
+< ~
+/ rR ON f \
+Ai | Wa’
+o Empyema: pleural effusion containing pus
+o Empyema shows: pleural thickening
+o Characteristic CT sign: split pleura sign
+o Pleural effusion on CT:
+~ Gray posterior collection
+~ No pleural thickening
+PNEUMOTHORAX 3 } j .y ea
+¢ Pneumothorax: air in pleural cavity without vascular markings
+o Air appears: jet black
+© Collapsed lung seen as white opacity
+* Tension pneumothorax :
+o Opposite side mediastinal shift
+o Needle decompression first
+o Then ICD insertion
+« Percussion note: hyperresonant
+* CT finding:
+o Jet black air without vascular markings
+© Air collects anteriorly in supine CT q
+* Supine X-ray |
+o Deep sulcus sign seen ;
+* Seashore and Barcode sign (M-mode USG — eFAST) /.
+o Seashore sign: normal lung 4
+o Barcode sign (stratosphere sign): pneumothorax ys
+‘aaa ee
+Page 25
+
+## Page 26
+Respiratory Radiology
+Pneumomediastinum 00:21:15
+¢ Pneumomediastinum: air surrounding mediastinal structures
+© Clinical sign: Hamman's crunch
+i>: ‘Subcutaneous
+7 emphysema
+4 f, .
+S. \
+
+¢ Naclerio V sign: air between aorta and diaphragm
+¢ Spinnaker sail sign: thymus elevated by air
+
+o Angel wings sign : bilateral thymic elevation
+* Ginkgo leaf sign : air in pectoralis major muscle fibere
+¢ Most sensitive investigation for air pathology: CT scan
+LOCALISATION OF PATHOLOGIES 00:23:36
+Parenchymal Vs Extraparenchymal - Air Bronchogram Sign oS Sr j
+¢ Black bronchi visible in white lung a
+¢ Indicates intraparenchymal pathology p
+« Seenin Consolidation: ~
+
+o Pneumonia ;} ——____——)
+
+o Pulmonary edema
+
+o Pulmonary hemorrhage =
+
+o Hyaline membrane disease ’
+¢ Not seen inextraparenchymal pathologies like }
+
+o Pleural effusion ~
+
+o Mediastinal mass ad
+Lobar Localisation & Lung Fissures
+Right lung: three lobes, two fissures 3}
+« Left lung: two lobes, one fissure Horizontal = Horizontal / Rup
+* Horizontal fissure present only in right lung 42
+¢ Oblique fissure present in both lungs pbtique Be ial
+¢ Right middle lobe lies between horizontal and =
+
+oblique fissures adjacent to right heart border
+ Lingula lies adjacent to left heart border
+¢ Lower lobes lies posteriorly
+
+Page 26
+
+## Page 27
+Respiratory Radiology
+
+Localization of Pathology
+¢ Image 1 — Pathology above horizontal fissure: right ®
+
+upper lobe pathology 4
+© Image 2 — Pathology below horizontal fissure: right |
+
+middle lobe pathology
+¢ Image3 — Pathology overlying heart on lateral view: asd
+
+right middle lobe pathology a
+Silhouette Sign ty
+¢ Right heart border obliteration: c/ \
+
+right middle lobe pathology
+e Left heart border obliteration: :
+
+lingular pathology
+Consolidation Vs Collapse 00:29:10
+* Consolidation:
+
+o Nomediastinal shift \
+
+o Fissure remains in normal position 4 i
+Collapse: P ;
+
+o Same side mediastinal shift
+
+o Fissure shifts toward collapse
+¢ Image 1— R-Upper lobe consolidation ‘ dik
+¢ Image 2 R-Upperlobe Collapse
+Golden S Sign 2 a ae
+¢ Golden Ssign seen inright upper lobe collapse re ;: } =)
+¢ Cause: d/t mass (bronchogenic carcinoma) obstructing right upper lobe bronchus t |
+¢ Horizontal fissure shows reverse S shape )
+INFECTIONS 00:31:34
+Tuberculosis INICET Nov 2025
+* Common site: right upper lobe and apical region EMRE Leeeoe4
+« Common findings:
+
+o Fibrotic strands, Cavitation, Hilar lymphadenopathy, Mediastinal lymphadenopathy
+
+’ 5 oN
+4 4 Fee
+{ RK
+© Image 1 — Fibrocavitary TB : fibrosis with cavity formation
+¢ Image 2- Miliary TB
+¢ Image 3 - Tree inbud sign
+Page 27
+
+## Page 28
+Respiratory Radiology
+o Seenin TBwith active endobronchial spread
+¢ Image 4 - Pleural effusion commonin TB
+o Necrotic mediastinal lymph nodes with pleural effusion suggest TB
+Hydatid Cyst
+¢ Hydatid cyst may occur in lung = a
+¢ Water lily signseen |
+o Detached membrane floating on fluid |
+Aspergillosis FMGE Jan 2024
+* Imaget — Allergic Bronchopulmonary wa z
+Aspergillosis (ABPA) \f/ “= : >
+o Patient history > Asthma, raised IgE =
+o Features — Central bronchiectasis f a
+o White-white appearance in bronchi due to KS | WA, bY
+mucus and fungal elements instead of air l il
+o "Glove-in-finger" or "Finger-in-glove" sign
+© Image 2 and 3 Aspergilloma (Fungal Ball)
+o Fungal ball sitting inside a Pre-existing cavity (e.g., from old Tuberculosis).
+o "Air crescent sign" or "Monod sign."
+o Confirmation > Perform prone CT — Fungal ball is mobile and moves
+Covid-19 ig = > |
+« CORADS 5 (Highly suspicious) — Bilateral, peripheral, subpleural ground
+glass opacities.
+°
+Air Fluid Levels B/D
+« Image 1— Lung Abscess
+o Clinical history > High-grade fever
+© Image — Lung lesion with air-fluid level;
+nothing floating on the fluid " um |
+¢ Image 2 — Hydatid Cyst
+o Sign "Water lily sign." Y :
+o Features > Air-fluid level with floating \
+structures. ay >
+¢ Image 3— Hydropneumothorax " FP)
+o Features > Air-fluid level involving the 4 \
+entire hemithorax (not just a lesion). . Bees
+o Associated findings + Pneumothorax (no vascular markings)
+¢ Hiatus Hernia
+Page 28
+
+## Page 29
+Respiratory Radiology
+o Image 6 > CT showing Air-fluid level located retrocardiac
+o Image4and5 - X-ray confirms air-fluid level posterior to the heart.
+o Cause — Stomach herniating through the diaphragm.
+Lung Cancer .
+¢ Evaluation CECT (Contrast Enhanced Computed Tomography). y~
+o Features Speculated margins (infiltrative lesion).
+© Gold Standard for Diagnosis > CT-guided biopsy a
+© Staging PET CT
+* Clinical history > Weight loss, hemoptysis, and smoker status J
+Specific Lung Tumors
+« Pancoast Tumor
+o Location— Apex (superior sulcus tumor).
+o Clinical presentation —- Upper limb pain (brachial plexus
+invasion) + Horner syndrome (sympathetic trunk invasion).
+o IOC- MRI (better for evaluating nerve/soft tissue invasion).
+¢ Metastasis ° G
+o Presentation — Multiple lung lesions. fi 4 /
+o Sign "Cannon ball metastasis." ; 7
+o Common primary sources — Choriocarcinoma, Renal cell carcinoma. {
+Popcorn Calcification FMGE Dec 2021
+¢ Popcorn calcification in lung — Pulmonary Hamartoma 7
+¢ Popcorn calcification in other locations:
+o Breast — Fibroadenoma / _
+o Brain Cavernoma °
+o Pelvis/Uterus — Involuting fibroid o
+Honey Combing In Interstitial Lung Disease 00:40:34
+¢ Clinical profile > Progressive dyspnea, dry cough.
+¢ Idiopathic Pulmonary Fibrosis (IPF) / Usual
+Interstitial Pneumonia (UIP) on
+© Sign— "Honeycombing appearance." Se Ee
+o CT findings — Air-filled cysts stacked together + owe 7 C
+Traction bronchiectasis (fibrosis pulling bronchi open) Oa
+o Distribution Peripheral and basal parts of the lung iS : 4
+Page 29
+
+## Page 30
+Respiratory Radiology
+Sarcoidosis
+« Key Sign Bilateral hilar lymphadenopathy " .
+« Lymph node groups — "1-2-3 sign" (Bilateral hilar + nA
+
+right paratracheal nodes). iy tee
+
+« Nuclear Scan (Gallium Scan) Signs: , 4
+é
+vA
+
+o “Lambda sign" > Based on lymph node uptake # bi
+
+© “Panda sign" > Uptake in enlarged salivary and lacrimal glands. *
+
+« Eggshell calcification of lymph nodes. ‘ ig
+¢ Image 3 HRCT Features: i e
+
+© Fissural nodularity (nodules along the lung fissures).
+
+o "Galaxy sign" + Large nodule surrounded by smaller satellite nodules. ieee:
+Silicosis 00:43:12
+« History Sand mine workers. ERemanetes
+¢ Features — Eggshell calcification + "Crazy pavement appearance" (on CT) aw
+« Location — Predominantly upper lobes (mimics TB). y y \
+
+c
+Asbestosis FMGE June 2021
+« History Shipyard workers oF 7
+¢ Location — Predominantly base of the lung (lower lobes) f <4 N 4
+¢ Signs — Calcified pleural plaques (Pathognomonic) or "Holly leaf \
+
+sign" on X-ray , a,
+¢ Malignancy association» Mesothelioma (pleural tumor) ais 1
+Mediastinal masses
+Thymoma vs teratoma NEET PG August 2024
+« Image 2— Thymoma ——s 7 in
+
+o Association» Myasthenia Gravis (History of ptosis/fatigue). cil -_
+
+o Location Anterior mediastinal mass (anterior to aorta/vessels). ( ay ) 2.
+
+« Image1— Teratoma IN Be Wa N @
+
+o Identification > Contains both fat and calcification. : » rely
+
+o CT markers — Hounsfield Unit (HU) value of -65 (indicates fat presence)
+
+Page 30
+
+## Page 31
+Respiratory Radiology
+Respiratory Distress In Newborn 00:45:55
+« Image 1— Hyaline Membrane Disease (HMD) "
+o History >Pre-term newborn BY $
+o Features — Bilateral white-out lungs =} Zz
+with air bronchogram sign; | lung volume.
+« Image 2 - Transient Tachypnea of Newborn 4 ‘
+(rmN) = a
+o History > Delivery by LSCS (fluid not
+squeezed out).
+o Features Fluid in fissures, "Sun ray appearance," or laminated pleural effusion
+o Progress — Improves within 24-48 hours.
+« Image 3 Meconium Aspiration Syndrome
+o History > Post-term newborn
+o Features — Patchy opacities throughout lungs
+Congenital Diaphragmatic Hernia Vs Cpam FMGE Dec 2021, FMGE Jon 2024
+¢ Image 1» Congenital Diaphragmatic Hernia (CDH) NEET PG 2025, NEET PG August 2024
+o Features — Round lucencies in the thorax
+(bowel loops) + mediastinal shift. i ;
+© Sign— Absent diaphragm shadow a
+« Image 2 & 3 — Congenital Pulmonary Airway . @)
+Malformation (CPAM/CCAM) 3 4
+o Features Air-filled cystic spaces in the lung oo
+o Differentiating from CDH > History: 3-year-old with recurrent infections (CPAM) vs. Day 1 respiratory
+distress and scaphoid abdomen (CDH)
+IOC KEY POINTS 00:49:17
+* CXR view for pneumothorax — Expiratory view
+* Most sensitive Ix for pleural effusion Ultrasound
+* Most sensitive CXR view for pleural effusion— Ipsilateral decubitus view
+© LOC for SPN/ lung lesion CECT
+* Gold std for lung cancer > CT-guided biopsy
+« For staging of lung cancer > PET CT
+¢ For bronchiectasis > HRCT
+¢ Forinterstitial lung disease > HRCT
+ERRORS TO AVOID
+« Ribcounting (overlap of the ist and 2nd ribs)
+* Consolidation vs collapse:
+o Tracheal shift is absent in consolidation, present in collapse.
+« lung abscess vs hydropneumothorax:
+o Abscessis alocalized lesion; hydropneumothorax affects the whole hemithorax.
+* Consolidation vs pleural effusion:
+© Consolidation has air bronchograms; effusion shows blunting of costophrenic angles.
+¢ Pleural effusion vs hydropneumothorax:
+Page 31
+
+## Page 32
+Respiratory Radiology
+o Effusion has a curved upper border (Ellis S-curve); hydropneumothorax has a straight horizontal air-fluid
+level.
+© CDHvsCPAM:
+o CDH presents immediately at birth; CPAM presents later with recurrent infections.
+PYQ 00:51:06
+Q. Which of the following conditions is not a potential cause for the radiological ;
+finding shown below? 5
+a. Consolidation
+b. Collapse
+c. Pleural effusion
+d. Foreign body r l
+Answer : a) Consolidation
+Q. A child presents with breathlessness .On chest xray , the following ik ~
+object is seen Identify the object
+a. Buttonbattery af
+b. Coin
+c. Ball Sad “ r
+d. bottlecap i, ma 4
+Answer : a. Button battery
+Q. What is the subject matter of the X-ray image below?
+a. Emphysema
+b. Tension pneumothorax |
+c. Pleural effusion
+d. Bronchiectasis (
+a
+Answer : c) Pleural effusion
+Q. What is the most probable diagnosis based on the image provided?
+a.RUL collapse
+b. RUL consolidation
+c. Bronchogenic carcinoma 4
+d.Lung abscess %
++ get
+Answer : a. RUL collapse
+Q. The patient has a history of fever and cough for the last 5 days. The ( y
+examination findings show crepitations, and a chest X-ray is shown below.
+Based on these details, what is the likely diagnosis for this patient? |
+a. Apical segment of right lower lobe consolidation '
+b. Right middle lobe consolidation
+LU
+Page 32
+
+## Page 33
+Respiratory Radiology
+c. Posterior segment of right lower lobe consolidation
+d.Loculated pleural effusion
+Answer : b. Right middle lobe consolidation
+Q. A 25-year-old male presents with a history of low-grade fever and cough. Based on the provided Chest X-ray
+image, what is the most likely diagnosis? Sal aw
+a. Lung cancer
+b. Miliary TB bo 1
+c. ARDS #
+d. Aspergilloma ~ :
+Answer : b. Miliary TB
+Q. A patient who has been treated for TB in the past now presented with hemoptysis. Make a diagnosis based on the
+given X-ray. p> Vi
+a. Bronchogenic carcinoma }
+b. Aspergilloma
+c. Hydatid cyst
+d.Lung abscess x
+3
+Answer : b. Aspergilloma el ‘
+Q. Inwhat situation is popcorn calcification observed?
+a) Hodgkin's lymphoma
+b) Pulmonary hamartoma
+c) Metastasis
+d) Fungal ball
+Answer : b) Pulmonary hamartoma
+Q. A 45-year-old patient who has been working in a factory for the past 20 years presents with breathlessness.
+HRCT of the chest shows pleural thickening and fibrosis. What is the person suffering from?
+a. Asbestosis
+b. Coal worker pneumoconiosis
+c. Silicosis
+d. Berylliosis
+Answer : a. Asbestosis
+Q. In which medical condition is a ground-glass appearance observed on high-resolution computed tomography
+(HRCT)?
+a. Asbestosis
+b. Silicosis
+c. Anthracosis
+Page 33
+
+## Page 34
+Respiratory Radiology
+
+d, Bagassosis
+Answer : b. Silicosis
+Q. A 45-year-old patient presents with ptosis and muscle weakness that improves with rest. She also complains of
+
+dysphagia and has engorged veins in her thorax. Based on the CT scan image provided, what is the most likely
+
+diagnosis? — nf}
+a. Thymoma J” $
+b. Pancoast tumor ; *
+c. Adenocarcinoma s j
+d. Small cell lung cancer ae
+
+at
+Answer : a. Thymoma
+Q. Identify the condition as shown below in the X-ray radiograph of aneonate.
+a. Pneumomediastinum
+b. Cystic fibrosis ae
+c. Congenital diaphragmatic hernia — P "
+d, Bronchiolitis h
+5 ;
+
+Answer : ¢. Congenital diaphragmatic hernia
+Q. A 24-hour-old baby with severe respiratory distress was admitted to the ICU. A chest X-ray of the neonate is
+
+given. What is the most probable diagnosis? .
+a. Congenital Pulmonary Airway Malformation (CPAM) Ba =
+b. Congenital Diaphragmatic Hernia (CDH) *
+c. Congenital lobar emphysema .
+d. Neonatal pneumonia
+Answer : b. Congenital Diaphragmatic Hernia (CDH)
+Q. A 3-year-old child presents with respiratory distress and a history of
+
+recurrent respiratory infections. Based on the radiographs provided,
+
+what is the most likely diagnosis? =
+a. Lung abscess ee
+b. Congenital pulmonary airway malformation . &
+c. Pyopneumothorax q
+
+ef
+Answer : b. Congenital pulmonary airway malformation
+Page 34
+
+## Page 35
+CVS Radiology
+ANATOMY +5 00:00:20
+. . a _ .
+¢ Cardiothoracic ratio 7 .
+o Comparing the cardiac size to that of the thoracic size I
+o Uses —assess cardiomegaly 4
+o Normal CTR: 0.5 } _ | ;
+© Apex of the heart ‘ zit “
+o Normal — towards the left -
+o Dextrocardia — apex of the heart towards right and stomach bubble towards left
+o Situs inversus > both apex of the heart and stomach bubble towards right NGer Perma neORs
+¢ Kartagener syndrome oe
+o Situs inversus j j ~ <
+o Bronchiectasis } |
+o Infertility i. Gee
+: X y
+Identification Of Heart Borders Se —
+© Right heart border Er. ete | FMGE 2020, 2021
+(
+Fe cending aria ila
+/
+Tinrertor vene cave. ei VEniricle
+o SVC,RA,IVC ~ —
+o Sometime ascending aorta contributes to right heart border
+o Right ventricles do not contribute to the right heart border
+e Leftheart borders = a Ri _|
+Way) cerestelaviem
+artery
+Aoriic Kins
+{
+Pulmonary alee
+A Left aUligs
+\
+o Left ventricle, left auricle (left atrial appendage), | Tete
+pulmonary artery, aortic knuckle, left subclavian artery 5
+Page 35
+
+## Page 36
+CVS Radiology
+Identification Of Heart Chambers NEET PG 2022 - Heart Chamber
+¢ Anterior — Right ventricle fight vole
+© Posterior — Left atrium Lene
+¢ Esophagusis in close proximity to aorta and LA Right atrium ven Mum
+o TEE is done to identify LA thrombus andaortic dissection se eo.
+q vertebraf body
+Identification Of Blood Vessel
+—
+a a
+f \
+/ KR
+¢ Fromright to left
+o SVC
+o Aorta
+o Pulmonary artery - divides into right and left and enters lungs
+¢ Cut section at the level of aortic arch a
+o Archof aorta Oe, a
+o SVC ed % Xx
+, ie3
+Y4 IP
+Lax gr
+© Cut section above the level of aorticarch 2 34 65
+o Branches of aorta — Brachiocephalic trunk, left common o San
+carotid, and left subclavian. 1 ( fy. S 7
+o Left and right brachiocephalic veins join to form SVC 5 i ‘
+10 aS
+9 8
+¢ Aberrant right subclavian artery p —_— =~ >
+o ARSA arises from arch of aorta and courses from 4 e *
+left to right behind the esophagus l ’ i ’ -
+iy A
+Aberrant
+Page 36
+
+## Page 37
+CVS Radiology
+CONGENITAL HEART DISEASE INICET May 2022 90:07:08
+Congenital heart disease Description
+Tof © Boot-shaped heart
+¢ Right ventricular hypertrophy — apex turned upwards
+¢ Pulmonary stenosis — decreased pulmonary blood flow — Pulmonary oligemia
+i \ ry shaped heart
+Tga ¢ A/w maternal diabetes mellitus
+¢ Cyanosis is seen in neonates around day 1 / day 2
+¢ Egg on string/side appearance .
+Tapve ¢ The pulmonary vein does not drain into the LA NEET PG 2021
+¢ Supracardiac type
+o Snowman/figure of 8 appearance
+ci cr eo
+- van
+com e Re.
+—s 7 '
+§ » § 2
+A * ®,\ = 2 x
+Papve ¢ The right-sided pulmonary vein drains inferiorly
+¢ Scimitor appearance
+us
+-
+a
+~ *
+Ebstein anomaly ¢ Occurs due to teratogenic effect of lithium
+¢ Downward displacement of tricuspid valve
+¢ Enlarged RA — moves beyond sternum — Box-shaped heart
+Page 37
+
+## Page 38
+CVS Radiology
+i ; FMGE Dec 2021
+Ve
+eS
+~/ 4
+ia a
+Asd ¢ Hilar dance — prominent pulsation of pulmonary artery
+Mitral stenosis ¢ MS leads to left atrial enlargement NEET PG 2021, INICET July 2021
+e LAE - LA pushed towards left, up,
+and then right \
+¢ LA towards left
+o Straightening of left heart border
+¢ LA towards up x4
+o Left main bronchus elevation > oO, i f %
+Increased carina Gl ay ee
+¢ LA towards right rh v7)
+o Double-density sign a <
+¢ LA enlargement causes compression of the esophagus
+CONGESTIVE HEART FAILURE 00:12:35
+Cephalizaton of
+pulmonary vasculatu “- =
+Peribronchial cuffir
+Kerley A lines > 2
+Kerley B tines
+Se ‘
+Pioural ff
+¢ Pulmonary vein congestion — pulmonary venous hypertension
+o Cephalisation( upper lobe vessels becomes prominent )
+¢ Interstitialedema
+o Kerley Blines
+¢ Pulmonary alveolar hypertension
+o Opacities in both lungs > Bat wing appearance
+o Cardiomegaly
+Pleural effusion
+Page 38
+
+## Page 39
+CVS Radiology
+Non Cardiogenic Pulmonary Edema
+¢ a/k/a ARDS
+¢ Nocardiomegaly
+¢ Develops following pancreatitis
+PERICARDIAL PATHOLOGIES 00:14:52
+Pericardial Effusion : 5
+¢ Fluid surrounding the pericardium > ~
+¢ Water bottle/money bag appearance / ff \
+¢ IOC-Echocardiogram t)
+4 4
+an ‘Qe i |
+Calcific Chronic Pericarditis
+* Calcific deposition = ie __—
+¢ InIndia— a/w TB
+<en-
+f\ ‘ / i)
+iy ¢ & 0
+S A VA
+PULMONARY PATHOLOGIES 00:16:24
+Pulmonary Artery Hypertension ee eee
+Peripheral Prominent Central Ri *
+EWR | (R)
+~ Ae he
+¢ EnlargedPA —RVhypertrophy
+o Enlargement of RV— RV pushed anteriorly — loss of retrosternal space
+¢ Peripheral pulmonary vessels are constricted — Pruned tree appearance
+¢ Diameter of Pulmonary artery > Aorta— PAH
+Pulmonary Embolism ae ae
+¢ Cause DVT GF <
+¢ Clinical features
+o Tachypnea / ‘ , \
+o Respiratory distress p FS q
+Investigations ® 4 } )
+o Screening — elevation of D-dimer YX ESN A
+o TOC—+CTPA/ CECT SEGRE Fy
+Page 39
+
+## Page 40
+CVS Radiology
+— Contrast filling defect in the pulmonary artery — saddle embolisin
+o Xray
+Signs seen on X-ray in pulmonary embolism
+Palla sign ¢ Prominent right descending pulmonary artery
+Hampton's hump ¢ Infarct
+Westermarck sign ¢ Decreased vascular markings focal oligemia
+z |
+Fleichner sign ¢ PAis prominent than aortic knuckle
+2
+}
+\ * Fama)
+AORTIC PATHOLOGIES 00:21:03,
+Coarctation Of Aorta NEET PG 2021
+¢ Focal narrowing in the aorta
+¢ Figure of 3 appearance
+¢ Pathology '
+Narrowing of aorta occurs distal to subclavian artery
+4
+Compensation occurs
+J
+Collaterals are formed by Intercostals arteries
+¢ Radiofemoral delay — Lower limb BP is less than upper limb BP
+¢ Inferior rib notching — Prominent intercostal arteries
+Page 40
+
+## Page 41
+CVS Radiology
+Va am
+bal
+ri a
+Le *
+
+Aortic Dissection
+¢ Aortic lumen is divided into two due to intimal tear
+¢ Risk factor — Hypertension
+¢ 2\umen -
+
+o True lumen a a i
+
+o False lumen 4 J
+* Clinical features oN F 4
+
+o Chest pain radiating to back \ / . -
+
+— h \
+
+o Upper limb BP is unequal “ad aN
+¢ Classification IS
+
+o Stanford A — ascending aorta involved with/without descending aorta
+
+o Stanford B — ascending aorta not involved FMGE June 2021, NEET PG 2023
+
+Classification
+Percentage 60% 10-15% 25-30%
+Type DeBakeyI DeBakey IT DeBakey IIT
+Stanford A (Proximal) Stanford A (Proximal) Stanford B (Distal)
+
+« Ioc
+
+o Stable patient > CECT
+
+o Unstable patient > TEE
+Aortic Aneurysm
+¢ Dilatation of the aorta
+¢ Cause — Atherosclerosis .
+© Abdominal aorta> 3cm ahd . Ie \
+¢ Itcanbesaccular or fusiform | a oh \ te P, | “
+¢ True size of aneurysm is identified by CT angiogram i x) ‘ } \ Os | Ny
+¢ Investigations used for interventions > CT angiogram x & g\ A 4
+« Investigations used for surveillance + USG A >
+
+NN
+Page 41
+
+## Page 42
+CVS Radiology
+PERIPHERAL VESSELS 00:26:11
+© Apatient with intermittent claudication — 1st Investigations done is doppler
+¢ Normal peripheral arterial doppler A A A
+o Triphasic waveform EN t [A el
+ DVT—USGwith Doppler y- vy
+o Non-compressible vein .
+o Absent flow in Doppler - : <—— =
+o Echogenicity suggests thrombus 7 »
+¢ Mickey Mouse sign »
+o Seenat Sphenofemoral junction —
+o Great saphenous vein draining into common femoral vein === =
+By csv iS
+=
+= —
+a =
+—
+Important Information fk
+¢ Mickey Mouse sign present at other site > Portal triad Li
+o Portal vein .
+o Hepatic artery ae
+o Common bile duct sa hg att
+PACEMAKER re = ~W 00:28:57
+? ‘
+2
+" fe
+Biventricular pacemaker Dual lead pacemaker Single chamber- Lead
+goes into right ventricle
+¢ Position of pacemaker leads are identified with the chest X-ray
+¢ Single chamber ;
+o Lead goes into the right ventricle
+¢ Dual chamber
+o Lead goes into the right atrium and ventricle Dual chamber Biventricular
+¢ Biventricular ’ ,
+Left ventricular lead
+o Leads goes into the right atrium and ventricle Right atrial lead via coronary sinus
+o Viacoronary sinus leads are placed in left ventricle also ke &
+¢ Implantable cardioverter defibrillator Right ventricular lead Right ventricular
+and atrial leads
+Page 42
+
+## Page 43
+CVS Radiology
+o Presence of thick isolating coils
+o Gives defibrillation in case of arrhythmias rr
+|
+IcD
+INVESTIGATION OF CHOICE 00:30:49
+° X-ray
+o Cardiothoracic ratio to detect cardiomegaly
+CT
+o Calciumscore — Agatston score
+o Detects the calcification load in atherosclerosis
+¢ USG/Echo
+o For pericardial ef fusion
+o TEE forLA pathology and aortic dissection
+¢ MRI-LGE (Late gadolinium enhancement)
+o S/Oscar seenin MI
+¢ Nuclear scans
+o Forejection fraction MUGA
+o For myocardial ischemia— Thallium scan
+¢ Pulmonary embolism IOC — CTPA / CECT
+ERROR FILES 00:32:15
+¢ Pulmonary edema
+o Cardiogenic
+— Cardiomegaly
+— Heart failure
+o Noncardiogenic
+— No cardiomegaly
+— Pancreatitis -ARDS
+¢ Dextrocardia — apex of the heart towards right and stomach bubble towards left
+¢ Situs inversus — both apex of the heart and stomach bubble towards right
+¢ Coarctation of the aorta— Inferior rib notching
+PYQ 00.32.59
+NEET PG August 2024
+Q. Patient presents with recurrent lung infections, and CXR is given below. What is the most likely diagnosis?
+a. Kartagener syndrome Fy
+b. Cystic fibrosis
+c. Digeorge syndrome
+d. Downsyndrome
+Page 43
+
+## Page 44
+CVS Radiology
+Ans: a.Kartagener syndrome
+Q.A child presents with cyanosis. His chest radiograph is shown below. What is the diagnosis?
+a. Tetralogy of Fallot (TOF)
+b. Ebstein's anomaly ’
+c. Transposition of great arteries (TGA)
+d. Total anomalous pulmonary venous return (TAPVC) |
+Ans: a. Tetralogy of Fallot (TOF) INI CET May 2024
+Q. Identify the vascular structure marked in the given radiology image? c
+a. Aberrant right subclavian artery
+b. Aberrant left subclavian artery ‘ ,
+c. Ascending aorta x i oe: i
+d. Main pulmonary artery BSS ¥ V4
+Ans: a. Aberrant right subclavian artery
+¢ Compression of esophagus by aberrant right subclavian artery leads to dysphagia lusoria
+Q. A 12-week-old infant presented with fever, cyanosis, and fatigue. His chest X-ray is:
+most likely diagnosis?
+a. Total anomalous pulmonary venous circulation
+b. Tetralogy of Fallot
+c. Transposition of great arteries
+d. Pericardial effusion
+Ans: a. Total anomalous pulmonary venous circulation ==
+Q. Comment on the diagnosis of CT chest shown below. / ,
+a. Aorticdissection ~
+b. Pulmonary embolism Ly ‘ae’ /
+c. Cardiac myxoma 2 ys — y
+d. Aorticaneurysm
+Ans: a. Aortic dissection
+¢ Involvement of ascending aorta— Stanford type A
+¢ Requires immediate intervention
+Page 44
+
+## Page 45
+Neuroradiology
+CT vs MRI 00:00:22
+¢ OnaCTscan, bone appears white
+¢ OnMRI, bone appears black
+MRI Sequences 00:01:03
+FMGE June 2021
+f Le YN
+A B c
+T1 FLARE T2
+
+CSF Black Black White
+
+White Matter White Black Black
+Dwi Vs Swi 00:03:14
+
+Acute stroke ADC
+Page 45
+
+## Page 46
+Neuroradiology
+Diffusion weighted Imaging (DWI) Susceptibility Weighted Imaging (SWI)
+¢ Most sensitive investigation for diagnosing acute « Helps to differentiate hemorrhage from
+infarct calcification
+o Restricted diffusion © Appears like “areas of blooming" (black areas)
+Mr Spectrography os f °F 00:05:10
+* Graph of chemical metabolites in the brain | Key]
+¢ Normal brain: NAA peak . =
+¢ Tumors: Choline peak i
++ TB: Lipid Peak I i.
+@ | [ree
+m7; \ 4h | 7
+NORMAL ANATOMY 43 2m 00:06:02
+rN
+‘ (a aa
+¢ Ti-weighted MRI
+e CT scan
+© Sagittal Anatomy:
+. /
+Identification Of Medulla, Pons & Midbrain 00:09:10
+biia\ Fi ae HOS \, Pr oe
+ef pe / es) y/
+. WX y
+¢ Midbrain: Mickey Mouse or heart-shaped
+e Rednucleus inside the midbrain
+¢ Basilar artery lies anterior to the pons
+Page 46
+
+## Page 47
+Neuroradiology
+¢ The 4th Ventricle and cerebellum lie posterior to the pons
+© The vertebral arteries lie adjacent to the medulla oblongata
+Angiogram 00:10:23
+- Maca INICET Nov 2024
+h we,
+| CON
+ae > Ica
+f 5 PCA
+Xt
++ ba
+. Y) J
+f j - ——~PICA
+. vA
+¢ 2vertebralarteries jointo form the basilar artery
+¢ Terminal branch of basilar artery: Posterior Cerebral Artery (PCA)
+¢ Branch of vertebral artery: Posterior-Inferior Cerebellar Artery (PICA)
+¢ Theinternal carotid artery gives 2 terminal branches:
+o Anterior Cerebral Artery (anterior)
+o Middle Cerebral Artery (horizontal & lateral)
+¢ Posterior Communicating Artery (PCOM) joins ICA &PCA
+Superficial Temporal Artery INICET Nov 2024
+Hy
+¢ Terminal branch of the External Carotid Artery (ICA)
+Digital Subtraction Angiography 00:12:08
+Bier
+a Soe O4 te), OR ee) CH.
+SE 5 Oe Le CRS ore a
+CEA son: ji? Rieger RP [intemal carota artery
+e Vessels appear black
+Page 47
+
+## Page 48
+Neuroradiology
+Ica Psudoaneurysm
+7 ~ we: 3.00 mm /
+CNS HEMORRHAGE 00:13:16
+FMGE Jan, June 2024, NEET PG August 2024, NEET PG 2023
+=
+A F
+" j
+EDH SDH SAH ICH
+¢ Extra-dural ¢ Subdural ¢ Sub-arachnoid ¢ Intracranial/
+Hemorrhage Hemorrhage Hemorrhage Intraparenchymal
+¢ Biconvex or lentiform ¢ Sickle shape ¢ Sub-arachnoid space is Hemorrhage
+shaped * Occurs due to replaced by blood « IOC: NCCT
+¢ Occurs due to rupture rupture of ¢ Occurs due to rupture ¢ MCC: Hypertension
+of the middle bridging veins of berry aneurysm ¢ MC Site: Putamen (Basal
+meningeal artery ¢ Crosses midline ¢ “Star of death" Ganglia)
+(MMA) appearance
+¢ Does not cross the ¢ Thunderclap headache
+sutures ¢ IOC: NCCT Head
+followed by CT
+Angiography
+CNS TRAUMA 00:15:40
+Depressed Skull Fracture FMGE July 2023
+B
+Na
+\
+Page 48
+
+## Page 49
+Neuroradiology
+
+Pneumocephalus INICET May 2024
+© Mount Fuji sign
+Cephalohematoma FMGE June 2024
+* Unilateral i di aa
+¢ Calcified margin
+¢ Does not cross midline
+Diffuse Axonal Injury BTEC! dalvieces
+¢ MCinroad traffic accident patient with GCS worsening < ,
+e CTscanis normal or shows small punctate hemorrhages fi \ Bs i Ne
+© IOC: SWI MRI IR
+
+o Punctate Hemorrhages 74 é; ‘Cz.
+
+© Areas of blooming involving the corpus callosum 3 1
+¢ Adam's grading is used oe
+STROKE IMAGING 0»
+e Focal neurological deficit Ow »
+* First investigation: NCCT [~ >
+
+o Todifferentiate the cause of stroke: infarct or hemorrhage ‘ at %
+
+MGH Acute Stroke Imaging Algorithm a dn
+pes”
+T
+Accessible Proximal Occlusion & MRT. Eligible
+yes no NY
+7 s
+Accessible Proximal Occlusion
+and DWI < 70 cc?
+yes,/ mo,
+Page 49
+
+## Page 50
+Neuroradiology
+Infarct Vs Hemorrhage
+e NNCT-
+o Hemorrhage - Hyperdense (white)
+o Hypodense - Infarct (black/grey)
+wt f Tet ane ot a P it \,
+{ ; i) im ~ ab\
+‘ ¥ ee4 \\ i |
+ae bs r Nay
+¢ Hyperdense vessel sign (Hyperdense MCA sign)
+e Hypodense insula area-
+¢ Restricted diffusion in DWI MRI
+00:22:56
+Moya Moya Disease = SI
+¢ Commonly seen in children with history / a apse e
+of transient ischemic attack (TIA) ¢ i Neses \ =
+e ICAstenosis ~ i j | >, TS, vee
+© Thebrain develops collaterals ; ~ “tA ae
+Puff of Smoke’ appearance onDSA aN) “Up SCOTS BS >|
+= SAE, ae So
+Dural Venous Thrombosis 00:24:06
+e Venous occlusion leads to the j ! fl i x V |
+formation of hemorrhagic infarcts i le A/F SNe
+© Superior sagittal thrombosis: od Pp N' ~
+on CECT ,- LON N
+4 y
+¢ Absent flow void on MRI AM y\ ae A
+e IOC: MR Venogram ~ ’ T + wy
+Page 50
+
+## Page 51
+Neuroradiology
+NEUROCUTANEOUS SYNDROMES 00:25:33,
+Tuberous Sclerosis
+e Calcified sub-ependymal nodules
+¢ Canenlarge and form SEGA (Subependymal Giant Cell Astrocytoma)
+o MCsite: Foramenof Monro
+Neurofibromatosis
+a
+id p. eer fr
+\ ; : jf
+oo j
+© Tumor at the cerebellopontine angle
+¢ Ice-cream cone appearance - Vestibular Schwannoma
+e B/L Vestibular Schwannoma: NF-2
+Sturge-Weber Syndrome
+¢ Port-wine stain
+* History of seizures ‘%
+¢ Gyri-form Tram-tract calcifications , P
+¢ Cortical atrophy :
+»
+Von-Hippel Lindau Disease NEET PG August 2024
+it
+¢ Cerebellar hemangioblastoma
+© Appears asa cystic lesion with an enhancing mural nodule
+¢ DD:Pilocytic Astrocytoma
+Page 51
+
+## Page 52
+Neuroradiology
+NEURODEGENERATIVE DISEASES 00:28:51
+Huntington's Disease INICET Nov 2025
+° 3M's:
+o Movement abnormality LEX
+o Mood-Trritable | B Yi
+o Memory impairment (dementia) SANE
+* Cause: Caudate atrophy uy y)
+© Boxcar ventricle . ; ‘
+Pantothenate Kinase - Associated Neurodegeneration (Pkan)/ Hallervorden-Spatz Syndrome
+vg "
+\ Fs 3
+¢ Eyeof the Tiger’ signin Globus Pallidus
+Wilson's Disease
+: rim @ {
+) Mi
+/ fe ii > \
+r] | Af way
+\ : 7S) a
+¢ KFrings -
+e Face of Giant Panda’ sign
+Parkinson's Disease
+¢ Absence of swallow tail sign or split tail sign
+Page 52
+
+## Page 53
+Neuroradiology
+INFECTIONS 00:31:58
+Tuberculosis a we me A ;
+* Causes CNS tuberculomas 4 / \ rr)
+¢ Ring-enhancing lesions fe eo \E/ \ Ip \
+* Conglomerate lesions ae “4 , ser 7S EV)
+© Tubercular meningitis ‘ ‘ , 1: full vei”
+* Hydrocephalus LY, 3 / a A @
+¢ IOC: MRI with contrast
+¢ Basal exudates
+e MRspectroscopy:
+Lipid peak (mycolipid in TB bacteria)
+Neurocysticercosis INICET May 2025
+© Cyst with scolex (Cyst with dot appearance)
+e Edema
+ Ring-enhancing lesionwith a dot inside
+e Starry sky appearance
+Hsv Encephalitis ;
+! Z.)
+ee)
+e The temporal lobe is usually affected
+© Generally hemorrhagic innature
+Congenital Cmv e)
+¢ Calcifications around ventricles: Periventricular calcifications
+Page 53
+
+## Page 54
+Neuroradiology
+Brain Abscess
+¢ Se ee
+\ 0 op)
+¢ Pusincenter(non-enhancing)
+ Ring-enhancing lesion
+¢ Central restricted diffusion on DWI
+7 ¢
+= te ‘%.
+© Copper/Silver beaten skull appearance
+¢ First sign in child: Sutural diastasis
+DEMYELINATING LESIONS 00:36:43
+Multiple Sclerosis Vee ~ I
+¢ History of ayoung-adult female with: \ ve
+o Optic neuritis } » ¢ _
+o Myelitis . Dy les ;
+¢ Demyelinating plaques in periventricular regions > Dawson's Fingers } j ¥ 4 ;
+* Axial MRI: Dawson's Fingers ) ‘ y
+¢ IOC: MRI with contract : oe fi
+o Enhancing: Active lesion (Relapse)
+BRAIN TUMORS 00:37:55
+Meningioma NEET PG 2025
+‘ q
+«
+¢ Extra-axial brain tumor ‘
+e Enhances homogeneity
+¢ Dural tail sign
+Page 54
+
+## Page 55
+Neuroradiology
+Glioblastoma Multiforme —s View
+¢ Highly aggressive tumor ‘f\,\ /, FS ot
+¢ Central necrotic non-enhancing areas f oy \T eee ‘\
+Peripheral irregular enhancement | aN
+* Cancross midline and involve the corpus callosum: Butterfly Glioma : >
+Medulloblastoma
+¢ History of achild witha posterior fossa lesion & hydrocephalus y \
+¢ Hyperdense on CT scan (due to high vascularity) \ \
+¢ Upstream hydrocephalus {
++ Related to the roof of the 4" ventricle e es ¢
+Craniopharyngioma Vs Pituitary Adenoma =
+ein If
+‘ Aca Sy,
+/ Sens
+aes vy ten
+t = Be ~
+Craniopharyngioma Pituitary Adenoma
+¢ Suprasellar lesion ¢ Sellar Lesion
+¢ Seenin: ¢ Widening of Sella
+o Child ¢ Figure-of-8 appearance
+o Centre
+o Calcification
+o Cystic Lesion
+o Cholesterol-like fluid
+¢ Bitemporal Hemianopia
+CONGENITAL MALFORMATIONS 00:41:30
+Arnold Chiari Vs Dandy Walker Malformation NEET PG August 2024
+YW SF hy. x ee
+a JP 3 LY ™”
+_ , ae) CO Sd (
+Vg nf Wy ny, Ns | \ /
+Ai | Pe % =
+Page 55
+
+## Page 56
+Neuroradiology
+Arnold-Chiari Malformation Dandy-Walker Malformation
+¢ Small posterior fossa ¢ Large cystic lesion in posterior fossa
+¢ Cerebellar tonsil gets herniated ¢ Communicates with 4" ventricle
+ Peg-like tonsils in AC typeI ¢ Keyhole appearance
+¢ Central dilated syrinx ¢ Vermisis absent
+Jobert Syndrome i
+a
+¢ Elongated superior cerebellar peduncles
+¢ Molar-tooth sign
+Vein Of Gallen Malformation Tr )— CT q be y
+4 Apes.
+* AV fistula in brain >) \ 7 ey » | & aw \
+¢ Hydrocephalus “4& 7 ~ adh \
+¢ Heart failure we =~ } ye . j ~~ e
+\ PW ; “bie
+Corpus Callosal Lipoma
+© Bracket Calcification L ‘ —_
+V “5 ~ N A mar x
+Leukodystrophy . be a
+Ps
+e Alexander Leukodystrophy VS: Nea)
+o Affects the frontal as,
+white matter predominantly a } y) -
+X-linked adrenoleukodystrophy x -
+o Affects the peritrigonal IF 5 mA, "
+ry Ae - a
+posterior white matter predominantly at > . dite,
+¢ Canavan's Leukodystrophy =i See N Z4 ray
+© Continuous white matter is involved me I E &
+o NAA peak on MR Spectroscopy av’ ah B27 oy F505
+ty A> , cra 296 sens
+a 3 H T ppm
+Page 56
+
+## Page 57
+Neuroradiology
+SPINE IMAGING 00:46:00
+© Imaging modality of choice: MRI
+Mr & Ct Myelogram
+‘ 2 \ ’
+? Bs %
+ate’ | ‘ ot.
+i i > ane
+5 24K a
+; |. @ai\s |
+¢ Contrast surrounding spinal cord in MRI or CT scan
+¢ Head-low position
+Localization Of The Lesion
+Extra-Dural Intra-Dural Intra-Medullary
+¢ Compression of sub-arachnoid ¢ Expansion of sub-arachnoid ¢ Dilatedcordlesions
+space space © Trouser leg appearance
+Disc Herniation /
+¢ IOC: MRI Spine
+© T2 bright disc - Normal fl
+© T2 dark disc - Herniated disc yf
+© InL4-L5 disc herniation: L5 nerve root is compressed x 7
+© InL5-Sidisc herniation: S1 nerve root is compressed nN
+=m, \\ i)
+Pott's Spine FMGE June 2022
+\ ¥ \S
+{
+bsnl |
+© TBspine involves intravertebral disc and adjacent vertebrae
+¢ Canform epidural abscess
+Page 57
+
+## Page 58
+Neuroradiology
+
+Empty Theca Sign
+¢ Seenin Arachnoiditis
+¢ Thecal sac appears white without any nerve roots ¥
+INVESTIGATION OF CHOICE 00:50:45
+¢ IOC for head injury: NCCT
+© I0C for DAI: SWI MRI
+¢ IOC for traumatic paraplegia: MRI
+e First investigation in stroke: NCCT Head
+© Most sensitive investigation for acute infarct: DWI-MRL
+¢ Roleof CT perfusion in stroke: To look at penumbraregion
+¢ IOC for acute hemorrhage: NCCT
+¢ IOC for chronic hemorrhage: SWI-MRI
+¢ MRT sequence for differentiating hemorrhage from calcification: SWI-MRI
+¢ IOC for posterior fossa brain: MRI
+¢ IOC for brain tumor/Vestibular schwannoma: MRI with contrast
+© IOC for degenerative spine: MRI spine
+Errors To Avoid 00:52:03,
+¢ Infarct vs Chronic hemorrhage
+
+o Infarct: Well-defined lesion
+
+o Hemorrhage: Not well-defined
+¢ SAH vs Meningitis
+
+o SAH: Neck stiffness and Headache
+
+o Meningitis: Neck stiffness and Fever
+PYQs 00:53:02
+Q. Which of the following MRI imaging techniques is shown in the image below? FMGE June 2021
+a. T1-MRT <>
+b. T2-MRI £2 \
+c. STIR Wea
+d. FLAIR Ss ye
+Ans: d Na
+Q. Which type of intracranial haemorrhage is most likely depicted in the image given below? FMGE Jan 2024
+a. Extradural Hemorrhage
+b. Sub-arachnoid Hemorrhage
+c. Subdural Hematoma
+d. Intraparenchymal Hemorrhage
+Ans: ¢ :
+
+Page 58
+
+## Page 59
+Neuroradiology
+Q. A 40-year-old female patient with complaints of persistent headache. A CT-scan of the head was performed, as
+shown below. What is the most accurate diagnosis? NEET P6 August 2024
+a. Sub-arachnoid Hemorrhage
+b. Epidural Hemorrhage
+c. Subdural Hemorrhage
+d. Intraparenchymal Hemorrhage
+Ans: a
+Q.A patient presented with a head injury after a hammer fell on the skull. His CT scan is given below. What is the
+likely diagnosis? FMGE July 2023
+a. Concussion
+b. Epidural Hematoma
+c. Depressed skull fracture
+d. Sub-arachnoid Hemorrhage
+Ans:¢
+Q. Mount Fuji sign on CT scan is seen in which of the following conditions?
+a. Pneumocephalus
+b. Pneumoperitoneum
+c. Pneumomediastinum
+d. Pneumothorax
+Ans: a
+Q. A 22-year-old male was brought to the emergency room after being involved in a car accident. During the
+examination, his GCS was E2M2V3. There was no fracture, hydrocephalus, or increased ICP within the skull. An
+NCCT was conducted and revealed no abnormalities. What is the suspected diagnosis?
+a. Diffuse axonal injury
+b. Post-concussionsyndrome
+c. Extradural Hemorrhage
+d. Herniation of the brain
+Ans:a
+Q. A 28-year-old man presents with involuntary, jerky movements of the face and limbs that have gradually
+worsened over the past year. His family reports personality changes, irritability, and progressive forgetfulness.
+O/E, he has choreiform movements involving both upper limbs and lower limbs and an unsteady gait. What is the
+most likely diagnosis? INICET Nov 2025
+a. Tardive dyskinesia
+b. Huntington's disease
+c. Sydenham's chorea
+d. Tourette syndrome
+Page 59
+
+## Page 60
+Neuroradiology
+
+Ans: b
+
+; - . . INICET May 2025
+Q. Based on the CT image, what is the diagnosis?
+a. Tuberculoma
+b. Brain abscess
+c. Neurocysticercosis
+d. Brain Metastasis
+Ans:¢
+Q. A 30-year-old male presents with complaints of recurrent headache and nausea. His MRI brain is given below.
+What is the diagnosis? NEET PG 2025
+a. Meningioma
+b. Glioma a
+c, Ependymoma =
+d. Pilocytic Astrocytoma
+Ans:a
+Q. Using the provided MRI, which diagnosis is most likely? NEET PG August 2024
+a. Chiari type-1 malformation gr
+b. Dandy-walker malformation ea.
+c. Veinof Galen malformation ass ur
+d. Corpus callosum agenesis ya r\ y
+
+7 fae
+Ans: a a Kt
+Q. Based on the provided image, what is the possible diagnosis? FMGE June 2022
+a. Multiple myeloma ws
+b. Ankylosing spondylitis »
+c. Pyogenic spondylitis a: :
+d. Pott'sspine et)"
+Ans:d \]
+Page 60
+
+## Page 61
+Head and Neck Imaging
+2 HEAD AND NECK IMAGING: PNS, G
+’ TEMPORAL BONE, ORBIT & NECK
+X-RAY VIEWS | a9 aha gg ee 00:00:32
+© Caldwell View ~
+o Superior orbital fissure ==
+Perr we @
+© Frontal sinus
+¢ Water's View (Occipitomental View/Head-Chin View) rontal tinal
+o Floor of orbit oo ae Se
+© Maxillary sinus :
+¢ Towne's View WN sure CV :
+o Inferior orbital fissure 2) e » A
+¢ Rhese's View Fe hk
+o Optic canal : CNAs >
+Water's View = Ve |
+¢ Maxillary sinus appears black (normally, as it contains air) _ Lh. Af A a
+¢ Modified Water's view with open mouth: Pierre's View “s Oe ‘ 4 yt pe )
+o Sphenoid Sinus j i> ‘ete
+= oh v
+Caldwell View | ——_
+© Occipito-frontal view ee a. | 00:02:44
++ Nose-forehead position r im al
+¢ Frontal sinus | sof . +
+¢ Maxillary sinus is not visible due to bone overlapping it Rd | | &
+CT PNS - 7 - 00:03:18,
+Normal Anatomy & Variants
+« Best investigation for PNS Am. O74
+¢ Gold standard investigation before FESS }
+¢ Osteo-meatal Unit J ASe
+o Maxillary sinus ostium drains into infundibulum y J
+then into hiatus semilunaris and middle meatus WJ
+¢ Uncinate process will be absent ina patient who has undergone ( |
+FESS (Uncinectomy is done in FESS) &
+INI CET Nov 2021
+Concha Bullosa
+¢ Middle turbinate inflated by air Ak J
+¢ Pneumatization of the middle turbinate (Image 1) i
+¢ Pneumatization of the superior turbinate (Image 2)
+' ?
+Onodi, Haller & Agger Nasi Cell ¢
+* Onodi Cell: "A f\y
+Page 61
+
+## Page 62
+Head and Neck Imaging
+
+o Posterior ethmoidal cell on [NAA
+
+o Related to the optic nerve (ON) AL aN yi a Yi
+* Haller Cell a) WIN Ne
+
+o Infraorbital air cell ( } ae | ' Ne @ ¥
+¢ Agger Nasi Cell re wi
+
+o Anterior most ethmoidal cell
+
+o Onsagittal reconstruction ‘
+
+Frontal infundibulum
+agente i Ps os Frontal Recess
+
+Ct Cisternogram = 0. * 00:07:00
+¢ CSF appears white (due to contrast) y 1)
+« Indications: Ww
+
+o CSF leak oy, ae
+
+o CSF rhinorrhea ~ ANd
+
+o CSF otorrhea q
+¢ Helps localize the site of CSF leak !
+Temporal Bone Anatomy lel i243 x ( My} 00:08:03
+¢ Mastoid air cells ¥ - ds Re oe
+Posterior to interior auditory . fs x ' }
+
+canal lies the vestibular aqueduct nS }
+¢ Carotid canal contains the internal carotid artery
+Orbit Anatomy q i) % ( 00:09:32
+¢ Optic nerve is surrounded by: f a. \ \ )
+
+o Medially: Medial Rectus a = N ‘d be )
+
+o Laterally: Lateral Rectus \ Ga , Wea
+
+ad Aye
+
+B-scan Of Orbit
+¢ Helps to visualize and evaluate the posterior segment of the eye
+
+(vitreous humor & retina) | 5 1! \ } | ;
+« Vitreous appears black Ry P RB
+¢ Retinal detachment: A h
+
+o Theretinais detached except from the optic nerve head
+
+o History of “curtain falling" vision loss
+
+SE a BN
+USG NECK oo:tt:44
+¢ Tracheasurrounded by the thyroid gland
+¢ Parathyroid glands lie posterior to the thyroid gland =
+‘ =e
+STALOGRAPHY <7 ‘| } 00:12:13
+¢ X-ray with contrast of the salivary glands YB Pe
+¢ Invasive procedure y 4 <> aay
+¢ Notused now =
+Indications: Salivary gland stones # ant
+Page 62
+
+## Page 63
+Head and Neck Imaging
+PATHOLOGIES INI CET July 2021 00:12:50
+Allergic Fungal Sinusitis
+© Double density:
+o Fungal elements appear white
+o Mucus appears grey
+* Serpiginous appearance ‘
+Antrochoanal Polyp fi aN
+¢ Polyp filling up the maxillary sinus and coming out of the ostium and )))}
+going posteriorly into the choana , A A :
+Retention cyst present qs Lf
+(> a
+Mucocele NEET PG 2023
+¢ Dilated & expanded sinus with thinned-out wall 6 J
+© Appears grey onCT scan (due to mucus) ¥ &)
+* T2Hyperintense appearance m ©
+« Cancompress the orbit & cause proptosis i
+Juvenile Nasopharyngeal Angiofibroma (jnaf) EMGRAay oes
+¢ Clinical Presentation: Adolescent male with recurrent epistaxis
+« IOC: CECT/CT Angiography
+© Hollman Miller sign
+— Anterior bowing of the posterior wall of the maxillary
+sinus due to compression from JNAF oy \S
+‘tons
+Carotid Body Tumor/chemodactoma re
+« Lyre'ssign ae | eee ou
+o Widening of the space between the internal & external carotid artery nea) A % i
+Kel:
+Epiglottitis Vs Croup _ FMGE Jan 2025 J e ;
+Epiglottitis Croup
++ Clinical Presentation: + Laryngotracheobronchitis
+o Sickpatient + Clinical Presentation:
+© Drooling of saliva 0 Barking cough
+o Difficulty swallowing « Pointed appearance: Steeple Sign (on AP view X-
++ Epiglottis appears like a thumb: Thumb sign (on ray Neck)
+lateral view X-ray Neck)
+Page 63
+
+## Page 64
+Head and Neck Imaging
+Retropharyngeal Abscess as. r
+« Increased pre-vertebral soft tissue thickness
+© Black foci
+Laryngocele - FMGE Dec 2021
+¢ History of trumpet blower with neck swelling a
+© The larynx will forma diverticulum (laryngocele) r j } . 1
+© Appears black on X-ray &CT scan a
+yy : \ we
+Csom & Its Complications “ =
+r-3) AY yA
+* Mastoiditis ; Ly y pre 2
+¢ Temporal lobe abscess: Ring-enhancing / 7 y, } ¥ oe 4
+lesion with restricted diffusion q } mm Jd ~w
+* Cerebellar abscess Vi % f
+Blow-out Fracture a A. FMGE June 2022
+¢ Fracture of the floor of the orbit
+© Tear-drop sign ge
+Orbital Cellulitis ve ap Y Fey (8
+y f )
+© Pre-septal cellulitis i ¥e \ oe ft x (
+« Subperiosteal abscess ‘Bah a: Ce
+a
+> ae : » Sty
+Optic Meningioma Vs Optic Glioma jal Po AY i » ’ h \
+NS! 4 <\\ pu@i\ TV
+Optic Meningioma Optic Glioma t x2 Wie "] »\ 4
++ Tumor surrounding the + Fusiform '
+optic nerve enlargement of the ‘4 ‘ \
++ Tram-tract appearance optic nerve
+Page 64
+
+## Page 65
+Head and Neck Imaging
+
+Sialolithiasis NEET PG 2022
+
+¢ Salivary gland calculus appears white ax
+
+fom
+|
+
+Ranula INICET Nov 2023
+
+¢ Appears like a grey lesionnear the mandible =~
+
+ay ig
+
+PYQs 00:25:11
+
+Q. What would be your diagnosis for a patient who has a prior history of trauma and is currently experiencing
+symptoms such as double vision, nosebleeds, and limited eye movements, based on the provided CT image?
+
+FMGE June 2022
+
+A. Le-Forte Fracture f \
+
+8. Fracture maxilla \ lf
+
+C. Fracture zygomatic bone oN
+
+D. Blow-out fracture l f ¥ ‘
+
+Answer: D. Blow-out fracture Cnwnn it
+
+.
+
+Q. A young male who is a professional trumpet blower presented with a swelling on the left side of the neck. On
+examination, there is a gurgling sound on compressing the swelling. His X-ray neck is given below. What is the
+most likely diagnosis? FMGE Dec 2021
+
+A. Pharyngeal pouch 3%
+
+B. Laryngocele x
+
+C. Tracheo-esophageal fistula ae
+
+D. Tonsillar cyst :
+
+C, \)
+
+Answer: B. Laryngocele y 1
+
+Q. A patient presented to the OPD with sudden onset of shortness of breath. Identify the condition with the
+radiological image given below. FMGE Jan 2025
+
+A. Epiglottitis
+
+B. Laryngotracheobronchitis vid
+
+C. Bronchitis
+
+D. Laryngomalacia
+
+Answer: B, Laryngotracheobronchitis i
+
+Page 65
+
+## Page 66
+Head and Neck Imaging
+Q. Hollman Miller's sign is seen in:
+A, Juvenile Nasopharyngeal Angiofibroma
+B. Maxillary sinusitis
+C.Nasal polyp
+D. Rhinosporidiosis
+Answer: A. Juvenile Nasopharyngeal Angiofibroma
+Q. What is the probable diagnosis for a 30-year-old male who has non-axial proptosis in his left eye anda history of
+road traffic accident 15 years ago, as suggested by provided MRI image?
+A. Frontal Mucocele
+B. Frontal Meningioma y
+C. Juvenile Nasopharyngeal Angiofibroma
+D. Pseudotumor of orbit wd c
+A J
+Answer: A. Frontal Mucocele 5
+Q. Choose the best description for the structure marked in the CT given below: INICET Nov 2021
+A. Agger Nasi Cell
+B. Pneumatized superior turbinate \ a |
+C. Onodi cell a ‘
+D. Haller cell aN A 4
+>
+Answer: 8. Pneumatized superior turbinate j [ 5
+( Wy
+Page 66
+
+## Page 67
+Gastrointestinal Radiology
+BARIUM STUDIES 00:00:16
+¢ Barium sulphate is used as acontrast
+¢ C/Tinperforation
+o Water insoluble + Leak Peritonitis
+¢ Water-soluble iodinated contrast, like iohexol, is used in perforation
+F oh
+a . >
+\)
+A Zz 5:
+op ve /
+’ ei, Wb See Fa 3
+B. | s By ee, - P as
+| oe \ f
+A by
+« Esophagus has ¢ Barium instomach- ¢ Barium meal follow- * Large bowel seen in barium
+white barium— Barium meal through for the enema (given rectally)
+Barium swallow small intestine « Hausterations seen
+© Bowel loops (jejunal Black areas seen, which is air
+loops) have a Double contrast barium enema
+feathery appearance * Only barium seen— Single
+contrast barium enema
+Contrast X-ray/barium Swallow NEET PG 2025
+¢ Valecullaand pyriform sinus are seen
+o Valecullais more superior and more rounded
+o Pyriform sinus is inferiorly located and more pointed
+¢ Doneunder fluoroscopy — Video x-ray
+4 Ge ka @ + Tongue base
+yg Nae al vi A - Valleculae
+“ Piriform sinusses
+Po . Esophagus
+é ry 3
+Page 67
+
+## Page 68
+Gastrointestinal Radiology
+Endoscopic Ultrasound Fr
+« Circular concentric wings appearance — Shows layers of the GIT part clearly MM
+¢ Helpsinevaluating the depth of the tumour ch
+Best investigation for T staging of CA esophagus %
+> $
+Ct Enterography Vs Ct Abdomen , eo k
+© CT means the bones are white 4 j ’
+sf )
+¢ Patient drinks iodinated contrast mixed Op 4 ) A ew
+with water + CT abdomen — Appears white because of contrast Wi i. del We s
+© CTenterography, the patient drinks mannitol it ora (; Ww
+‘ ‘ Ly OY %
+to distend the bowel loops with water \. aS fy’ \ f
+o Layersare separated oneither side .} tad! | ij ae
+o White mucosal lesions are seen well ona black background - nti : Neg
+« Tellshow severe Crohn's disease is INTCET May 2025
+2 eae qs b =H y
+Defecography X-ray eh a *\
+« Dynamic scan 4 { ‘ au?
+« Patient strains, and we check for rectal prolapse “ ~ bp
+© Type of contrast X-ray — ~~ =< a “ee
+¢ Bariumin the rectum present
+Mri Defecography 3 7
+Prolapse can be seen when the patient defecates
+> a
+ANATOMICAL STUDIES * 00:97:58
+Normal/esophageal Indentations On Barium Swallow r
+¢ 3normal indentations
+o Aorticarch
+o Bronchus (left bronchus) 1
+© Cardiac left atrium
+Large Bowel Vs Small Bowel In X-ray ¢
+.
+LARGE BOWEL SMALL BOWEL
+« Periphery a * Centre ger”
+¢ Hausterations ns ¢ Volvulae connimentes
+o Incomplete projections ot o Complete ring structures
+i} .
+ea 3
+Page 68
+
+## Page 69
+Gastrointestinal Radiology
+Structures In Ct Abdomen 4 ~~
+© Boneis white a ‘
+« Aortawhite— Contrast CT , ‘
+« Liver on the right side &
+\ 7
+¢ Spleenonthe left side wi Meus
+« Left of the liver» Stomach shows black air, and the white in the stomach is the oral contrast given
+« Liver,spleenseen r @F ~ FAN
+¢ Adjacent to the liver, the grey colour of the water density is the gall bladder ae a" > i «4
+© Anterior to the pancreas, the stomach is present oe Zz @»
+y \
+¢ Coronal CT image \ oe ieee Q
+Liver, gallbladder, and stomach seen ' m
+« Bowel loops seen . Ogt 2 €
+© Grey colour inthe pelvisis the bladder ; /) y
+ae Me
+Rots ©
+yw) £
+PNEUMOPERITONEUM 00:11:32
+« H/o peptic ulcer disease FMGE Jan 2024
+« Air from the gut comes out because of aperforation, leading to air in the peritoneum
+« Severeacute paininthe abdomen
+« Airis blackon X-ray and CT
+« Chest X-ray erect is best for pneumoperitoneum as air rises above the diaphragm
+ea] 4
+© Supine position, air rises anterior to the liver in the patient
+¢ Nobowel markings seen Z ~
+4 ‘N
+| PS )
+SS. ~~ 4
+eee
+Page 69
+
+## Page 70
+Gastrointestinal Radiology
+¢ Incase erect chest X-ray is not possible, left lateral decubitus position is preferred
+« Air moves to the right side, and the liver provides agood contrast
+¢ Air moves out from the epiploic foramenas well
+¢ Most sensitive investigation for pneumoperitoneum-CT
+= =
+X-ray Signs In Pneumoperitoneum A
+Football Sign ”
+e Luscency seeninabdomen (air inabdomen) — Football sign Sa ae
+© The falciform ligament sign is seen- Visible because air surrounds the ligament ‘3
+J 4
+a,
+Wriggler Sign et:
+© The bowel wall is distinctly seen 3 ‘i
+¢ The bowel wall is surrounded by air on either side Pa
+So
+» Se z
+Inverted V Sign os }
+¢ White lines inthe pelvis- Air surrounding the umbilical ligament
+ee
+fs ®
+“ng:
+Cupola Sign ap J
+ Luscency beneath the central part of the diaphragm p |
+|
+h
+I
+ae
+PSEUDOPNEUMOPERITONEUM /CHILAIDTI'S SYNDROME » ie ~
+« Lusency in the diaphragm 4 }
+¢ Hausterations bowel marking is seen- Not true air
+¢ SeeninChilaidti's syndrome, where there is interposition of the colonic loop ry
+ZENKERS DIVERTICULUM 00:17:20
+¢ Seenin the upper esophagus- Killian's dehiscence
+¢ Seeninelderly pt'sd/t weak wall
+Page 70
+
+## Page 71
+Gastrointestinal Radiology
+
+¢ False diverticulum
+¢ Directed posteriorly
+¢ Best investigation- Barium swallow to seen the diverticulum in real time
+Triad +
+¢ Dyspagia
+¢ Regurgitation
+¢ Hallitosis e
+ACHALASIA CARDIA 00:18:55
+¢ Shows contracted LES bird beak appearance/Rat tail appearance in
+
+the distal esophagus is seen
+¢ Esophagus massively dilated
+¢ Dysphagia more to liquids > solids
+¢ Gold standard investigation- Manometry
+
+~~
+CARCINOMA ESOPHAGUS Me 00:20:09
+¢ H/o progressive dysphagia, Weightloss =
+¢ CApresent in the mid esophagus \
+¢ Irregular narrowing
+* Shouldering appearance- Apple core sign ~
+¢ Endoscopic USG- Best for T-staging
+r
+
+DIFFUSE ESOPHAGEAL SPASM Ss oo:2i:14
+¢ Contractions seen in the esophagus
+¢ Cork-screw appearance f
+PYLORIC STENOSIS : 00:21:38
+¢ Idiopathic hypertrophic pyloric stenosis .
+¢ Muscular layer hypertrophied- Circular muscle NEETPG Aug 2024
+© Vomiting ina child —————— 7 on
+
+o Age of presentation- 3-4 weeks Wig y
+
+o Non-bilious projectile vomiting ~ 5 @’s
+¢ Canbe palpated in the abdomen like an crm engage A NT
+
+olive-like lump y j
+¢ IOC-USG Muscle wal
+
+o Noradiation (better for children)
+
+o Cantell the thickness of the muscle layer >4 mm
+
+o Length of pylorus is seen>16 mm
+
+Page 71
+
+## Page 72
+Gastrointestinal Radiology
+¢ Narrow lumen seen onaxial image
+o Theinner circle and the outer circle are seen separately- Donut sign or Target sign
+« Barrowm meal shows
+© String sign (narrowing of the pylorus stenosis)
+o Looks like amushroom, also called the mushroom sign
+Management
+« 1 correct metabolic alkalosis
+BUBBLE SIGN 00:25:14
+¢ More downugo, the number of bubbles increases FMGE 2023, 2024
+¢ Stomach obstructed- 1 bubble
+¢ Duodenum obstructed- 2 bubble
+¢ Jejunum obstructed- 3 bubbles
+¢ Tleum obstructed- multiple bubbles
+DOUBLE BUBBLE SIGN TRIPLE BUBBLE SIGN
+« Duodenal atresia ¢ Jejunal atresia
+¢ Biliary vomiting immediately after birth m
+_ ‘ a
+fy 4 4
+BOWEL OBSTRUCTION 00:26:01
+¢ Patient presents as
+o Abdominal distension ;
+o Abdominal vomiting ,
+o Patient unable to pass stools a 4
+¢ Abowel obstruction will have air-fluid levels- Stepladder pattern a ”
+© >3air-fluids levels should be present to diagnose bowel obstruction #24 ’
+¢ Order of distension- Small bowel 3 cm> large bowel 6 cm> caecum 9 cm
+« X-raysign 2 a
+o Fluid accumulating in the bowel pushes air locules in the wall of the bowel of periphery — String of pearls
+appearance on X-ray abdomen
+Important Information
+¢ String of pearls on angiography- Fibromuscular dysplasia
+¢ String of pearls om USG pelvis- PCOS
+Page 72
+
+## Page 73
+Gastrointestinal Radiology
+LARGE BOWEL OBSTRUCTION VS SMALL BOWEL OBSTRUCTION 00:28:08
+ee FMGE June 2021
+INI CET Nov 2022
+*
+1
+ar 4
+7 4
+SPMD ote
+|e ~~ 5
+mee
+a
+INTUSSUSCEPTION : Si a oo:zeses
+¢ H/ored current jelly stools = “a | & Q
+© One bowel telescopes inside the other ap aoe © < Ce
+o Inner bowel andouter bowel areseen ‘aug —— PA
+o Target sign . > ——
+°
+Barium Enema
+¢ Claw signis seen dy z a
+« Barium just outlines the i re > ee
+inner bowel > Coiled spring sign y a .
+SIGMOID VOLVULUS \ 00:30:10
+* Classically shows coffee bean sign j FMGE Jon 2025
+¢ Sigmoid volvulus no hausterations i a
+yy mosey ropa
+&. a
+Barium Enema
+¢ Beak-like appearance — Bird of prey sign
+ILEOCAECAL TB FMGE June 2021 00:31:20
+¢ Terminal ileum is avery common site ‘ ree vorela Sign
+o TBeverywhere causes fibrosis and
+strictures
+o String sign seen
+¢ The caecum has fibrosis > Contracture seen , A
+¢ Inverted umbrella sign- Narrow ileum and ov ?
+thickened ileocaecal valve area ~
+Page 73
+
+## Page 74
+Gastrointestinal Radiology
+ISCHEMIC COLITIS -THUMBPRINT SIGN 00:32:43,
+¢ Ischemic colitis- Hausterations of the colon become edematous and thick
+“.%
+ie
+ts
+os
+=
+a 7
+a
+>
+DIVERTICULOSIS : 00:33:46
+¢ Diverticula project out gives a saw-toothed sign ee Ny FMGE June 2021
+« Painin the left iliac fossa 3 we ‘
+(MC site is sigmoid colon) “ a
+is present in diverticulitis
+¢ CECTis done to see indetail
+¢ Barium study- Outpouchings seen ,
+ry
+ULCERATIVE COLITIS | 00:35:05
+¢ Involvescolon e
+o Starts at the rectum — Retrograde travel ; 7:
+o Noskip lesions ie id
+o Hausterations absent > Lead pipe colon 4 o>
+* Colon can get dilated >6 cm- Toxic megacolon ‘
+o X-ray enough for diagnosis au
+CROHNS DISEASE 00:36:00
+¢ Complete gut can be involved ’
+¢ Shows skip lesions 4
+¢ Not continuously
+¢ Presents similar to TB \
+o Strictures ‘
+o Fistulaseen -
+o String sing of cantour - mg
+_ ee ee
+Ct Scan a TBH
+¢ Vasa recta appears prominent Ce a + re
+« Comb sign Active inflammation is present ~ ne , 4
+— a4
+Page 74
+
+## Page 75
+Gastrointestinal Radiology
+
+CARCINOMA COLON 00:37:25
+¢ Barium enemais single contrast-No air present
+¢ Apple core appearance seen
+
+o Shouldering-like appearance at either end ‘
+
+(4
+
+APPENDICITS —— : 00:37:56
+¢ Patient present = =
+
+o Painin the right iliac fossa = Sie 7
+
+o Tenderness at mcburney point & — *
+¢ IOC-USG —
+
+o Graded compressed USG = ~
+
+o Thenormal appendix compresses
+
+© I/c/oappendicitis not compressible Boas ee
+* Black colour surrounds the fluid due to inflammation eas
+Retrocaecal Appendix it
+¢ CECTis the best investigation to localise the appendix
+IOC KEY POINTS 00:39:49
+¢ IOC for T staging of CA esophagus- Endoscopic USG
+« IOC for CHPS- USG
+¢ X-ray for pneumoperitoneum- Chest X-ray erect to look for air under the diaphragm
+
+o If not erect-Left lateral decubitus with horizontal beam
+¢ IOC Zenker diverticulum- Barium swallow
+¢ IOC Diverticulosis- Barium enema
+¢ IOC for Diverticulitis- CECT
+¢ IOC for Acute appendicitis- USG
+Best investigation for Acute appendicitis- CECT
+* IOC for Toxic megacolon- X-ray
+¢ Contrast used in perforation- Iodinated water-soluble contrast like iohexol
+ERRORS TO AVOID 00:40:39
+¢ Bariumis CI in perforation
+* Investigationidentification- Barium studies
+¢ CA esophagus vs achalasia
+¢ Double bubble vs triple bubble sign
+¢ Small vs large bowel on X-ray
+¢ Claw sign is seenon USG in intussusception- False
+¢ Colitis thumbprint vs Diverticulosis sawtooth on barium enema
+PYQs 00:41:46
+Q. Which imaging modality is being used in the image shown below? INICET May 2025
+
+Page 75
+
+## Page 76
+Gastrointestinal Radiology
+a. MRI Defecography *
+b. X-ray Defecography pe ‘ ‘a
+c. CTabdomen a oS | _
+d. Bariumenema ee
+oe
+Ans: b. X-ray Defecography
+Q. Identify the structure on AP barium swallow.
+; . NEET PG 2025
+
+a. Pyriform sinus
+b. Epiglottis
+c. Vallecula ‘ as
+d. Thyroid cartilage —
+Ans: a. Pyriform sinus i i}
+Q. A 45-year-old male presented with severe abdominal pain following alcohol intake. Make a diagnosis based on the
+
+given X-ray.
+a. Pneumoperitoneum
+b. SBO i
+c. Esophageal perforation \
+d. Pneumomediastinum
+Ans: a. Pheumoperitoneum
+Q. Anelderly male presents with foul-smelling breath and dysphagia. A barium swallow X-ray is provided. What is
+
+the most likely diagnosis? x INICET Nov 2024
+a. Tracheoesophageal fistula \ =
+b. Achalasia cardia ea
+c. Carcinoma esophagus So
+d. Zenker's diverticulum
+Ans: d. Zenker's diverticulum
+Q. The provided barium swallow indicates: INICET May 2024
+a. Achalasia cardia
+b. Diffuse esophageal spasm
+c. Nutcracker esophagus
+d. Hypertensive lower esophageal sphincter
+Ans: a. Achalasia cardia > S|
+Q. The characteristic appearance of the esophagus on barium swallow, as shown in the image bewlo, is seen in whihc
+
+of the following conditions?
+a. Diffuse esophageal spasm
+
+Page 76
+
+## Page 77
+Gastrointestinal Radiology
+
+b. Esophageal carcinoma
+
+c. Esophageal ulcer -
+
+d. Achalasia cardia 2
+
+Ans: a. Diffuse esophageal spasm \
+
+EN
+
+Q. A 6-week-old child is brought to the emergency department with recurrent projectile, non-bilious vomiting.
+Based on the radiograph provided, what is the most likely diagnosis? NEETPG Aug 2024
+
+a. Annular pancreas =A
+
+b. Congenital hypertrophic pyloric stenosis Z
+
+c. Duodenal atresia e
+
+d. Meckel's diverticulum
+
+Ans: b. Congenital hypertrophic pyloric stenosis
+
+ak S ft.
+a ve M4 \
+
+Q. Identify the condition in the image shown below: | “eS
+
+a. Duodenal atresia — \
+
+b. Jejunal atresia 6. \
+
+c. Small bowel obstruction J SF
+
+d. Tlealatresia ins
+
+=
+
+Ans: b. Jejunal atresia oe i)
+
+Q. What could be the most probable diagnosis for an elderly woman who is experiencing abdominal pain and swelling,
+considering her past medical history of scoliosis? Please refer to the provided X-ray image of the image of the
+woman's upright abdomen for further information. FMGE Jan 2024
+
+a. Large bowel obstruction due to sigmoid volvulus
+
+b. Large bowel obstruction due to fecolith
+
+c. Cecal volvulus
+
+d. Small bowel obstruction due to bowel perforation
+
+Ans: a. Large bowel obstruction due to sigmoid volvulus 1
+
+PE) iy
+Page 77
+
+## Page 78
+Gastrointestinal Radiology
+
+Q. A baby presented with abdominal pain. On examination, a mass is palpated in the left lumbar region. A barium
+
+enema is done, and the image is given below. What is the likely diagnosis?
+a. Intussusception
+b. Volvulus 4
+
+we
+
+c. Duodenal atresia =
+d. Intestinal obstruction au
+Ans: a. Intussusception
+Q. A 33-year-old male presents with sudden onset acute abdominal pain, constipation for 1 day, persistent hiccups,
+
+and occasional vomiting. An abdominal X-ray was performed. Identify the pathology. FMGE Jon 2025
+a. Sigmoid volvulus
+b. Caecal volvulus
+c. Intussusception
+d. Dynamic obstruction
+Ans: a. Sigmoid volvulus
+Q. A 30-year-old female presented with a low-grade fever of 1-week duration associated with loss of appetite and
+
+weight loss. Barium meal follow-through image of the patient is given below. What is the probable diagnosis?
+a. Tleocecal TB
+b. Ulcerative colitis 4
+c. Crohn's disease :
+d. Carcinoma caecum
+Ans: a. Ileocecal TB /
+
+ety
+Q. Which of the following conditions has a barium enema as shown in the picture below? FMGE June 2021
+a. Multiple colonic polyps _
+b. Ulcerative colitis
+c. Diverticulosis
+d. Irritable bowel syndrome J |
+Ans: c. Diverticulosis
+Page 78
+
+## Page 79
+Musculoskeletal Radiology
+INVESTIGATIONS 00:00:23
+CT vs MRI
+CT SCAN MRI
+« Bone cortex appears white ¢ Bone cortex appears black
+« InCT scan, fatty marrow appears black ¢ In MRI, fatty marrow appears white
+| f ie \
+\'
+
+DEXA SCAN 00:01:43
+« Dual-Energy X-ray Absorptiometry a Mar |
+¢ Evaluates bone mineral density ” a
+« Used inthe diagnosis of osteoporosis
+
+© According to WHO, Osteoporosis > T-score<-2.5 SD. |
+
+o Other investigation: Quantitative CT scan ‘
+NORMAL ANATOMY 00:02:39
+Identifying Carpal Bones & Tarsal Bones
+
+CARPAL BONES TARSAL BONES
+:
+~~ Fa
+Page 79
+
+## Page 80
+Musculoskeletal Radiology
+¢ Fromradius to ulna « Calcaneum (forms the heel)
+© Proximal row: ¢ Talus (forms the ankle joint with tibia)
+o She: Scaphoid ¢ Navicular (boat-shaped bone in front of talus)
+o Looks: Lunate ¢ Cuboid (on the lateral side)
+o Too: Triquetrum © 3Cuneiforms
+o Pretty: Pisiform
+« Distal row:
+o Try: Trapezium
+o To: Trapezoid
+o Catch: Capitate
+o Her: Hamate
+Important Information
+¢ Scaphoid fracture causes tenderness in the anatomical snuff box and has a high risk of avascular necrosis
+« Pisiform— Last carpal bone to ossify
+Acl Vs Pcl On Mri 00:05:48
+yi if t ,
+Bile if ae ee
+er " ) y
+\
+« Identify patella (present on the anterior side) ¢ Triangular structures: Meniscus
+« Ligament attached to the anterior surface of the
+tibia: Anterior Cruciate Ligament/ ACL
+« Ligament attached on the posterior surface of the
+tibia: Posterior Cruciate Ligament/PCL
+Double Pcl Sign
+t / Po. [
+¥
+a handle tear
+¢ Seenin Bucket handle tear of the medial meniscus
+Page 80
+
+## Page 81
+Musculoskeletal Radiology
+BONE TUMORS 00:07:12
+NEET PG 2023, INT CET May 2022
+Giant Cell Tumor / /
+« Adult 30-40s REC
+« Involves epiphysis AC |
+* Expansile SSR
+« Extends up to the articular surface ¥ rat |
+¢ Soap bubble appearance NOES
+¢ Treatment: Extended curettage followed by bone grafting (ECBG) \Aog
+Chondroblastoma Li
+« Epiphysis
+* Younger patient F
+« Boneisunfused
+Aneurysmal Bone Cyst
+« Metaphysis ——
+« Unfused > . —
+* Soap bubble appearance
+o Multipleseptations
+o Givesatrabeculated appearance
+
+Simple Bone Cyst g
+« AKA: Unicameral bone cyst } 3 j
+¢ Fallenleaf/ Trap door sign
+« MCsite: Proximal humerus
+« Youngage
+« Boneisunfused
+
+y
+Osteosarcoma INICET May 2025, FMGE Jan 2025
+* Common in15-16-year-olds t ;
+* MCsite: Around the knee
+« Sunburst or sunray type of periosteal reaction
+« Involves metaphysis
+« Aggressive lesion
+« Codmman triangle: V-shaped periosteal elevation :
+
+Page 81
+
+## Page 82
+Musculoskeletal Radiology
+
+Ewing's Sarcoma
+« Child: Usually 5-10 years
+¢ Diaphysis > Shaft
+« Fever + swelling present
+¢ Mimics osteomyelitis
+¢ Periosteal reaction: Onion peel appearance (multi-laminated)
+Osteochondroma FMGE Jon 2028
+* Cartilage cap present- Not visible on X-ray, visible on MRI / i
+
+o X-size< Clinical size (3 ,
+« Sessile or Pedunculated ‘gs i
+* Grows away from the joint
+« IOC- MRI ben.
+
+o >2cmcap thickness > malignant. . |
+Osteoid Osteoma MEE SoneeF
+« Young patient
+« Diaphysis ~ “
+« Painworsens at night
+« Relieved by aspirin/ Prostaglandin inhibitors .
+« Central nidus present
+¢ Cortical bone thickening
+« IOC:CTscan
+* TOC: Radiofrequency ablation
+Enchondroma NEET PG 2022, FMGE Jan 2023
+* Cartilagenous tumor
+¢ Involves fingers
+¢ Speckled calcifications +
+¢ Ollier's disease > Multiple enchondromas }
+« Maffucci syndrome > enchondromas + hemangioma u
+
+\ a?!
+Vertebral Metastasis we
+¢ Involves pedicles ;
+¢ Winking Owl sign 3
+si ® e r
+TINA Ee
+Page 82
+
+## Page 83
+Musculoskeletal Radiology
+Fibrous Dysplasia 00:16:50
+_ NEET PG 2023
+i ‘\ ° \
+¥ y J |
+= 4 s
+ae | |
+
+« Bone has fibrous tissue > Less density > White bone becomes grey
+
+o Ground glass matrix
+¢ Shepherd's crook deformity of the femur
+ARTHRITIS 00:17:56
+Ankylosing Spondylitis
+
+r mom on
+i 4 % » \
+i
+
+¢ Inflammatory arthritis
+
+o Ankylosing — Fusing (Anterior and posterior spine)
+
+o Spondylitis — Inflammation of the spine
+¢ H/omorning stiffness
+* Startsinsacro-iliac joints Low back ache
+¢ Occurs in young age group (30-40 yrs)
+e Earliest and most sensitive investigation: MRI
+
+o Inflammation — Bone marrow edema — STIR sequence
+¢ Fusionof vertebra— Bamboo spine appearance
+¢ Ossificationin the interspinous ligament > White line Dagger sign
+Dish
+¢ Diffuse Idiopathic Skeletal Hyperostosis
+¢ AKA: Forestier disease
+¢ Idiopathic
+¢ Occurs in the elderly (>50 years)
+¢ Non-inflammatory
+¢ Fusionof anterior spine > Flowing wax ossification
+
+Page 83
+
+## Page 84
+Musculoskeletal Radiology
+x a (
+5 J
+= |
+‘i
+as VA S
+Osteoarthritis
+¢ Degenerative arthritis y r| L¢
+¢ Painincreases with activity ] auc
+« Asymmetrical involvement of joints iA h \ |
+o Knee joint > Medial compartment > Lateral w 4 5 4 16a
+compartment — “same N |
+© Osteophyte formation E i
+« Reduction of joint space ot
+¢ Subchondral sclerosis
+¢ First joint involved in hand— ist carpo-metacarpal joint
+¢ Caninvolve the Distal Interphalangeal (DIP) joint also
+o Never involved inrheumatoid arthritis
+Important Information
+« Degenerative arthritis > Asymmetrical involvement of joints
+¢ Inflammatory arthritis + Symmetrical involvement of joints (Erosions +)
+Rheumatoid Arthritis 00:23:45
+¢ Inflammatory arthritis
+e B/Lsymmetrical
+¢ MCP joints are involved early
+e DIPisnever involved INICET Nov 2025
+sf 1 = man (
+Vif i | / = \ }
+OD £ % BARe —— Lud
+ii y } -
+¢ Periarticular osteopenia+ Swan Neck Deformity Boutonniére Deformity
+« PIP— hyperextension « PIP — flexion
+e DIP flexion « DIP— hyperextension
+Psoriatic Arthritis ‘ 1
+¢ Pencil in cup appearance )
+¢ Caninvolveall joints o a” )
+¢ AKA: Arthritis mutilans \ a. os
+¢ H/o of psoriatic skin lesions “
+Page 64
+
+## Page 85
+Musculoskeletal Radiology
+
+Gout |
+« MCsite: Ist MTP (Great toe) j vi
+« Inflammatory arthritis: y dD)
+
+o Erosions with overhanging edges — Punched out erosions : kot an’,
+
+o Rat bite erosions/ Martel sign Y Ze } La
+¢ Deposition of monosodium urate (MSU) crystals a < 7 Xi,
+* Uricacidis radiolucent fi\\ aS AAN
+« IOC: DECT (Dual-Energy Computed Tomography) Oe RRS
+
+o Detects Tophi deposition
+Charcot's Arthropathy ~ Neuropathic Joint 00:27:11
+« Signs> Symptoms FMGE June 2021
+¢ SeeninDM, leprosy
+¢ Features:
+
+o Dense debris wy |
+
+o Dislocationof joints
+
+o Destruction of joints ' '
+
+o Dense appearance of bones | \
+¢ Non-osteoporosis r \
+Licked candy appearance is seen inleprosy
+METABOLIC & ENDOCRINE DISORDERS 00:28:30
+Scurvy Vs Rickets FMGE Jan 2025, NEET PG 2021
+
+Rickets — Vitamin D deficiency Scurvy — Vitamin C deficiency
+¢ Pencil-thin cortex
+¢ Subperiosteal hemorrhage — Bone pain
+|
+
+« Widened provisional zone of calcification Sorte
+¢ Nocalcium > White line of Frankel is absent i
+
+o White line of Frankel is present during healing ¢ Aine
+* Changes: = Dene Zone ot
+
+o Cupping Sitio tre citar
+
+. ng Epi
+o Fraying— irregular margins Sour a
+o Splaying — widening of metaphysis, especially in P
+weight-bearing bones |
+¢ Bowing of legs
+4
+Page 85
+
+## Page 86
+Musculoskeletal Radiology
+Osteomalacia 00:31:05
+¢ Vitamin D deficiency inadults x ‘
+' Te
+
+* Pseudofractures —Looser's zone > Dr
+¢ Surrounded by sclerosis ttm
+« Biconcave-shaped vertebra iy a
+
+© Codfish/ fish mouth appearance i ral
+
+© Also seen inosteoporosis (Normal calcium) %
+Hyperparathyroidism 00:32:19
+* Clinical features:
+
+o Bones — bone pain
+
+o Stones — renal stones (due to hypercalcemia)
+
+© Moans abdominal pain /
+
+o Groans > muscle weakness, fatigue ,
+« Subperiosteal resorption
+
+o Starts inthe middle phalanx > Concave /
+
+o Skull Salt & pepper/ pepper-pot skull { wi 1) | i 1]
+« Lyticlesionsin bone Brown tumor ise! 2 y %
+Acromegaly
+° (GH y
+¢ Overgrowth of distal phalanx — Spade phalanx . s 7
+© theelthickness we
+SKULL APPEARANCES 00:34:36
+Salt & pepper appearance: P
+« Seeninhyperparathyroidism f ys
+
+ENG |
+Hair-on-end/ crew-cut appearance FMGE Jan 2024, June 2022
+« Seenin hemolytic anemia
+o thematopoesis “>
+eS
+AX
+.
+Page 86
+
+## Page 87
+Musculoskeletal Radiology
+Punched out/ raindrop lesions -”
+« Involves outer and inner tables equally
+¢ Seeninmultiple myeloma =
+o Normal Alkaline phosphatase
+o Nonew bone formation ,
+o Cold spot in bone scan 9
+Cotton wool appearance
+« SeeninPaget's disease [ a
+or N
+i
+\ _ as
+VERTEBRAL APPEARANCES 00:36:36
+Picture-frame vertebra _ 7
+¢ Thickened cortex
+« SeeninPaget's disease -
+Bone within bone appearance 2
+* Seenin Osteopetrosis y .
+o Marble bone disease Ce.
+Rugger Jersey Spine 3
+« White-black-white appearance
+¢ Seeninrenal osteodystrophy —
+© Secondary hyperparathyroidism a
+_
+~
+Page 87
+
+## Page 88
+Musculoskeletal Radiology
+Corduroy / Jail-bar appearance hy
+* Trabeculated appearance (vertical ED Ny
+striations) [eater ko
+oar
+« Polka-dot appearance on CT on {
+pear t § # ay
+o Seenas multiple round hyperdense dots F < AF is tata ates et ate
+(thickened vertical trabeculae in cross- 4 . caterer tele
+section) é Bepsececce cece
+© Seenin Vertebral Hemangioma : a
+TRAUMA 00:39:20
+7
+Scapho - Lunate Dissociation - \
+« Increased gap between scaphoid and lunate Vass
+o Terry Thomas sign .
+Hip Dislocation
+Posterior dislocation > Anterior dislocation FMGE Jon 2025
+» af ~~.
+i Fa
+L
+Posterior dislocation (Dashboard injury) + FADIR Anterior dislocation + FABER
+¢ Flexion, ADduction, IR (Internal Rotation) ¢ Flexion, ABduction, ER (External Rotation)
+« The femoral head is outside the acetabulum « External rotation— Lesser trochanter prominent
+« Femur — Superior « The femoral head is outside the acetabulum
+« Femur— Inferior
+Shoulder Dislocation 00:42:06
+a ) \
+» '
+Normal Posterior dislocation
+Page 88
+
+## Page 89
+Musculoskeletal Radiology
+¢ Posterior dislocation of shoulder
+o Light bulb sign
+o Associated with seizures and electric shock
+o No overlapping of the humerus head and the glenoid
+Spondylolysis Vs Spondylolisthesis
+FMGE Dec 2021
+SPONDYLOLYSIS SPONDYLOLISTHESIS
+« Fracture inthe pars interarticularis of the vertebra ¢ Slipped vertebra >
+« Inanormal oblique view X-ray > Scotty dog appearance Malalignment of vertebra
+o InSpondylolysis Scotty dog with collar
+False ribs {VII-XQ)
+Intervertebral surface: Lj]
+Vents body
+e Scotty dog with a collar >,
+Zygapophyseal joints ‘Spinous process. ‘:
+Lumbosacral jt Ing ott :
+Swpertorarulr Sacrum a |
+process 4
+INICET May 2025
+Sacral Insufficiency Fracture atl
+¢ Honda signonbonescan
+« Fracture surrounded by edema ‘“
+i. %
+Chance Fracture Vs Burst Fracture
+* Horizontal fracture ¢ Vertical loading
+¢ Due to seat belt injury ¢ Due to fall from height
+¢ Involvesall columns of spine « Retropulsionof fragment +
+X
+a NG
+an
+Page 89
+
+## Page 90
+Musculoskeletal Radiology
+INFECTIONS 00:46:33
+Osteomyelitis NEET PG August 2024, INICET May 2024
+« Earliest finding: Bone marrow edema
+* Sensitive investigation: MRI
+« Discharging sinus + Seenin chronic osteomyelitis |
+o Sequestrum: Dead bone fragment inside the lesion .
+~ Appears dense/white
+
+© Cloaca: Opening in the involucrum a
+
+o Involucrum: Sclerosis surrounding the sequestrum WS
+Pott's Spine & Psoas Abscess
+
+FMGE June 2022
+i ¥ Z, = rota D agah
+] a ' % bre) ‘ ac .)
+] .\ << d ead .
+= A 7, i
+..-—. IN a \aueyoy
+D — RENN i € ¥
+« Pottsspine/ TB spine:
+
+o LOC for Pott's spine: MRI
+
+o Paradiscal involvement (MC)
+
+o Theintervertebral disc and adjacent vertebral bodies are affected
+« TBspine affecting the paraspinous muscle — Psoas abscess
+Avascular Necrosis : sua Natiesbe
+« H/o steroids intake > | 4
+© Hip pain+ 4
+© Most sensitive investigation: MRI
+« X-rayinlate stages:
+
+o Collapse of the femoral head
+
+o More dense (dead bone)
+
+o Subchondral fracture > Crescent sign Normal AVN
+PEDIATRIC MUSCULOSKELETAL IMAGING 00:51:22
+Perthes
+© Similar to AVN
+Scfe ‘Trethowan’s - SCFE
+
+a
+Epi a me Klein’s Line
+Page 90
+
+## Page 91
+Musculoskeletal Radiology
+
+¢ Slipped Capital Femoral Epiphysis (SCFE)
+
+o Slipping of the femoral head epiphysis posteriorly and medially
+¢ MCinthe puberty age group and an obese child with endocrine abnormalities
+Klein's line: To diagnose SCFE
+
+o Alinealong the lateral aspect of the femoral neck should intersect the femoral head epiphysis
+
+o Failure suggests SCFE > Trethowan Sign
+Achondroplasia ee
+¢ Short stature Bs » 4
+¢ Trident Hand f , @
+
+o AKA: Starfish hand why, 7 4
+
+o Increased gap between the middle and ring fingers ;
+« Champagne glass pelvis
+© Tombstone appearance of iliac blades
+
+NEET PG 2023
+
+Bipartite Patella
+¢ Nohistory of trauma
+¢ Failure in fusion of patella 1
+¢ MC-Lateral
+« Smooth cortex - z—
+INVESTIGATION OF CHOICE 00:55:04
+¢ Most sensitive for ankylosing spondylitis - MRI
+¢ IOC for avascular necrosis - MRI
+¢ I0C for stress fractures ~ MRI
+¢ MRI sequence for bone edema- STIR sequence
+¢ CTis IOC for which bone tumor - Cortical bone tumor > Osteoid osteoma
+¢ IOC for skip metastasis in bone tumor - MRI
+¢ Bone scan radionuclide - Technetium 99m-methyl diphosphonate (99mTc MDP)
+« For osteoporosis - DEXA for bone mineral density
+¢ Forscreeningof DDH-USG
+e Early changes inosteomyelitis~ MRI
+PYQs 00:57:00
+Q. A 17-year-old boy presents with a progressively increasing swelling over the tibia along with fever. Radiological
+
+examination reveals a Codman triangle and sunburst appearance. What is the most likely diagnosis?
+a, Osteosarcoma
+b. Ewing sarcoma
+c. Giant cell tumor
+d. Chondrosarcoma
+Answer: a. Osteosarcoma
+
+Page 91
+
+## Page 92
+Musculoskeletal Radiology
+Q. A woman during her routine examination presents with the following X-ray finding. What is her most likely diagnosis?
+a. Multiple brown tumor NEET PG 2022
+b. Fibrous dysplasia i
+c. Multiple Enchondromas \ 7 i 9
+d. Multiple exostoses % 4 4 A
+WH 7
+Answer: c. Multiple Enchondromas ce geo
+Q. A 30-year-old male presents to the OPD with complaints of pain in the left knee region.
+He reports that the pain is often worse at night and mentions that he has been taking
+Aspirin to relieve the pain. An X-ray of the knee is shown below. What is the diagnosis?
+a. Chondroblastoma
+b. Osteoid osteoma
+c. Skeletal TB
+d. Osteosarcoma :
+Answer: b. Osteoid osteoma
+Q. What is the most probable diagnosis for a 17-year-old male patient FMGE Jon 2023
+who visits the clinic with a painless lump on the outer side of his left q
+knee, as depicted in the radiograph provided? if
+a. Enchondroma
+b. Chondroblastoma
+c. Osteochondroma fi
+d. Giant cell tumor
+Answer: c. Osteochondroma )
+Q.A7-year-old child was brought with bow legs, and on x-ray of the wrist, the FMGE Jon 2025
+following were the findings. What is the diagnosis? ' a
+a. Rickets ‘= >
+b. Scurvy \ AUEe
+c. Hypophosphatemia Rae
+d. None «a
+Answer: a. Rickets
+Page 92
+
+## Page 93
+Musculoskeletal Radiology
+
+Q. A young man came to the medical OPD with complaints of early morning backache NEET PG 2023
+
+and stiffness, which improve on exercise, and persistent red eyes. On examination, I {
+
+lung expansion was less than 3 cm. X-ray is shown in the image given below. What is ef
+
+the most probable diagnosis? gay
+a. Ankylosing Spondylitis ae 4
+b. Paget's Disease 4
+c. Healed Tuberculosis NE ig
+d. Osteopetrosis RETR
+Answer: a, Ankylosing Spondylitis qe 4 af
+Q. What is the probable diagnosis for a child brought to the orthopedics OPD NEET PG 2023
+
+with a lower limb deformity and hyperpigmented skin lesions, based on the
+
+presented X-ray of her thigh? 4
+a. Non-ossifying fibroma ‘
+b. Fibrous dysplasia 7 i
+c. Paget's disease ol (ei
+d. Osteogenesis imperfecta
+Answer: b. Fibrous dysplasia
+Q. The radiograph below depicts a patient who is experiencing persistent knee pain without any previous injury.
+
+Identify the specific condition displayed in the image? NEET PG 2023
+a. Patellar avulsion fracture, TBW oe
+b. Bipartite patella, X-ray of the opposite knee
+c. Fracture of the upper pole of the patella, cylindrical cast :
+d. Avulsion fracture, interfragmentary screw fixation 4
+Answer: b. Bipartite patella, X-ray of the opposite knee | j ra at i
+Q. Based on the provided image, what possible diagnosis can be determined? FMGE June 2022
+a. Multiple myeloma 4
+b. Ankylosing spondylitis .
+c. Pyogenic spondylitis 4
+d. Pott's spine oan ‘
+
+4a '
+Answer: d. Pott's spine = R 1 _
+q ()
+| my
+Page 93
+
+## Page 94
+Musculoskeletal Radiology
+Q. Identify the condition associated with the image shown below: INICET Moy 2025
+a. Sacral metastasis
+b. Sacral insufficiency fracture
+c. Transient edema of the sacroiliac joint
+d. Infective sacroiliitis
+Answer: b. Sacral insufficiency fracture
+Q. A 74-year-old man, who was previously a weightlifter, presented with FMGE Dec 2021
+lower back pain that was radiating to his legs. On examination, a
+palpable step was felt in the lumbosacral region of the spine. The X-
+ray of the spine is given below. What is the likely diagnosis?
+a. Spondylolysis
+b. Spondylolisthesis
+c. Disc prolapse
+d. Spondylosis
+Answer: b. Spondylolisthesis
+Q. An elderly woman presented with symptoms of confusion, thirst, and abdominal pain. On examination, she had
+pallor and thoracic spine tenderness. Her lab investigations showed the following findings. An X-ray of her skull
+is shown below. What is the most likely diagnosis?
++ Hb-6.99/dl FMGE June 2022
+© WBC 4000/cn3 with normal differential count S ~
+¢ Serum calcium 13mg/dl La a
+* Creatinine 2.3mq/dl VE i. ke
+¢ Albumin 2.4g/dl { Bi ee)
+¢ Urinalysis: positive for Bence-Jones proteins , ne oe a os
+a. Metastatic breast cancer ’ a
+b. Multiple myeloma Qa ait
+c. Primary hyperparathyroidism = Es
+d. Milk alkali syndrome A Dad
+Answer: b. Multiple myeloma
+Page 94
+
+## Page 95
+Nuclear Medicine
+BASIC PRINCIPLE OF NUCLEAR MEDICINE 00:00:54
+¢ Radioisotope is used, and it is bound toa ligand
+¢ Ligand takes the radioisotope to the organ site of interest
+¢ Theradioisotope will emit radiation from there '
+¢ Gamma camera detects radiation that comes out 4
+¢ Based on this, we can know whether that region/organ is = A
+hypo-functioning (Cold Spot - white) or hyper-functioning
+(Hot Spot - black)
+MODALITIES IN NUCLEAR MEDICINE 00:02:30
+¢ Nuclear Scan/Scintigraphy
+o 2-Dimensional
+¢ Single Photon Emission Computed Tomography
+o 3-Dimensional
+o Better resolution
+¢ Positron Emission Tomography (PET)
+Mc Radioisotopes Used EGE GeeZest
+© Scintigraphy - Tc99m >>, —
+o Half-life: 6 hours f. \ ‘ iE
+o Emit gamma rays \ nm J
++ PETscan-F18 a |
+o Half-life: 110 minutes , | | ~, a “i
+o Emits Positrons Tok —_ a
+Gamma/Scintillation/Anger's camera PET Scan
+Principle of Pet Scan 00:05:13
+¢ Most commonly used for:
+o Staging of cancer on
+o Response of cancer to treatment Giycolysis
+o Detect recurrence of cancer on t
+lucose 6-P
+« F18 &deoxy-glucose (FDG) ucose chose
+¢ Cancer cells show the Warburg ef fect
+o Normal glucose undergoes complete glycolysis oll een
+o FDG gets trapped in cancer cells and will show increased uptake
+Fue FDG—9FDG-6PYL Block
+Warburg effect
+Page 95
+
+## Page 96
+Nuclear Medicine
+Annihilation Coincidence Circuit
+F18 emits Positrons Positron emission and
+1 positron-electron annihilation PET scanner
+UIT)
+Positron-Electron Annihilation B ehnalid SY Dy
+Energy is converted to two photons, with the energy NO 4 c 5
+of each photon being 511 keV gamma key ee 5 A
+(Dual Photon Peak) ometer we gam Q ,
+4 QTY Si:
+Detected by the ring detector in PET detectors
+FMGE June 2024
+PET-CT SCAN 00:07:41
+¢ More commonly used Pw _
+¢ Hybrid functional imaging ono. oe aoe.
+* Orange color reflects areas of uptake if b ¥ 4
+4 ; 4 ,
+Nuclear Scan For Parathyroid 00:08:23
+¢ Sestamibi scan (most preferred)
+¢ SPECTis preferred over scintigraphy
+¢ Patient presents witha history of:
+o Stones - Renal Stones (hypercalcemia)
+o Bones - Bone Resorption & Pain
+o Moans- Psychiatric features
+o Groans - Abdominal Pain
+Thyroid Scan 00:09:00
+Cold nodule (white)
+Hot nodule
+Page 96
+
+## Page 97
+Nuclear Medicine
+AMES: # Toxic Multinodular Goiter- multiple hot nodules
+footet Diffuse decreased uptake
+Renta ae Ssen in Thyroiditis
+eee
+Sage ae Diffuse increased uptake
+te Seen in Grave's disease
+© Cold nodules have ahigher chance of being malignant than hot nodules
+¢ Ideal radioisotope: I-123
+© MCradioisotope used in India: I-131
+teams Lsotupies FMGE June 2021
+Isotope Half life Uses
+"ST (Iodine 123) 13.2 hours Diagnostic purposes
+*°T (Iodine 125) 60.14 days Brachytherapy
+“'T (Iodine 131) 8.04 days Radioablation of thyroid
+Cardiac Scans 00:10:58
+Condition Preferred Scan
+Myocardial Ischemia Thallium scan (picks up ischemic areas that are reversible as cold spots)
+Myocardial Infarct Pyrophosphate scan (appears as a hot spot)
+Page 97
+
+## Page 98
+Nuclear Medicine
+Ejection fraction or LV function MUGA (Multigated Acquisition) scan - uses radiolabeled RBCs
+Myocardial Viability PET (metabolic & perfusion) scan
+Viability Cardiac MRI with Late Gadolinium Enhancement (LGE) - Gold standard
+investigation
+Renal Scans 00:12:36
+¢ DMSA
+o Morphology of the kidney
+o Scarring of the kidney (VUR)
+— Gold standard investigation for VUR: MCU
+° DTPA
+o Renal physiology - Glomerular Filtration Rate (GFR)
+° MAG3
+o Overall function of the kidney (including tubular function)
+Bone Scan 00:13:41
+¢ Methylene Diphosphonate (MDP) scan
+o Newbone formation shows hot spots
+— Callus formation in fracture
+— Osteomyelitis
+— Bone tumors
+o Not specific for bone metastasis
+o Multiple Myeloma shows hot spots despite no new bone formation
+Super Scan 00:14:38
+© Type of bone scan a _ .
+¢ Shows multiple bones with alot of uptake in the scan ed oa i
+© Nouptake is seen in the kidney rt 4 aN, SC; PR
+© Seenin: ey » aie
+o Hyperparathyroidism ad | ere
+o Renal failure
+Sacral Insufficiency Fracture INICET May 2025
+’ fl
+: . 2 f
+Page 98
+
+## Page 99
+Nuclear Medicine
+Hida Scan 00:15:37
+© Tocheck the patency of the biliary tract | dn od od Mod
+¢ Used to rule out:
+o Biliary atresia Ld Ld od
+o Bileleak
+Ab abdL.
+ae a
+Pertechnetate Scan be
+¢ Used for Meckel's Diverticulum Bee
+¢ Ectopic gastric tissue will take up Pertechnetate in the right iliac fossa i ae ur
+¢ Warthin tumor shows hot spot € :
+Mibg Scan
+¢ Used for Pheochromocytoma (including extra adrenal)
+o IOC for Pheochromocytoma: MRT
+= Light bulb sign
+— Not useful in extra-adrenal pheochromocytoma—> MIBG
+o DOPA-PET
+~ Dihydroxyphenylalanine Positron Emission Tomography scan
+DOTA-TOC/DOTA-NOC Scan Used for Neuroendocrine tumors
+Prostate-specific membrane antigen (PMSA) Scan _ Used for prostate cancer
+NaF PET Used for bone metastasis
+C11 Methionine PET Used for grading brain tumors
+HMPAO SPECT Used for cerebral perfusion
+PET SCAN FMGE Jan 2024
+False Positive Results False Negative Results
+© Infections ¢ Low-grade tumors
+© Inflammation ¢ Broncho-alveolar carcinoma
+¢ Carcinoid tumor
+« Physiological Uptake: B/L supraclavicular uptake
+PYQs 00:20:39
+Q. Ga-68 PSMA PET scan is used to diagnose which of the following conditions? FMGE Jan 2024
+a. Lung cancer
+b. Prostate cancer
+c. Coloncancer
+Page 99
+
+## Page 100
+Nuclear Medicine
+
+d. Liver cancer
+Answer: b. Prostate cancer
+Q. A patient presents with low back pain. Bone scan reveals the characteristic "Honda H" sign. What is the most
+
+likely diagnosis? FMGE June 2021
+a. Acute osteomyelitis .
+b. Marrow edema % f
+c. Bilateral sacral insufficiency fracture ?
+d. Metastatic sacral lesion
+Answer: c. Bilateral sacral insufficiency fracture
+Q. For the treatment of thyroid cancer, which radioactive iodine isotope among the options listed below is used?
+a. Iodine -125 INICET May 2025
+b. Iodine-131
+c. Iodine-127
+d. Iodine-123
+Answer: b. Iodine-131
+Q. Radioisotope used in PET-CT scan? FMGE June 2024
+a. 18F-FDG
+b. Lodine
+c. Radium
+d. Cesium-131
+Answer: a. 18F-FDG
+Q. Most common radioisotope in PET scan: FMGE Dec 2021
+a. 13C
+b. 14¢
+c. 18F
+d. Allof the above
+Answer: c. 18F
+
+Page 100
+
+## Page 101
+Hepatobiliary and Pancreas
+IDENTIFYING THE INVESTIGATIONS 00:00:17
+Cholangiopancreaticogram
+¢ Visualizing bile duct and pancreatic duct
+© 2types
+o ERCP — Endoscopic Retrograde cholangiopancreaticogram at se
+o MRCP Magnetic resonance cholangiopancreaticogram INICET 2025
+Ercp Mrcp
+f A
+¢ Endoscope e MRT
+¢ Invasive ¢ Non-Invasive
+* Gold standard « IOC
+* Contrast X-ray performed under fluoroscopy ¢ Noradiation exposure
+Risk of radiation exposure
+¢ Contrast used — Iodinated contrast ¢ Contrast isnot beenused
+« T2-weighted images
+o Water appears white
+* Advantage ¢ Advantage
+o Luminal pathology o Evaluates surrounding abdominal structure
+¢ Itisused for diagnosis and treatment ¢ Itisused only for diagnosis
+T Tube Cholangiogram bec
+© Done post cholecystectomy §
+« Uses ar
+o Diversion and Draining of the Bile id
+we
+x
+Percutaneous Transhepatic Cholangiogram
+¢ The catheter is moved into the intrahepatic biliary radicle
+« Uses
+Page 101
+
+## Page 102
+Hepatobiliary and Pancreas
+o Themain bile duct cannot be excised due to significant narrowing.
+o Asaresult, the bile radicle is excised through the periphery
+\r-F A
+} at
+ANATOMY 00:03:06
+Identification Of Organs
+Y “G P . Stomach F ad | td }
+pe, a Pancreas ion ae Gallbladder 9 oe.
+y ad Spleen ‘ = ey <
+Soe 62L9 vA
+,
+a
+Liver
+be ee sa Liver
+Ete ) plenic vein
+gl f @ Fr Spleen
+Neat s7 Lt kidney
+Rt
+FMGE 2023
+Identification Of Liver Segments
+© Cantlie line LY
+o Divides the liver into right and left lobe (5
+o Cantlie line contains middle hepatic vein ft}
+o Right lobe - segments 5,6,7,8
+o Left lobe -segments 2,3,4
+¢ Portal vein é rar at
+o Divides the liver into upper and lower half Liver Senents Ve)
+o Upper half - segment 2,4A,8,7
+o Lower half - segment 3,4B,5,6
+¢ Segment 1— Caudate lobe, which is the independent segment $ = =
+Identification of the segment through CT scan 76 Oy, 4 Ot o
+~\Wa fo 3 — 4
+o Kidneysareseen — lower half, which includes segment 3,4B,5,6 7] ass (Sy 2.
+o Kidney not seen — upper half which includes segment 2,4A, 8,7 =v Nh | os. ~
+« Posterior segment — segment 6,7 = id e Oa hee on
+¢ Anterior segment — segment 5,8 \ SLs @ i CD
+¢ Leftmedial segment — segment 4 p 2 pais Os
+¢ Left lateral segment — segment 2,3
+Page 102
+
+## Page 103
+Hepatobiliary and Pancreas
+Identification of blood vessels
+Ct scan
+r . r <Sihepatie rahy
+\ ‘ ‘ Se
+FS 2.3 -
+\ ee | Portal vein j \ re as 2
+Se/) . — ortal vein a ‘4
+a ( pk ve me flees
+whit ‘ ¢ oF ™
+}) (6 ~ J
+sae\
+¢ Left renal vein present between Aorta and SMA :
+¢ Left renal vein drains into IVC (74 j a
+¢ Nutcracker syndrome ee ~ ry} i} &
+4 A be
+o Leftrenal vein is compressed between aorta and SMA ‘ 5.) ) \ ( e
+Doppler L
+Hepatic artery ¢ Arterial waveform — upstroke and downstroke
+] » ce
+a .
+Hepatic vein © 3hepatic vein drains into IVC and heart
+* Pulsalite waveform
+vi
+~ oe ae
+A 7 . yay Oe s-
+Portal vein ¢ Unidirectional flow
+: Sy,
+siete wae ne net ee agnimetinrtemat
+Page 103
+
+## Page 104
+Hepatobiliary and Pancreas
+LIVER PATHOLOGIES 00:08:14
+Cystic Lesion INICET 2022
+© Cyst — Thin wall ao —
+« Abscess / fe .) \
+o Thick enhancing wall é . <}
+o Double target sign \ Par
+— Abscess fluid
+— Enhancing wall
+~ Liver edema
+o Amoebic liver abscess d /A
++ H/O dysentery N § if]
+~ Solitary lesions ee
+o Pyogenic liver abscess
+> Multiple lesions _—
+* Caroli's disease j om \
+o Itisatype V choledochal cyst / Pa :
+o Central dot sign— Central dot represents the portal vein radicle \ 8 4 a )
+Hydatid Cyst
+¢ Causative organism —Echinococcus INI CET 2023
+¢ Signs in hydatid cyst
+o Water lily sign
+o Honeycomb sign
+o Calcified hydatid cyst
+Signs in Hydatid cyst
+¢ Water lily sign— Membranes of Echinococcus can detach
+o Gharbi 2
+o WHO3A
+—
+¢ Honeycomb sign sees
+sees Jt
+x as
+3 at ®
+¢ Calcified hydatid cyst — Final stage of hydatid cyst rey i |
+Va
+Bae
+Page 104
+
+## Page 105
+Hepatobiliary and Pancreas
+Benign Lesions Sp =
+Hemangi f 4 ‘) \
+gioma f Nd
+Detected incidentally ae ae ~ A, y
+ae sft
+© OnUSG — Hyperechoic =
+© OnTriple phase CT FF \ AD
+\
+o Hypodense — non-contrast scan a 3 we i i ay
+o Peripheral nodular enhancement —arterial phase we ———
+o Centripetal filling — portal phase NEEM PB 2028
+Focal Nodular Hyperplasia (Fnh ) Sos | »)
+© OnCT— Central stellate scar \@ ? I
+¢ OnT2 weighted MRI — it appears hyperintense \~ 3 A
+Important Information
+¢ Fibrolamellar HCC
+o OnCT— Central stellate scar
+o OnT2 weighted MRI — it appears hypointense
+Hepatic Adenoma
+¢ a/wintake of OC pills
+¢ Increased risk of bleeding, which can lead to hemoperitoneum
+¢ Presence of early arterial enhancement but not early washout
+Malignant Lesions
+Hepatocellular Carcinoma INE CET 2021
+© Supplied by the hepatic artery
+Artafial Phase] PoualVeagl Se Delayed’phase
+Kegs
+ry
+a ®
+@ 4
+> 6)
+@ ‘ae r”
+¢ Presence of early arterial enhancement and early washout
+¢ LIRADS-— Liver imaging reporting and data system
+o Characterises Benign and malignant lesions
+a
+Hepatic Metastasis “= s
+¢ Multiple hypodense lesions oa ]
+ya
+BO
+~N ats”
+Page 105
+
+## Page 106
+Hepatobiliary and Pancreas
+GALL BLADDER PATHOLOGIES INI CET May 2023 00:14:07
+Phrygian Cap =
+¢ Normal variant
+¢ Gall bladder wall is folded in the region of fundus
+Gall Stone
+© Echogenic Ne | —
+¢ Posterior acoustic shadow is present ¥ ' Stik <4
+Gall stone is mobil SS Z
+° one is mobile += 72
+* IOC +USG a
+© X-ray— Mercedes-Benzsign * a 4
+o Air inthe gallstone is in triradiate pattern — -
+INI CET NOV 2022
+Gall Bladder Polyp
+¢ Echogenic
+¢ Posterior acoustic shadow is absent
+© Gallbladder polyp is not mobile »
+=
+oy
+Cholecystitis c
+¢ Inflammation of the gall bladder .
+¢ Painover the Rt hypochondrium —
+* Murphy sign + INI CET NOV 2022
+FMGE June 2021
+Acute Cholecystitis .
+¢ Distended with thick wall > 3mm due to edema ; y
+¢ Surrounding fluid +
+¢ Cause — Gallstone at GB neck , Acalculous cholecystitis 2 ys
+¢ Investigations gS
+o USG-IOC 3 = =
+o HIDA-gold standard — non-visualization of gall bladder
+Chronic Cholecystitis .
+¢ Gall bladder is contracted and shrunken ‘i ‘ |
+¢ WESsign+ a~ ah
+© Wall ‘ — |
+o Echogenic
+o Post-acoustic shadow
+Emphysematous Cholecystitis
+¢ Airinthe gallbladder wall Fae
+z oF el o ~~
+Page 106
+
+## Page 107
+Hepatobiliary and Pancreas
+Procelain Gall Bladder
+. ; r
+) a eo
+
+¢ Calcification of the gall bladder wall
+¢ Premalignant and needs to be removed
+Adenomyomatosis =, SS
+¢ a/k/acholesterolosis ate? ph eee
+Deposition of cholesterol in the gall bladder wall lL Pa” ge dz
+¢ Grossappearance— Strawberry gall bladder se » =
+© Comet tail sign >
+BILE DUCT PATHOLOGIES 00:18:28
+« IOC-MRCP
+Bile Duct Filling Defect x - |) v j
+e Round— Stone 4 r % a
+
+o Choledocholithiasis — stone in the bile duct . €
+* Tubular — Ascariasis : . . i
+
+SS.
+=i
+
+Cbd Obstruction i”
+¢ Double-barreled sign— Visualization of portal veinand CBD See
+Primary Sclerosing Cholangitis
+¢ Fibrosis of the biliary tree ¥
+© a/wUlcerative colitis ‘ bt X
+¢ Beaded appearance “NV
+
+o Biliary tree is beaded due to stricture formation as aresult of fibrosis ‘
+¢ Pruned tree appearance ° 4
+
+o Peripheral biliary branches are not seen
+Biliary Atresia area
+« Seeninneonates
+
+Page 107
+
+## Page 108
+Hepatobiliary and Pancreas
+¢ Presents with obstructive jaundice ——
+¢ Triangular cord sign aaa?
+¢ HIDAscanhelps inruling out biliary atresia —\ mF
+Choledochal Cyst Zz. $ F
+¢ Todani's classification =
+o Typel-Fusiform dilatation of CBD NEET PG August 2024
+; F
+o Type V-Caroli's disease
+y — ~
+«a.
+on \
+aS |
+PANCREATIC PATHOLOGIES 00:21:07
+Pancreatitis NEET PG 2024
+Acute pancreatitis Chronic pancreatitis
+Pancreas size Edematous/bulky Atrophic
+Pancreatic duct Narrow Dilated (Can be seenon MRCP)
+Fluid Present
+Signs e Bulky * Calcific
+yy Rey e Chainof lakes
+ag oe @Qy * Beaded appearance
+$ "h @y si ” \¢
+e Pseudocyst — fluid surrounding the wall &, ( a ae rs
+after 4 weeks innon-necrotizing pancreatitis =| ‘4 0, o*/
+ps 1 | es Y
+Page 108
+
+## Page 109
+Hepatobiliary and Pancreas
+X-Ray Sign In Acute Pancreatitis
+¢ Colon cut off sign
+*.
+oe
+bd
+ar
+¢ Sentinel loop sign
+¢ Gaseless abdomen
+Periampullary Carcinoma INICET NOV 2022
+¢ Ampullaof Vater — both CBD and pancreatic duct drain
+¢ Itincludes carcinoma of the head of pancreas
+~
+© Double duct sign —Periampullary cancer causes dilatation of CBD and pancreatic duct
+¢ Reverse figure of 3 sign —> Duodenal wall is pulled inside.
+INVESTIGATION OF CHOICE 00:25:26
+¢ Triple phase CT is done for — Liver lesions
+¢ GallstoneIOC + USG
+¢ Acute cholecystitis IOC + USG
+¢ Acute cholecystitis gold standard —»HIDA
+¢ Bile duct LOC MRCP
+¢ Nuclear scan for biliary tree > HIDA scan
+¢ Pancreatic complications/prognosis LOC > CECT
+¢ Pancreatic duct LOC — MRCP
+ERROR FILES 00:25:56
+¢ Water lily sign—> Membranes of Echinococcus can detach
+Page 109
+
+## Page 110
+Hepatobiliary and Pancreas
+o Gharbi 2
+o WHO3A
+e FNH
+© OnCT-central scar
+o T2weighted -hyperdense
+¢ Fibrolamellar variant of HCC
+o OnCT-central scar
+o T2 weighted - hypodense
+¢ Hepatic adenoma
+o Arterial-enhancing liver lesion with no early washout
+e HCC
+o Arterial-enhancing liver lesion with early washout
+¢ Double-barreled sign
+o CBD obstruction with obstructive jaundice
+¢ Double duct sign
+o Periampullary carcinoma
+PYQ 00:26:38
+Q.A 50-year-old alcoholic patient presents with a history of waxing and waning jaundice for the past 2 months. His
+CT examination reveals dilatation of the common bile duct and pancreatic duct. What is the most probable
+diagnosis in the patient? INI CET Nov 2022
+a. Cholangiocarcinoma
+b. Periampullary carcinoma
+c. Common bile duct stone
+d. Head of the pancreas carcinoma
+Ans: b.Periampullary carcinoma
+QA 35-year-old man with a history of ulcerative colitis presents with fatigue and pruritus. Laboratory
+investigations show a cholestatic liver function test pattern. MRCP reveals multifocal strictures and beading of
+intrahepatic and extrahepatic bile ducts. Liver biopsy demonstrates concentric “onion-skin" fibrosis around bile
+ducts. What is the most likely diagnosis?
+a. Primary biliary cholangitis
+b. Primary sclerosing cholangitis
+c. Autoimmune hepatitis
+d. Secondary biliary cirrhosis
+Ans: b.Primary sclerosing cholangitis
+Q.What condition is indicated by the MRCP image below? NEETRG August2024
+a. Choledochal cyst }
+b. Cholangiocarcinoma ae ,
+c. Cholelithiasis “5
+d. Choledocholithiasis .
+Ans: a.Choledochal cyst i
+Page 110
+
+## Page 111
+Hepatobiliary and Pancreas
+
+Q. Please determine the segment of the liver that is highlighted in red in the provided image.
+a V
+b. IVa
+c. VII
+d, IIT
+Ans: a.V
+Q. Identify the condition based on the non-contrast CT scan of apatient given below: INEEET May 2022
+a, Hepatocellular carcinoma
+b. Fibronodular hyperplasia GaN
+c. Liver abscess ( c ‘) y)
+d. Hydatid cyst nd As ;
+Ans: d. Hydatid cyst
+
+NEET PG August 2024
+Q. Identify the condition depicted in the radiograph below. a
+a. Pancreatic calcification re
+b. Mesenteric calcification i
+c. Horseshoe kidney
+d. Jejunal fecolith :
+Ans: a.Pancreatic calcification : ~
+
+INI CET May 2023
+Q.What is the sign of the gallbladder seen in this USG? =
+a. Phrygian cap sign y Fai
+b. Murphy sign _ =
+c. Claw sign ~~
+d. Omegasign
+Ans: a.Phrygian cap sign
+Page 111
+
+## Page 112
+Urinary Tract Imaging
+
+INVESTIGATIONS 00:00:19
+IVP, RGP, MCU, RGU
+¢ Contrast x-ray studies
+
+IVP: (Contrast KUB) 3,
+
+¢ Todinated contrast given through IV “4
+
+¢ Images taken while the kidneys excrete ee
+
+¢ Urethra— Not visible +
+
+¢ Both kidneys are visible > Normal :
+
+© One kidney is not visible ae
+
+o Agenesis/Non-functioning kidney hy
+
+RGP: Retrograde pyelogram ‘
+
+e Catheterise the ureteric orifice ‘
+
+¢ Cannula visible at the pelvis
+
+oz
+
+MCU: Micturating cystourethrogram
+
+¢ Aka Voiding cystourethrogram (VCUG) ¥
+
+¢ Contrast is injected into the bladder, and images are taken while e y
+
+micturating 4
+
+¢ Bladder +urethraseen
+
+RGU: Retrograde urethrogram {
+
+¢ Aka Ascending urethrogram (ASU) 7 Oe
+
+¢ Cannulate the external urethral orifice " y
+
+© Contrast is injected with asyringe ay if y\
+
+¢ Contrast moves inretrograde fashion 4 ¢ aN
+
+Page 112
+
+## Page 113
+Urinary Tract Imaging
+Ct Mr Urography 00:03:40
+fi ‘( pe
+¢ Bones visible > CT Urography
+¢ Bones not visible» MR Urography
+¢ MRUrography > Can be visualised without contrast (T2 weighted image)
+o Canbeused in pts with renal failure
+ANATOMY 00:04:48
+vi
+1 Grae + ay? FG J.
+\ T-% 4 i SZ
+7 Ly
+: ; >
+oe, ~e aa i ‘ <m
+= Ves @ @ 2%
+fi 7 . J 4 =
+Various Parts Of The Urethra FMGE Jan 2024
+yy UB |
+Prostatic ww
+eo
+NOUS
+li
+¢ Narrowest part > Membranous urethra
+o Affected in cases of pelvic fracture
+PATHOLOGIES 00:06:47
+Urolithiasis
+e IOC — NCCT (Calcified stones)
+Page 113
+
+## Page 114
+Urinary Tract Imaging
+Staghorn calculus NEET PG 2021, 2022, 2023
+¢ Commonly seenwith Proteus infection
+eS
+, 2 on ut \ mie
+tee
+n ) *& b |
+ay
+ry
+» Se
+~
+< 4
+rn -
+a Ni .
+Wx
+e\ /
+WO Ais |
+y WA ,
+Ureteric stones Urinary bladder stone
+Renal calculus- hydronephrosis: FMGE Jan 2023
+i ae . & een,
+—~_ ™ ~¥
+© Image 1 — Left renal calculi (CT can pick small calculi)
+¢ Image 2 -» Posterior acoustic shadowing in USG — Renal calculi — resulting in hydronephrosis
+© Image 3 Rim sign— Narrowing of renal parenchyma d/t hydronephrosis
+Renal Calcification Differentiation
+Staghorn Calculus _
+ae
+“ey
+2
+Page 114
+
+## Page 115
+Urinary Tract Imaging
+B/L Medullary Nephrocalcinosis: Z %
+¢ Seeninhyperparathyroidism .
+a ee
+Putty Kidney a
+* Lobulated calcifications ‘|
+¢ Seenin Tuberculosis hw, 7
+o H/osterile pyuria wa
+py “ y
+*
+Le
+Ps
+Puj Obstruction
+bid
+S
+r-%
+¢ Delayed IVP image
+© Donein
+Vesicoureteric Reflux ; NEETPG 2022
+¢ H/o child with recurrent UTI
+o IOC MCU <4
+¢ Image > Urethra visible & bladder distended > MCU {
+¢ Contrast inthe ureter and the kidney > VUR =.
+o Normally ureter is not visible in the MCU e
+o Here ureter is visible > Reflux +> VUR
+¢ IOC for scar secondary to VUR-> DMSA
+Staghorn Vs Puj Obstruction Vs Vur
+Staghorn calculus x a cool
+i)
+od,
+>
+Page 115
+
+## Page 116
+Urinary Tract Imaging
+PUJ Obstruction on the right side 2
+e Hydronephrosis seen on IVP KY
+ea
+I -_ a
+VUR .
+Pyelonephriitis 00:14:24
+Acute Pyelonephritis
+¢ Acute inflammation — Enlarged kidney
+Striated appearance on CT
+e Enlarged parenchyma compresses the vessels >
+opacification affected O sy
+(&
+GCa/
+AY)
+Bold &
+Emphysematous Pyelonephritis
+Jet black > Air
+e Air present inside the kidney 1
+1 @
+\ \
+it eh Sah)
+:
+\ Hy
+Page 116
+
+## Page 117
+Urinary Tract Imaging
+Tb - Urinary Tract
+Ay yn
+FF ' yaa 5 ‘ . ff T
+5 . XN
+¢ Image 1 — Putty kidney
+¢ Image 2 -» Beaded appearance / cork screw appearance of the ureter
+¢ Image 3 > Thimble bladder (Small contracted bladder)
+o Golf hole ureteric orifice seen on cystoscopy
+o H/o Sterile pyuriaseen
+Cobra Head Appearance -> Ureterocele Ale —
+¢ Dilation of the ureter at the insertion - =
+e Aka Adder Head Appearance ry
+Pia
+Se
+Maiden Waist Ureter : |
+¢ Medial deviation of the ureter 4
+o D/t fibrosis _
+¢ SeeninRetroperitoneal fibrosis 4 ~
+o Ormond's disease o m2
+¢ Normally, Ureter runs paravertebrally ‘
+o Overlapping of the ureter over the e ] i
+vertebra > Medial deviation = - -
+Horseshoe kidney
+¢ Fusion of the kidneys at one pole . Oa eran ‘ SRN
+e Flower vase appearance “i AS vA 28, i =)
+o Aka Joining hands appearance i) ‘ Vee” ' Cp
+P| {
+|
+Duplex moiety a A
+© Drooping lily appearance |
+¢ Drooping of the lower moiety by the mae
+pressure from the enlarged, obstructed, ”
+non-functioning upper moiety.
+Page 117
+
+## Page 118
+Urinary Tract Imaging
+Medullary Sponge Kidney
+Image 1 - Paintbrush appearance on
+IVP 4
+© D/tdilationof CD Pz
+Image 2 -» Echogenic pyramids on > ail
+USG
+Renal Papillary Necrosis a a! "
+P '
+¢ Image 1 > Ball onteesign - 4 | &, *
+¢ Image 2 > Lobster claw sign af _ = Ss
+* Image 3 — Clubbing of calyces fy few) it) . tS
+° Image 4 = Signet ring appearance Y ny W
+B D FN Ob eN
+Renal Lesions 00:22:13,
+Renal Cyst Vs Aml Vs Rec FMGE Jan 2023
+Renal cyst:
+° Cyst— Water-containing
+4
+o Grey non-enhancing ae
+¢ Bosniak classification vite ee. -
+o Based onCECT Ee} 2 Ss:
+Angiomyolipoma: FMGE Jan 2023
+« Fat— Blackareas =
+« Vessels+ g ea / Fa VI / et \
+¢ Associated with Tuberous Sclerosis » Ayr | iu!
+1@D| eek) | “es )
+NEBR SS,
+© MRI
+o TIWI > Fat appear white Po a PY |
+o STIR — Fat suppressed sequence — Fat appear dark | at Sea ) teed
+aes) SOM
+=" PENA
+ety. +
+Page 118
+
+## Page 119
+Urinary Tract Imaging
+
+RCC: } a al
+
+Image 1 > Enhancing d/t vascularity 4 f, <m se 3. >
+
+Image 2 > Tumour thrombus invading IVC a, ‘ e°% F< >
+
+Tumour thrombus > MRI ; Py TORS y
+° en fire) 6) een ea
+Ss! , i
+ADPKD NEET PG August 2024
+¢ M/cinAdults
+« Positive Family history & renal failure present
+¢ Multiple cyst— Grey
+e Enlarged kidneys with multiple cyst > Grey lesions (Water — Grey)
+Pe i }
+\ ey. / 2p /
+% \Z vl \
+¢ Image 3» T2WI MRI -> Water > White
+Renal Artery Stenosis & Fibromuscular Dysplasia
+= At : : F ,
+¢ Renalartery narrowing > Secondary HTN
+o RAS Ist Investigation — Renal artery doppler
+— Better Investigation > MR Angiography
+Image 1 — MR Angiogram — Renal Artery stenosis on the right side
+Image 2 — Renal artery doppler —> Parvus tardus waveform
+¢ Slowrising waveform with decreased PSV
+Image 3 -» Beaded appearance of renal artery (string of pearls appearance)
+¢ SeeninFibromuscular Dysplasia
+Neurogenic Bladder
+© The tone of the bladder is affected 2
+¢ Elongated bladder with multiple diverticuli > Christmas/Fir/Pine tree appearance - rf
+Page 119
+
+## Page 120
+Urinary Tract Imaging
+Schistosoma
+¢ Caused by Schistosoma hematobium
+" i, |
+Bik 1
+¢ Peripheral calcification of the urinary bladder — Fetal skull calcification appearance
+Posterior Urethral Valve FMGE Jan 2025
+¢ H/otmale child with urinary tract obstruction
+e IOC MCU (Valve opens towards the bladder & hence RGU is not preferred)
+© Bladder with dilated posterior urethra Keyhole appearance
+Urethral Stricture
+a
+y
+uw fmm)
+fog.
+© Stricture of the distal penile urethra
+e IOC RGU
+Urethral Rupture
+r ad
+® t
+ba @a
+Sa
+e IOC» RGU
+o Contrast leaking out of the urethra Urethral rupture
+Page 120
+
+## Page 121
+Urinary Tract Imaging
+¢ MCU-Not done — Rupture may aggravate while inserting foley's catheter
+¢ Pelvic fracture > Membranous urethra rupture
+Adrenal Lesions
+Adrenal Adenoma
+¢ M/cincidentaloma
+© Lipid-rich + HU<10
+f Unenhanced Cr S Wenoiis 0 sec ‘elayed 15 min
+ke *
+rs ri ~
+\ 24H ahogn\ BH agHu
+- Re ; 5, Oa) f,
+e Early wash-in & early washout of contrast
+_ __ Enhanced CT (HU) - Delayed CT (HU) _ 88-49 _
+° neue wn out= Enhanced CT (HU) — Unenhanced CT my * 100% = 88-25 62%
+¢ Relative washout = Enhanced cr (HU) - Delayed CT (HU) ~ 88-49. agg
+Enhanced CT (HU) X 100% = 88 44%
+Pheochromocytoma
+ey
+G.
+oy
+
+e IOC-+MRI
+
+o T2WI- Light bulb appearance
+¢ Nuclear scan—> MIBGscan
+Testicular Torsion nt
+¢ Patient presents with sudden testicular pain r
+© IOC- Doppler =
+¢ The vascular supply of the testes is compromised (d/t twisted vascular pedicle) 4
+
+o Whirlpool sign
+Epididymo-Orchitis 00:34:16
+¢ Presents with sudden acute pain
+© Doppler — Increased Vascularity
+Hydrocele
+« Image — USG Testis
+
+o Fluid surrounding the testis > Hydrocele
+
+Page 121
+
+## Page 122
+Urinary Tract Imaging
+—s ey
+e I0C+USG
+IOC - KEY POINTS 00:35:02
+¢ Urinary tract stone / ureteric colic» NCCT
+© PUJ obstruction — Delayed IVP
+e¢ VUR> MCU
+e¢ PUV>MCU
+¢ TBurinary tract > CT Urography
+e Urethral stricture > RGU
+¢ Urethral rupture > RGU
+ERRORS TO AVOID
+e IVPisaninvasive investigation False
+¢ IVPis performed percutaneously — False
+¢ IOC for PUV—> MCU
+© MCU done inurethral injury > False
+Lung cancer patient with an adrenal mass with HU = 5, diagnosis? > Adrenal adenoma
+¢ Cobrahead appearance is seen in uterocele > False
+PYQ 00:36:52
+Q. Anewborn male presents with urinary retention, lethargy anda distended bladder. Antenatal ultrasound showed
+a"keyhole sign" with a thickened bladder wall. Which of the following is the most likely diagnosis?
+a. Hypospadias
+b. Vesicoureteral reflux
+c. Posterior urethral valves
+d. Neurogenic bladder
+Ans: ¢
+Q. A 62-year-old female undergoes a contrast-enhanced abdominal CT scan for unrelated mild abdominal
+discomfort. The scan reveals a solitary, 4 cm, round, dark, fluid-filled lesion in the right kidney, as shown in the
+image. The lesion does not change in appearance or become brighter after the administration of intravenous
+contrast.
+a. Renal cyst
+b, Renal tumor d
+c. ADPKD AL
+d. Hydatid cyst » pay
+Page 122
+
+## Page 123
+Urinary Tract Imaging
+Ans: a
+Q. Based on the CT scan shown below, what is the most likely diagnosis? NEET PG August 2024
+a. Renal cyst
+b. Renal cell carcinoma t Fg ’
+c. Polycystic kidney disease (AD) } FE e9 Wee -
+. . ~ ~
+d. Renal angiomyolipoma \ 4 e ey
+Ans: ¢
+Q. A 55-year-old male patient presents with hematuria and a neovascular mass in the left kidney ona CT scan, as
+shown below. What is the diagnosis? FMGE Jan 2023
+a. Renal cell carcinoma
+b. Renal oncocytoma
+c. Renal angiomyolipoma
+d. Renal cyst
+Ans: ¢
+Q. A6-year-old boy came with a history of recurrent urinary tract infections. Imaging
+was done and is shown below. What is the diagnosis? y ¢
+a. Vesicoureteric reflux : { ‘
+b. Urinary bladder diverticulum s
+c. Urinary bladder hernia A
+d. Vesicocolic fistula e
+Ans:a
+Q. A male patient presented with complaints of hematuria and recurrent urinary tract infection. You notice the
+following finding in his CT. What is the likely condition indicated by the arrow in the image?
+a. Polycystic kidney disease
+b. Horseshoe kidney “FS
+c. Hydronephrosis gi ‘
+d. Pancake kidney a o
+Ans: b
+Q. A delayed intravenous urogram of a patient is given below. What is the likely diagnosis?
+a. Pelviureteric junction obstruction a =
+b. Putty kidney he “
+c. Staghorn calculus re.
+d. Cystic kidney a: #
+" b)
+
+Rt v.
+
+Ans: a ' \y§ EY
+Page 123
+
+## Page 124
+Urinary Tract Imaging
+Q. Ina patient with abdominal pain and sterile pyuria, what is the finding shown _
+in the image given?
+a. Putty kidney 4
+b. Nephrocalcinosis 4 %
+¢. Staghorn calculus
+d. Psoas calcification z£ d
+a
+Ans: a
+Q. Identify the condition in the image:
+a. Urethral stricture
+b. Urethral injury
+c. Urethral tear
+d. Prostate hyperplasia _— a
+Ans: a
+Page 124
+
+## Page 125
+OBGY and Breast Imaging
+2. OBGY AND BREAST IMAGING
+INVESTIGATIONS 00:00:20
+Hsg: Hysterosalpingogram iid Eo ¥. 1
+¢ Evaluates tubal patency Right Tube
+¢ Contrast X-ray with radiation J Wiens “°° i
+© Safest time for HSG: First 10 days of cycle e wy i
+¢ Best time: Day 7 to Day 9 . .
+* Patent tube —> Dye spill into peritoneum : s ar’
+¢ Blocked tube — No spill () (2)
+o Cornual block: Tube blocked at the level of cornu
+Important Information
+¢ Main imaging modalities in OBGY :
+© Ultrasound
+o MRT
+¢ CT: contraindicated in pregnancy
+Ultrasound
+© Types of ultrasound :
+o TAS: Full urinary bladder require
+o TVS: empty urinary bladder required
+¢ Early pregnancy ultrasound: TVS is more sensitive
+(1) eo” ofthe Abdomen (2) Folliculometry- Test of Ovulation 3) TAS (4) 7
+(aa a White part in
+Rectum
+Tvs
+Early Pregnancy Ultrasound
+e First sign of intrauterine pregnancy: Gestational sac
+e First definitive sign of intrauterine pregnancy: Yolk sac
+© Double bleb sign:
+o Yolksac
+o Amnion
+¢ Fetal cardiac activity:
+o SeenonM-mode ultrasound
+Page 125
+
+## Page 126
+OBGY and Breast Imaging
+vee
+yi a ; “4
+\ ——= N oo
+. : zs = be = = =
+ee S|
+Best investigation: TVS e. “" ey Re a
+* Findings: ¥ sae * ele tC rg
+o Empty uterus or pseudogestational sac in the adnexa ie a hic f, \ . al Zz
+o Peripheral vascularity t is, see Sef i 4
+¢ Peripheral vascularity on Doppler: . A 4 Ls
+<< ae
+> r=
+¢ Dichorionic pregnancy :
+o Thick separating membrane
+o Lambda sign/ Twin peak sign TwinB Twin
+aan a
+¢ Monochorionic pregnancy : = iS
+o Thin separating membrane ewe ® a ee
+o Tsign e
+¢ Lambda sign: Dichorionic diamniotic pregnancy
+¢ Tsign: Monochorionic diamniotic pregnancy
+© Complete mole: SS Sse ik ‘ ge
+o No fetal parts : SA SE 4 . e
+° SiS Se — Z|
+Nt Scan 00:08:06
+¢ Nuchal Translucency scan: First-trimester screening for Down syndrome 7
+¢ Doneat 11to14 weeks “ ’ "* ad
+© CRL:451084mm ~ ra
+¢ Normal NT: 3mm  * ‘
+¢ Increased NT > Increased risk of Down syndrome ee RG 4
+* Increased NT may also be seenin: ee a
+o Normal pregnancy SS Ss
+© Cardiac anomalies M— ~3
+o Other genetic conditions
+¢ Increased NT requires karyotyping to confirm
+¢ Another marker of Down syndrome: Absent nasal bone
+Page 126
+
+## Page 127
+OBGY and Breast Imaging
+Anomaly Scan
++ Done at: 18 to 20 weeks INICET July 2021, NEET PG August 2024
+¢ Also called: TIFA (Targeted imaging for fetal anomalies) A. he
+— a ealvarium
+6 =
+Anencephaly 3 c 2, ————
+¢ Earliest anomaly seen onultrasound aX es, a
+* Seenat: 10 to 11weeks i <a 74 =a
+e Feature: Absent calvarium
+¢ Sign: Frog eye sign ee
+© Management: MTP Onset “
+Folic acid: Prevents but does not treat anencephaly ps eA, 5 ha
+Neural Tube Defects bia a PS “ A
+¢ Lemonsign: Concavity of the frontal bone —_
+¢ Banana sign: Curved cerebellum — seen in spina bifida INICET Nov 2023
+FMGE Jan 2024
+A ee v . at
+= i. Bo = —
+le — r. x a
++ b, A Pye-- f
+A iS et B : - = a :
+Omphalocele Vs Gastroschisis ea, ;
+© Omphalocele : “ bye: inal 2
+o Umbilical cord attached to defect ¥ — a , a7 Ki wm
+otal So . H
+o Membrane present S  - pth  < 2
+¢ Gastroschisis : z od Ae Se
+: membrane’ : .
+o Defect adjacent to the umbilical cord = nie 4b
+o Nomembrane ~ = + =
+00:13:06
+/ B [c
+\ \ fn ) N
+\ | \ fh
+e Used to diagnose IUGR
+¢ Normal umbilical artery :
+o Lowresistance flow
+o Good diastolic flow
+Page 127
+
+## Page 128
+OBGY and Breast Imaging
+
+e IUGR:
+
+o Increased resistance
+
+o Decreased diastolic flow
+
+o Increased S/D ratio ./
+« Severe IUGR: S Se
+
+o Absent diastolic flow 3 4
+
+o Reversed diastolic flow =
+
+— Impending IUD
+— Emergency LSCS required
+
+Tud / Iufd
+© Spalding sign: Overlapping skull bones
+¢ Robert's sign: Intracardiac gas shadow - Earliest sign of IUD
+GYNECOLOGICAL IMAGING 00:15:08
+Millerian Anomalies
+e Female reproductive tract develops from Millerian ducts
+¢ Failure of fusion or septal resorption leads to uterine anomalies
+e Uterus didelphys :
+
+o No fusion of Millerian ducts "1
+
+o Two separate uterus Wes :
+
+o Two separate cervixes s \ e
+¢ Unicornuate uterus: a J
+
+o Only one Miillerian duct develops 1 \
+
+o Banana uterus ~
+¢ Bicornuate uterus:
+
+o Fusiondefect % Jer Ye
+
+o Widely separated cornua # .
+
+o Wide separating angle | , t | wr,
+¢ Septate uterus: Bm \
+
+o Fusionoccurs, but septum persists \|
+
+o Small separating angle i) bd cal
+
+I a IN
+
+Septate Vs Bicornuate Uterus NEET PG 2022
+¢ HSG may not reliably differentiate a bicornuate from
+
+a septate uterus > MRI > 3D ultrasound > HSG - es :
+¢ MRT findings:
+
+o Septate uterus: Smooth outer contour as "a
+
+o Bicornuate uterus: Bifid outer contour int : z
+¢ Best investigation for uterine anomalies: MRI >< @ Z
+¢ Gold standard: Laparoscopy + hysteroscopy i \ Ora ae Pn
+
+\ i 4 -
+Page 128
+
+## Page 129
+OBGY and Breast Imaging
+Fibroid j
+¢ Uterine Leiomyoma 1 ;
+e Fibroid onultrasound: Hypoechoic mass
+e Elderly female with pelvic popcorn calcification
+Endometrial Polyp
+¢ Endometrial polyp appears: Hyperechoic
+¢ Feeding vessel sign on Doppler > Endometrial polyp
+¢ Saline infusion sonography helps differentiate a polyp from fibroid
+o Polyp lies within the endometrial cavity
+o Fibroid lies outside the endometrial cavity
+— y N —< “ y & és
+SF ERT eT | ae
+Adenomyosis NEET PG 2025
++ Adenomyosis: Endometrial glands infiltrating the myometrium FY ¢ j ; WH
+¢ MRT finding: Thickening of the junctional zone ur’ . .
+¢ Myometrium shows salt and pepper appearance If en ‘ al :
+¢ Ultrasound finding: Venetian blind sign q \ >»
+A\SS AN
+| pre
+Hydrosalpinx \ = 7 CY
+¢ Hydrosalpinx: Dilated fallopian tube with fluid A
+¢ Ultrasound: Dilated tubular structure with incomplete septations
+* Characteristic sign: Cogwheel appearance
+* Fluid appears black on ultrasound
+A * ‘ = H
+Pcos FMGE Jan 2025
+¢ PCOS features:
+o Irregular cycles \ = Wy ee
+o Obesity Jt
+o Hirsutism X Gry *
+o Infertility Es oP ,
+* OvaryinPCOS: a. - 7 2.
+Page 129
+
+## Page 130
+OBGY and Breast Imaging
+o Bulky ovary
+o Increased stromal tissue
+o Small peripheral follicles
+o Nodominant follicle
+¢ Characteristic sign: String of pearls sign/ Necklace sign
+¢ FolliclesinPCOS:< 10mm
+OHSS od o
+¢ OHSS seenininfertility treatment or IVF ig y,
+¢ Ovary inOHSs: rF\A ¥
+o Large follicles t mes al ae ¥ 4
+o Nostromal increase e —_———
+¢ Similar appearance is seen in theca lutein cyst a 4
+Ovarian Dermoid
+¢ Dermoid contains Fat and Calcification
+e FatonCT: negative HU value — dirty black as SS
+* Calcification appears white | eae 0 See,
+© Ovarian dermoid findings : = Se £ \ = ; ee +
+o Fat+ calcification tah : S & B
+o Rokitansky protuberance pg y=
+o Dotand dash appearance due to hair
+BREAST IMAGING 00:25:26
+Mammography
+e X-ray of the breast with compression + % ray
+¢ Mammography has radiation Ss 3 Soucy
+Used for early detection of breast cancer df —.
+¢ Recommended after 40 years “1 af Xray
+© Ina young female with breast lump: Ultrasound | Mae
+preferred > Dense breast makes mammography | €& nee, ™
+difficult . Plates —_
+Basic mammography views : 7 Yeray Detector.
+© Craniocaudal view |
+© Mediolateral oblique view
+¥
+Ps | 3
+Page 130
+
+## Page 131
+OBGY and Breast Imaging
+Birads INICET May 2022
+¢ Breast Imaging-Reporting and Data System
+Category Category 1 Management Likelihood of Cancer
+0- Assessment Incomplete Additional imaging required Not applicable yet
+Assessment
+1 Negative Routine annual screening No cancer detected
+2 Benign Routine annual screening 0%
+3 Probably Benign Follow-up scan after 6 months or 0% to 2%
+earlier, as advised by your doctor
+4 Probably Malign Breast tissue biopsy recommended by 4A - 2% to 10%
+the doctor 4B - 10% to 50%
+4C - 50% to 95%
+5 Malignant Biopsy to be done essentially 295%
+6 Biopsy-Proven Further treatment evaluations will be Cancer already present
+Malignancy done by the oncologist
+Breast Cancer Imaging Features
+¢ Mammography findings suggestive of malignancy : o . 4
+© Spiculated mass ce BY a {
+o Densemass ees + : ” Gea’ vp f i
+o Microcalcification eh. See oe
+Ultrasound finding suggestive of malignancy: ba ye
+Taller than wide lesion
+¢ MRT finding suggestive of malignancy: Type 3 curve
+o Early wash in
+o Early wash out
+A B c
+Type |/Persistent Type |I/Plateau Type Ill/Washout
+2 ‘7
+Es a
+time time Tm T,. time
+Fibroadenoma
+¢ Seeninyoung females as ———S
+¢ Ultrasound appearance : & eae
+o Hypoechoic lesion ES '
+o Wider than tall = — es
+¢ Mammography finding: Popcorn calcification nic — te
+Page 131
+
+## Page 132
+OBGY and Breast Imaging
+Important Information
+¢ Popcorn calcification in lung: Pulmonary hamartoma
+¢ Popcorn calcification in breast: Fibroadenoma
+Breast Abscess
+¢ Classical history: Lactating female with breast pain and fever — Point tenderness present
+¢ Investigation of choice: Ultrasound
+¢ Mammography is not preferred
+¢ Ultrasound findings : os
+o Abscess cavity oe 4 -
+o Internal echoes due to pus pos
+o Peripheral vascularity : .
+Breast Implants EEE
+© Investigation of choice: MRI r |
+¢ Mammography is not preferred eye .
+¢ Intracapsular rupture : ]
+o Rupture within capsule (—
+o Membranes seenwithin capsule Linguini sign
+INVESTIGATION OF CHOICE
+¢ Early pregnancy: TVS
+¢ Contraindicated in pregnancy: CT
+¢ Gold standard for uterine anomalies: Laparoscopy plus hysteroscopy
+¢ Best non-invasive test for uterine anomalies: MRI
+¢ Young female with breast lump: Ultrasound
+¢ DCIS breast most sensitive investigation: MRI
+¢ High-risk female breast screening: MRI
+¢ Average-risk female breast screening: Mammography
+¢ IOC for Breast implant: MRI
+Errors To Avoid
+¢ HSGhas radiation
+¢ Mammography malignant calcification: Microcalcification
+¢ Normal mammography: BIRADS 1
+e BIRADS 4and 5: biopsy required
+Posterior acoustic enhancement: Cystic lesion
+¢ Septateuterus:
+o Smooth outer surface
+© Smallangle of separation
+Page 132
+
+## Page 133
+OBGY and Breast Imaging
+PYQ 00:33:01
+Q. What is the cause of the double bleb sign observed during early pregnancy? INT CET Nov 2021
+a. Twin pregnancy + =
+b. Amnion and chorion ee
+c. Yolk sac and amniotic sac a. >
+d. Heterotopic pregnancy x ad 4
+Answer: ¢. Yolksac and amniotic sac — “24
+FMGE Jan 2025
+Q.A female presents with hirsutism, delayed periods, and obesity. USG findings are given below. What is the likely
+diagnosis?
+a.PCOS =.
+b. POI =
+c.OHSS ze
+d. Thecal luteal cyst 4 =>
+Answer: a.PCOS , i ES
+7 >
+
+Q. A 42-year-old woman presents with chronic lower abdominal pain and dysmenorrhea. MRI is as shown. What is
+
+the most likely diagnosis? NEET PG 2022
+a. Uterine fibroid (
+b. Adenomyosis { J A 4d
+c. Endometriosis i AN NS
+d. Endometrial carcinoma Ar tis \\
+Answer: b. Adenomyosis \we Se )
+Q. Banana sign on USG is seen in which of the following conditions? _
+a,Omphalocele INI CET Nov 2023
+b. Spinal bifida
+c. Anencephaly Fwy ee
+d. Encephalocele a _
+Answer: b. Spinal bifida es £ ,
+Q. What is the diagnosis? NEET PG 2024
+a. Anencephaly ws
+b. Hydranencephaly Sao”
+c. Spina bifida f aoe
+d. Lissencephaly > ~} PN
+Answer: a. Anencephaly =
+
+Page 133
+
+## Page 134
+OBGY and Breast Imaging
+Q. A primigravida in her 10th week of gestation presents with spotting. On examination, the uterus corresponds to
+12 weeks. A transvaginal ultrasound scan is given below. What is your diagnosis? INI CET July 2021
+a. Blighted ovum
+b. Missed abortion
+c. Ectopic pregnancy ree
+d. Hydatidiform mole Ss age
+» a »
+Answer: d. Hydatidiform mole hae = oy Sas
+SST IN ey
+SS we
+Ss AS
+Ss = —~
+> a= r= :
+Page 134
+
+## Page 135
+Radiotherapy
+MECHANISM OF ACTION 00:00:20
+Radiotherapy uses radiation to treat conditions like cancer. FNGE July 2028
+¢ Mechanism of action DNA damage.
+o Acts directly or indirectly by producing free radicals
+FMGE June 2022
+TELETHERAPY VS BRACHYTHERAPY FMGE June 2024
+Feature Teletherapy (External Beam RT) Brachytherapy (Internal RT)
+Definition Radiation source outside the body Radiation source placed inside/near the tumor
+Distance from tumor Far (external beam) Very close / within tumor
+Radiation source LINAC (X-rays)- MC Seeds/ implants: Ir-192, Cs-137, I-125, Pd-
+Cobalt-60 (Gamma rays) 103
+Dose distribution Uniform, passes through normal tissue — High dose to tumor, rapid fall-off — spares
+normal tissue
+Precision Less precise compared to brachytherapy Highly localized and precise
+Treatment area Large fields (regional treatment) Localized small area
+Radiation exposure None Possible exposure (needs precautions)
+to staff
+Common uses Brain, lung, breast, head & neck Cervix, endometrium, prostate, oral cavity
+* Brachy therapy follows the Inverse Square Law —> Radiation | by the inverse square of the distance.
+o Double the distance > Radiation becomes 1/4th.
+© Triple the distance > Radiation becomes 1/9th
+Electron beam
+-_ LINAC ~
+(es Target t
+f * = : Apolicator
+iE a Multileaf A
+: E Z) ae a collimator Canvea 8
+LINAC MAchine
+« LINAC (Linear Accelerator) — Produces X-rays and electrons Brachytherapy
+¢ Used for teletherapy
+Page 135
+
+## Page 136
+Radiotherapy
+After loading Lead shielded storage Radioactive source at
+« Afterloading is used in brachytherapy. It is a end of cable
+robotic system that places seeds/implants into the ——t
+Computerized
+patient to | manual handling and | staff exposure positioning *
+device pole a 900 cm
+—_®,
+a”
+AGENTS 00:04:50
+ MCused overall: X-rays (LINAC)
+¢ Gamma rays — Used in Cobalt-60
+e Electrons.
+¢ Protonbeam
+o Advantage - Delivers highly targeted, pencil-beam-like therapy
+Bragg Peak
+The Bragg Peak
+4 of Protons Proton
+TUMOR e Deposition Curve
+& 3 |. *S a / 1
+3 2 fo ND | Xray
+€ ‘5s [ewes Deposition Curve
+1 3 W gpmes te
+Ware
+iv 10 20 30 Depth in the Body (cm)
+Depth in the Body (cm)
+¢ This sharp peak at the tumor site is called the Bragg Peak
+¢ Seenwith protons
+RADIO-ISOTOPES HALF LIFE 00:06:15
+Isotope Half life
+Radium - 226 1600 years
+Cesium ~ 137 30 years
+Cobalt - 60 5.26 years
+Iridium - 192 74.2 days
+Todine - 125 60.2 days
+Page 136
+
+## Page 137
+Radiotherapy
+
+GAMMA KNIFE 00:07:28
+¢ Comes under Stereotactic Radiosurgery
+¢ Invented by neurosurgeon Lars Leksell. Zl ’ e ‘-
+« Uses Gamma rays (Cobalt-60).
+* Limited to brain pathologies only nt
+¢ Uses multiple sources of focused gamma rays st SA
+© Treats > Pituitary macroadenoma, trigeminal <a ¥
+
+neuralgia, AV malformations, vestibular schwannoma G < y
+
+o Notused for Tuberculosis (requires anti-TB drugs) WA 7
+
+Be
+<é .
+Gamma Knife Vs Cyber Knife
+Feature Gamma Knife Cyber Knife
+Radiation source Cobalt-60 (y-rays) Linear accelerator (X-rays)
+Machine design Fixed helmet with multiple sources Robotic arm (LINAC-based)
+Immobilization Rigid stereotactic frame (invasive) Frameless (mask-based, non-invasive)
+Target area Brain only Whole body (brain + spine + lung + prostate, etc.)
+Typical use Brain tumors, AVMs, and trigeminal neuralgia Brain + extracranial tumors
+FMGE Jan 2023
+RADIOBIOLOGY & FRACTIONATED RADIOTHERAPY 00:10:03,
+© “Radiobiology = interaction of radiation with biological systems and its ef fects."
+nee
+Reactivation of | Reoxygenation — Intrinsic Redistribution Repair Repopulation
+immune response Radiosensivity
+
+R Term Key Concept (Exam-Oriented)
+
+1 Repair Repair of sublethal DNA damage (normal tissues > tumor)
+
+2 Reoxygenation Hypoxic tumor cells become oxygenated — f radiosensitivity
+
+3 Redistribution Cells move into radiosensitive phases (62/M) of the cell cycle
+
+(Reassortment)
+
+4 Repopulation Tumor cells proliferate during treatment — treatment failure risk
+
+5 Radiosensitivity Intrinsic sensitivity of cells (e.g., lymphocytes > neurons)
+
+6 Reactivation of immune Radiation enhances anti-tumor immunity
+
+response
+Page 137
+
+## Page 138
+Radiotherapy
+Fractionation Radiotherapy Comparison
+Feature Conventional Hypofractionation Hyperfractionation Accelerated
+Fractionation Fractionation
+Dose per fraction 18-2 6y High (>2 Gy) Low (#1-1.2 6y) ~1.8-2 Gy (same as
+conventional)
+No. of 1 1 (sometimes <1) 2 or more/day 22/day
+fractions/day
+Overall treatment Standard (5-7 Reduced Same or slightly Reduced (shortened)
+time weeks) prolonged
+Total dose Standard Reduced or similar Increased total dose Same or slightly
+possible reduced
+RADIOSENSITIVE & RESISTANT 00:14:29
+¢ Highly Radio-Sensitive Tumours (Mnemonic > WELMS)
+o Wilms Tumor
+o Ewing Sarcoma
+o Lymphoma
+o Multiple Myeloma
+o Seminoma (and Dysgerminoma in females)
+¢ Highly Radioresistant Tumors (Mnemonic > MORPH)
+o Melanoma
+o Osteosarcoma
+o Renal Cell Carcinoma
+o Pancreatic Cancer
+o Hepatocellular Carcinoma
+¢ Lawof Bergonié: Tissues with actively dividing cells are more radiosensitive. FMGE June 2021, 2024
+* Most radiosensitive tissue > Bone marrow (due to continuous hematopoiesis).
+¢ Most radioresistant tissue > Nervous system / Neurons (do not regenerate or divide).
+* Most radiosensitive organ overall > Gonads (Testis and Ovary)
+© Most radiosensitive blood cell Lymphocytes
+¢ Most radioresistant blood cell > Platelets
+ERRORS TO AVOID
+¢ LINAC produces - X-ray
+¢ Todine isotopes
+o Todine-125 — Used as a brachytherapy implant/seed for prostate cancer
+© Todine-131— Radioisotopes in systemic therapy
+¢ Bragg peak - seenwith protons
+¢ Most radiosensitive tissue and organs
+o Tissue — Bone marrow
+o Organ overall > Gonads (Testis and Ovary)
+Page 138
+
+## Page 139
+Radiotherapy
+
+PYQs 00:16:51
+Q. What is the most radiosensitive tissue in our body? FMGE June 2021
+a. Skin
+b. Muscles
+c. Bone marrow
+d. Nervous tissue
+Ans: c. Bone marrow
+Q. Which among the following is most radiosensitive?
+a. Testis FMGE June 2024
+b. Bone
+c. Nerve
+d. Muscle
+Ans: a. Testis
+Q. What is the name of the radiotherapy treatment given to a cancer patient that involves administering a dose of
+
+1.8 to 2 Gy once daily for 5 days per week over a period of 6 to 8 weeks? ENRESLAuaEy
+a. Regular Fractionated radiotherapy
+b. Hyperfractionated radiotherapy
+c. Accelerated fractionation radiotherapy
+d. Brachytherapy
+Ans: a. Regular Fractionated radiotherapy
+
+. Which among the following radioactive isotopes is not employed in brachytherapy?
+One gimme rolowing racroacnvessoropes! Proyee yinerepy FMGE June 2022
+b, Iodine-131
+c. Cobalt-60
+d. Iridium-192
+Ans: b, Iodine-131
+¢ TIodine-125: Used in prostate cancer
+¢ PSMA-positive prostate cancer
+
+o Uses Pluvicto
+
+o Contains Lutetium
+Q. Radioactive isotope used for teletherapy?
+
+FMGE June 2024
+a. Tridium-192
+b. lodine-125
+c. Cobalt-60
+d. lodine-131
+Ans: c. Cobalt-60
+Page 139
+
+## Page 140
+Radiotherapy
+Q. What statement accurately describes radiotherapy? FMGE July 2023
+a. Intensity is inversely proportional to the square of the distance
+b. Vomiting is alate adverse reaction
+c. Rapidly proliferating cells are most radioresistant
+d. All the adverse effects are reversible
+Ans: a. Intensity is inversely proportional to the square of the distance
+Page 140
+

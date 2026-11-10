@@ -1,0 +1,5363 @@
+Psychiatry Rapid Revision study notes
+Source pages: 125
+Material: rapid revision
+PDF is not included. Selectable text is preserved; OCR was applied to pages with sparse text.
+
+## Page 1
+PREP XI RR
+S T U D Y   N O T E S
+PSYCHIATRY
+18
+VIDEOS
+123
+PAGES
+P R E M I U M   S T U D Y   M A T E R I A L
+PREP XI RR
+APRIL 2026
+
+## Page 2
+INDEX
+Psychiatry
+#
+VIDEO / TOPIC
+PAGE
+RAPID REVISION
+1
+Basics of Psychiatry
+3 – 4
+2
+Disorders of Thought
+5 – 8
+3
+Perception, Cognitive Function and Classification of Psychotic Disor…
+9 – 14
+4
+Neurocognitive Disorders
+15 – 21
+5
+Schizophrenia and Other Psychotic Disorders
+22 – 32
+6
+Depressive Disorders
+33 – 42
+7
+Bipolar Disorders
+43 – 49
+8
+Anxiety Disorders
+50 – 53
+9
+Obsessive Compulsive and Related Disorders
+54 – 61
+10
+Trauma and Stressor Related Disorders
+62 – 69
+11
+Substance Use and Addictive Disorders
+70 – 81
+12
+Child Psychiatry
+82 – 90
+13
+Sleep Disorders
+91 – 93
+14
+Sexual Disorders
+94 – 101
+15
+Eating Disorders
+102 – 104
+16
+Personality Disorders
+105 – 109
+17
+Psychology
+110 – 118
+18
+Forensic Psychiatry and Miscellaneous Topics
+119 – 125
+Prep Xi RR
+
+## Page 3
+Basics of Psychiatry
+DEFINITION OF PSYCHIATRY 00:01:50
+« Psychiatry: Derived from Greek words Psyche (Mind) + Iatry (Healing/Cure)
+¢ Itisabranch of medicine dealing with problems of the mind and their treatment.
+¢ The term "Psychiatry" was coined by Johann Christian Reil.
+APPROACH TO A PSYCHIATRIC PATIENT
+¢ History Taking: Collected from the patient and the informant
+¢ Examination:
+o General Physical Examination
+o Systemic Examination
+o Mental Status Examination (MSE)
+¢ Investigation:
+o Limited role in psychiatry
+o Used primarily to rule out organic causes (e.g., head injury)
+o Results are oftennormal in psychiatric disorders
+© Diagnosis & Treatment
+Reliability Of Informant 00:03:52
+¢ Reliability is assessed using 5 C's +1I
+1. Consistent: Information remains the same. across interviews
+2. Chronological: Can describe symptoms in the correct time order
+3. Coherent: Information is logically connected
+4. Closeness: Duration of stay/interaction with the patient (e.g., hostel friends vs. distant parents)
+— Hostel student > Friends more reliable than parents
+5. Concern: Genuine concern vs. vested interest (medicolegal cases)
+6. Intellectual & Observational abilities: Must be adequate
+~ LowIQ/ poor observation — Reliability decreases
+MENTAL STATUS EXAMINATION (MSE) 00:05:44
+A. Mood and Affect
+¢ These terms relate to feelings or emotions
+Difference Between Mood And Affect
+Feature Mood Affect
+Definition A persistent and pervasive emotional state Expression of emotions
+Nature Internal / Subjective experience (felt by the External / Objective observation (seen
+patient). by doctor).
+Duration Long-term. Cross-sectional (at that very moment)
+Page 3
+
+## Page 4
+Basics of Psychiatry
+ABNORMALITIES OF AFFECT
+1. Flat Affect ¢ Definition: No change in emotion regardless of positive or negative stimuli
+(Blunt Affect) ¢ Observation: Emotions appear "dead" (likea flat-line ECG)
+« Example: Patient discusses death or promotion with the same unchanging facial
+expression
+* Seenin: Schizophrenia (specifically aNegative symptom)
+2. Labile Affect ¢ Definition: Rapid and abrupt changes in emotion.
+¢ Observation: Patient switches quickly between laughing and crying without distinct
+stimuli
+© Seenin:
+o Mania (Bipolar disorder)
+o Organic Mental Disorders.
+3. Inappropriate ¢ Definition: Affect does not match the situation
+Affect ¢ Example: Laughing at a funeral
+¢ Seenin: Schizophrenia.
+4. Incongruent * Definition: Affect does not match the patient's internal mood or thoughts
+Affect « Example: Patient says "I am very sad" while laughing/smiling
+© Seenin: Schizophrenia
+Other Emotional Terms 00:12:36
+ANHEDONIA © Definition: Decreased interest in previously pleasurable activities (e.g.,
+hobbies, work, shopping)
+¢ Seenin:
+o Depression (Core criteria).
+o Schizophrenia (Negative symptom)
+ALEXITHYMIA ¢ Definition: Inability to express or understand one's ownemotions
+Structures Associated With Emotions
+Generation of Emotions
+¢ Emotions are generated in the Limbic System.
+Regulation of Emotions
+¢ Emotions are regulated/controlled by the Frontal Lobe
+¢ Frontal Lobe Damage:
+o Leads to Personality Changes: E.g.,a person urinating in public without guilt
+o Disinhibitory behaviour (loss of social inhibition): If a patient shows disinhibited behavior or personality
+changes after head injury > Frontal Lobeis affected
+Page 4
+
+## Page 5
+Disorders of Thought
+
+In MSE, thought assessment tells us what the patient is thinking and how the thoughts are occurring.
+
+Domain(Disorder of ) | What is abnormal?
+
+Flow / Stream Speed & continuity of thoughts
+
+Content What the patient is thinking
+
+Form Organisation/structure of thoughts
+
+Possession Sense of ownership or control of thoughts
+Disorders of flow / stream of thought 00:00:40
+¢ Flow of thought refers to the speed, tempo, and continuity of thoughts FMGE 2019, 2020, 2021
+
+NEET PG 2019
+
+Abnormality of Speed
+
+Disorder Key Features Goal Reached Seen in
+
+Flight of ideas ¢ Thoughts follow each other rapidly No © Mania (Schizophrenia)
+
+© Thoughts connected ¢ OMD
+o Bychance factor
+© Clang association(Rhyming words)
+
+Prolixity Ordered flight of ideas Yes Hypomania
+
+Retardation Slow thinking & speech a/w Low energy Yes Depression
+
+Circumstantiality ¢ Thinking proceeds slowly Yes Schizophrenia
+
+e Unnecessary/trivial details
+
+Abnormality of Continuity 00:05:55
+PERSEVERATION :
+¢ Thought persist beyond point of relevance
+¢ Seenin: Organic mental disorders , schizophrenia
+
+Type Description
+
+Palilalia Repetition of word with increasing frequency
+
+Logoclonia Repetition of last syllable of a word
+
+Page 5
+
+## Page 6
+Disorders of Thought
+THOUGHT BLOCK :
+¢ Sudden arrest/pause of thought
+¢ Beginwith entirely new thought
+© Seenin: Schizophrenia
+Disorders of content of thought 00:08:35
+Delusion
+¢ Afalse, fixed, firm idea/ belief
+¢ Held with extraordinary conviction
+¢ Unexplained by socio-cultural background (Differentiates from superstition)
+TYPES OF DELUSIONS INI CET 2023, FMGE 2021, INICET 2025, FMGE 2025 00:10:30
+DELUSION CORE BELIEF IMPORTANT POINTS
+Persecution ¢ Others want to harm / cheat / Kill MC delusion
+¢ Delusion of influence
+o Thoughts/feelings influenced by others
+Reference Patient believes someone is talking about him
+or spying on him
+Nihilisen Patient denies existence of everything , (self, * SeeninCotard syndrome
+body, family / world ) o Depression+ delusion of nihilism
+« severe depression a/w psychosis
+Grandiosity False exaggerated belief of power, knowledge , Seen in Mania, schizophrenia
+wealth, self-importance
+Infidelity(Othello Patient believes partner is cheating, Morbid Seen in substance use: Alcohol
+syndrome) jealousy
+Love(Erotomania/ Believes someone else /famous is in love with
+De Clerambault the patient
+syndrome)
+DELUSIONAL MISIDENTIFICATION SYNDROMES
+SYNDROME BELIEF APPEARANCE SEEN IN
+Capgras * Closely related person replaced by exact Same Lewy body dementia,
+double (Stranger) Schizophrenia
+* Appearance looks same, identity believed
+different
+¢ Fights with close person
+Page 6
+
+## Page 7
+Disorders of Thought
+Fregoli © Familiar person is imposing as stranger Different Schizophrenia
+and can take multiple appearances °
+¢ Same person appears in different forms fe
+¢ Patient is fighting withastranger ya &
+Physical Apperance
+Disorders of form of thought 00:20:20
+¢ Formal thought disorder — Disorganization (Schizophrenia)
+¢ Goals are not reached
+¢ Normal thought
+o A-B-C-D-E-Twill bookacab— Reach cafe — Order coffee—Drink — Come back
+DISORDER DESCRIPTION KEY FEATURES B/D SEEN IN
+Loosening of Break in logical Words make sense not Vs Flight of ideas» Schizophrenia
+Association connection sentences connection present
+between thoughts (C-A-D-B-E)
+Derailment (Knight's | Jump off the ¢ Starts on one topic Vs Thought block
+Move Thinking) track, move toa o Abrupt shift to Pause present
+different new unrelated topic
+topic o No pause
+(A-B-C-L-M-N)
+ALA SG |
+Bf) A:
+ie Ai
+see
+een
+AEA
+Tangentiality Patient briefly Reply is oblique/ Vs
+touches the topic tangential ¢ Circumstantiality
+and moves away Goal is not reached — goal reached
+* Tangentiality
+goal not reached
+Neologism Creation of new Words are newly Schizophrenia
+word/ phrase( invented
+derivation cannot — Not found in
+be understood) dictionary
+Verbigeration Senseless Repetitive Severe form — Word
+repetition of Meaningless salad
+words or phrases
+Page7
+
+## Page 8
+Disorders of Thought
+Talking Past the Patient Understanding is Ganser
+Point(Vorbeireden) understands the intact syndrome
+question but gives Answer is related but (In prisoners /
+an incorrect wrong others)
+related answer
+Disorders of possession of thought 00:29:00
+¢ Loss of control / loss of sense of possession of thinking
+Obsession
+¢ Repetitive thoughts/ images/ impulses(urges)
+Thought Alienation (passivity Of Thought)
+¢ Patient feels thoughts are under external control
+¢ Thought insertion- thoughts put into mind
+¢ Thought withdrawal - thoughts taken away
+¢ Thought broadcasting - others can know my thoughts
+o Eg:TV broadcasting patient's thoughts
+o Vs TV sending message to patient — Delusion of reference
+Q. A 25-year-old male patient while being interviewed starts laughing and then starts crying without any clear
+stimulus. Which of the following best describes this symptom?
+A. Euphoria
+B. Flat affect
+C. Labile affect
+D. Incongruent affect
+Ans:¢
+Q. A 30-year-old male is admitted in a psychiatric ward for psychotic behavior over the past 8 months. The
+patient's mother says that his son is speaking things like he knows the USA President, and the patient is the one
+who is actually running the country. When he spoke, his sentences did not always seem to have any connection
+with each other. He is using terms like “Pratnitvitkitfitlo,” which does not make any sense. He claims to be
+followed by the terrorist groups to kill him. Which of the following symptoms is not seen?
+A. Neologism
+B. Loosening of association
+C. Delusion of grandiosity
+D. Perseveration
+Ans: D
+Page 8
+
+## Page 9
+Perception, Cognitive Function and Classification of Psychot...
+1. PERCEPTION, COGNITIVE FUNCTION, AND
+PERCEPTION 00:00:10
+¢ What we perceive from our sensory organs in the external environment SEE Hear
+¢ Characteristics of normal perception
+© Clear Ys =
+o Independent of thewill L y Smell
+o Occur inouter subjective space Taste
+¢ Abnormalities of perception Avs Touch
+© Illusion [a
+© Hallucination
+Important Information
+¢ Inner subjective space- E.g., Imagine the last hilly area you visited. The image is created in the inner
+subjective space (AKA mind's eye).
+Tilusion 00:00:46
+¢ False perception with real object ¢ >) oe
+o Eg: Arope is perceived as asnake C.. a A, ))
+he
+Snake Rope
+Hallucination \ .
+¢ False perception without areal object Ge é | if \
+¢ Psychotic symptom se ee X yas I :
+¢ Characteristics of hallucination / i, Ks aN
+© Clear/As vivid as real —— pry: \
+o Involuntary Lage Raho
+o Occur in outer subjective space MUNNA BHA!
+o Eg: Patient tells that he can see another person sitting beside you wearing a white cap and with a moustache,
+but inreal no such person exists beside you
+Hallucination Pseudohallucination
+¢ False perception without areal object
+¢ Clear/ As vivid as real
+© Involuntary
+© Occurs in: OUTER OBJECTIVE SPACE ¢ Occurs in: INNER SUBJECTIVE SPACE
+Page 9
+
+## Page 10
+Perception, Cognitive Function and Classification of Psychot...
+TYPES OF HALLUCINATIONS
+Auditory (Hear) © Most Common hallucination
+* Occurs inthe temporal lobe disorders (temporal lobe epilepsy)
+© Ptcanhear things not heard by others. E.g., mobile ringtone, dog barking, etc.
+Visual (See) © Rule out any Organic Mental Disorder
+¢ Visual hallucinations (VH) are the MC hallucinations in organic mental disorders
+(e.g., delirium, dementia)
+« Pt can see things not seen by others. E.g., flashes of light, objects, animals,
+humans, etc.
+Tactile (Touch) © Formication: The sensation of small insects crawling under or over the skin
+* Cocaine Bugs / Magnum Bugs: Specific to cocaine users
+© Oftenresults in physical scratch marks as the individual tries to remove the bugs
+Olfactory (Smell) © Ptcansmell things that are not smelled by others. E.g.,a pungent smell ina room.
+© Commonly associated with Temporal Lobe Epilepsy
+Gustatory (Taste) © Occurs inthe temporal lobe disorders (temporal lobe epilepsy)
+© Ptexperiencesa different taste of a food. E.g., metallic taste
+Special Hallucinations
+Functional Hallucination
+¢ Areal stimulus in one sensory modality triggers a hallucination in the same modality
+o Eg: Hearing a real sound (like a phone ringing) and simultaneously hearing a hallucinated voice
+Reflex Hallucination
+¢ Also knownas Morbid Synesthesia
+¢ Areal stimulus in one sensory modality triggers a hallucination ina different modality.
+o Eg: Hearing areal sound (Auditory) and simultaneously seeing a person (Visual Hallucination)
+¢ Associated Substance: LSD (Lysergic Acid Diethylamide)
+Hallucination Delusion
+¢ False perception © False belief
+¢ €g,Icanhear the voice of my neighbours planning to kill me ¢ Iknow my neighbor wants to kill me
+COGNITIVE FUNCTIONS 00:15:00
+¢ Organic mental disorder, no called as Neurocognitive disorders
+Orientation ¢ Awareness of Self & surroundings w.r.t Time / Place / Person
+¢ Disorientation is seen in delirium
+Page 10
+
+## Page 11
+Perception, Cognitive Function and Classification of Psychot...
+Attention ¢ Ability to attend toa specific stimulus without getting distracted
+TEST: Digit Span / Repetition test
+Digit Forward test:
+o Ptis asked to repeat the number in the forward direction. E.g. 2,7 2,7; 3,8,5
+3,85
+o Normally, 5-7 digits are repeated
+¢ Digit Backward test
+o Ptisasked to repeat the number in the backward direction. E.g.5,8— 8,5
+o Normally, 3-5 digits are repeated
+Concentration © Sustained Attention
+TEST: Serial 7 subtraction test (AKA 100 - 7 test)
+¢ Ptisasked to subtract 7 in series from 100
+¢ Eg.93,86,79,72, 65...
+¢ Normally,aperson can subtract 5 times
+Memory Immediate / Short- Seconds ¢ Test of Attention & Concentration
+term Memory o Digit Forward Test (specifically)
+Recent Memory Minutes / © Test: 24-Hour Recall Method
+Hours / Days —o_ Eg: Asking about the "Last meal?"
+Remote Memory Months - e Test: Personal Information or Historical
+Years Events
+o Personal: Questions about school or friends
+o Historical: Questions about the Prime
+Minister (PM) or World Cup (WC)
+Abstract Thinking e Ability to understand hidden meaning/form concepts
+¢ Whenabstract thinking is impaired, it leads to concrete thinking
+Tests
+¢ Proverb Testing
+o Example: "PENIS MIGHTIER THAN SWORD"
+¢ Similarity Testing
+© This test compares two items, such as a CAR anda PLANE, to determine the level of
+thinking based on the similarities identified.
+— Functional Similarity (Abstract thinking present)- Focusing on the purpose or
+category. Example: "Means of transportation."
+— Structural Similarity (Abstract thinking absent)- Focusing on literal, physical
+attributes. Example: "Both have tyres" or "Made of metal."
+Normal Raveena
+Eyes vs Tandon’s Eyes
+Page 11
+
+## Page 12
+Perception, Cognitive Function and Classification of Psychot...
+Judgement ¢ Making the right decision after analyzing choices
+¢ Impaired Judgement is seen in Psychosis
+e Types
+o Test judgement
+> Givenanimaginary situation, and asked what the patient's action would be
+¢ Eg: What will he do if something is on fire
+© Social judgement
+— Social behaviour is observed
+INSIGHT 00:30:24
+¢ Awareness of illness
+* Grades
+o Complete denial
+— The individual completely denies having any illness
+o Slight awareness, but denying at the same time
+— Thereisa flicker of awareness that something is wrong, but it is coupled with immediate denial
+o Awareness, attributing to some factor
+— The individual acknowledges an illness but attributes it to external, physical, medical, or unknown factors
+rather than a psychological one
+o Intellectual insight
+— Awareness that the illness is due to one's own irrational feelings or emotions. However, the individual does
+not apply this knowledge to change their behavior
+© True emotional insight
+— Awareness that the illness is due to one's own irrational feelings or emotions. The individual actively applies
+this knowledge to change their behavior
+CLASSIFICATION IN PSYCHIATRY 00:33:11
+¢ ICD-11 (International Statistical Classification of Diseases, 11" Revision)
+© By WHO (World Health Organization)
+¢ DSM-5 (Diagnostic & Statistical Manual of Mental Disorders, 5" Edition)
+o ByAPA (American Psychiatric Association
+o Based on Symptoms
+PSYCHIATRIC DISORDER CLASSIFICATION (OLDER)
+¢ Organic Disorders
+o These are defined by having a visible cause (physical or physiological) like head injury, encephalitis, and low
+sodium
+— Examples: Delirium, Dementia, Amnestic Disorder
+¢ Functional Disorders
+o Theseare defined as having No Visible Cause (no immediate physical lesion or systemic disease).
+o Theseare further divided into Neurosis and Psychosis.
+Neurosis Psychosis
+Absent Delusions & Present
+Hallucinations
+Page 12
+
+## Page 13
+Perception, Cognitive Function and Classification of Psychot...
+Present Judgment Absent
+Present Reality Testing Absent
+Present Insight Absent
+Preserved Personality Disorganized/Af fected
+¢ Anxiety disorders Examples ¢ Schizophrenia
+* OCD * Acute Psychosis
+¢ Somatoform & related disorders ¢ Delusional Disorder
+¢ Depression ¢ Bipolar Disorder
+¢ DJ-RIP: Amnemonic (Delusions, Judgment, Reality Testing, Insight, Personality)
+DISORDER CRITERIA
+¢ Fulfill symptom criteria
+¢ Fulfill duration criteria
+¢ Impairment of functioning
+o Occupational
+© Social
+o Personal
+MCQs 00:41:38,
+Q. Which of the following differentiates Pseudohallucination from hallucination?
+A. Disorder of perception
+B. Absence of real stimulus
+C. External objective space
+D. Involuntary
+Ans:€
+Q. A 20-year-old patient admitted in hospital for routine surgery shouts in the middle of the night, seeing
+someone standing outside the window. A hospital nurse came rushing and switched on the light, and the
+patient found that it was the curtains moving because of the strong wind outside. What is the phenomenon
+experienced by the patient?
+A. Hallucination
+8. Pseudohallucination
+C. Illusion
+D. Delusion
+Ans:¢
+Q. A psychiatrist is performing a 100-7 test. Which of the following is being assessed?
+A, Orientation
+8. Attention
+Page 13
+
+## Page 14
+Perception, Cognitive Function and Classification of Psychot...
+C. Concentration
+D. Judgement
+Ans:¢
+Q. While interviewing, a second-year psychiatry resident asks a patient admitted to the ward, "What will he
+do if he sees his neighbor's house on fire?". What is the test being conducted by the resident?
+A. Test judgement
+B. Insight
+C. Abstract thinking
+D. Social judgement
+Ans: A
+Page 14
+
+## Page 15
+Neurocognitive Disorders
+4, NEUROCOGNITIVE DISORDERS
+ORGANIC MENTAL DISORDERS: 00:00:05
+¢ Neurological cause causing cognitive impairment.
+Delirium Dementia Amnestic disorder
+Consciousness Impaired Intact Intact
+Cognition Impaired Impaired, Memory is impaired
+¢ Memory
+DELIRIUM: 00:01:24
+© MCorganic mental disorder
+© Acute in onset within hours to days
+¢ Fluctuating course
+© Sundowning: worsening of symptoms in the evening/night.
+Predisposing/risk factors:
+e Elderly
+¢ Medical illness
+© Surgical illness
+o Postoperative periods after
+— CABG
+— Femur fracture
+~» Emergency procedures (e.g., appendectomy)
+~ Road traffic accidents
+e Substance use: Alcohol withdrawal (delirium tremens)
+Diagnosis
+mnemonic: check consciousness at mse
+© Check cognitive impairment.
+o Memory (recent and immediate memory)
+o Language
+o Perception: illusion, visual hallucination)
+¢ Consciousness is impaired
+o Altered sensorium
+© Coulding of consciousness
+o Disoriented to time, place, and person
+© Confusion
+¢ Attention impaired
+o Reduced ability to focus, sustain, or shift attention
+¢ Motor disturbances:
+Page 15
+
+## Page 16
+Neurocognitive Disorders
+o Increased: hyperactive (removing cannulas and catheters)
+o Decreases: low GCS
+© Sleep: hypersomnia or insomnia, reversal of the sleep-wake cycle
+¢ Emotional disturbances
+Assessment:
+Confusion assessment method (cam):
+¢ Diagnostic tool to identify delirium
+EEG (electroencephalogram)
+¢ Diffuse slowing of background cortical activity
+¢ Delirium caused by alcohol or sedative-hypnotic withdrawal have low-voltage fast activity
+Treatment:
+¢ Medical emergency
+¢ Reversible
+© Treat the underlying cause
+¢ Pharmacotherapy:
+o Anti-psychotics: DOC
+~ Drugs: Haloperidol (M/c), olanzapine
+— Management of delusions, hallucinations, and agitations
+o Benzodiazepines:
+— For treating insomnia and agitation
+— Preferred drugs of treatment for alcohol withdrawal delirium (delirium tremens)
+DEMENTIA 00:12:03
+© Progressive cognitive impairment
+¢ Inclear consciousness
+Symptoms:
+© Cognitive impairment
+¢ Memory: amnesia
+© Language: aphasia
+¢ Attention (complex)
+© Perceptual motor,
+o Apraxia: a problem with fine motor skills
+© Agnosia: if faces (prosopagnosia)
+© Social cognition
+¢ Executive function
+¢ Neuropsychiatric symptoms,
+o Personality changes
+o Delusions, hallucinations, agitation, aggression
+o Depression, anxiety symptoms
+Page 16
+
+## Page 17
+Neurocognitive Disorders
+Causes
+© MCcauses Alzheimer's disease (70-80%), presents alone or in combination with other etiologies
+© 2nd MC cause: Lewy body disease (15-35%)
+¢ 3rd MC cause: Vascular dementia (5-20%)
+Early-onset dementia:
+¢ Onset before 65 years of age
+© MCC Alzheimer's disease
+¢ 2nd MC: pick disease (frontotemporal dementia)
+Types:
+¢ 10-15% cause are reversible
+¢ Neurosurgical: SDH, Intracranial tumors/abscess/NPH (normal pressure hydrocephalus)
+o NPH: Hakim's/Adam's triad is,
+~ Gait abnormalities: magnetic gait
+— Urinary incontinence
+— Cognitive impairment
+— Treatment is ventricular shunting
+¢ Dementia due to infections: encephalitis, meningitis
+© Metabolic causes:
+o Deficiency of Vit B12/Folate/niacin, thiamine
+o Hypothyroidism/hyperthyroidism
+o Hypo/hyperparathyroidism
+¢ Others: alcohol, toxins, drugs
+Types Based on Site of Lesion
+Cortical dementia Subcortical dementia
+Site of lesion * Early involvement of cortical Early involvement of subcortical structures like the basal
+structures ganglia, brainstem nuclei, and cerebellum
+Examples ¢ Alzheimer's disease, ¢ Parkinson's disease
+¢ Pick's disease ¢ Huntington's disease
+¢ Multiple sclerosis
+¢ Progressive supranuclear palsy
+¢ Wilson's disease
+Motor system * Normal ¢ Abnormal
+Mixed dementia: vascular dementia and Lewy body dementia
+Alzheimer's Disease: 00:23:41
+© M/ctype of dementia
+¢ Gradual and insidious onset of symptoms
+¢ Females > Males
+¢ Most common presentation: memory deficits
+¢ Language disturbance may also be seen
+Page 17
+
+## Page 18
+Neurocognitive Disorders
+
+¢ Gradually, cognitive domains may be affected
+¢ Causing agnosia and apraxia
+Pathology: Enlarged Ventricle
+¢ Macroscopic finding: diffuse atrophy of the parietal and
+
+temporal lobes l—T——~ :
+¢ Microscopic findings: hu,’
+
+~
+d Vl ¢
+Normal Abnormal
+o Amyloid plaques/neuritic (senile) plaques: Abeta deposits b ee 2 owes s ie : *
+o Neurofibrillary tangles (NFTs): hyperphosphorylated  y. ? Wet’ BN ekeeee
+tau proteins pera? 1 4. oo
+
+¢ Neurochemistry: * ye a. ee >
+
+© Acetylcholine: reduced : t oe & =
+
+o Glutamate: increased in the beginning Neuritic ploques Neurofibilary tangles
+Lewy body disease: 00:26:51
+Core features: (cv mr)
+¢ Fluctuating Cognition: variation in attention and alertness
+e Visual hallucinations
+¢ Motor features of Parkinsonism: tremors, rigidity, bradykinesia
+e REMsleep behavior disorder:
+
+o Normally, atoniais present, but here it is absent.
+Suggestive Features
+¢ Sensitivity to neuroleptics: high risk of developing EPS with antipsychotic
+¢ Repeated falls, syncope, transient loss of consciousness
+¢ Severe autonomic dysfunction
+¢ Systematized delusions: delusion of persecution, CAPGRAS syndrome
+¢ Hallucination in other modalities
+Pathological
+. Lewy Bodies: tn enatnanhilin inede ref , DASA": a,
+
+o Spherical intracytoplasmic eosinophilic inclusion bodies \ tees t cy z
+
+o Fibrillar deposits of alpha-synuclein > 7 q Sy
+¢ Lewy body can also be seen in Parkinson's disease 4 ‘ © Rive
+
+o Motor symptoms occur first, and cognitive symptoms a Be 2. Rag
+
+year later, differentiating it from Lewy body dementia, ee ty GS & 4
+e FDG-PET: posterior cingulate island sign a :
+Page 18
+
+## Page 19
+Neurocognitive Disorders
+Vascular Dementia: i 00:31:42
+¢ AKA multi-infarct dementia fy ‘
+¢ Males> Females oi Sal
+¢ Step-ladder pattern: i ¥
+o Step-wise deterioration of symptoms due to acute exacerbations \ \ 2 J
+i . "
+corresponding to new areas of stroke. aw
+Frontotemporal Dementia (Pick Disease): 00:33:04
+¢ Atrophy of the frontal and temporal lobes
+¢ Pick bodies (masses of cytoskeletal elements)
+2 variants
+Behavioural variant Language
+¢ Frontal lobe involvement ¢ Temporal lobe involvement
+o Disinhibitory behaviours o Language impairment
+o Apathy
+o Stereotypy
+o Hyperorality
+o Personality changes
+o Emotional disturbances
+Assessment: 00:34:59
+¢ Mini-Mental Status Examination (MMSE)
+o Screening tool
+o Ascore of <24 (out of a total of 30): suggestive of dementia
+o Givenby Folsteinetal
+Treatment
+¢ Treat the cause
+¢ Pharmacotherapy:
+o Cholinesterase inhibitors: reversible inhibitors of the enzyme acetylcholinesterase
+— Tacrine: not used due to hepatotoxicity
+— Donepizil
+— Rivastigmine (patch)
+— Galantamine
+— Benz-galantamine: an oral drug with fewer GI ARDs.
+o Memantine: NMDA antagonist (non-competitive)
+— Used in moderate to severe cases
+— Used as monotherapy or in combination with donepezil
+o Monoclonal antibody:
+— Bind to A-beta deposits and help clear them
+— Used in Alzheimer's disease, FDA-approved for mild cognitive impairment or mild dementia stage of
+Alzheimer's
+—> Aducanumab: humanized IgG1 monoclonal antibody
+— Lecanemab: humanized Ig61 monoclonal mouse antibody
+Page 19
+
+## Page 20
+Neurocognitive Disorders
+— Donanemab: a humanized IgG1 monoclonal mouse antibody
+~ Given by IV infusion
+> M/cside effects
+- Headache
+- Infusion-related reactions
+- ARIA (amyloid-related imaging abnormalities)
+Treatment of Neuropsychiatric Symptoms
+¢ Antidepressants: SSRI for depression and anxiety
+¢ Antipsychotics: for agitation, delusions, and hallucinations.
+o @ndgeni risperidone, olanzapine
+© Clozapine has been used to treat psychotic symptoms in Parkinson's disease and DLE due to a lack of
+extrapyramidal symptoms
+¢ Pimavanserin: 5-HT2A inverse serotonin agonist, FDA-approved for psychosis inPD
+¢ Brexpiprazole: a partial Dz agonist, an FDA-approved drug (2023) for the treatment of agitation associated with
+dementia due to Alzheimer's disease.
+¢ Benzodiazepines: for agitation and insomnia
+AMNESTIC DISORDERS: 00:43:00
+¢ Memory impairment
+o Recent memory: anterograde amnesia, inability to learn new information
+o Remote memory: retrograde amnesia, reduced ability to recall past events
+e Intact
+o Immediate memory
+o Consciousness
+© Global intellectual decline
+Causes
+CNS Systemic
+¢ Seizures ¢ Thiamine deficiency (Korsakoff syndrome)
+¢ Head trauma
+¢ Tumors
+MCQs 00:44:16
+Q. Which of the following are reversible causes of dementia?
+a, NPH
+b. Hypothyroidism
+c. Lewy body dementia
+d. Vitamin B12 deficiency
+A. a,b
+B. a,b,c
+C.a,b,c,d
+D.a,b,d
+Answer: A,B, D
+Page 20
+
+## Page 21
+Neurocognitive Disorders
+Q. A75-year-old woman is brought to the psychiatry OPD with complaints of difficulty in activities of daily routine,
+staring at the wall, and talking to someone, although no one else is around. She also has bradykinesia and rigidity.
+What is the diagnosis?
+A. Prion disease
+B. Huntington disease
+C. Parkinson's disease
+D. Alzheimer's disease
+Answer: C
+Q. An elderly woman is brought to the psychiatry OPD by her daughter with complaints of progressive
+forgetfulness. For the past year, she has been seeing people and animals in the nearby house that has been
+unoccupied during this period, and also developed rigidity and tremors. What is the most likely type of dementia?
+A. Frontotemporal dementia
+B, Lewy body dementia
+C. Parkinson's disease
+D. Vascular dementia
+Answer: B
+Q. Anelderly patient diagnosed with dementia is on the drug memantine. What is the mechanism of action?
+A. NMDA blocker, glutamate receptor
+B. Cholinesterase inhibitor
+C. Inhibit amyloid plaque
+D. Inhibit formation of alpha synuclein
+Answer: A
+Page 21
+
+## Page 22
+Schizophrenia and Other Psychotic Disorders
+5. SCHIZOPHRENIA & OTHER PSYCHOTIC DISORDERS
+SCHIZOPHERNIA 00:00:12
+HISTORY
+¢ Benedict Morel: Coined the term Démence Précoce.
+© Emil Kraepelin: Coined the term Dementia Praecox.
+¢ Eugen Bleuler: Coined the term Schizophrenia
+o "Schizo" means split, and "phrenia" means mind
+¢ Kurt Schneider: Schneider's first rank symptoms
+BLEULER'S FOUR A's
+1. Association disturbances: Such as loosening of associations (formal thought disorders)
+2. Affective flattening: Flat affect; no change in emotion.
+3. Autism: Fantasy thinking.
+o The patient is engrossed in their own thinking with illogical thoughts in their mind.
+4. Ambivalence:
+o The inability to take a decision
+o Eg., staring at a pen for hours, unable to decide whether to pick it up or not
+: 2018, 2019, 2023,
+SCHNEIDER'S FIRST RANK SYMPTOMS (SFRS) aaa aese
+AUDITORY 1. Audible thoughts / Thought echo: The patient can hear their own thoughts (1st
+HALLUCINATIONS person)
+2. Voices arguing or discussing about the patient (3rd person)
+3. Voices commenting on the patient's actions / running commentary
+THOUGHT ALIENATION 4. Thought insertion
+5. Thought withdrawal
+6. Thought broadcast/ diffusion
+MADE PHENOMENA 7. Made impulses (Urges): Experiencing urges influenced by someone else
+8. Made feelings:
+o Feelings are made/influenced by an external agency
+o Eg.,crying but stating the feeling isn't theirs
+9. Madeacts:
+© Actions controlled by someone else
+o Eg.,slapping someone and claiming an external force made them do it
+OTHER SFRS 10. Somatic passivity:
+o Experiencing bodily sensations believed to be imposed by an external agency
+o Eg.,abdominal pain blamed on alien radio waves
+Page 22
+
+## Page 23
+Schizophrenia and Other Psychotic Disorders
+11. Delusional perception:
+o Giving a delusional meaning to anormal perception
+o Eg., seeing their wife in ared sari and concluding it means she wants to kill them
+EPIDEMIOLOGY
+¢ Lifetime prevalence: 0.7%
+¢ Equally prevalent in males and females
+¢ Peak age of onset
+o Males: 10-25 years
+o Female: Bimodal
+— The first peak is 25 to 35 years
+— Another peak occurs after 40 years
+© Prognosis
+o Males— bad prognosis
+o Female — good prognosis
+LATE ONSET SCHIZOPHRENIA
+¢ Developing after 45 years of age for first time
+© Good prognosis
+ETIOLOGY
+GENTEIC FACTORS ¢ Concordance rate is higher in monozygotic (identical) twins compared to
+dizygotic twins
+¢ Higher risk in family members of patients with schizophrenia and bipolar
+disorder (overlapping genes)
+¢ Chromosome 22q11.2 deletion syndrome (DiGeorge / Velocardiofacial
+syndrome):
+o Nearly 25% of these cases develop psychotic illnesses like schizophrenia.
+NEUROTRANSMITTERS — « Dopamine
+© Old Dopamine Hypothesis: Antipsychotics act as dopamine antagonists
+o Mesolimbic pathway > t Dopamine — Positive (psychotic) symptoms
+o Mesocortical pathway — | Dopamine — Negative symptoms
+¢ Serotonin
+© t Serotonin— contributes to both positive and negative symptoms
+¢ Other Neurotransmitters
+o | GABA, | Norepinephrine, | Acetylcholine
+o Glutamate — both f or | activity may contribute.
+RISK FACTORS
+¢ Advanced paternal age >60 years
+¢ Maternal / Obstetric Factors
+o Preeclampsia
+Page 23
+
+## Page 24
+Schizophrenia and Other Psychotic Disorders
+o Bleeding during pregnancy
+o Low birth weight
+o Fetal hypoxia
+o Maternal infections during pregnancy (e.g., influenza)
+¢ Substance Use
+o Cannabis use in childhood or adolescence — + risk of schizophrenia
+SYMPTOMS OF SCHITZOPHRENIA 00:14:36
+POSITIVE SYMPTOMS / PSYCHOTIC SYMPTOMS FMGE 2022
+¢ Respond well to medications > Good prognosis
+¢ Delusions
+o Any type can occur
+o Most common — Delusion of persecution
+¢ Hallucinations
+© Any type can occur
+o Most common — Auditory hallucinations
+NEGATIVE SYMPTOMS
+¢ Symptoms represent reduction or loss of normal functions
+¢ Poor response to treatment — Worse prognosis
+¢ Symptoms Include
+o Anhedonia— | pleasure in previously enjoyed activities (most common negative symptom)
+o Avolition— | motivation or drive (sitting idle all day)
+o Affective flattening > | emotional expression
+© Asociality > | social interaction
+0 Alogia— | verbal output
+DISORGANIZED SYMPTOMS
+¢ Disorganized Speech
+o Formal thought disorder
+o Examples — Loosening of associations, neologisms
+¢ Disorganized Behavior
+¢ Inappropriate Affect
+o Emotional expression not matching situation (e.g., laughing at a funeral)
+CATATONIC SYMPTOMS/MOTOR SYMPTOMS
+¢ Not specific to schizophrenia
+o More common in mood disorders
+¢ Symptoms include
+o Stupor: Markedly | psychomotor activity, akinetic mutism
+o Excitement: | non-goal-directed psychomotor activity
+o Mutism: Minimal verbal response
+o Catalepsy (Passive):
+— Examiner places patient in posture — patient maintains it
+o Posturing (Active)
+Page 24
+
+## Page 25
+Schizophrenia and Other Psychotic Disorders
+— Patient voluntarily assumes abnormal posture 4
+o Waxy Flexibility ys
++ Initial resistance — limb bends smoothly like wax | y 2a
+o Negativism: Opposes instructions or gives no response to instructions e ee
+o Automatic Obedience: Excessively cooperative behavior a &
+o Mannerisms: Repetitive purposeful odd movements
+o Stereotypy: Repetitive non-purposeful movements
+o Echolalia: Repeating examiner's words
+o Echopraxia: Repeating examiner's actions
+o Grimacing: maintenance of odd facial expressions
+o Ambitendency: inability to decide amotor movement
+¢ Diagnosis requires 23 symptoms
+DIAGNOSIS
+¢ InDSM-5, five key symptoms are listed in the criteria.
+1. D- Delusions
+2. H- Hallucinations
+3. D-Disorganized Speech
+4. C-Catatonic or grossly Disorganized behavior
+5. N- Negative symptoms
+¢ 22 of the following 5 symptoms must be present:
+¢ At least one symptom must be from the first three:
+1. Delusions
+2. Hallucinations
+3. Disorganized speech
+¢ Active symptoms duration 21 month
+¢ Total illness duration 26 months (includes prodromal or residual phases)
+¢ Note: ICD-11 only requires a duration of 1 month
+SUBTYPES OF SCHITZOPHRENIA
+¢ Older Classification (ICD-10, DSM-IV)
+© Schizophrenia classified based on predominant symptoms
+¢ Current Classification (DSM-5, ICD-11)
+o Subtypes removed
+o Diagnosis simply labeled as Schizophrenia
+CLASSIFICATION BASED ON COURSE OF ILLNESS
+¢ Schizophrenia, First Episode
+o Patient experiencing first episode of schizophrenia
+¢ Schizophrenia, Multiple Episodes
+o Recurrent episodes with remission periods
+¢ Schizophrenia, Continuous Course
+o Persistent symptoms 21 year
+Page 25
+
+## Page 26
+Schizophrenia and Other Psychotic Disorders
+Important Information
+¢ ICD-11— separate diagnostic category
+¢ Treatment of Catatonic Symptoms
+o Predominant catatonic symptoms
+— First line IV Lorazepam
+— Best treatment > ECT
+SUICIDE 00:30:00
+© MC cause of premature death inpatient with schizophrenia
+¢ Rate od suicide
+o 5%-6% earlier studies
+© -20% attempts to suicide
+o Reduction in life expectancy -20%
+PROGNOSTIC FACTORS
+GOOD PROGNOSTIC FACTORS BAD PROGNOSTIC FACTORS
+© Acute (<2 weeks) or abrupt (<2 days ) onset ¢ Insidious onset
+¢ Late age of onset o Months -years
+¢ Subtypes ¢ Early age of onset
+© Catatonic schizophrenia — best prognosis ° Subtype
+o Paranoid schizophrenia (m/c subtype) © Simple: Predominant negative symptoms, worst
+° Females prognosis
+* Predominant positive symptoms o Hebephrenic/disorganized schizophrenia
+¢ Presence of mood symptoms ° Males
+© Family history of mood disorder ¢ Prominent negative symptoms
+© Married ¢ Absence of mood symptoms
+* Good social support ¢ Family history of schizophrenia
+© Good premorbid functioning ¢ Unmarried/divorce/separated
+¢ Employment ¢ Poor social support
+Precipitating factor present © Poor premorbid functioning
+¢ Unemployed
+¢ Absent precipitating factor
+TREATMENT OF SCHITZOPHRENIA 00:36:35
+ANTIPSYCHOTICS
+Typical / First Generation Atypical / Second Generation
+Antipsychotics Antipsychotics
+MOA De Antagonist De & 5-HT2A Antagonist
+Symptoms Positive symptoms Positive and negative symptoms
+EPS More Less
+Metabolic syndrome — Less More
+Page 26
+
+## Page 27
+Schizophrenia and Other Psychotic Disorders
+SIDE EFFECTS OF ANTIPSYCHOTICS INICET 2022
+1. Movement Disorders/Extrapyramidal Symptoms(EPS)
+o Blockade of D2 receptor in nigrostriatal pathway
+o More with
+— Typical antipsychotic > atypical
+~ Especially high potency drugs like haloperidol
+o EPS includes
++ D - Acute Dystonia
+— P~-Drug-Induced Parkinsonism
+~ A- Akathisia
+— T- Tardive Dyskinesia
+~» N-Neuroleptic Malignant Syndrome (NMS)
+Acute Dystonia « Earliest EPS— hours to days
+¢ Symptoms
+o Sudden sustained muscle contractions
+— Oculogyric crisis > upward eye deviation
+> Torticollis neck twisting
+— Trismus — jaw clenching
+— Laryngospasm
+¢ Treatment
+o DOC: Anticholinergics
+— Benztropine
+— Promethazine
+o Mechanism — M1 antagonism | Acetylcholine — restores dopamine-acetylcholine
+balance in nigrostriatal pathway
+Drug-Induced * Onset: Days to weeks
+Parkinsonism « Symptoms
+o Tremor
+o Rigidity
+o Bradykinesia
+¢ Late feature — Rabbit syndrome (perioral tremors)
+¢ Treatment
+o Anticholinergics
+— Trihexyphenidy|
+— Benztropine
+— Diphenhydramine
+Akathisia * Onset: Days to weeks
+* Most common EPS
+« Symptoms
+o Subjective feeling (Inner restlessness) & Objective restlessness
+o Foot stamping when seated
+© Crossing / uncrossing legs
+Page 27
+
+## Page 28
+Schizophrenia and Other Psychotic Disorders
+o Rocking motion while sitting
+© Constantly pacing around
+¢ Treatment
+o Drug of choice > Propranolol (b-blocker)
+Tardive ¢ Onset: Late onset > months to years
+Dyskinesia ¢ Mechanism
+o Up-regulation / supersensitization of De receptors
+« Symptoms
+o Involuntary movements
+— Lip smacking / chewing
+— Tongue protrusion (Fly catching)
+~ Choreiform hand movements (Piano playing)
+— Pelvic thrusting
+© Treatment:
+o VMAT-2 inhibitors
+— Valbenazine
+— Deutetrabenazine
+© Also:
+—» Reduce antipsychotic dose
+— Switch to Clozapine
+Neuroleptic ¢ Life threatening complication of antipsychotics
+malignant ¢ Symptoms
+syndrome (NMS) o Fever, increase CPK (creatinine phosphokinase), Muscle rigidity
+o Tachycardia, Sweating, leukocytosis,
+o Altered consciousness
+o Increase levels of liver enzymes
+¢ Treatment
+o First step: Stop of fending drug immediately
+o Drugs
+— Dantrolene (drug of choice)
+—> Dopamine agonists: Bromocriptine, Amantadine
+2. Endocrinal Side Effects
+© Dez blockade in the tuberoinfundibular pathway
+¢ Dopamine normally inhibits prolactin release
+© Blocking dopamine — ¢ Prolactin
+¢ Hyperprolactinemia leads to
+o | Libido inmales
+© Galactorrhea— breast milk secretion
+o Amenorrhea- cessation of menses
+TYPICAL FIRST GENERATION ANTIPSYCHOTICS
+© D2 blockades leads to Endocrinal and Extrapyramidal side effect
+Page 28
+
+## Page 29
+Schizophrenia and Other Psychotic Disorders
+¢ M1 (Muscarinic) Blockade:
+o Anticholinergic effects (dry mouth, blurred vision, urinary retention, constipation).
+¢ Alpha-1 Blockade: Orthostatic hypotension.
+e H1 (Histamine) Blockade: Sedation and weight gain
+CHLORPROMAZINE ¢ Corneal and lenticular deposits on Posterior cornea & Anterior part of lens
+¢ Color changes
+o Blue-grey pigmentation on sun-exposed skin
+¢ Cholestatic jaundice
+¢ Miblockade — Anticholinergic effects
+© Alpha-1 blockade — Orthostatic hypotension
+¢ Hiblockade — Sedation
+© Moderate risk of weight gain
+HALOPERIDOL e Higher D2 potency Maximum EPS
+THIORIDAZINE ¢ Retinal pigmentation (irreversible)
+¢ Cardiac arrhythmias
+© Retrograde ejaculation
+« Least EPS (typical)
+
+PENFLURIDOL ¢ Longest acting antipsychotic
+ATYPICAL/SECOND GENERATION ANTIPSYCHOTICS
+OLANZAPINE
+¢ Weight gain
+RISPERIDONE
+« Increase EPS
+¢ Hyperprolactinemia
+ARIPIPRAZOLE
+¢ Partial D2 agonist
+© Antagonist D2 5HT2A
+¢ Risk of Akathisia
+¢ Low risk of Weight gain and Hyperprolactinemia
+ZIPRASIDONE
+¢ Increased QTc interval
+CLOZAPINE
+© Antagonist D4>D2
+« Least EPS
+© Only antipsychotic with antisuicidal property
+¢ Used for treatment resistant schizophrenia
+
+o No response to at least 2 antipsychotics
+Page 29
+
+## Page 30
+Schizophrenia and Other Psychotic Disorders
+© Side effects
+o Sedation
+o Weight gain (max)
+© Sialorrhea
+o Constipation
+¢ Serious side effects
+o Seizure>600mg/day (Rx antiepileptic drug)
+o Agranulocytosis
+— Weekly monitor WBC,neutrophils count for 1st 6 months
+— Every 2 weeks for next 6 months
+— Monthly thereafter
+— Stop drug if WBC < 3000, ANC < 1500
+o Myocarditis (Idiosyncratic)
+¢ Contraindications
+o WBC count<3500/mm3
+o Previous bone marrow disorder
+o H/O agranulocytosis during clozapine treatment
+o Use of another bone marrow suppressant like carbamazepine
+NEWER ANTIPSYCHOTIC
+XANOMELINE/ TROSPIUM CHLORIDE
+¢ M1 M4 Ach receptor agonist
+¢ Trospium Chloride
+o Muscuranic receptor antagonist primarily in peripheral tissues
+o Added together with xanomeline
+¢ C/I moderate /severe liver transplant
+LONG ACTING INJECTABLES (LAI) ANTIPSYCHOTICS (DEOT ANTIPSYCHOTICS)
+¢ Intramuscular injections (usually given once a 2 week/month/even longer)
+¢ Can be used for patients who have poor compliance to oral medications
+¢ Z track technique:
+o To prevent tracking/leaking drugs from muscles to other tissues man a
+= SS
+DURATION OF TREATMENT Z 7
+¢ First Episode of Schizophrenia
+© Continue treatment 1-2 years after symptom resolution
+© Multiple Episodes
+o Continue treatment 25 years or indefinitely
+¢ Important
+© Do not stop treatment immediately after symptom improvement
+o High risk of relapse
+OTHER PSYCHOTIC DISORDERS 00:59:29
+ACUTE PSYCHOTIC DISORDER FMGE 2020
+e Presentation
+Page 30
+
+## Page 31
+Schizophrenia and Other Psychotic Disorders
+o Symptoms similar to schizophrenia: Delusions, Hallucinations, Disorganized speech
+o But don't meet the duration criteria
+¢ Abrupt onset, often resolve completely
+© Maybe preceded by stressor
+o Life event
+o H/o Fever
++ E.g., a patient came with 5 days H/O fever, delusion/hallucination/abnormal behaviour then differential
+diagnosis are
+- Acute psychosis
+— Delirium — Impairment of consciousness
+e ICD-i1
+o <imonth
+o Acuteand transient psychotic disorder
+¢ DSM-5
+o <lmonth: Brief psychotic disorder
+o Presence for >1month,<6 month: Schizophreniform disorder
+e Rx:antipsychotics
+SCHOTZOAFFECTIVE DISORDER
+¢ Presence of symptoms of schizophrenia and mood disorder for majority of time during the illness
+DSM-5:
+¢ At least 2 week period of delusion/hallucination during lifetime duration of illness
+SUBTYPES
+¢ Bipolar type: manic episodes
+o Mood stabilizers + antipsychotics
+¢ Depression type: Depressive episode
+© Antipsychotic + antidepressant
+DELUSIONAL DISORDER 01:04:57
+¢ 1or delusions (usually related), persistent
+¢ Hallucinations usually absent (if present,not prominent,short duration)
+RISK FACTORS
+¢ Advanced age
+DURATION
+¢ DSM-5: Imonth
+¢ ICD-11: 3 months
+DELUSINAL DISORER V/S SCHITZOPHRENIA
+DELUSINAL DISORDER SCHIZOPHRENIA
+¢ Only delusion ° 2ormoresymptoms
+Page 31
+
+## Page 32
+Schizophrenia and Other Psychotic Disorders
+¢ Functional impairment is less ¢ Functional impairment is more
+¢ Function normal inareas unaffected by delusion o Allareas of life affected
+¢ Treatment ¢ Treatment
+o Maybe resistant o Maybe resistant
+o Antipsychotics(2nd generation >1st generation) o Antipsychotics(2nd generation >1st generation)
+MCQs 01:07:54
+Q. A patient with schizophrenia say “Lord Hanuman was a celibate, I am a celibate too, therefore I am
+Lord Hanuman”. This is an example of? INICET June 2025
+A. Loosening of association
+B. Verbigeration
+C. Neologism
+D. Autistic thinking
+Answer: D
+Q. A patient with diagnosis of schizophrenia, not responding to haloperidol and thioridazine. Started on
+another medication, Drug A with side effect of sialorrhea, dyslipidemia, hyperglycemia. What is the drug
+which is started? NEETPG 2023
+A. Clozapine
+B. Risperidone
+C. Aripiprazole
+D. Ziprasidone
+Answer: A
+Q. A patient with schizophrenia is responding well on Haloperidol for 2 years. now has presented with
+orofacial dyskinesia, choreiform, tick- like movements. What is the likely diagnosis and treatment of
+this condition? NEETPG 2025
+A. Akathisia- Propranolol
+B. Acute Dystonia- Ropinirole
+C. Tardive dyskinesia- Valbenazine
+D. Oral tremor- Amantadine
+Answer: ¢
+Q. A patient presents with symptoms shown in the image (rabbit-like perioral movements) on long term
+treatment. It is caused by which of the following drugs? (FMGE Jan 2026)
+A, Risperidone
+B. Clozapine
+C. Ziprasidone
+D. Fluoxetine
+Answer: A
+Page 32
+
+## Page 33
+Depressive Disorders
+6. DEPRESSIVE DISORDERS
+INTRODUCTION 00:00:05
+¢ Depressive disorders fall under the category of mood disorders, also known as af fective disorders
+¢ Thekey feature is abnormality of mood, which can manifest in two extremes:
+o Sadness - Patient feeling very sad, very low
+o Elation -Person very happy without any reason Or Irritability - Getting angry on small issues
+DEPRESSION vs BIPOLAR DISORDER 00:00:40
+¢ Depression
+o Mood consistently Sad throughout all episodes
+o Patient may have: t a
+~ One episode, OR Multiple episodes J | } \ } \ |
+o Allepisodes show sad mood only VV VY
+o Also called Unipolar Depression (symptoms seen only at one pole)
+¢ Bipolar Disorder ;
+o Symptoms seen at both poles 1 | \
+o Patient alternates between: | \
+— Depressive episodes (sad mood) | | | i
+~> Manic/Hypomanic episodes (very happy or irritable) V VJ
+o This is why called "Bipolar" - symptoms in both directions
+DEPRESSION / MAJOR DEPRESSIVE DISORDER (MDD)
+e Patient having Only depressive episodes — Unipolar Depression
+Epidemiology
+¢ Most common mental disorder in India (excluding tobacco use disorder)
+¢ Most Common Mental Disorder inthe World: Anxiety disorders (Specific phobia) > Depression
+© Gender Distribution
+o More common in females than males (2:1)
+o Inchildren: Equal prevalence in males and females
+© Meanage of onset = 40 years
+¢ More commonly seen in middle-aged females
+¢ Depression has Maximum DALYs among all psychiatric disorders
+Etiology
+Neurotransmitter Hypothesis - Monoamine Hypothesis
+¢ Two Most Important Neurotransmitters:
+o Serotonin
+o Norepinephrine
+Page 33
+
+## Page 34
+Depressive Disorders
+¢ Status in Depression:
+o Serotonin, norepinephrine and dopamine are Reduced
+© Clinical Correlation:
+© Treatment involves drugs that increase these monoamine levels
+Endocrine Disturbances
+¢ Depression is linked to a chronic state of stress, results in elevated HPA (Hypothalamic-Pituitary-Adrenal) axis
+activity > Hypercortisolemia.
+¢ Hypothyroidism
+o Frequently associated with depression.
+o Correcting hypothyroidism can improve depressive symptoms.
+o Thyroid hormone is sometimes used as an augmenting agent alongside antidepressants in patients without
+hypothyroidism
+¢ PCOS (Polycystic Ovarian Syndrome) -
+o Women with PCOS should be screened for depression and anxiety at the time of diagnosis and at regular
+intervals
+Psychological Theories
+Cognitive Theory of Depression
+« Patients develop cognitive distortions (negative and inaccurate patterns of thinking)
+¢ Automatic Negative Thoughts:
+o Depressed patients experience negative thoughts that enter the mind spontaneously without reason.
+¢ Cognitive Behavioral Therapy (CBT):
+o Apsychotherapy based on identifying and correcting these distortions and dysfunctional thinking patterns.
+© Cognitive Triad of Depression:
+o Worthlessness: Negative views about self ("I amabad person/worthless").
+o Helplessness: Negative views about the environment ("People are harsh/nobody can help me")
+o Hopelessness: Negative views about the future ("The future is dark/bleak")
+Symptoms of Depression
+Mnemonic: SIGECAPSS FMGE 2019, 2023,
+¢ S:Sad/ depressed Mood Ager eeeae
+o Persistent and pervasive sadness regardless of the situation
+¢ I: Interest (Anhedonia)
+o {interest inactivities the person used to enjoy previously (e.g., shopping, social gatherings, work)
+¢ G: Guilt or Worthlessness
+o Negative views about oneself.
+e E: Energy
+o Lowenergy and easy fatigability (feeling tired even after sitting)
+¢ C: Concentration
+o Sustained attention is |
+o Pseudo-dementia: Forgetfulness occurring due to | concentration
+— Management: Treating depression improves forgetfulness.
+¢ A: Appetite
+o Usually | leading to weight loss
+Page 34
+
+## Page 35
+Depressive Disorders
+o Sometimes t (emotional eating) leading to weight gain
+— Significant weight change: > 5% change in one month
+¢ P: Psychomotor Activity
+o Usually | (Psychomotor Retardation): Talking and walking very slowly
+o Sometimes t (Psychomotor Agitation): Restlessness and inability to sit still
+¢ S: Sleep
+o Insomnia: Most common.
+— Often presents as "Early Morning Insomnia" (waking up 2 hours before the usual time).
+o Sleep Architecture Changes:
+—> | NREM (specifically Stage 3).
+— TREMsleep.
+— | REM latency (entering the first REM stage faster than the normal 90 minutes)
+o Hypersomnia: Sleeping excessively, including during the daytime
+¢ S: Suicidal Thoughts or Acts
+o Thoughts of self-harm or attempting suicide.
+DSM-5 -diagnostic Criteria for Depression
+¢ Criteria for MDD:
+o Presence of 5 or more of the above symptoms
+© Atleast one symptom must be either Sad/ depressive mood or Anhedonia.
+o Duration: At least 2 weeks.
+¢ Key Feature: Sad/ depressive mood > Anhedonia
+FMGE 2024
+Recurrent Depressive Disorder (RDD) 00:13:06
+¢ Defined as having two or more episodes of depression
+¢ The person must be normal for at least 2 months between episodes ' 2 months
+¢ Clinical Scenario: + Min >
+o Ifapatient is treated, stays normal for only 1 month, and symptoms Duration
+return, it is considered the same episode > MDD, not RDD
+Specifiers of Depression NEET PS 2020,
+¢ Characteristic unique symptoms added to the diagnosis of MDD AIIMS 2019, 2018
+Depression With ¢ Depression accompanied by delusions or hallucinations
+Psychotic Symptoms ¢ Categories of Psychotic Symptoms:
+(psychotic Depression) © Mood Congruent: Delusions/hallucinations match depressive themes (eg.,
+nihilism, intense guilt)
+o Mood Incongruent: Symptoms do not match depressive themes (e.g., delusions
+of grandiosity).
+¢ Management:
+o Combination of Antidepressants and Antipsychotics
+o ECTalso shows good results
+Page 35
+
+## Page 36
+Depressive Disorders
+With Melancholic  AkaInvolusional Melancholia / Melancholic depression
+Features ¢ Itisasevere form of depression more commonin the elderly
+° Features:
+o Loss of pleasure in nearly all activities
+0 Lack of reactivity to pleasurable stimuli
+o Profound despondency, despair, or “empty mood."
+o Early morning awakening.
+© Mood is worst in the morning and improves as the day progresses.
+o Anorexia and weight loss.
+o Excessive guilt ("Iamasinner").
+o Psychomotor disturbances.
+© suicide risk
+¢ Management: SNRIs often show good effect
+With Atypical « Symptoms differ from the "typical" presentation.
+Features (atypical « Mnemonic for features: My Wil High.
+Depression) o My: Mood Reactivity:
+— Mood brightens in response to positive events (unlike typical depression where
+mood stays sad).
+o W: Weight gain / Appetite t: (Typical is |)
+o I: Interpersonal Rejection Sensitivity
+— Feeling easily hurt or rejected by others even in neutral events
+o L:Leaden Paralysis:
+~ Limbs feel very heavy, making movement difficult
+o High: Hypersomnia: (Typical is Insomnia).
+* Management:
+o SSRIs, MAO inhibitors, and Bupropion show good response
+o TCAs do not show much response
+Depression With Presence of catatonic symptoms (e.g., stupor, waxy flexibility, posturing)
+Catatonia © Catatoniais m/c inmood disorders than in schizophrenia.
+* Management: Lorazepam, ECT, and Antidepressants
+Depression With ¢ ICD-11: Symptoms occurring within 6 weeks of delivery
+Postpartum Onset ¢ DSM-5: Uses the term "Peripartum Onset" (symptoms during pregnancy or after
+(postpartum delivery)
+Depression) ¢ Risk factors: Physiological, hormonal, and socio-psychological changes following delivery
+Depression With ¢ Characterized by a regular temporal correlation between depressive episodes and a
+Seasonal Pattern specific time of year
+* Most commonly occurs during the winter season
+¢ Diagnostic Criteria:
+o Atleast two episodes in the past two years occurring ina particular season.
+¢ Exclusion: Does not include cases caused by seasonal psychosocial stressors (eg.,
+seasonal unemployment)
+* Management:
+o Phototherapy (Light Therapy) shows good results
+o Patient sits near alight box (1,500 to 10,000 lux or more) for 1-2 hours daily.
+Page 36
+
+## Page 37
+Depressive Disorders
+Severity Classification of Depression
+¢ Based on: Symptoms, Intensity, and Functioning
+Severity Symptoms Intensity Functioning
+Mild Only few (minimum Distressing, but Not much affected (e.9., going to
+required for diagnosis) patient able to manage of fice but not working properly)
+Moderate Somewhere between mild Between mild and Between mild and severe
+and severe severe
+Severe More than required for Seriously distressing Marked impairment (e.g., may stop
+diagnosis and unmanageable going to office completely)
+Suicide in Depression 00:25:37
+¢ Around 10-15% of patients with depression may commit suicide
+¢ Depression= Most common psychiatric disorder associated with suicide
+Physical Signs in Depression (Facial Signs) ss
+* VERAGUTH'S FOLD GA
+o Triangular fold in nasal corner of upper eyelid Car ;
+o Occurs due to: Changes in tone of corrugator and zygomatic facial muscles fe 3
+¢ OMEGA SIGN
+o Omega-shaped ({2) sign on forehead at root of nose
+o Seendue to: Excessive use of corrugator muscle
+Treatment of Depression 00:26:39
+¢ Pharmacotherapy (Antidepressants) FMGE 2019
+¢ Psychotherapy
+Pharmacotherapy - Antidepressants
+¢ Onset of action: Theoretically 3-4 weeks; practically improvement can start within 1-2 weeks.
+¢ Drug selection is based on the patient's side effect profile
+¢ DOC: Selective Serotonin Reuptake Inhibitors (SSRIs)
+o Less Side-effects
+SSRIs (Selective Serotonin Reuptake Inhibitors)
+¢ Mechanism of Action
+o Depression— Serotonin reduces
+o SSRIs — Increase serotonin levels
+© Drugs include
+o Sertraline
+o Fluoxetine
+o Paroxetine
+o Citalopram
+Page 37
+
+## Page 38
+Depressive Disorders
+
+o Escitalopram: Most serotonin-selective SSRI
+
+o Vilazodone: Serotonin Partial Agonist and Reuptake Inhibitor
+
+o Fluvoxamine: Used more for OCD
+© Side Effects:
+
+o GIT: Nausea (most common), diarrhea, anorexia, dry mouth.
+
+o Paroxetine: Causes constipation due to anticholinergic properties.
+
+o CNS: Anxiety, insomnia, sedation, vivid dreams
+
+o Metabolic: Weight gain.
+
+o Sexual Dysfunction: Most common long-term side effect
+
+~ Includes | libido, delayed ejaculation (useful for tx of premature ejaculation), or inhibited orgasm
+— Sexual side ef fects are the most frequent cause of premature medication discontinuation.
+
+o Miscellaneous: Hyponatremia (specifically Escitalopram in elderly patients)
+Vortioxetine
+¢ Classified as. a serotonin modulator and stimulator
+© Mechanism:
+
+o Agonist at 5-HT1A
+
+o Partial agonist at 5-HT1B.
+
+o Antagonist at 5-HT1D, 5-HT3, and 5-HT7
+
+o Possesses serotonin reuptake inhibitor properties
+¢ Note: Marketed as having fewer sexual side effects, though they still occur
+SSRIs and Pregnancy
+¢ Majority are not major teratogens and can be used based on risk-benefit analysis
+¢ Paroxetine: Must be avoided in pregnancy due to teratogenic cardiovascular effects
+¢ Late pregnancy risk:
+
+o Useof SSRIs/SNRIs can lead to Persistent Pulmonary Hypertension of the Newborn (PPHN)
+¢ Sertraline:
+
+o Most commonly used SSRI in pregnancy.
+
+o Preferred during the postpartum period for breastfeeding mothers as it is minimally excreted in breast milk
+SNRIs (Serotonin-norepinephrine Reuptake Inhibitors)
+¢ Dual reuptake inhibitors increasing both Serotonin and Norepinephrine.
+¢ Important Drugs:
+
+o Venlafaxine, Desvenlafaxine, Duloxetine, Levomilnacipran, Milnacipran,
+© Specific Uses:
+
+o Venlafaxine, Desvenlafaxine, Duloxetine, Levomilnacipran are used for MDD
+
+o Milnacipran: Used for Fibromyalgia
+
+o Duloxetine: Used for diabetic neuropathic pain and stress urinary incontinence
+© Side Effects: Similar to SSRIs
+
+o Hypertension: Associated specifically with higher doses of Venlafaxine
+TCAs (Tricyclic And Tetracyclic Antidepressants) 00:33:00
+¢ Mechanism: Block serotonin and norepinephrine transporters. INICET 2025
+« Receptor Antagonism:
+
+Page 38
+
+## Page 39
+Depressive Disorders
+o Muscarinic: Avoid in narrow-angle glaucoma.
+o Ht, Alpha-1, Alpha-2.
+o Voltage-sensitive sodium channels: Causes cardiac side effects
+¢ Important Drugs:
+Tricyclic Tetracyclics
+© Mnemonic: CAT DID DNP © Mnemonic: MAM
+o C-Clomipramine o M-Mianserin
+o A- Amitriptyline o A- Amoxapine
+o T-Trimipramine o M-Mianserin
+o D-Doxepin
+o I-Imipramine
+o D-Dothiepin
+o D-Desipramine
+o N-Nortriptyline
+o P-Protriptylline
+© Specific Properties:
+o Clomipramine: Most serotonin-selective TCA; used for OCD.
+o Imipramine: Used for nocturnal enuresis (bed-wetting), though Desmopressin is the DOC
+© TCA Toxicity
+o Signs and Symptoms:
+— CNS (3 C's): Confusion, Coma, Convulsions; Respiratory depression.
+— CVS: Hypotension, cardiac arrhythmias, ECG changes (QRS interval > 100 ms).
+~ ANS: Dry mouth, blurred vision, urinary retention, hyperthermia, mydriasis.
+— Metabolic: Metabolic acidosis
+o Management:
+— DOC: Alkalization with IV Sodium Bicarbonate.
+— Activated charcoal for unabsorbed drug in the gut.
+— Convulsion control with Diazepam.
+~ Continuous ECG monitoring.
+Q. Least useful in TCA toxicity management?
+A. Diazepam
+B. NaHCO3
+C. Lidocaine
+D. Hemodialysis
+Ans: D
+Mao Inhibitors (Monoamine Oxidase Inhibitors) 00:35:52
+¢ First class of approved antidepressants FMNGE 2023
+¢ Mechanism: Inhibit metabolism of dopamine, serotonin, and norepinephrine.
+¢ Classification:
+o Non-selective: Tranylcypromine, Isocarboxazid, Phenelzine
+o RIMA (Reversible Inhibitor of MAO-A): Moclobemide.
+o Selective MAO-B inhibitors: Selegiline, Rasagiline (Selegiline available as a transdermal patch).
+Page 39
+
+## Page 40
+Depressive Disorders
+© Cheese Reaction (Tyramine-induced Hypertensive Crisis):
+o Occurs when patients on MAOTs consume tyramine-rich foods (cheese, red wine)
+© Tyramine is not metabolized in the gut and enters circulation
+o Actsasasympathomimetic agent causing hypertensive crisis
+o Management: Alpha-1 antagonist (Phentolamine)
+Atypical Antidepressants 00:37:46
+SARIs (Serotonin ¢ Trazodone:
+Antagonist And Reuptake o Causes sedation; often used to treat insomnia.
+Inhibitors) o Side effect: Priapism (painful prolonged erection).
+¢ Nefazodone: Rarely used due to hepatotoxicity
+NASSA (noradrenergic ¢ Mirtazapine:
+and Specific Serotonergic o Common side effects: Sedation and weight gain
+Antidepressant) o Significant benefit: Low risk of sexual side effects
+NORI (Norepinephrine- ¢ Bupropion:
+dopamine Reuptake © Significant benefit: Low risk of sexual dysfunction, sedation, and weight gain
+Inhibitor) (may cause modest weight loss).
+o Side effect: Risk of seizures, especially at high doses.
+© Contraindications: Bulimia nervosa and Anorexia nervosa (electrolyte
+imbalances ¢ seizure risk)
+o Other Uses:
+— Smoking cessation
+— Preventionof Seasonal Affective Disorder
+— Combined with Naltrexone for obesity treatment
+Combined with Dextromethorphan for fast-acting MDD treatment
+(action within 1 week)
+Novel/New Antidepressant Agents
+Esketamine © Esketamine: S-enantiomer of Ketamine
+o Ketamine — rapid onset of action
+o Bothketamine and esketamine has antisuicidal property
+¢ Mechanism: NMDA (Glutamate) receptor antagonist
+¢ Esketamine is available asa nasal spray
+¢ FDA Approved for:
+o Treatment-resistant depression.
+o MODwithacute suicidal ideation/behavior
+Gepirone ¢ Mechanism: 5-HTI1A agonist/partial agonist.
+© Contraindication:
+o Prolonged QTc interval (> 450 ms).
+© Congenital long QT syndrome.
+* Monitoring: Requires baseline ECG and continued monitoring during dose increases
+Page 40
+
+## Page 41
+Depressive Disorders
+Important Phenomena with Antidepressants 00:42:50
+Serotonin Syndrome © Caused by excessive serotonin levels, usually due to drug combinations (e.g., SSRIs
++MAOTs, Lithium, or L-tryptophan)
+© Clinical Features:
+o Diarrhea (very important).
+o Restlessness, agitation, hyperreflexia, myoclonus
+© Autonomic instability, seizures, hyperthermia, rigidity
+o Severe cases: Delirium, coma, cardiovascular collapse, and death
+¢ Management:
+o Supportive care and cooling for hyperthermia.
+o Drug treatment: 5-HT2 antagonist (Cyproheptadine).
+Discontinuation * Occurs following sudden withdrawal of antidepressants.
+Syndrome ¢ Symptoms: Flu-like symptoms, insomnia, nausea, irritability.
+* More common with short-acting drugs (Venlafaxine, Fluvoxamine, Paroxetine)
+« Least common with long-acting drugs (Fluoxetine)
+Psychotherapy for Depression 00:44:55,
+¢ Treatment using Psychological methods FMGE 2021
+Cognitive Behavior Therapy (CBT)
+¢ Best evidence
+¢ Identify cognitive distortions and maladaptive behaviours and correct them
+¢ FDA has approved Rejoyn CT-152
+o First prescription digital therapeutic to treat MDD
+o Adjunct to outpatients taking antidepressants
+o Patients» 22 years or above
+o Ithas Brief therapy lessons and Training exercises
+Treatment of Choice
+¢ Treatment of Choice: Combination (Pharmacotherapy + Psychotherapy)
+¢ Single therapy alone is sufficient for most patients
+¢ Treatment of Choice for MILD Depression: CBT
+¢ Treatment for Moderate/Severe Depression: Combination preferred (Drugs > Psychotherapy)
+Other Somatic Modalities
+ECT (Electroconvulsive Therapy)
+¢ Depressionis the most common indication for ECT in psychiatric disorders
+¢ Depression+ Suicidal Risk ECT is preferred treatment
+o Preferred Treatment: ECT
+¢ Pregnancy with Depression + Suicidal Thoughts > ECT
+o Pregnancy is Not acontraindication for ECT
+© Other Indications for ECT
+o Severe depressionwith stupor
+o Catatonic symptoms (ECT canbe used)
+o Psychotic symptoms (ECT has good response)
+Page 41
+
+## Page 42
+Depressive Disorders
+MCQ 00:47:42
+Q. A patient on SSRI Sertraline was also added amitriptyline, develops serotonin toxicity. What is the likely
+treatment for serotonin toxicity?
+A. Flumazenil
+B. Cyproheptadine
+C. L-carnitine
+D. Naltrexone
+Ans: B
+Q. A 29-year-old female has persistently low mood, doesn't feel like doing anything, sleep 15 hours a day, limbs
+feel heavy, eats a lot for 2 months. She feels happy when she hears her mother is coming to visit her in 2
+weeks. Likely diagnosis?
+A. Mania
+B. MDD - Atypical features
+C. Adjustment disorder
+D. Anxiety disorder
+Ans: B
+Q. Which of the following new psychoactive substance has a rapid acting antidepressant action?
+A. Ketamine
+B. Cannabinoids
+C. Bupropion
+D. Mephedrone
+Ans: A
+Q. A 25-year-old patient is diagnosed with MDD and is started on an antidepressant. Which of the following is
+an incorrect statement?
+A. SSRI, SNRI can cause sexual dysfunction, Bupropion is less associated with sexual dysfunction
+B. MAOT with red wine can cause cheese reaction
+C. TCA toxicity is treated with NaHCOs
+D. Bupropion is preferred in bulimia nervosa
+E. Paroxetine is avoided in pregnancy
+Ans: D
+Page 42
+
+## Page 43
+Bipolar Disorders
+2. BIPOLAR DISORDERS
+
+BIPOLAR DISORDER 00:00:04
+« Episodes of Mania, Depression, Hypomania and mixed episodes
+Types INICET 2022
+¢ Bipolar I Disorder
+
+o One episode of Mania+ Depression
+
+o Single episode of mania
+¢ Bipolar II Disorder
+
+o Hypomania+ Depression
+¢ Cyclothymia
+Epidemiology
+Bipolar I Disorder BEM
+* Prevalence is 1% fi
+© Males and females are equally affected |,
+© Meanage of onset is 30 years
+Bipolar Ti Disorder fi BIT fi
+¢ Females are affected more than males | | ae
+¢ Meanage of onset is seen higher age > > ee
+Etiology
+© Genetic
+
+o Strongest association with chr 18q and 22q
+
+o Also associated with 21q
+¢ Neurotransmitter
+
+o Increased dopamine
+Symptoms NEET PG 2021
+Mania
+¢ Mood -» Euphoric / Irritable (Dysphoric)
+e Energy level of energy is increased
+© Distractibility
+¢ Impulsivity > Doing things without knowing the consequences
+
+o Overspending
+
+o Oversocialization
+
+o Over religious
+
+o Hypersexuality
+¢ Grandiosity > Inflated self esteem
+
+Page 43
+
+## Page 44
+Bipolar Disorders
+* Flight of ideas
+¢ Activity less is increased
+© Sleep — Decreased need for sleep
+e Talkativeness
+© Diagnostic criteria
+o According to DSM -5 = first and 2nd symptom should be present along with 3 or more of other symptoms
+should be present for > 1 week
+© Maniawith Psychotic symptoms
+o Mania+ Delusion
+~ Mania congruent — Mania + Delusion of grandiosity
+— Mania incongruent > Mania + Delusion of nihilism
+o Mania+ Hallucination
+¢ Bipolar disorder with Catatonia
+¢ Bipolar disorder with seasonal pattern
+¢ Bipolar disorder with peripartum onset
+Hypomania
+¢ Symptoms are similar to mania, not severe enough to cause marked impairment of social & occupational
+functioning
+¢ Duration 4 days
+¢ Person does not have psychotic symptoms, not have flight of ideas
+¢ Person does not require hospitalization
+Mixed Episodes
+¢ Presence of both Mania and Depressive symptoms
+© Duration— 7 days
+Treatment
+¢ Depends on phase of illness
+© Acute phase — Manic / Hypomanic / Depressive / Mixed episodes
+o Maintenance phase — Prophylaxis
+Acute Mania / Hypomanic Episode Mania/hypomania
+¢ Stopantidepressants Antidepressant
+© Antipsychotic 4
+© Moodstabilizers > Lithium , Valproate
+¢ Benzodiazepines
+Antipsychotics
+¢ Drugs
+o Ola Olanzapine
+o Uber — Quetiapine
+o €>Cariprazine
+o A-Aripiprazole , Asenapine
+o R-»Risperidone
+Page 44
+
+## Page 45
+Bipolar Disorders
+o Z-Ziprasidone
+o I-Tloperidone
+o P-+Paliperidone
+e Used especially if psychotic symptoms are present
+© Drug of choice and also used in severe cases of mania
+e Useinpregnancy
+o Safest drug
+Lithium
+© Onset of action 1to 3 weeks
+¢ Used in Euphoric mania
+¢ Use inpregnancy
+o Teratogenic effect
+— Ebstein anomaly affect Tricuspid valve > risk is low (1: 1000)
+— Monitored using USG & Fetal Echocardiogram
+o Maternal lithium toxicity
+— At end of pregnancy dose of lithium is decreased / stopped and started 12 hrs after delivery
+o Lithium taken with adequate hydration
+Valproate
+¢ Surpassed lithium in acute mania
+e Advantages
+o Has rapid onset of action
+o Better tolerability
+¢ Used in Dysphoric mania
+¢ Avoided in female of reproductive age with PCOD and patient with hepatic disease
+e Useinpregnancy: Should be avoided d/t Teratogenic effect
+o Neural tube defect 1-4%
+— Folate supplementation at least 1 month before conception
+o Impaired cognitive development
+o LowIqs
+Mood Stabilizers In Pregnancy
+¢ Mood stabilizers + Carbamazepine, Lamotrigine
+¢ Carbamazepine
+o Associated with neural tube defects , risk is lower than valproate
+o Supplemented with folate
+o Other effect — Cleft palate , finger nail hypoplasia
+o Vitamin K should be given to mother and infant after delivery to prevent hemorrhagic disease
+¢ Lamotrigine
+o Safer than Lithium, Carbamazepine , Valproate
+Important Information
+¢ Safer drug in pregnancy: Lamotrigine > Oxcarbamazepine > Lithium > Carbamazepine > Valproate
+Page 45
+
+## Page 46
+Bipolar Disorders
+
+Acute Mania With Severe Symptoms
+¢ Severe symptoms — Combination therapy
+
+o Lithium + Antipsychotics
+
+o Valproate + Antipsychotics
+¢ ECT may beusedin failed trials with severe drugs , delirious mania
+Acute Depression (Bipolar Depression ) Antibep
+¢ Antidepressants along with Mood stabilizers (Lithium, Valproate, Lamotrigine )
+¢ Moodstabilizer > Lithium , Lamotrigine (Dep > Mania)
+« Antipsychotics > Quetiapine , Lurasidone , Cariprazine , Lumateperone
+¢ Second generation psychotics + SSRIs
+
+© Olanzapine + Fluoxetine
+Prophylaxis (Maintenance )
+¢ 2ormore episodes or after a single episode of mania which is associated with significant risk
+© Treatment
+
+o Lithium, Valproate
+
+o Duration— 2 years
+RAPID CYCLING BIPOLAR DISORDER 00:19:22
+¢ Patient with Bipolar disorder having 4 or more episode of mania, hypomania, depression in 1 year
+Predisposing Factors Petebietes
+© Female ™ [J
+* Borderline hypothyroidism Th +
+° Menopause Tyear
+¢ Temporal lobe dysrhythmias | | vey
+e Substance abuse > Alcohol, Minor Tranquilizer, stimulant or caffeine °
+¢ Long term aggressive use of antidepressant
+Treatment FMGE 2020, FMGE 2022
+¢ Valproate
+e Lamotrigine
+OTHER MOOD DISORDER 00:20:29
+¢ Persistent mood disorder
+Dysthymic Disorder
+¢ A/k/aDysthymia M
+¢ Presence of mild depressive symptoms which are not enough to i
+
+diagnose a Depressive episode <—2yrs
+¢ Duration— 2 years inadults, 1years in children |
+¢ Functional impairment is not severe DI
+¢ InDSM5, it is now included under Persistent Depressive Disorder
+
+— Chronic Depression> 2years and Dysthymic disorder
+
+Page 46
+
+## Page 47
+Bipolar Disorders
+¢ Double depression — Dysthymia followed by Depression M
+© Treatment tH eyes ™DD
+o Antidepressant
+o CBT 1
+Cyclothymia
+© Milder form of Bipolar disorder
+¢ Manic and Depressive symptoms occur but not severe enough to make |
+diagnosis of mania / hypomania or depressive episode
+¢ Duration— 2 years inadults, 1 years in children | a
+¢ Functional impairment is not severe D
+¢ Treatment
+o Antipsychotic
+o Mood stabilizers
+PSYCHIATRIC ASPECTS OF PREGNANCY 00:23:55
+Perinatal Psychiatric Disorder
+Postpartum Blues (baby blues) Postpartum Depression Postpartum psychosis
+Prevalence » Up to 80% after delivery ° 10-15% © 1-2 / 1000 childbirth
+Onset © Onset 3 - 5 days © Onset within 6 weeks © Onset within 2 -3 weeks
+¢ Lasts days to weeks after delivery
+Clinical © Transient mood disturbance » Symptoms includes Irritability , sleep problems
+features -sadness, tearfulness, o Guilts and anger then develops
+irritability, sleep o Anhedonia delusion & hallucination
+disturbance © Suicidal thoughts o Baby dead
+e Increased risk of o Baby is not her
+developing BPD in future o Hearing voices to kill baby
+Treatment © Supportive care e SSRI © Lithium
+° CBT ¢ Antipsychotics
+e Newer drugs >
+Brexanolone, Zuranolone
+Gaba Modulators
+¢ GABA -Areceptor positive allosteric modulator
+¢ Synthetic analogue of neuroactive steroid Allopregnanolone
+* Allopregnanolone decreases after child birth
+¢ Drugs
+o Brexanolone > IV infusion ( continues over 60 hours)
+o Zuranolone — Oral
+¢ Approved for postpartum depression
+Page 47
+
+## Page 48
+Bipolar Disorders
+SUICIDE 00:27:39
+¢ Rate of suicide in India 12.3 / 1 lakh population according to NCRB 2023
+¢ Most common mode / method — Hanging > Poisoning
+¢ 5HIAA concentration in CSF — Low level associated with higher suicide risk
+¢ Psychiatric disorder with highest risk of suicide > Depression
+Risk Factors
+¢ Most important risk factor > Previous suicide attempt, Hopelessness
+¢ Family history of suicide
+© Other risk factors
+o S>Malesex
+o A Age>45 years
+o D> Depression
+o P-»Previous suicide attempt
+o E-> Excess alcohol or substance use
+o R-Rational thinking loss (Delusion / Hallucination )
+o S~ Social support is lacking
+o O- Organized plan
+o N-No spouse, No job
+o S- Sickness (chronic illness )
+Other Terms
+¢ Paradoxical suicide
+o After initial stage of treatment / recovery > gain of energy — patient may attempt suicide
+¢ Copycat suicide
+o Mimicking method of suicide
+o Personattempting suicide knows by local knowledge / media
+o MCinadolescents> children
+¢ Parasuicide
+o Self injurious behavior
+o Nointention to kill self
+o Seenin Borderline personality disorder
+MCQ 00:31:54
+Q. Which of the following drugs are used for treatment of acute mania?
+1. Haloperidol
+2. Valproate
+3. Lithium
+4. Amitriptyline
+a.1,2,3
+b.1,2,3,4
+c.2,3
+d.14
+Ans:a
+Page 48
+
+## Page 49
+Bipolar Disorders
+Q. A 40 year old woman with Bipolar disorder is planning a pregnancy. Which of the following drugs must be avoided
+due to possibility of neural tube defects?
+a. Valproate
+b. Oxcarbazepine
+c. Lamotrigine
+d. Levetiracetam
+Ans: a
+Q. A 20year old female patient with a diagnosis of depression was started on Imipramine, the treatment was given
+for 2 weeks. After that the relatives noticed that the patient developed new symptoms like being excessively
+cheerful, increased excitement, wearing colourful clothes and increased talking. What is the most appropriate next
+stepintreatment ?
+a. Continue Imipramine and add antipsychotic
+b, Continue Imipramine and add benzodiazepines
+c. Stop Imipramine and add antipsychotic
+d. Stop Imipramine and add sodium valproate
+Ans: ¢
+Q. A 30 year old female is very talkative, hyperactive, doesn't sleep and spends a lot of money for shopping for the
+past 2 weeks . When asked questions, she becomes irritable and angry . What is the likely diagnosis ?
+a.OCD
+b. Bipolar I disorder with manic episode
+c. Bipolar II disorder with hypomania
+d. Cyclothymia
+Ans: b
+Q. A 35 year old female presents with an illness as represented in the image below.Which of the following is not
+true about the condition?
+a. Occurs more commonly inmen than women i nes :
+b. Associated with concomitant hypothyroidism, H bececcceecseeceessseesfeoobeeccegreeeseeenesenecneeenee
+aggressive use of antidepressant /\
+c. Rapid cycling bipolar disorder ;
+d. More commonwith Bipolar IT disorder "Year |
+|
+| | |
+Page 49
+
+## Page 50
+Anxiety Disorders
+8. ANXIETY DISORDERS
+ANXIETY 00:00:23
+¢ Diffuse, unpleasant sense of apprehension (nervousness)
+Physiological symptoms: Sweating, tachycardia, tremors, restlessness, chest pain, cold, clammy skin, headache
+¢ Anxiety disorder: Clinically significant distress or impairment in functioning
+1. Panic disorder Phobias (situational anxiety) 5. Generalized anxiety disorder
+Duration: 1 month Duration: 6 months (GAD), Duration: 6 months
+Sudden anxiety (short duration) 2. Agarophobia Persistent anxiety
+3. Specific phobia
+4. Social phobia
+
+EPIDEMIOLOGY
+© MCpsychiatric illness in the world: Anxiety disorder
+¢ MCindividual disorder: Specific phobias
+¢ Allanxiety disorders: F>M
+
+o Exception: Social anxiety disorder: F = M
+PANIC DISORDER 00:02:32
+* Acute panic attack of intense anxiety:
+
+o Palpitations
+
+o Sweating
+
+o Tremors
+
+o Shortness of breath
+
+o Chest pain
+
+o Depersonalisation (detachment of self)
+
+o Derealization (detachment of surroundings)
+
+o Feeling of impending doom/fear of dying/losing control/going crazy
+¢ Usually last for 20-30 mins, rarely >1 hr
+¢ Occurs in unexpected situations, not restricted to any particular situation
+¢ Panic disorder is characterized by recurrent panic attacks
+
+o >2 panic attacks inamonth
+
+o Betweenattacks, the patient is free from anxiety symptoms
+
+o May have anticipatory anxiety: Fear that the next panic attack can occur anytime
+¢ Differentials: D/t the presence of somatic symptoms, must be differentiated from physical disorders
+
+o Myocardial infarction
+
+o Angina
+
+o MVP
+
+o Anemia
+
+o HTN
+
+Page 50
+
+## Page 51
+Anxiety Disorders
+o Seizure disorder
+o Migraine
+o Asthma
+o Pulmonary embolism
+o Hypothyroidism
+o Pheochromocytoma
+o Hypoglycemia
+TREATMENT
+¢ Pharmacotherapy
+o SSRI(DOC)+BZD (short course)
+o Inanacuteattack, DOC isaBZD
+o SNRIs like Venlafaxine are also used
+¢ Psychotherapy: CBT
+¢ Treatment of choice: Combination of pharmacotherapy + psychotherapy
+Phobias 00:07:22
+¢ Situational anxiety
+Agoraphobia h n
+¢ Fear in 2 or more of the following situations: | iw iw .
+o Using public transportation
+o Openspaces
+o Closed spaces a " a
+o Incrowded places/standing in line
+o Alone out of the home
+¢ Fear or anxiety in places from which escape might be difficult
+¢ MCcomorbid psychiatric disorder with agoraphobia: Panic disorder
+Specific Phobia
+¢ Strong, persistent, irrational fear of anobject/situation
+Specific phobia Fear of
+Acrophobia Heights
+Ailurophobia Cats
+Cynophobia Dogs
+Claustrophobia Closed spaces
+Mysophobia Dirt & germs
+Hydrophobia Water
+Thanatophobia Death
+Nyctophobia Dark
+Xenophobia Strangers
+Pyrophobia Fire
+Aracnophobia Spiders
+Nomophobia No mobile phone
+Page 51
+
+## Page 52
+Anxiety Disorders
+Treatment
+¢ Psychotherapy
+o Behavioural therapy: Systematic desensitization given by Joseph Wolfe
+o Stepsinsystematic desensitization
+~» Relaxation techniques (Jacobson progressive muscle relaxation)
+— Hierarchy (from least anxiety to maximum anxiety-provoking situation)
+~ Apatient moves up to the next step once they master relaxation in the previous situation
+o Therapeutic graded exposure/in-vivo exposure (exposure and response prevention)
+— Similar to systematic desensitization (with no relaxation techniques used)
+— The patient learns to get habituated to anxiety
+o Flooding (implosion)
+— Patient is exposed to supramaximal stimulus
+— Patient experiences intense anxiety, which gradually decreases
+¢ Pharmacotherapy: SSRIs + BZDs
+Social Anxiety Disorder (Social Phobia)
+¢ Fear of social situations, including situations that involve contact with strangers
+¢ Fear of embarrassing oneself in front of others, fear of embarrassment that may occur in the situation, not of
+the situation itself
+¢ DSM-5 specifier: Performance anxiety
+o Fear is limited to public speaking or performances
+Treatment
+¢ Psychotherapy: CBT
+¢ Pharmacotherapy:
+o SSRIs +BZDs (short-term)
+o SNRIs- Venlafaxine
+o Betablockers: Propranolol (for performance anxiety)
+Generalized Anxiety Disorder 00:18:00
+Excessive anxiety Excessive worries
+© Generalised and persistent © May involve simple daily activities, timelines, and
+¢ Notrestricted to any particular situation health
+° Free-floating anxiety
+¢ Also associated with physical symptoms
+o Restlessness
+o Fatigue
+o Poor concentration
+o Irritability
+o Muscle tension
+o Insomnia
+Treatment
+¢ Pharmacotherapy: SSRIs + BZD (short term), SNRI (Venlafaxine)
+¢ Psychotherapy: CBT
+Page 52
+
+## Page 53
+Anxiety Disorders
+
+MCQs 00:20:11
+
+Q. A 45-year-old female comes to the OPD with complaints of "feeling tense" and having stomach upset with
+heartburn and diarrhea. She has reported having symptoms for many years. She reports her family members
+usually feel tense and nervous. Which of the following symptoms is likely to be seen in the patient?
+
+a, Ideas of reference
+
+b. Tingling of extremities
+
+c. Hallucinations
+
+d. Neologism
+
+Ans: b
+
+Q. A 25-year-old female patient is brought in with symptoms of anxiety, palpitations, sweating, breathlessness,
+chest pain, and feeling she might have a heart attack/feeling of impending doom. Patient had 5-6 episodes per
+month, each lasting 30 minutes, for 6 months. On investigations, all findings are within normal limits. What is the
+likely diagnosis?
+
+a. Depression
+
+b. Panic disorder
+
+c. GAD
+
+d. Agoraphobia
+
+Ans: b
+
+Q. Apatient is afraid of tall buildings/heights. What is the likely diagnosis?
+
+a. Agoraphobia
+
+b. Acrophobia
+
+c. Claustrophobia
+
+d, Nomophobia
+
+Ans: b
+
+Q. Apatient has a fear of using a lift and avoids it, and uses stairs instead, What is the likely diagnosis?
+
+a. Agoraphobia
+
+b. GAD
+
+c. Specific phobia
+
+d. Panic disorder
+
+Ans: c
+
+Page 53
+
+## Page 54
+Obsessive Compulsive and Related Disorders
+9. OBSESSIVE-COMPULSIVE AND RELATED DISORDERS
+Introduction
+¢ New term introduced in DSM-5 and ICD-11
+¢ Similar disorders grouped under one category
+¢ Includes
+o Obsessive-compulsive disorder (OCD)
+o Body dysmorphic disorder
+o Hoarding disorder
+© Trichotillomania
+o Excoriation disorder
+OBSESSIVE-COMPULSIVE DISORDER (OCD) 00:00:41
+¢ Patient has recurrent obsessions and compulsions
+¢ OCDisadisorder of possession of thought
+Obsession
+¢ Characteristics remembered by ROSI pnemonics
+o R-Recurrent
+~ Recurrent intrusive thoughts
+— Recurrent images
+— Recurrent impulses/urges
+— Not pleasurable for the patient
+o O-Own thoughts
+— Patient knows these are his own thoughts
+— Not imposed by others
+— Not like thought insertion
+o S-Senseless
+— Patient knows these are wrong/irrational
+— Helps differentiate from delusion
+o I-Irresistible
+— Patient tries to resist
+— Not able to stop them
+e Example
+o Obsession of contamination
+— Patient says hands are dirty again and again
+— Knows it is its own thought
+— Knows itis senseless
+— Tries to resist but cannot
+Page 54
+
+## Page 55
+Obsessive Compulsive and Related Disorders
+Compulsion
+¢ Patient is compelled to do something
+¢ Mayberepetitive behaviours
+o Washing
+o Checking
+¢ Maybe mental acts
+o Counting inmind
+o Reading the mantra inmind
+¢ Done inresponse to the obsessionor inarigid, rule-bound way
+« Performed to reduce anxiety
+¢ Anxiety may come back again
+© Obsessions/compulsions are time-consuming
+° Cause
+© Clinically significant distress
+© Significant impairment of functioning
+Important Term
+¢ OCD symptoms are ego-dystonic
+¢ Also called ego-alien
+¢ Thoughts are unacceptable to the patient's mind
+Clinical Pattern
+¢ The patient may have
+o Only obsessions
+© Only compulsions
+* Most common
+o Both obsessions and compulsions
+Insight
+e Usually patient has
+© Good insight
+o Fair insight
+¢ Sometimes a patient may have
+o Poor insight
+o Absent insight
+© Thoughts may be up to a delusional level
+* Poor insight
+o Associated with poor long-term prognosis/outcome
+Epidemiology
+« Lifetime prevalence-2-3%
+¢ Inaclinical setting slightly more common in females
+¢ Inadolescence, more commoninmales
+¢ Most common comorbidity- Depression
+Page 55
+
+## Page 56
+Obsessive Compulsive and Related Disorders
+Etiology
+Neurotransmitter
+¢ Serotonin
+¢ Serotonin dysregulation is implicated
+Neuroanatomical Model
+© Dysfunction in the corticostriatal thalamic cortical circuit
+¢ Thecircuit goes from
+o Cortex
+o Prefrontal/orbitofrontal cortex
+o Striatum Prefrontal cortex —— Striatum (caudate)
+o Caudate \ /
+o Thalamus Thalamus
+o Back to cortex
+¢ Patients may have bilaterally smaller caudate
+Pandas
+¢ Seenespecially in children
+¢ OCD may develop after group A beta-hemolytic streptococcal infection
+¢ History may include a sore throat
+¢ Infection may cause autoimmune antibodies targeting the basal ganglia
+¢ Canlead to OCD, Tics
+e PANDAS
+o P-Pediatric
+o A- Autoimmune
+o N-Neuropsychiatric disorders
+© Associated with streptococcal infection
+Most Common Obsessions
+¢ Most common obsession- Obsession of contamination
+* Second most common obsession- Pathological doubt
+o Doubt whether the light was switched of f
+o Doubt whether the gas knob was turned of f
+« Somatic obsessions
+o Thoughts related to body processes, like blinking, breathing
+¢ Need for symmetry- Things should be arranged symmetrically
+* Aggressive obsession- Thoughts of slapping a person
+¢ Sexual obsession- Thoughts of touching the opposite gender inappropriately
+¢ Insexual obsession
+o Patient knows these are senseless thoughts
+o Helps differentiate from paraphilias
+¢ The patient may have multiple obsessions
+Most Common Compulsions
+¢ Most common compulsion- Checking
+Page 56
+
+## Page 57
+Obsessive Compulsive and Related Disorders
+¢ Second most common compulsion- Washing
+¢ Counting
+o Doing things in counts
+© Counting again and again
+« Need to confess or ask- Compulsive need to ask/confess something
+¢ Symmetry and precision
+© Arranging things symmetrically
+o Example: Cutting food into equal pieces
+o Example: Shaving the beard very symmetrically and taking a longer time
+¢ The patient may have multiple compulsions
+Most Common Pattern Of Ocd
+© Contamination and cleansing/washing
+Treatment 00:11:00
+Pharmacotherapy
+e First-line drugs
+o SSRIs
+— Fluoxetine
+~ Sertraline
+— Fluvoxamine
+o Clomipramine
+~ Only TCA is approved for OCD
+— Most serotonin-selective TCA
+© Drug of choice / preferred drug
+o SSRI
+o Preferred because of better side effect profile
+Augmenting Agents
+e Used when the response to first-line drugs is partial
+¢ Antipsychotics
+o Risperidone
+o Aripiprazole
+¢ Used as augmenting agents
+Psychotherapy
+e CBT
+¢ Mainly uses ERP - Exposure and Response Prevention
+o Exposure may be
+= Invivo
+— Imaginal
+o Example
+— Apatient with contamination OCD is exposed to dirt
+— The patient is prevented from washing
+e BetweenCBT and ERP, the better answer is ERP
+Page 57
+
+## Page 58
+Obsessive Compulsive and Related Disorders
+
+Treatment Of Choice
+¢ Combination of drug and therapy
+¢ Someguidelines allow starting with either one
+e If the question says
+
+o Young patient / milder symptoms — Therapy
+
+o Severe symptoms / comorbid depression —> Pharmacotherapy
+Other Somatic Therapies
+¢ Deep brain stimulation
+
+o Targets implicated brain areas
+
+o FDA-approved targeting Ventral striatum & Ventral capsule
+¢ TMS- Transcranial magnetic stimulation
+
+o Uses magnetic fields
+
+o Does not produce convulsions
+¢ Deep TMS+CBT
+
+o Approved by the FDA for treatment-resistant OCD
+Psychosurgery
+¢ Used inextreme treatment-resistant OCD
+© Small, specific brain areas are targeted
+1, Subcaudate tractotomy- Target is below the head of the caudate
+2. Anterior cingulotomy- Targets the anterior cingulate cortex.
+3. Limbic leucotomy- Subcaudate tractotomy + Anterior cingulotomy
+4. Anterior capsulotomy / Gamma knife capsulotomy- Targets the anterior limb of the internal capsule
+BODY DYSMORPHIC DISORDER (BDD) 00:15:25
+¢ Patient has a preoccupation with perceived defects or flaws in physical appearance
+e Examples
+
+o Thenose is large or small
+
+o Earsare large or small
+Most Common Sites
+« Face and head
+¢ Hair
+¢ Nose
+e Skin
+¢ Thisisapreoccupation
+¢ Usually, the patient may get reassured for some time
+¢ Inaround one-third of patients, belief may be up to a delusional level
+* Most common comorbidity- Depression
+Treatment
+¢ Drug
+
+o SSRI
+
+Page 58
+
+## Page 59
+Obsessive Compulsive and Related Disorders
+
+o Effective evenwhen belief is at a delusional level
+© Therapy- CBT
+HOARDING DISORDER 00:16:45
+¢ Hoarding means to keep on collecting
+© Acquiring and difficulty in discarding things of little or no value
+Examples
+© Collecting
+
+o Newspapers
+
+o Oldmagazines
+
+o Books
+¢ Leads toa lot of clutter in the room/house
+¢ Fear of losing something important
+¢ Distorted emotional attachment to the item
+Significant distress
+© Impairment in functioning
+¢ Patient may not be able to
+
+o Eat properly
+
+o Sleep properly
+¢ Safety concerns may be present
+Treatment
+¢ CBTismost effective
+¢ Sometimes, evenwith CBT, results may not be very good
+TRICHOTILLOMANIA 00:17:50
+¢ Hair-pulling disorder
+¢ Recurrent pulling out of one's own hair
+¢ Results in
+
+o Patch of alopecia
+
+o Hair loss
+* Accompanied by unsuccessful attempts to stop/decrease the behavior
+¢ Most common site is the scalp
+« Patient presenting with alopecia due to trichotillomania should be referred toa psychiatrist
+Dermatological Hair Loss
+* Irregular margins
+¢ Unequal hair length
+Trichophagia
+* Some patients may swallow the hair
+
+Page 59
+
+## Page 60
+Obsessive Compulsive and Related Disorders
+Complications
+¢ Trichobezoar
+¢ Malnutrition
+Intestinal obstruction
+Treatment
+¢ Drugs
+o N-acetylcysteine
+— Glutamatergic modulator
+— Effective, especially inadults
+o SSRIs
+¢ Psychotherapy- Habit reversal therapy (HRT)
+EXCORIATION DISORDER 00:20:05
+¢ Skinpicking disorder
+e Recurrent picking of one's own skin
+Results inskin lesions
+¢ Accompanied by unsuccessful attempts to decrease or stop the behavior
+© Most common site of the face
+e Patient should be referred toa psychiatrist
+Treatment
+¢ Drugs- SSRIs
+¢ Psychotherapy- Habit reversal therapy (HRT)
+DSM-5 IcD-11
+« OCD ¢ OCD, BDD, and hoarding disorder are included
+« BDD ¢ Body-focused repetitive behavior disorder (includes
+* Hoarding disorder Trichotillomania, Excoriation disorder)
+¢  Trichotillomania © Olfactory reference syndrome
++ Excoriation disorder o Preoccupation that the body is emitting a foul smell
+o Smell may be unnoticeable or slightly noticeable to
+others
+o The patient is not actually smelling it
+o If the patient actually smells it, think of olfactory
+hallucination
+¢ Hypochondriasis
+¢ Tourette syndrome
+PYQs 00:22:10
+Q. A 40-year-old female, who has visited multiple plastic surgeons requesting correction of face deformity, was
+referred to a psychiatrist. The patient repeatedly checks her face, insists that her face is deformed and needs
+surgery, despite no such evidence on examination. The patient persists with her demand despite reassurances by
+family members and doctors. What is the appropriate management?
+Page 60
+
+## Page 61
+Obsessive Compulsive and Related Disorders
+a. Behavior therapy
+b. SSRI
+c. Atypical Antipsychotics
+d. Allow her to undergo surgery
+Ans: b
+Q. A 40-year-old male patient comes to the psychiatry OPD with complaints of having repetitive thoughts that he
+always feels his hands are dirty, though they are not. He knows that these are his own thoughts. This gives him
+discomfort, and he washes them again and has angina. This disorder of thought is of ?
+a. Flow
+b. Content
+c. Form
+d. Possession
+Ans: d
+Q. A patient underwent surgery, and a mass of hair was found in her stomach, as shown below. Which specialist
+should be consulted with?
+a. Dermatologist Trichobezoars
+b. Cardiologist
+c. Psychiatrist
+d. Neurologist
+Ans: ¢
+Q. A 16-year-old female eats food by arranging it in pieces and takes very small, equal bites each time, spending a
+lot of time eating her meal. What is the likely diagnosis?
+a. Anorexia nervosa
+b. Obsessive-compulsive disorder
+c.Panic disorder
+d. Generalized anxiety disorder
+Ans: b
+Q. Which of the following is a true statement about OCD?
+a. Atypical antipsychotics are the first-line treatment
+b. Commonly associated comorbidity is depression
+c. Prevalence in the general population is 7 - 10%
+d. Contamination is an uncommon obsession
+Ans: b
+Page 61
+
+## Page 62
+Trauma and Stressor Related Disorders
+10. TRAUMA AND STRESS RELATED DISORDERS
+TRAUMA AND STRESS RELATED DISORDERS 00:01:01
+¢ Traumaor stress canbe
+o Major life threatening event
+o Mild to moderate routine event
+Major Life Threatening Event Mild To Moderate Routine Event
+¢ Post Traumatic stress disorder + Symptoms » 1 * Adjustment disorder
+months ¢ E.gof mildto moderate routine event
+¢ Acute stress disorder Symptoms< month o Financial problems
+* E.gof Major life threatening event o Medical illness
+o Serious accidents o Relationship problems
+o Exposure to war o Specific developmental events
+o Physical assault
+o Kidnapped
+o Natural disaster
+o Sexual offence (Rape)
+© Serious illness
+POST TRAUMATIC STRESS DISORDER 00:02:52
+¢ Exposure to actual or threatened death, serious injury or sexual of fence
+¢ Symptoms last for 21months
+Symptoms
+MNEMONIC — MAHI
+© Mood& cognition
+o Negative emotional state > fear, anger, guilt
+o Negative beliefs
+© Avoidance
+o Avoidance of feelings, memories, thoughts of people, place, objects related with the trauma
+e Hyperarousal
+o Irritability
+o Exaggerated startle response
+o Hypervigilance
+o Insomnia
+o Decreased concentration
+¢ Intrusion symptoms — Re - experiencing the symptoms
+o Distressing dreams
+o Distressing memories
+o Flashbacks (feels trauma is recurring )
+Page 62
+
+## Page 63
+Trauma and Stressor Related Disorders
+
+Treatment
+¢ Psychotherapy
+
+o CBT (Cognitive Behaviour therapy ): Most effective
+
+o EMDR (Eye movement Desensitization and Reprocessing therapy ) — Recalling of distressing images while
+
+distracted by sensory inputs
+
+¢ Pharmacotherapy
+
+o SSRIs Sertaline, Paroxetine
+ADJUSTMENT DISORDER 00:06:50
+¢ Emotional or behavioral symptoms in response toa stressor
+Symptoms
+© Depressed mood low mood, Tearfulness
+e Anxiety > Worry, nervousness
+¢ Conduct disturbance — Aggression, Dissocial behavior
+Diagnosis
+¢ Diagnosis of exclusion
+¢ A24-year-old male, lost job, for 1 month
+
+© C/O low mood , decrease interest, low energy, disturbed sleep and decreased appetite > Major Depressive
+
+Disorder
+
+o C/Olowmood , irritability ,decreased sleep > Adjustment disorder
+Treatment
+¢ Psychotherapy
+
+o Cognitive Behavior therapy
+
+o Supportive psychotherapy
+
+o Crisis intervention
+¢ Pharmacotherapy > Augment psychotherapy
+
+o SSRIs
+Differential Diagnosis
+¢ Uncomplicated Bereavement or Grief reaction
+
+o Symptoms develops after loss of loved one , are within expected norms
+¢ Adjustment disorder
+
+o Symptoms are beyond expected norms , with significant dysfunction
+IMPULSE CONTROL DISORDER 00:09:25
+© Impulse isa feeling of increasing tension and arousal that leads to performance of acertainact
+¢ Irresistible impulse or urge to perform anact which is harmful to self or others
+
+Impulse Control Disorder Features
+Pyromania ¢ Recurrent purposeful setting of fires in an absence of clear motive ( e.g
+Monetary gain, revenge )
+Page 63
+
+## Page 64
+Trauma and Stressor Related Disorders
+Kleptomania ¢ Recurrent stealing of objects that are not needed for personal use or for
+their monetary value
+Intermittent explosive ¢ Recurrent brief episodes of verbal or physical aggression or destruction of
+disorder property
+¢ Magnitude of aggressiveness is out of proportion to the provocation or
+precipitating psychosocial stressors
+Compulsive sexual behavior e Included under impulse control disorder in ICD 11
+¢ Persistent failure to control, intense, repetitive sexual impulses resulting in
+repetitive sexual behaviors
+Oniomania / Compulsive ¢ Recurrent episodes of buying despite the buying behavior causing significant
+buying monetary loss and socio-occupational distress
+SOMATIC SYMPTOMS & RELATED DISORDERS 00:12:04
+¢ Symptoms are produced unconsciously by mind not bodily cause
+e Examination and Investigations > Normal
+¢ Stressor may or may not be present
+¢ Pathology
+Stress
+t
+To resolve these stress
++
+Mind converts unconscious conflicts
++
+As a result symptoms are produced
++
+To relieve anxiety
+Dissociative Disorder
+¢ Disturbance in one or more mental functions such as memory, identity, perception, consciousness or motor
+behavior
+DISSOCIATIVE * Inability to recall important personal information, usually for traumatic events
+AMNESIA inconsistent with ordinary forgetting
+DISSOCIATIVE FUGUE + Fugue means to wander
+¢ Sudden, unexpected travel away from home or workplace
+¢ Unable to recall the past
+* May assume new identity
+« Person taintains basic self care during fugue
+TRANCE & ¢ Trance state inwhich there is marked changes in person's state of consciousness
+POSSESSION ¢ Person behaves as if possessed by spirit or deity
+DISORDER * Individual experience personal identity is replaced by external possessing
+identity
+Page 64
+
+## Page 65
+Trauma and Stressor Related Disorders
+DEPERSONALIZATION © Depersonalization—» Feeling detached from self
+& DEREALIZATION o Feels like watching themself from outside like ina movie
+DISORDER ¢ Derealization— Feeling detached from the world
+o Feelsas if world is unreal
+¢ Reality testing is intact
+DISSOCIATIVE e A/k/a Multiple personality disorder
+IDENTITY DISORDER «2 or>personalities exist inan individual, with only one of them evident at atime
+¢ Unaware of each others existence
+« These personalities are known as alters
+¢ Treatment
+o Psychotherapy
+© Cognitive behavior therapy
+Conversion Disorder
+Important Information
+« InDSM5-> classified under somatic symptom disorder
+o Functional neurological symptom disorder
+¢ InICD 11- classified under Dissociative disorder
+o Dissociative neurological symptom disorder
+¢ More commonin females than males
+¢ Onset: late childhood and early adulthood
+¢ Rare after 35 years
+Symptoms
+¢ Sensory symptoms
+o Hemianesthesia
+o Deafness
+o Blindness
+¢ Motor symptoms
+o Abnormal movements
+o Paralysis
+o Paresis
+o Pseudo seizure
+o Astasia-abasia gait
+¢ Symptoms are inconsistent with anatomy and physiology of body
+¢ LaBelle Indifference — Patient's inappropriately careless attitude towards serious symptoms
+Treatment
+© Cognitive behavior therapy
+Page 65
+
+## Page 66
+Trauma and Stressor Related Disorders
+Somatic Symptoms And Related Disorder
+Previously knownas somatoform disorder
+Patient presents with somatic ( physical symptoms ) leads to significant distress / Impairment
+¢ Nomedical cause
+¢ Medically unexplained symptoms
+Types
+© Somatization
+o Preoccupied with bodily symptoms
+o InICD 11it is called Bodily Distress Disorder
+¢ Hypochondriasis
+o Preoccupied of having serious illness
+o Somatic symptoms may or may not be present
+o InDSMBit is called Illness anxiety disorder
+Treatment
+¢ Cognitive behavior therapy
+CONSCIOUS SYMPTOMS 00:27:29
+¢ Falsification of symptoms
+© Types
+© Factitious disorder
+o Maligering
+Factitious Disorder
+¢ A/k/aMunchausen syndrome
+¢ Patient produce fake symptoms can be physical / psychological to assume sick role, with aim to receive medical
+attention
+« Psychiatric disorder
+Important Information
+¢ Factitious disorder by proxy / Munchausen syndrome by proxy
+© Aperson usually caretaker produces symptoms in another person with the aim of gaining medical attention
+Malingering
+e Receive external gains / benefits
+¢ Notapsychiatric disorder
+ERROR FILES 00:30:18
+¢ Disruption of one or more mental functions such as memory, identity > Dissociative disorder
+¢ Predominant neurological symptoms — Conversion disorder
+¢ Preoccupied with bodily symptoms — Somatization
+« Preoccupied of having serious illness > Hypochondriasis
+¢ Preoccupied of physical defect > Bodily dysmorphic disorder
+¢ Intentionally feign symptoms to gain medical attention > Factitious disorder
+Page 66
+
+## Page 67
+Trauma and Stressor Related Disorders
+MCQ 00:32:14
+Q. A35 year old man presents to psychiatry OPD , he has a history of RTA 2 months back with multiple fractures .
+He recovered but from the past 1.5 months , has sleep disturbances with dreams of the accident and wakes up
+feeling anxious . He gets startled while walking on the road hearing the sounds of vehicles . Likely diagnosis ?
+a. Acute stress disorder
+b, Adjustment disorder
+c. Post traumatic stress disorder
+d. Major depression
+Ans: ¢
+Q. A patient admitted in hospital, thinking he had MI but was well .On discharge , he denied to go home as 10 days
+back, thieves came to his home and put a gun on his head. What is the likely diagnosis ?
+a. Acute stress disorder
+b. Schizophrenia
+c. Avoidant personality disorder
+d. Delirium
+Ans:a
+Q. A 21 year old female patient in the emergency with complaints of amnesia of events for the past 2 weeks since
+she lost her father in aRoad traffic accident. She gets flashbacks of the event. What is the likely diagnosis ?
+a. Dissociative disorder
+b, Adjustment disorder
+c. PTSD
+d. Acute stress disorder
+Ans: d
+Q. A 28 year old software engineer visits a psychiatry clinic as he is suffering from sleep disturbances , low mood ,
+stress in his current job for the past 3 months. He cannot work properly and having difficulty to balance family and
+work. He has no prior psychiatric history. What is the likely diagnosis ?
+a. Adjustment disorder
+b. Generalized anxiety disorder
+c. Acute stress disorder
+d. Post traumatic stress disorder (PTSD)
+Ans: a
+Q. Match the following ?
+Column 1 Column 2
+a.Pyromania 1.Compulsive alcohol drinking
+b.Kleptomania 2.Mutilating body parts
+Page 67
+
+## Page 68
+Trauma and Stressor Related Disorders
+c.Mutilomania 3.Setting fire
+d.Dipsomania 4.Stealing things of little value
+A.al ,b2 ,c3 ,d4
+B.a2_,b1,c3 ,d4
+C.a4 ,b3 ,c2,d1
+D.a3 ,b4,c2,d1
+Ans: d
+Q. A man came with a bizarre presentation to the hospital Some collateral person gave a history of the recent
+earthquake few months back. The person neither remembers personal information nor why he came to a hospital
+that is 100 km away from his home. No history of physical injury or substance abuse. What is the likely diagnosis ?
+a. Dissociative amnesia
+b. Dissociative identity disorder
+c. Dissociative fugue
+d. Total global amnesia
+Ans: ¢
+Q. A lady presents to the hospital after a fight with her husband. She reports that she is unable to speak. However
+all neurological and physical examination are normal and she does not seem concerned about her condition. What is
+the likely diagnosis ?
+a. Somatic symptom disorder
+b. Malingering
+c.La Belle indifference
+d. Generalized anxiety disorder
+Ans: ¢
+Q. Ayoung girl presented with a history of multiple episodes of loss of consciousness lasting for 20 minutes. These
+episodes occur only in front of family members and only in day time. There is no history of tongue bite, incontinence.
+EEG, MRI studies are normal. What is the appropriate management ?
+a. Treat with aversive therapy
+b. Insight oriented psychotherapy
+c. Valproate
+d. Ketogenic diet
+Ans: b
+Q. A young girl after the death of her mother suddenly becomes blind but seems to be less bothered about her
+blindness .Which of the following is true about her conditions ?
+a. Inchildren incidence is equal in boys and girls
+b. In children incidence is more in girls
+Page 68
+
+## Page 69
+Trauma and Stressor Related Disorders
+c. Inadult's incidence is more in males
+d. In adult's incidence is equal in males and females
+Ans: b
+Q. Manish a 40 year old man is chronically preoccupied with his health. For many years he feared that his irregular
+bowel functions meant he had cancer. Now he is very preoccupied about having a serious heart disease, despite his
+physician's assurance that the occasional extra beats he detects when he checks his pulse are completely benign.
+What is his most likely diagnosis ?
+a. Somatization disorder
+b. Hypochondriasis
+c. Delusional disorder
+d. Panic disorder
+Ans: b
+Page 69
+
+## Page 70
+Substance Use and Addictive Disorders
+11. SUBSTANCE USE AND ADDICTIVE DISORDER
+SUBSTANCE DEPENDENCE 00:01:30
+¢ Symptoms
+© Craving: A strong desire or sense of compulsion to take the substance
+o Withdrawal Symptoms: Physical or psychological symptoms occurring after reducing or stopping substance
+use (e.g., tremors).
+o Tolerance: Increased amounts of the substance are required to produce the desired effect previously
+achieved by lower amounts.
+o Difficulty in controlling substance-taking behavior in terms of its onset, termination, or level of use
+o Progressive neglect of alternative pleasure or interests because of substance use
+o Persistent use despite clear evidence of harmful consequences
+¢ Diagnosis: Symptoms evident over a period of at least 12 months
+¢ DSM-5 Nomenclature: Uses the term "Substance Use Disorder.
+ALCOHOL 00:03:48,
+¢ Active Ingredient: Ethanol / Ethyl Alcohol
+Screening Tool
+e CAGE Questionaire
+o C:Need to Cut down on drinking
+o A: Annoyance when asked about your drinking
+o 6: Guilt about your drinking
+o E:Need for an Eye-opener the morning after heavy drinking (drink first thing in the
+o Ascore of 2 or more, suggestive of alcohol use disorder
+¢ AUDIT: Alcohol Use Disorder Identification Test.
+¢ MAST: Michigan Alcoholism Screening Test.
+¢ SADQ: Severity of Alcohol Dependence Questionnaire (assesses severity)
+Alcohol Intoxication
+¢ Alcohol isa CNS depressant at all doses
+¢ Legal driving limit (India): 30 mg/dL
+¢ Alcoholic Blackouts: Occur at blood alcohol concentrations of 200-300 mg/dL
+o Characterized by anterograde amnesia (inability to remember events during intoxication).
+Alcohol Withdrawal
+¢ Symptoms which develop after reducing or stopping alcohol intake
+6-8 HOURS POST . Tremulousness (most common/classic symptom).
+CESSATION . Nausea, vomiting, anxiety, irritability
+¢ Autonomic hyperactivity: Tachycardia, hypertension, sweating, mydriasis.
+Page 70
+
+## Page 71
+Substance Use and Addictive Disorders
+8-12 HOURS POST ¢ Perceptual disturbances - Alcoholic Hallucinosis
+CESSATION o Hallucinations (Auditory, Visual, or Tactile).
+o Occurs ina state of clear consciousness.
+12-24 HOURS POST ¢ Withdrawal Seizures (GTCS)
+CESSATION o Aka “Rum Fits."
+o May occur in clusters
+48-72 HOURS POST ¢ Delirium Tremens (DT).
+CESSATION © Disturbance of consciousness (disorientation to time, place, person)
+o Visual hallucinations: Often "Lilliputian" (seeing small creatures)
+o Autonomic hyperactivity and tremors
+o Itis the most severe form of alcohol withdrawal
+o It isa medical emergency
+o Untreated: Mortality rate of 20%
+Important Information
+Differentiation from delirium tremens
+¢ Delirium Tremens involves impaired consciousness
+¢ Alcoholic Hallucinosis occurs in clear consciousness.
+Risk of Dt Increases With
+Infections, pancreatitis, hepatic insufficiency, heart failure, or renal disease.
+Treatment
+1. Detoxification
+2. Maintenance
+Detoxification
+© Manage the withdrawal Symptoms.
+o Duration of treatment: 7-14 days.
+o DOC for alcohol withdrawal: Benzodiazepines (BZD)/ Benzodiazepines + Thiamine
+— Along with Benzodiazepines, Thiamine is also added
+o Short acting drugs: Lorazepam, Oxazepam
+o Long acting drugs: Chlordiazepoxide, Diazepam
+o Dose reduction:20% dose reduction every day from the dose of the first day.
+o By7thto 14th day, Benzodiazepine is stopped
+¢ Treatment of withdrawal in Liver Disease (Deranged LFTs)
+o Drugs which undergo Glucuronidation and have no active metabolites are generally preferred for patients
+with Liver Disease: Lorazepam, Oxazepam, Temazepam
+o Benzodiazepines like Chlordiazepoxide, Diazepam are avoided in Liver disease
+Maintenance Phase
+¢ Tomaintain the Abstinence:
+o Pharmacological Treatment
+o Non-Pharmacological Treatment
+Page 71
+
+## Page 72
+Substance Use and Addictive Disorders
+Pharmacotherapy
+Deterrent Agent (Aversive » Drug: Disulfiram
+Agent) © Mechanism of Action of Disulfiram
+o Irreversible Inhibitor of Aldehyde Dehydrogenase (ALDH) enzyme
+Alcohol
+(Ethanol)
+| Alcohol Dehydrogenase (ADH)
+Acetaldehyde
+| Aldehyde Dehydrogenase
+Acetic Acid
+CO, + H,O
+o Disulfiram blocks Acetaldehyde breakdown — 1 Acetaldehyde levels
+Disulfiram-Ethanol Reaction (DER).
+o DER Symptoms:
+— Nausea, vomiting, burning sensation in face or stomach
+— Severe reaction can lead to MI or respiratory depression
+o Administration: Last drink must be at least 12-24 hours prior.
+o DER can occur up to 2 weeks after stopping Disulfiram.
+o Warn about alcohol in vinegar, perfumes, or cough syrups
+ANTICRAVING AGENTS © Acamprosate: NMDA antagonist.
+¢ Naltrexone: Opioid mu-antagonist
+¢ Other Agents (Mnemonic: "Alcohol NOT Your Best Friend"):
+© Alcohol: Acamprosate.
+o N: Naltrexone,
+o O: Ondansetron (5HT3 antagonist)
+o T: Topiramate (Anti-epileptic)
+o Best: Baclofen (GABA-B agonist)
+o Friend: Fluoxetine (SSRI)
+Non Pharmacological Therapy
+* Cognitive Behavior Therapy (CBT).
+Alcoholics Anonymous (AA) groups: Self-help group, follow 12 step based approac
+Alcohol induced neurocognitive disorders
+WERNICKE ¢ Onset + Sudden.
+ENCEPHALOPATHY ¢ Symptoms (Mnemonic: GOA):
+o &: Global Confusion.
+o O: Ophthalmoplegia (Horizontal nystagmus, gaze palsy; 6th nerve
+affected > 3rd)
+o A: Ataxia.
+* Cause — Vitamin B1 (Thiamine) deficiency.
+Page 72
+
+## Page 73
+Substance Use and Addictive Disorders
+* Management:
+o Parenteral Thiamine
+© Condition is reversible
+¢ Neuropathologic lesions are Symmetrical involving
+o Mammillary bodies, Thalamus, Hypothalamus, Midbrain, Pons, medulla,
+fornix, and Cerebellum
+KORSAKOFF SYNDROME =» “Onset > Chronic sequel to Wernicke's.
+° Symptoms:
+o Amnesia: Anterograde (inability to form new memories) > Retrograde
+(inability to recall old memories)
+o Confabulation: Making up stories to fill memory gaps (not deliberate
+lying).
+* Cause > Vitamin B1 (Thiamine) deficiency.
+* Management —> Oral Thiamine (100mg 2-3 times/day)
+¢ Often irreversible (~20% recover).
+Clinical notes on thiamine
+¢ In patients with Alcohol related disorders, receiving IV Glucose solution, it is good practice to add 100mg of
+Thiamine in each litre of glucose
+o Thiamine Pyrophosphate (TPP) is a cofactor for glucose metabolism enzymes:
+~ Alpha-ketoglutarate dehydrogenase.
+> Transketolase
+— Pyruvate dehydrogenase.
+Patient who appear to have Wernicke-Korsakoff syndrome but do not respond to thiamine
+© Consider: Alcoholic Pellagra Encephalopathy
+o Cause: Niacin deficiency
+o Treatment: Supplement with Niacin.
+OPIOIDS 00:25:30
+¢ Source — Opium Poppy Plant (Papaver somniferum)
+¢ Commonly Abused Form — Heroin (Diacetylmorphine) .
+© Street Names — Smack, Brown Sugar (contains impurities like chalk/quinine) al
+¢ Routes of Administration — Sublingual, IV, or "Chasing the Dragon" (inhaling |
+fumes of heated powder)
+Opioid Intoxication
+¢ Classical triad of
+o Respiratory Depression
+o Pinpoint Pupil (Miosis).
+o Coma.
+© Drug of Choice (DOC) — IV Naloxone (Opioid mu-antagonist).
+o Dosing: Slow rate of 0.8 mg per 70 kg body weight.
+Page 73
+
+## Page 74
+Substance Use and Addictive Disorders
+Opioid Withdrawal
+¢ Symptoms resemble a flu-like state
+© Symptoms include
+o Muscle cramps, Bone aches, Abdominal cramps.
+o Profuse diarrhea, Lacrimation (tearing), Rhinorrhea (runny nose), Excessive sweating
+o Piloerection/ Gooseflesh
+o Excessive yawning
+o Pupillary dilation (Mydriasis)
+Management
+DETOXIFICATION + Manage withdrawal symptoms
+o Methadone: Pure Opioid Mu Agonists
+o Buprenorphine: Partial Opioid Mu Agonists
+o Dose is tapered and stopped usually within 2-3 weeks
+¢ Symptomatic Treatment
+o Clonidine: a-2 Adrenergic Agonist.
+— Reduces Autonomic withdrawal symptoms (Sweating, Restlessness, Tremor
+or Rhinorrhea)
+o For other symptoms
+— Benzodiazepines — For anxiety
+~ Zolpidem > For sleep disturbances
+— NSAIDs > For pain
+— Loperamide — For diarrhea
+MAINTENANCE ¢ Relapse prevention
+Pharmacological Treatment
+¢ Opioid substitution therapy
+© Replacing illicit, short-acting opioids with medically safe, long-acting opioids.
+o Drugs used: Methadone and Buprenorphine
+¢ Opioid antagonist
+o Naltrexone — Binds to opioid receptors to block the euphoric effects of
+outside opioids
+Non Pharmacological Treatment
+¢ Cognitive Behavioral Therapy (CBT).
+¢ Narcotics Anonymous (NA): A 12-steps approach, self-help group
+CANNABIS 00:30:51
+¢ Derived from the hemp plant, Cannabis sativa
+Important Information
+Most Common Substances
+© India: Tobacco > Alcohol
+¢ World: Alcohol > Tobacco
+¢ Most common substance worldwide now: Caffeine
+© Most common illicit (illegal) substance worldwide and in India: Cannabis
+Page 74
+
+## Page 75
+Substance Use and Addictive Disorders
+Various Cannabis Forms
+¢ Bhang: Derived from dried leaves
+¢ Ganja: Derived from flowering tops/stems
+e Hashish/Charas: Derived from dried resin
+© Hash oil: Oil-based extract.
+¢ Street names: Marijuana, Grass, Pot, Weed
+Active Ingredient
+¢ Delta-9-tetrahydrocannabinol (Delta-9-THC)
+¢ Responsible for psychoactive effects
+Symptoms of Cannabis Intoxication & Withdrawal
+CANNABIS INTOXICATION CANNABIS WITHDRAWAL
+¢ Euphoria and intense happiness ¢ Depressed mood, anxiety, and irritability
+¢ Time distortion (feeling that time has slowed down) « | Appetite
+e Redness of conjunctiva (red eyes). © Sleep difficulties
+© 7 Appetite ¢ Physical signs: Mild tremors, sweating, fever,
+e Dry mouth chills, and abdominal pain
+¢ Hallucinations
+¢ Delirium (impairment in consciousness) at very high
+doses
+Specific Cannabis Phenomenon
+¢ Bad Trips: Unpleasant experiences involving restlessness, fearfulness, panic, and fear of "going crazy."
+¢ Cannabis-Induced Psychotic Disorder (Hemp Insanity):
+o Presence of delusions and hallucinations
+o Symptoms typically improve withina month of cessation.
+¢ Schizophrenia Risk: Use in childhood or adolescence ¢ risk of developing schizophrenia
+¢ Flashbacks: Re-experiencing the effects of cannabis use without consuming the drug.
+© Amotivational Syndrome:
+o Characterized by | motivation, apathy, lethargy, and weight gain
+o Unwillingness to persist ina task, such as school or work
+¢ Running Amok: A state of rage where the individual may hurt themselves or others
+Management
+© Symptoms are usually mild; primarily requires supportive care
+¢ Short-term use of Benzodiazepines for symptomatic relief
+HALLUCINOGENS 00:36:30
+Common Substances
+« PCP (Phencyclidine): Also known as "Angel Dust."
+¢ Ketamine: Ananesthetic agent
+¢ LSD (Lysergic acid diethylamide)
+¢ Mescaline: Derived from cactus
+Page 75
+
+## Page 76
+Substance Use and Addictive Disorders
+
+¢ Psilocybin: Derived from mushrooms
+© MDMA (Methylenedioxymethamphetamine): Also knownas "Ecstasy."
+Key phenomenons
+Reflex hallucination
+¢ Areal stimulus in one sensory modality produces a hallucination ina different modality
+¢ Example: Hearing music (auditory stimulus) causes the person to see colors (visual hallucination)
+¢ Commonly associated withLSD
+Flashbacks
+¢ E4g., flashes of color, visual distortion, Halos, Macropsia, Micropsia
+¢ Seenespecially with LSD
+Bad Trips
+¢ Frequently seenwithLSD
+Withdrawal
+¢ Hallucinogens do not cause withdrawal symptoms and lack physical dependence
+STIMULANTS 00:39:07
+¢ Substances include
+
+o Cocaine
+
+o Amphetamine
+Cocaine
+¢ Derived from the plant Erythroxylum coca.
+e It} Sympathetic activity (Sympathomimetic).
+¢ Most common method of use: Snorting (inhaling fine powder)
+e Due to Vasoconstriction, can cause Rhinorrhea, Nosebleeds
+¢ Caneventually cause nasal septal perforation
+¢ Tongue: Jet black pigmentation e
+e Vasoconstriction, Increase Heart rate ‘¢
+
+o Peripheral vessels > Hypertension hia
+
+— Damage to end organ such as the brain, kidneys, and intestines.
+o Coronary Blood vessel + Myocardial Infarction (MI) due to coronary
+vasoconstriction and f oxygen demand
+
+Intoxication Symptoms
+¢ Euphoria, Mydriasis (Pupillary dilation)
+¢ Tachycardia, Hypertension, Sweating
+¢ Respiratory Depression, Cardiac Arrhythmias, Seizures
+¢ Hyperthermia (t body temperature)
+¢ Associated with Auditory Hallucinations, Paranoid Ideations.
+¢ Tactile Hallucinations (Cocaine Bugs):
+
+o Feeling of bugs crawling under the skin
+
+o Often presents with scratch marks on the body
+
+Page 76
+
+## Page 77
+Substance Use and Addictive Disorders
+Dependence
+¢ Strong psychological dependence; physiological dependence is relatively mild
+Cocaine Induced Psychotic Disorder
+¢ Mimics schizophrenia (paranoid delusions/auditory hallucinations)
+¢ Most common with Intravenous cocaine users or crack users
+MANAGEMENT
+¢ Withdrawal symptoms are generally mild
+¢ Nospecific pharmacological agent exists to reduce withdrawal intensity
+¢ Speedballs: The combination of Cocaine and an Opioid (e.g., Heroin)
+Tobacco
+¢ Most common substance use disorder in India
+¢ Active ingredient causing addiction: Nicotine
+Withdrawal Symptoms
+¢ Intense craving
+¢ Irritability, anxiety, and difficulty concentrating
+e Insomnia
+¢ Bradycardia(Lheart rate).
+© { Appetite and weight gain.
+Assessment Of Severity Of Nicotine Dependence
+¢ Fagerstrém Test for Nicotine Dependence (assesses severity).
+Treatment
+Nicotine Replacement Therapy
+¢ Forms: Gums, lozenges, patches, nasal sprays, and inhalers
+¢ E-cigarettes are banned in India due to potential carcinogens.
+Non-Nicotine Medications
+VARENICLINE ¢ Partial agonist at Alpha-4 Beta-2 (a482) nicotinic acetylcholine receptors.
+¢ Most efficacious pharmacological agent.
+« Adverse effects
+o Depression
+© Suicidal ideation
+o Cardiovascular issues (HF, arrhythmias).
+BUPROPIONE « An NDRI antidepressant used for smoking cessation.
+* Contraindicated in seizure disorders, bulimia, and anorexia nervosa
+INHALANT DRUGS 00:45:44
+¢ They are volatile hydrocarbons (e.g., Toluene).
+¢ Vaporize at room temperature; inhaled via nose or mouth
+Page 77
+
+## Page 78
+Substance Use and Addictive Disorders
+
+¢ Common sources: Solvents for Glue, gasoline, thinners
+¢ Long term inhalant use cause various adverse ef fects such as irreversible liver disease or kidney damage, Muscle
+
+damage, Peripheral neuropathy, Brain damage
+CLUB DRUGS/RAVE DRUGS
+¢ Oftenassociated with dance clubs, dance parties (rave parties)
+¢ Also known as Rave Drugs
+¢ Drugs include:
+
+o E- Ecstasy (MDMA)
+
+o F—Flunitrazepam (Rohypnol/"Roofies")
+
+o G-»Gamma-hydroxybutyrate (GHB)
+
+o K- Ketamine
+
+o L>LSD
+
+o M- Methamphetamine
+GAMBLING AND GAMING DISORDER 00:47:48
+
+GAMBLING DISORDER GAMING DISORDER
+¢ Categorized in DSM-5 « Anew diagnosis in ICD-11 (DSM-5, under condition
+¢ There are persistent and recurrent gambling for further study)
+behavior, online or offline ¢ Persistent or recurrent gaming behavior (Digital or
+video gaming), online (over the internet) or offline
+
+Features
+¢ Impaired control over the behavior
+¢ Behavior takes precedence over daily activities andlife interests
+¢ Continuation despite negative consequences
+¢ Significant impairment in functioning.
+TRANSTHEOROTICAL MODEL OF CHANGE 00:48:46
+¢ ByProchska and DiClemente
+
+o Patients with substance use & addictive disorders go through stage of change before stopping the substance
+
+use
+¢ According to this model, the stages of change are:
+1, Pre-contemplation: Individual does not believe there is a problem.
+2. Contemplation: Realizes a problem exists but has no commitment to change (weighing pros and cons).
+3. Preparation: Individual intends to change and prepares to act.
+4. Action: The individual actively stops the substance or behavior.
+5. Maintenance: Sustained change over time (typically >6 months).
+6. Relapse: Reverting to use; canoccur from any stage.
+MCQ 00:50:22
+Q. Allof the following statements are correct except?
+A. Cannabis use can result in self driven (repetitive) behaviors
+B. Volatile inhalational agents are toxic to humans
+Page 78
+
+## Page 79
+Substance Use and Addictive Disorders
+C. Opioids are very effective analgesics
+D. Alcohol acts as astimulant at low dose and a depressant at high dose
+Answer: D
+Q. A mother reported that her daughter ingested a substance in an unknown date. The girl presents with
+hypertension, tachycardia, mydriasis. hyperthermia. What is the likely substance?
+A. Heroin
+B. Morphine
+C. Cocaine
+D. Chlorpheniramine
+Answer: C
+Q. Match the following drugs with the conditions they are used for?
+a. Delinum tremens 1. Naloxane
+b. Alcohol dependence 2. Oxazepam
+c. Smoking cessation 3. Varenidine
+d. Opioid intoxication 4. Acamprosate
+A.at,b3,c4,d2
+B.a2,b4,c3,d1
+C.a4,b2,c3, di
+D.a2,b3,c4,d1
+Answer: D
+Q. A chronic alcoholic patient, who has not consumed alcohol for last 2 days now presenting with tremors, seizures,
+confusion. On investigation his LFTS are deranged. Which of the following drug is best for management?
+A, Diazepam
+B. Midazolam
+C.Oxazepam
+D.Phenytoin
+Answer: C
+Q. Consider the following statements
+1 Contemplation: A patient who smokes is thinking of quitting smoking but not sure
+2. Procontemptation. A person is considering starting morning walks to improve health
+3. Maintenance phase: A person quit smoking 1 year back and has not smoked since
+4. Action phase: A personwith obesity says he can't do anything as it runs deep in family
+A. Statement 1 and 3 are correct
+B. Statement 1 and 2 are correct
+C. Statement 1, 2,3 are correct
+Page 79
+
+## Page 80
+Substance Use and Addictive Disorders
+
+D. Statement 1,2,3,4 are correct
+
+Answer: A
+
+Q. Which of the following clinical features can be encountered in Korsakoff syndrome?
+
+1. Amnesia
+
+2. Confabulation
+
+3. Ophthalmoplegia
+
+4. Peripheral neuropathy
+
+A.1,2,4
+
+B.1,2,3,4
+
+C.2,3,4
+
+D.1,3,4
+
+Answer: A
+
+Q. What common effects of cannabis/ marijuana intake ?
+
+A. Depression
+
+B, Physical dependence
+
+C. Astate of dreaminess with altered consciousness
+
+D. Anxiety
+
+Answer: C
+
+Q. A patient is given 5mg I/V marniune for post operative pain management. You are monitoring him for opioid
+toxicity. Which of the following findings can suggest morphine overdose?
+
+A. Unequal pupil
+
+B. Dilated pupil
+
+C. Tachypnea
+
+D. Bradypnea
+
+Answer: D
+
+Q. A person chronically consumes alcohol, indulged in binge drinking 10 days back, was brought to emergency in
+unconscious state. Non-contrast CT scan was normal. His blood glucose was 45 mg/dL. Which of the following is
+the likely treatment?
+
+A. Normal saline (NS)
+
+B.I.M. thiamine followed by glucose
+
+C. Vitamin K
+
+D.5% dextrose
+
+Answer: B\
+
+Page 80
+
+## Page 81
+Substance Use and Addictive Disorders
+
+
+Q. Which of the following drugs is used in opioid maintenance?
+
+A. Bupropion
+
+B. Clonidine
+
+C. Buprenorphine
+
+D. Disulfiram
+
+Answer: C
+
+Page 81
+
+## Page 82
+Child Psychiatry
+12, CHILD PSYCHIATRY
+
+ATTENTION DEFICIT HYPERACTIVE DISORDER/ADHD NEET PG 2018
+¢ Formerly known as Minimal brain damage or dysfunction
+¢ Currently classified as aneurodevelopmental disorder
+Symptoms
+© Inattention
+
+o Failure to give close attention to details
+
+o Making careless mistakes in schoolwork or other activities
+
+o Difficulty finishing tasks or losing focus
+
+o Easy distractibility (e.g., looking out of windows instead of focusing on the board)
+¢ Hyperactivity and Impulsivity
+
+o Appears fidgety: continuous tapping of hands or feet
+
+o Leaving the seat when remaining seated is expected
+
+o “Onthe Go", actingas if "driven by amotor"
+
+o Frequent interruption of others
+
+o Difficulty waiting for their turn
+
+o Blurting out answers before questions are completed
+DSM 5 Diagnostic Criteria
+¢ Symptom onset — before 12 years of age (previously 7 years)
+© Symptoms must be present in at least two situations (2.g., home, school, clinic)
+¢ Duration— at least 6 months
+Adult ADHD
+¢ Symptoms must have started before age 12 and persisted into adulthood
+¢ ICD-11also requires symptoms in at least two situations
+Subtypes
+¢ Combined: Inattention + Hyperactivity-Impulsivity EMeEeORG
+¢ Predominantly Inattentive
+¢ Predominantly Hyperactive-Impulsive
+Epidemiology & Coourse
+¢ Generally more common in boys than in girls.
+¢ Puberty/Early Adulthood — 40% show remission
+¢ Adolescence — 60%-85% persist
+¢ Adulthood — ~60% persist
+
+Page 82
+
+## Page 83
+Child Psychiatry
+
+Remission Sequence
+© Hyperactivity — first symptom to remit
+¢ Inattention— last symptom to remit
+Long-term Risks
+« Adolescence — + risk of Conduct Disorder
+¢ Adulthood — ¢ risk of Antisocial Personality Disorder, Substance Use Disorder, and Mood Disorders
+Management ; ; ; NEET PG 2024
+¢ Pharmacotherapy is the first-line treatment
+CNS Stimulants
+¢ Contraindications: Known cardiac risk or family history of sudden death.
+¢ Administration: Give in the morning or afternoon
+* Avoid evening doses — causes insomnia
+¢ First-line agents used
+Methylphenidate
+¢ Drug of choice
+¢ Mechanism: Norepinephrine-Dopamine Reuptake Inhibitor (NDRI).
+¢ Side effects:
+
+o Headache
+
+o Nausea
+
+o insomnia
+
+o Exacerbation of tics
+¢ Growth suppression: Managed via "drug holidays" (stopping medication on weekends/vacations)
+¢ Available asa transdermal patch and Dexmethylphenidate
+Amphetamine
+© Second-line drug of choice
+¢ Mechanism: NDRI + facilitates dopamine release
+¢ Notavailable in India for ADHD management
+Modafinil
+¢ Alpha-1 agonist
+¢ Helpful inadult ADHD (not FDA approved for ADHD)
+¢ Used primarily for Narcolepsy
+Non Stimulants
+¢ Used if stimulants show poor response, cause tics, or are contraindicated.
+Atomoxitene
+¢ Mechanism: Selective Norepinephrine Reuptake Inhibitor (SNRI/NRI)
+e Risk: ¢ suicidal ideation
+
+Page 83
+
+## Page 84
+Child Psychiatry
+
+Reboxetine
+¢ Mechanism: Selective NRI
+© Not FDA approved for ADHD
+Alpha 2 Agonists
+¢ Clonidine, Guanfacine
+° Side effects:
+
+o Hypotension
+
+o Sedation
+
+o Headache
+
+o Fatigue
+« Preferred in comorbid tic disorders
+¢ Useful at nighttime due to sedation
+¢ Also used for detoxification in substance use disorders
+Bupropione
+¢ Mechanism: NDRI (Antidepressant)
+¢ Risk: Seizures at high doses
+¢ Not FDA approved for ADHD
+¢ Usedasanantidepressant, for ADHD, and for smoking cessation
+AUTISM SPECTRUM DISORDER 00:11:25
+¢ New term in DSM-5 and ICD-11; previously PDD (Pervasive Developmental Disorder) INICET 2024, 2025
+¢ Classified as aneurodevelopmental disorder
+¢ Includes
+
+o Autistic disorder
+
+o Rettsyndrome
+
+o Childhood Disintegrative Disorder
+
+o Asperger disorder
+Core Features
+Deficit in Social Communication
+¢ Poor reciprocal social skills
+¢ Lack of social smile or anticipatory posture (e.g., reaching to be picked up) in infancy
+© Poor eye contact
+¢ Poor attachment behavior (indifferent to parents’ presence)
+¢ Social behavior is awkward
+¢ Difficulty making friends or establishing relationships
+Repetitive and Restrictive Pattern
+¢ Rigid and monotonous activities
+¢ Ritualistic play (e.g., playing only with a specific part of a toy car or doll)
+¢ Stereotypies and mannerisms (e.g., spinning, head-banging)
+Panic or fear responses to any routine change
+
+Page 84
+
+## Page 85
+Child Psychiatry
+Associated Features
+© 3% criterion- Language impairment- Removed as a core symptom in both DSM-5 and ICD-11; associated feature,
+not a defining core feature
+¢ Abnormal dermatoglyphics (fingerprints)
+¢ Intellectual disability (present in ~30%)
+¢ Irritability and aggressiveness
+Special Skills
+¢ Knownas Precocious/Splinter/ Savant skills
+¢ Seenin10% of individuals
+¢ High proficiency in specific areas:
+o Hyperlexia
+o Excellent rote memory
+o Complex mental calculations
+Genetic Associations
+¢ Most common: Fragile X Syndrome
+¢ 2” most common: Tuberous Sclerosis
+Specific Disorders Within The Spectrum
+Autistic Disorder
+© Onset: Before 3 years of age
+¢ More common inmales> females
+¢ Strongly associated with genetic factors
+Rett Syndrome INICET 2022-23
+¢ Predominantly seenin females
+¢ Genetic link: Mutation in the MECP2 gene (X-linked, Chr Xq28)
+¢ Course: Normal development until 5 months > abnormalities start between 6 months and 2 years
+¢ Characteristics: Loss of motor skills replaced by midline "hand-wringing" movements
+Physical finding: Microcephaly (deceleration of head growth; head is normal at birth)
+Clinical findings
+o Loss of speech
+o Poor muscle coordination
+o Unsteady gait
+e EEG: Abnormalities in nearly 100%; seizures in 75%
+¢ Trofinetide
+o Approved for Rett syndrome (age >2 years)
+o Synthetic analog of the N-terminal tripeptide of IGF-1 (Glycine-Proline-Glutamic acid)
+Childhood Disintegrative Disorders
+¢ More common in boys than in girls
+¢ Development appears normal until 2 years of age
+¢ Symptoms beginafter 2 years — marked regression in several areas
+¢ Areas of regression:
+Page 85
+
+## Page 86
+Child Psychiatry
+
+o Language
+
+© Social
+
+© Adaptive behaviors
+Loss of previously achieved bowel and bladder control
+Play skills and motor skills are affected
+¢ Differentiation from Childhood Autism:
+
+o Autism symptoms typically develop before 3 years.
+
+o Buthereaclear period of normal development followed by regression.
+Asperger Syndrome FMGE 2020
+¢ More common in boys than girls
+¢ Language impairment:
+
+o Historically part of the core criteria, but now removed.
+
+o Patients never exhibit alanguage delay
+© Core impairments:
+
+o Non-verbal communicative gestures
+
+o Repetitive patterns of behavior
+
+o Normal language/sing-song speech is maintained
+Management of ASD
+Psychological Interventions
+© Aim to develop socially acceptable behavior
+¢ Aim to | address odd behavioral symptoms
+Applied Behaviour Analysis
+¢ Targets social, communication, and behavioral skills.
+¢ Goal is to promote desired behaviors and | undesired behaviors.
+¢ Focuses on improving adaptive skills
+SPECIFIC LEARNING DISORDERS 00:21:23
+¢ Knownas Developmental Learning Disorder in ICD-11 FMGE 2025
+Clinical Features
+¢ Child appears normal but struggles with learning
+¢ Classified as aneurodevelopmental disorder, not a behavioral tantrum
+¢ Persistent difficulty in learning academic skills inconsistent with the child's intellectual ability
+Types
+Dyslexia
+¢ Inability to read properly (e.g., confusing 'b' and'd' or '6' and '9')
+¢ Difficulty recognizing words
+¢ Slow, inaccurate reading with poor comprehension
+¢ Difficulties with spelling
+
+Page 86
+
+## Page 87
+Child Psychiatry
+
+Dysgraphia
+¢ Also knownas Specific Spelling Disorder
+¢ Poor writing skills and spelling errors
+¢ Errors ingrammar and punctuation
+¢ Poor handwriting (words may appear misaligned)
+Dyscalculalia
+¢ Difficulty recognizing mathematical signs (addition vs. multiplication)
+¢ Difficulty learning numerals
+¢ Slowand inaccurate calculations
+Mixed Disorder of Scholastic Skills
+¢ Acombination of two or more of the above types
+INTELLECTUAL DISABILITY 00:23:55
+¢ DSM-5: Intellectual Disability
+¢ ICD-11: Disorder of Intellectual Development
+¢ Previous term: Mental Retardation
+Definition
+¢ Significant limitations in:
+
+o Intellectual Functioning: Problems with reasoning, learning, and problem-solving
+
+o Adaptive Behavior: Deficits in conceptual, practical, social, and self-care skills
+¢ Onset: Symptoms must develop before 18 years of age
+IQ
+¢ Intelligent quotient
+¢ FormulalQ= Mental age/Chronological age x 100
+TQ Ranges
+© Normal: 90-109
+¢ Borderline: 70-89
+¢ Intellectual Disability: <70
+Severity Levels Based on IQ
+¢ Mild: 50-69
+¢ Moderate: 35-49
+¢ Severe: 20-34
+¢ Profound: <20
+DSM 5 Determination
+© Severity is determined by adaptive functioning rather than IQ scores alone
+¢ Levels of support required:
+
+o Mild/Moderate: Less support needed
+
+o Severe/Profound: Higher degree of support required
+
+Page 87
+
+## Page 88
+Child Psychiatry
+Etiology
+Genetic Factors
+© Most common genetic cause: Down Syndrome (Trisomy 21)
+© 2” most commongenetic cause: Fragile X Syndrome
+* Most common single-gene cause: Fragile X Syndrome
+Other Causes
+¢ Prenatal: Maternal infections or substance use (e.g., alcohol)
+¢ Perinatal: Birth trauma
+¢ Postnatal: Infections like Encephalitis
+Management
+¢ Thecondition cannot be cured
+¢ Psychosocial Interventions:
+o Behavior therapy for maladaptive behaviors (aggression, self-injury, hyperactivity)
+o Contingency Management:
+~ Rewarding desired behaviors (e.g., chocolates, praise)
+— Punishing undesired behaviors (non-harsh punishment)
+o Pharmacotherapy (Symptomatic):
+— Aggression/Lrritability/Self-injury: Antipsychotics (Risperidone, Aripiprazole)
+— Depression/Anxiety: SSRIs
+TOURETTE SYNDROME
+¢ Aneurodevelopmental disorder characterized by:
+o Multiple motor tics (e.g., shrugging, eye blinking)
+o Atleast one vocal tic
+¢ Onset: Symptoms must appear before 18 years of age
+¢ Clinical Example (Movie: Hichki): Character exhibits multiple motor and vocal tics
+Management
+¢ Psychotherapy: Habit Reversal Therapy (HRT)
+¢ Pharmacotherapy:
+o First-line: Clonidine, Guanfacine (due to fewer side effects).
+¢ FDA-approved
+© Haloperidol
+o Pimozide (1" generation antipsychotics; carries the risk of EPS)
+DISRUPTIVE DISORDERS OF CHILD 0:29:27
+Oppositional Defient Disorders FMGE 2020,
+¢ Patternof negativistic, disobedient, and hostile behavior toward authority figures INICET 2025,
+(parents, teachers) Nestine 2028
+¢ Features: Refusal to obey, hostility
+¢ Nophysical aggression or destruction of property
+Page 88
+
+## Page 89
+Child Psychiatry
+
+Management
+© CBTand family interventions
+Conduct Disorder
+¢ More severe pattern of behavior violating the rights of others
+¢ Features: Physical aggression, bullying, threatening harm, harming animals, property destruction (school/home),
+
+and stealing
+© Outcome— May progress to Antisocial Personality Disorder in adulthood
+Management
+¢ CBT (preferred); Risperidone (for aggression)
+Disruptive Mood Deregulation Disorder
+© Categorized under Depressive Disorders in DSM-5
+¢ Characterized by:
+
+o Severe recurrent temper outbursts (verbal or behavioral)
+
+o Outbursts are out of proportion to the stressor or developmental age
+
+o Mood between episodes: Persistently angry or irritable
+
+o Differentiation from Intermittent Explosive Disorder (IED):
+
+— IED: Patient is normal between episodes.
+— DMDD: Moodis dysregulated/irritable even between outbursts.
+
+¢ Management: CBT
+PYQs 00:32:00
+Q. A 13-year-old boy committed murder, of someone and when police were arresting him, he was worried about the
+
+jacket he left behind at the crime scene and not about his arrest by the police. What is the likely diagnosis?
+a. Antisocial personality disorder
+b. Conduct disorder
+c. Oppositional defiant disorder
+d, Adjustment disorder
+Ans: b
+Q. Cannabidiol is not used for?
+a. Dravet syndrome
+b. Tuberous Sclerosis Complex
+c. Lennox-Gastaut syndrome
+d. Rett syndrome
+Ans: d
+
+Page 89
+
+## Page 90
+Child Psychiatry
+Q. Untreated ADHD persisting in childhood increases the risk of development of which of the following in
+adolescence?
+a. Selective mutism
+b. Conduct disorder
+c. Binge eating disorder
+d. Separation anxiety disorder
+Ans: b
+Q. Which of the following selective norepinephrine reuptake inhibitors is used in ADHD?
+a. Methylphenidate
+b. Guanfacine/ Clonidine
+c. Modafinil
+d, Reboxetine
+Ans: d
+Q. A7-year-old child frequently shows anger outbursts that are disproportionate to the situation/developmental
+age and persist over time for 1 year. His mood is irritable most of the time in between episodes, What is the likely
+diagnosis?
+a. Attention Deficit/Hyperactivity Disorder
+b. Conduct disorder
+c. Oppositional Defiant Disorder
+d. Disruptive Mood Dysregulation Disorder
+Ans: d
+Q. Which of the following is not included in the diagnosis of autism spectrum disorder?
+a. Abnormalities in communication
+b. Restricted pattern of behavior and interest
+c. Abnormalities in socializing
+d. Impairment in cognition/ cognitive decline
+Ans: d
+Page 90
+
+## Page 91
+Sleep Disorders
+BASICS 00:00:13
+© Sleep is made up of 2 physiological states:
+o Non-rapid eye movement (N-REM): 1st stage
+o Rapid eye movement (REM)
+NREM (75%) REM (25%)
+¢ Stage 1:N15% ¢ EEG: betaand alpha waves
+« Stage 2: N2 45% (max) ¢ Muscle tone is paralysis: atonia
+© Stage 3 &4:N3 25%
+¢ Beta waves: seen when awake and eyes are open, a high-frequency wave
+¢ Alphawaves: awake, but eyes are closed
+Stages EEG E06 EMG
+Ni Loss of alpha wave —» theta wave (4-7 Hz) Slow eye movements Tonic activity decreases
+N2 Sleep spindles None Low tonic activity
+K-complex
+K-Compiex
+—_—
+ol pe
+——
+Time
+N3 (deep _ Delta waves (slow waves, high amplitude): 3-7 None Low tonic activity
+sleep) Hz
+REM Increased activity similar to the awake state Fast activity Paralysis
+(beta and alpha waves)
+Sawtooth waves
+Awake REM NREM
+EEG Ae eyed AA PY
+EMG aly a Oe a
+Page 91
+
+## Page 92
+Sleep Disorders
+© A: Awake
+¢ B:REM
+¢ C:NREM(N3)
+NREM REM
+Orthodox sleep Paradoxical sleep
+
+Brain activity and Lower than awake Increased, except for muscle tone
+
+physiological activity (paralysis)
+
+Dreams Not remembered Remembered
+
+Penile erection - +
+
+Body movements + -
+
+Disorders ¢ Somnambulism © Narcolepsy
+e Night terror ¢ Night mares
+¢ Bruxism « REMsleep behaviour disorder
+* Somniloquy © Sleep apnea
+¢ Nocturna enuresis
+
+PARASOMNIAS: 00:09:00
+¢ Disorders of partial arousal
+NREM-related Parasomnias:
+¢ Somnambulism/Sleep Walking:
+o Person engage in motor behaviour while unconscious
+o Difficult to awaken, may appear confused if awakened, and may react violently
+o Commonin children, after adolescence usually disappears
+o Treatment: reassurance and BZDs
+¢ Sleep Terrors/Night Terrors:
+o Sudden arousal with fearfulness (may scream, cry, panic symptoms)
+o Appear confused if awakened
+o Unable to recall any dream
+¢ Bruxism/Teeth Grinding:
+o Apersongrinds teeth, making loud sounds
+o May damage enamel
+o Wear an oral appliance, such as amouthguard, to protect teeth
+¢ Somniloquy/Sleep Talking:
+o Aperson talks during sleep
+o Unable to recall in the morning
+REM-related Parasomnias:
+¢ Nightmare Disorder:
+o Sudden arousal with fearfulness
+o Able to recall any dream
+o Behavioral techniques may be used
+Page 92
+
+## Page 93
+Sleep Disorders
+o BZD may also be helpful
+o Prazosin (alpha-1 antagonist)
+¢ Rem Sleep Behavior Disorder:
+o Seeninlewy body dementia
+o Failure of patient to have atonia (paralysis in sleep)
+o DuringREMsleep
+o Leading to the enactment of dreams, like punching, kicking
+o Seems unaware of the environment.
+¢ Narcolepsy:
+© Tetrad of symptoms,
+— Sleep attacks: MC, strong urge of excessive daytime sleepiness
+— Cataplexy: Sudden loss of muscle tone; person may fall, triggered by emotional outbursts
+— Sleep paralysis: person wakes up but is able to move the body
+— Hypnagogic and hypnopompic hallucinations: going to sleep and coming out of sleep, respectively
+o Reduced REM latency
+o Deficiency of hypocretin (orexin) inthe lateral hypothalamus
+o Management:
+— Regimen of forced naps at regular intervals
+~ Wake-promoting agents:
+* Modafinil
+* Armodafinil
+* Pitolisant (H3 antagonist/inverse agonist)
+* Solriampetol (NDRI)
+— For cataplexy,
+= Antidepressants that increase NE or serotonin
+* SSRI, venlafaxine
+* Sodium oxybate is also effective
+KLEINE LEVIN SYNDROME 00:16:23
+¢ Episodes of,
+o Hypersomnia
+o Hyperphagia
+o Hypersexuality
+o Disinhibition (e.g., aggression)
+¢ Inbetween episodes, the patient is asymptomatic
+IMPORTANT CONDITIONS RELATED WITH INSOMNIAS
+Restless Leg Syndrome:
+¢ Irresistible urge to overleg at rest or trying to fall asleep
+¢ Uncomfortable sensations in the legs, such as an insect crawling
+¢ Rx: Gabapentin (DOC), dopamine agonist: pramipexole, ropinirole, rotigotine
+Periodic Limb Movement Disorder:
+¢ Sudden contraction of groups of muscle (usually leg) while sleeping
+¢ Canlead to brief arousal fromsleep
+¢ Treatment: BZD
+Page 93
+
+## Page 94
+Sexual Disorders
+14. SEXUAL DISORDERS
+
+Phases Of Sexual Response Cycle 00:00:09
+¢ Mnemonic: DOER
+D - Desire Phase
+e Includes sexual urges
+* Sexual wishes
+¢ Desire to engage in sexual activity
+E - Excitement Phase / Arousal Phase
+¢ Subjective feeling of sexual pleasure
+« Accompanied by physiological changes:
+
+o Increase inheart rate
+
+o Increase inblood pressure
+
+o Increase inrespiratory rate
+¢ Inmales
+
+o Penile erection occurs
+
+o Remember: E for erection, E for excitement
+
+o Erectile dysfunction in males is a disorder of the excitement phase
+« Infemales
+
+© Vaginal lubrication occurs
+O - Orgasm Phase
+© Smallest stage
+¢ Lasts for 3-15 seconds
+¢ Stage of peak sexual pleasure
+¢ Inmales
+
+o Ejaculation/discharge of semen
+¢ Infemales
+
+o Involuntary contraction of lower one-third of vagina
+
+o Contraction of uterus
+¢ Premature ejaculation &anorganism are the problems of the orgasm phase
+R - Resolution Phase
+¢ Body goes back to resting stage
+¢ Allphysiological changes return to normal
+e Lasts for around 10-15 minutes
+Male Erectile Disorder / Erectile Dysfunction 00:02:00
+¢ Erectionoccurs in the excitement phase; therefore, it isa disorder of excitement phase
+© Difficulty in:
+
+Page 94
+
+## Page 95
+Sexual Disorders
+o Obtaining erection
+o Maintaining erection required for satisfactory intercourse
+Causes
+¢ Psychogenic cause
+¢ Organic cause
+Psychogenic Erectile Dysfunction
+¢ Due to psychological factors like:
+o Anxiety
+o Stress
+o Depression
+© Marital problems
+¢ More common cause of ED
+Organic Erectile Dysfunction
+¢ Due to medical causes like:
+o Vascular problem
+o Diabetes mellitus
+© Arteriosclerosis
+o Neurological disorder
+¢ More common in older age
+¢ Especially if ageis *50 years
+Difference Between Psychogenic And Organic Ed
+Feature Psychogenic ED Organic ED
+Cause Psychological factors Medical / anatomical cause
+Early morning erection Present Absent
+Nocturnal erection Present Absent / abnormal
+Nocturnal penile tumescence Normal Abnormal
+Penile plethysmography Normal Abnormal
+Common age group More common overall More common in age >50 years
+Treatment
+¢ Pharmacological
+¢ Non-pharmacological
+Pharmacological Treatment
+PDE-5 inhibitors
+¢ Nitric oxide enhancers
+Page 95
+
+## Page 96
+Sexual Disorders
+
+¢ Facilitate blood flow into penis
+e Enhanceerection
+e Examples
+
+© Sildenafil
+
+o Vardenafil
+
+o Ranolafil
+
+© Tadalafil- one of the longer-acting drugs
+* Contraindication
+
+o Should not be used alongwith organic nitrates
+
+o Cancause fall in blood pressure
+Non-Pharmacological Treatment
+Dual Sex Therapy / Sex Therapy
+¢ Givenby Masters and Johnson
+© Couple is treated, not just the patient
+¢ Effective for other sexual disorders also
+Sensate Focus Exercises
+e Used especially for erectile dysfunction
+¢ Non-genital sensate focus
+
+o Partner stimulates non-genital body parts
+
+o Parts other than Genitals & Breasts
+¢ Genital sensate focus
+
+o Focus on: Genitals & Breasts
+Premature Ejaculation 00:05:35
+e Ejaculation occurs prematurely
+¢ Since ejaculation occurs in orgasm phase, it is a disorder of orgasm phase
+Definition
+* Persistent or recurrent ejaculation before vaginal penetration or immediately after vaginal penetration
+Dsm-5 Point
+¢ Ejaculation within <1 minute of vaginal penetration = premature ejaculation
+© Severe premature ejaculation = ejaculation within <15 seconds
+Cause
+e Usually psychogenic
+Treatment
+Behaviour Therapies
+© Squeeze technique
+
+o Givenby Masters and Johnson
+
+o When ejaculation is about to occur:
+
+— Male partner himself or partner
+Page 96
+
+## Page 97
+Sexual Disorders
+— Squeezes the coronal ridge of the glans
+o Results in the inhibition of ejaculation
+o Raises the threshold of penile excitability
+¢ Stop-start technique
+o Givenby Semans
+o Whenejaculation is about to occur:
+— Stop sexual activity for some time
+— Restart after excitement decreases
+o Increases the threshold of penile excitement
+Drugs
+e SSRIs
+o Used because they delay ejaculation
+o Example: Paroxetine
+Important Information
+¢ Nymphomania- Excessive sexual desire in females
+¢ Satyriasi- Excessive sexual desire in males
+Disorders Of Sexual Preferences 00:07:39
+e Also knownas:
+o Paraphilias
+o Sexual perversions
+© Sexual stimuli or act deviates from normal sexual behavior
+¢ Necessary for some people to experience orgasim or arousal
+Types Of Paraphilias
+Fetishism
+¢ Sexual arousal by objects intimately associated with human body
+¢ Examples:
+o Gloves
+o Shoes
+o Non-genital body parts
+Partialism
+¢ Sexual arousal from non-genital body parts
+Transvestism / Eonism
+¢ Sexual arousal by dressing in opposite gender clothes
+Frotteurism
+¢ Sexual arousal by touching or rubbing against non-consenting person in public
+Exhibitionism
+¢ Sexual arousal by exposing / exhibiting genitals to:
+Page 97
+
+## Page 98
+Sexual Disorders
+o Strangers
+o Unsuspecting persons
+Voyeurism
+¢ Sexual arousal by observing people:
+o Undressing themselves
+o Engaged in sexual activity
+o Engaged in intimate behaviour
+¢ Also knownas:
+o Peeping Tom
+© Scopophilia
+Pedophilia
+¢ Sexual urges towards children 13 years of age or less
+Masochism
+¢ Sexual arousal by suffering on oneself
+¢ Example:
+o Being humiliated
+o Beaten
+o Bound
+Sadism
+¢ Sexual arousal by physical or psychological suffering on the other person
+Gender Identity Disorder 00:09:49
+¢ InDSM-5— Gender dysphoria
+¢ InICD-11— Gender incongruence
+Gender Identity
+* Sense one has of beingamale or female
+e Usually corresponds to person's anatomical sex
+Gender Identity Disorder Of Childhood
+¢ Marked incongruence between:
+o Expressed gender
+o Assigned gender
+Example
+¢ Child bornas male but feels that he is female
+Features
+¢ Occurs in prepubertal children
+¢ Strong desire to be of other gender
+¢ Preference for cross-dressing
+Page 98
+
+## Page 99
+Sexual Disorders
+¢ Preference for toys or games of other gender
+* May dislike one's own sexual anatomy
+Transsexualism
+© Trans = opposite
+¢ Person desires to live and be accepted as a member of the opposite gender
+* Accompanied by discomfort or inappropriateness of one's anatomical sex
+Example
+¢ Anatomically female but wants to live and be accepted as male
+Features
+¢ Usually develops in Adolescence or Adulthood
+¢ Patient may want:
+o Hormonal treatment
+o Surgery
+¢ Wants body to become as close as possible to desired gender
+¢ Transsexual identity should be present for at least 2 years
+Common Expressions
+¢ “Tamaman trapped in the body of a female”
+¢ “Tama female trapped in the body of amale”
+Treatment
+¢ Bring the personas close as possible to the desired gender
+HORMONAL THERAPY SURGICAL TREATMENT
+
+If a female wants to live as amale ¢ Gender affirming surgery
+
+¢ Testosterone therapy ¢ Earlier known as sex reassignment surgery
+
+* Increase in muscle mass
+
+¢ Cessation of menses If amale wants to live as a female
+
+¢ Voice becomes deeper ¢ Breast may be added
+
+¢ Penis may be removed
+
+If amale wants to live as a female
+
+¢ Estrogen+ progesterone If a female wants to live asamale
+
+¢ Testosterone blockers ¢ The breast may be removed
+
+¢ Breast growth ¢ Afalse penis may be created
+
+¢ Erection decreases © Hormonal treatment is also given during surgeries
+Transsexualism Vs Transvestism
+
+Feature Transsexualism Transvestism
+Core issue Wants to live as opposite Gets sexual arousal by wearing opposite
+gender gender clothes
+Page 99
+
+## Page 100
+Sexual Disorders
+
+Purpose of opposite gender = Identity-related Arousal / orgasm-related
+
+clothing
+MCQs 00:13:40
+Q. An EEG recording was done in arresting, normal awake patient, and the patient was asked to close their eyes for
+
+some time. On opening the eye, which wave is likely to decrease?
+a. Alpha
+b. Beta
+c. Delta
+d. Theta
+Ans: a
+Q. Which of the following sleep stage is represented in the image?
+a. NREM1
+b. NREM2 EEG awe mye | AAAI
+c.NREM3 emg xu fy eat
+d.REM
+£06 Ar I~ a~a
+Ans: d
+Q. Not true about Somnambulism?
+a. Disorder of sleep arousal
+b. Also known as sleepwalking
+c. Consciousness is preserved
+d. Low-level motor skill is present
+Ans: ¢
+Q. Match the following?
+Column A Column B
+
+a. Frotteurism Sexual gratification by pain
+
+b. Eonism Rubbing of private parts
+
+c. Necrophilia Wearing clothes of the opposite sex
+
+d. Algolagnia Sexual intercourse with a dead body
+a.al,b3,c4,d2
+b.a2,b4,c3, dt
+c.a4,b2,c3,d1
+d.a2,b3,c4, di
+
+Page 100
+
+## Page 101
+Sexual Disorders
+Ans: d
+Q. Excessive sexual desire in male is known as?
+a. Nymphomania
+b. Satyriasis
+c. Fetishism
+d. Voyeurism
+Ans: b
+Q. A patient presents with his wife in the psychiatry clinic due to marital discord, with a clinical history suggestive
+of premature ejaculation. Which of the following non-pharmacological methods is useful for the couple?
+a. Squeeze technique
+b. Sensate focus technique
+c. Cognitive behavior therapy
+d. Exposure and response prevention
+Ans: a
+Q. A 30-year-old male need to be dressed in female undergarment and high heels to feel aroused and have
+intercourse witha female. He denies any attraction towards male. What is the likely diagnosis?
+a. Gender dysphoria
+b. Transvestic fetishism
+c. Homosexuality
+d. Testicular feminization
+Ans: b
+Page 101
+
+## Page 102
+Eating Disorders
+ANOREXIA NERVOSA 00:00:09
+¢ Females> males (10:1)
+© Most common age of onset: 14-18 years
+o Young adolescent females
+Clinical Feature:
+¢ Restriction of energy intake results in significantly lower weight than normal
+o Inadults: BMI < 18.5 kg/m?
+o Inchildrenand adolescents: BMI for age under the 5th percentile
+¢ Intense fear of gaining weight or fatness
+¢ Disturbance of body image
+DSM and ICD-11:
+¢ Amenorrhea has beenremoved as anecessary criterion.
+¢ Endocrine changes: LH, FSH, estrogen, and testosterone are decreased
+¢ Prolactinincreased
+¢ Have delayed sexual development
+¢ Adult patients may show decreased interest in sexual activities
+Subtypes
+Restricting Subtype: Binge-eating/purging:
+* Seenin50% of patients ¢ Intake of large amount of food in short adoration, with
+¢ Highly restricted diet associated feeling of lack of self control
+* May do excessive exercises « Compensatory mechanism for excessive calories by:
+© Self-induced vomiting
+o Laxative use
+o Diuretic or emetic
+¢ The most common comorbid psychiatric disorder is depression
+Course and Prognosis:
+¢ High mortality rate: as high as any psychiatric illness
+¢ Most deaths: medical complications of low weight and malnutrition
+¢ Suicide is another cause of death (1in5)
+¢ Therateis higher in the binge-eating/purging type
+Page 102
+
+## Page 103
+Eating Disorders
+Treatment:
+¢ Patients are often secretive, deny their symptoms, and resist treatment
+¢ Hospitalization may be required
+© Torestore patients’ nutritional status and manage complications like dehydration and electrolyte (decreased
+Na,K,Cl),
+o Patients who are 20% below normal weight for height (long-term psychiatric hospitalizations required for
+patients who are 30% below normal weight for height)
+¢ Nutritional rehabilitation and weight restoration:
+o Primary treatment goal
+o Calorie intake of 1500-1800 kcal/day (divided into meals) and gradually increased to 3500-4000 kcal/day
+¢ Noweight gain after one week of calorie intake initiation:
+o Monitor patients for 2 hours after each meal (to prevent self-induced vomiting)
+¢ Refeeding syndrome:
+o Because the patient is on calorie restriction and now that it has been restored, thiamine deficiency occurs, a
+decrease in phosphate, potassium, and magnesium, and can present with cardiac arrhythmias
+¢ Cognitive behavioural therapy (CBT)
+o Praise the patient for healthy eating habits
+o Restriction of self-induced vomiting
+¢ SSRI: patient may benefit
+© Antipsychotics: olanzapine
+o Shown promise in promoting weight gain
+o Reducing distressing psychological symptoms
+BULIMIA NERVOSA: 00:07:35
+e Females> Males (10:1)
+¢ The most common age of onset is late adolescence - young adulthood
+Clinical Features:
+¢ Episodes of binge eating combined with inappropriate ways of preventing weight gain
+¢ Alarge amount of food is consumed ina shorter duration
+¢ Withanassociated feeling of lack of control during binge episodes
+¢ Compensatory behaviors to prevent weight gain include
+o Purging behaviours like self-induced vomiting, laxatives, diuretics, and emetics
+o Excessive exercise, fasting
+¢ Atleast 1 episode/week for 3 months
+¢ May also have fear of gaining weight or desire to lose weight
+¢ Differentiate from anorexia nervosa
+o Weight: normal or increased in Bulimia nervosa
+o Weight is decreased in anorexianervosa
+¢ Mostly are sexually active, compared to anorexia nervosa who are not interested in sexual activities
+¢ Some patients may have menstrual irregularities
+Features Secondary to Purging,
+¢ Enamel erosion and dental caries
+¢ Swollen parotid and salivary glands
+Page 103
+
+## Page 104
+Eating Disorders
+Russell's sign: callus on knuckles se ee ||
+¢ Hypokalemia, hypochloremia, hyponatremia: metabolic alkalosis oc —s
+Rarely is there agastric and esophageal tear during forceful vomiting Be
+t
+Treatment: Russell
+¢ Usually outpatient
+« Psychotherapy: CBT is the Ist line treatment
+¢ Pharmacotherapy:
+o SSRI: fluoxetine
+o Bupropion is C/I due to increased risk of seizures
+BINGE EATING DISORDER: 00:11:43
+¢ Most common eating disorder
+¢ Females> males (1.75:1)
+¢ Episodes of binge eating, but there is no compensatory behavior
+© Thereisa sense of lack of self-control
+© Weight oftenis in the overweight/obese range: BMI increased
+Treatment
+© CBTis first-line
+¢ SSRI may be used
+¢ Lisdexamphetamine is approved by FDA for short-term treatment of bed (decreasing weight and binge
+episodes)
+Lifetime prevalence Bulimia nervosa Anorexia nervosa
+Female 2% 14%
+Male 0.6% 0.2%
+SCOFF QUESTIONNAIRE: 00:13:23
+© Screening tool for eating disorder
+o Si Doyou make yourself sick because you feel uncomfortably full?
+o C:Doyouworry that you lost control over how much you eat?
+o O:lost> one stone (14 Ib / 6.35 kg) in 3 months?
+o F: Doyou believe yourself to be fat when others say you are too thin?
+o F: Does food dominate your life?
+¢ For diagnosis: if answer to 2 or more is yes
+SUMMARY
+Anorexia nervosa Bulimia nervosa Binge eating disorder
+Avoidance + - -
+Binge eating + + +
+Compensation + + -
+Weight/BMI Decreased Normal/Increased Very high
+Page 104
+
+## Page 105
+Personality Disorders
+PERSONALITY DISORDERS 00:00:08
+¢ How an individual deals with day-to-day situations
+¢ Personality usually remains stable over time (e.g., 10-15 years)
+¢ Definition
+o Enduring patterns of behavior & inner experiences that deviate significantly from the individual's cultural
+standards lead to clinically significant distress or impairment in functioning.
+¢ Onset: Typically occurs during adolescence or early adulthood
+¢ Symptoms remain stable through time
+¢ Some personality disorders (e.g., Antisocial, Borderline) tend to become less evident with age or remit with age
+¢ Maturation occurs by 40 years, resolution of abnormal patterns of behaviour
+Classification
+Cluster A Cluster B Cluster C
+¢ Paranoid Personality Disorder ¢ Antisocial PD ¢ Avoidant PD
+© Schizoid PD ¢ Borderline PD ¢ Dependent PD
+* Schizotypal PD ¢ Histriconic PD * Obsessive compulsive PD
+¢ Narcissistic PD
+* Characteristic: weird (ODD/ * Characteristic: Wild ¢ Characteristic: Worried
+eccentric behaviour) (Dramatic/ Impulsive) (Anxious/ fearful)
+Cluster A
+Paranoid ¢ Nodelusions or hallucinations (if present, consider psychotic disorders)
+Personality ¢ Long-standing suspiciousness
+Disorder ¢ Distrust of others; belief that people have ulterior motives even for neutral events.
+¢ Tendency to bear grudges.
+Schizoid « Long pattern of social withdrawal
+Personality ¢ Appears emotionally cold
+Disorder ¢ Indifferent to both praise and criticism
+© Preference for solitary activities over group activities
+¢ Lackof close friends and little interest in sexual activities
+Schizotypal ¢ Social difficulties and eccentric behavior.
+Personality © Odd beliefs (e.g., magical thinking, superstition, 6th sense, black magic, telepathy).
+Disorder ¢ Over-elaborate or vague speech
+¢ May experience illusions or ideas of reference (not reaching the level of delusions)
+¢ Highest risk for developing Schizophrenia compared to other Cluster A disorders
+¢ ICD-11Classifies Schizotypal as a Psychotic Disorder, not aPersonality Disorder
+Page 105
+
+## Page 106
+Personality Disorders
+Management
+¢ Mainstay: Psychotherapy (Individual).
+¢ Therapist should be straightforward in dealing with patients
+Cluster B
+Antisocial « Aka Dissocial personality disorder
+Personality « Disregard for the rights of others (often violates them)
+Disorder Engagement in unlawful activities (theft, lying, conning).
+¢ High irritability and aggressiveness (physical fights/assaults)
+¢ Lack of guilt or remorse for actions
+¢ More common inmales
+¢ Diagnosis requires the individual to be at least 18 years old
+¢ Evidence of Conduct Disorder must be present before age 15
+¢ Frequently associated with Substance Use Disorders
+Borderline ¢ More commonin females
+Personality ¢ Unstable interpersonal relationships (rapidly shifting from idealization to devaluation)
+Disorder ¢ Identity disturbance (unstable self-image; shifts in goals, values, or sexual identity)
+¢ Impulsivity in self-damaging areas (reckless driving, spending, substance use)
+¢ Recurrent suicidal behavior, gestures, or threats.
+o Physical signs: Multiple intentional cut marks or wrist slashing
+¢ Unstable mood and sudden anger outbursts
+¢ Chronic feelings of emptiness
+¢ Frequent states of crisis and potential "micro-psychotic" episodes (short-lived/fleeting)
+¢ Defence mechanism of Splitting (all or none/black or white) is often seen
+Management
+¢ TOC: Dialectical Behavior Therapy (DBT) by Marsha Linehan
+© Other therapies
+o Mentalization-based therapy
+o Transference-focused psychotherapy.
+Histrionic ¢ Key feature: Attention-seeking behavior.
+Personality ¢ Desire to be the center of attention.
+Disorder ¢ Exaggerated/dramatic expression of emotions.
+¢ Uses physical appearance to draw attention.
+¢ Inappropriately sexually seductive or flirtatious behavior
+Narcissistic ¢ Heightened sense of self-importance
+Personality ¢ Expects special treatment despite modest achievements
+Disorder ¢ Preoccupied with fantasies of unlimited power or success
+¢ Requires excessive admiration (“buttering up")
+¢ Exploitative toward others (juniors/colleagues) and lacks empathy
+Page 106
+
+## Page 107
+Personality Disorders
+Cluster C
+Anxious /Avoidant ¢ Extremely sensitive to rejection.
+Personality Disorder Avoids public speaking or sharing opinions due to fear of criticism/rejection
+© Unwilling to get involved with people unless certain of being liked.
+¢ Views self as socially inept or inferior
+Dependent Personality Relies on others for everyday decisions (e.g., what to eat/wear)
+Disorder ¢ Requires constant advice and reassurance
+¢ Needs others to assume responsibility for major areas of life
+¢ Difficulty expressing disagreement due to fear of losing support
+Lacks confidence to initiate new tasks
+Obsessive -compulsive * Noactual obsessions or compulsions (unlike OCD)
+Disorder ¢ The patient does not think their behavior is wrong (unlike OCD, which is ego-
+dystonic)
+¢ Preoccupied with rules, details, and organization
+¢ Perfectionism that interferes with task completion or causes significant
+delays
+¢ Rigid, stubborn, and inflexible
+¢ Excessive devotion to work at the expense of leisure and friendships
+© Marked frugality (reluctance to spend money)
+Important Information
+e ICD-11Update:
+o Older classifications of personality disorders are removed
+© Personality Disorder is now classified by severity into Mild, Moderate, and Severe
+Other Classification
+Type A Personality
+¢ Competitive, ambitious, and impatient.
+© Sense of "time urgency" and potential hostility.
+¢ Health Risk: 2-fold risk of Myocardial Infarction and CAD-related mortality.
+Type B Personality
+¢ Easy-going, relaxed, and non-competitive
+¢ Focused on enjoyment rather than winning
+Type D Personality
+© Characterized by “Negative Affectivity" (tendency for negative emotions) and “Social Inhibition" (not
+expressing emotions).
+¢ Health Risk: Increased risk of Coronary Heart Disease.
+Page 107
+
+## Page 108
+Personality Disorders
+
+MCQs 00:16:02
+
+Q. A young girl with anorexia nervosa is on treatment. Even after giving adequate food according to the
+recommended diet plan for last 1 week, there is no gain of weight. What is the next step in management?
+
+A. Increase fluid intake
+
+B. Increase the dose of anxiolytics
+
+C. Increase calories intake from 1500 kcal to 200 kcal per day
+
+D. Observe the patient for 2 hours after each meal
+
+Ans: D
+
+Q. A young female reports episodes of binge eating followed by self- Induced vomiting. She is most likely to have
+which of the following acid- base disturbances?
+
+A. Respiratory acidosis
+
+B. Respiratory alkalosis
+
+C. Metabolic acidosis
+
+D. Metabolic alkalosis
+
+Ans: D
+
+Q. A mother is complaining about her young daughter that she is having a peculiar behavior towards for few months.
+She eats a lot of burgers in one go and then she vomits them out. He BML is 27. What is the most likely diagnosis?
+
+A. Anorexianervosa
+
+B. Bulimia nervosa
+
+C.Pica
+
+D. Binge eating disorder
+
+Ans: B
+
+Q. A friend of patient Mr. K reports that Mr. K is very much obsessed with his schedule and overly focused on rules
+and details. He is rigid about perfection. He keeps on managing everything systematically. He has been doing this
+since his adolescence. Mr. K doesn't agree with his friend, and he is not ready to seek any therapy. What is the
+possible diagnosis?
+
+A. Narcissistic PD
+
+B. Dependent PD
+
+C. Obsessive compulsive PD
+
+D. Paranoid PD
+
+Ans: C
+
+Q.A 16-year-old female patient was referred to psychiatrist by physician for having irresistible urges (cravings) to
+eat, excessive eating followed by episodes of self-induced vomiting. She was also using appetite suppressant
+drugs. What is the likely diagnosis?
+
+A. Anorexia nervosa
+
+B.Bulimia nervosa
+
+C. Atypical depression
+
+D. Binge eating disorder
+
+Ans: B
+
+Page 108
+
+## Page 109
+Personality Disorders
+
+Q. A person who is shy and prefers social isolation, appears emotionally cold. No hallucinations and delusions seen.
+What is the possible diagnosis?
+
+A. Paranoid PD
+
+B. Schizoid PD
+
+C. Antisocial PD
+
+D. Emotionally Unstable PD
+
+Ans: B
+
+QA 24-year-old male presented for evaluation. He appears very calm and charming. He behaves well in front of the
+psychiatrist, however, often gets into fights with friends, bunk classes, and breaks traffic rules. He is also
+involved in multiple police cases. What is the likely diagnosis?
+
+A. Narcissistic PD
+
+B. Paranoid PD
+
+C. Schizoid PD
+
+D. Antisocial PD
+
+Ans: D
+
+Q. A 25-year-old male brought by the parents with the complains that he has peculiar interests in telepathy, 6th
+sense and visits social groups indulged in similar interest. His behavior appears odd and has limited social
+interactions. These are present since early adolescence. On examination his speech is vague, ideas of reference
+present. Likely diagnosis?
+
+A. Schizophrenia
+
+B. Schizotypal personality disorder
+
+C. Borderline personality disorder
+
+D. Paranoid personality disorder
+
+Ans: B
+
+Page 109
+
+## Page 110
+Psychology
+2. PSYCHOLOGY
+SIGMUND FREUD 00:00:30
+¢ Tried to understand the mind
+© Gave many theories related to the mind wa.
+¢ Coined the term psychoanalysis y
+o Psyche =mind ‘ ¢
+o Analysis = analysis of mind V
+¢ Said childhood experiences and the unconscious mind impact us
+Also leads to certain psychiatric disorders
+¢ Knownas the father of psychoanalysis
+PHENOMENA BETWEEN PATIENT AND THERAPIST 00:00:36
+Transference
+e Feeling of the patient towards the therapist
+° Maybe
+o Unconscious
+— The personis not aware that these feelings have developed
+o Conscious
+— The personis aware that these feelings have developed
+Usually based on some past relationship with a significant figure in the patient's life
+Positive transference Negative transference
+Example Example
+* A 30-year-old female says to a 50-year-old ¢ Another patient says to the therapist:
+therapist: © “Youare very mean"
+o “Youare very kind" o “Youare very rude”
+o “Youare very loving" o “Just like my stepfather"
+o “Just like my father" o “Iwill never see your face again"
+o “Llove coming to your clinic”
+© Important point
+o The development of transference is not bad
+o Itcanbeusedintherapy
+Countertransference
+e Feeling of the therapist towards the patient
+e Maybe
+o Conscious
+o Unconscious
+Page 110
+
+## Page 111
+Psychology
+o Positive
+o Negative
+MODELS OF MIND GIVEN BY SIGMUND FREUD
+Topographical Model Of Mind
+¢ Mindis divided into 3 parts
+o Conscious
+o Preconscious
+o Unconscious
+Conscious mind © Content of which we are aware
+« Examples:
+o What is happening around you
+o What you did yesterday
+Preconscious mind ¢ Content right now not in awareness
+¢ But it canbe brought to awareness by focused attention
+« Example:
+o If asked what you were doing exactly one year back at the same time, you may not
+know immediately
+o But by going step by step, you may be able to remember
+Unconscious mind ¢ Content of which we are not aware
+e Example:
+o Indissociative/conversion-related symptoms, the person is not aware that the
+mind is producing symptoms
+Techniques to understanding the unconscious mind
+Free association ¢ Freudasked the client to:
+o Liedownon the couch
+o Hewould look the other way
+o Keep saying whatever is coming to mind
+© Without any filter
+¢ Hewould make notes
+¢ By this, he tried to understand unconscious content
+Dream analysis ¢ Freud analyzed dreams
+¢ In The Interpretation of Dreams, he said:
+o Dreamis the royal road to unconsciousness
+Slip of tongue / « Sometimes a person mistakenly says something
+Parapraxis « Itmay not bea simple mistake
+¢ Itmay convey important information about the unconscious mind
+¢ This may reflect unconscious content
+Page 111
+
+## Page 112
+Psychology
+Structural Theory Of Mind
+© Mnemonic Consious /s
+o S$forstructural Preconscious |
+o S for superego Un consious
+© Mind divided into
+o Id
+o Ego
+o Superego
+Id ¢ Consists of instinctive drives
+¢ Like animal
+¢ Based onthe pleasure principle
+© Operates under primary process
+¢ Lacks the capacity to delay urges
+¢ Wants immediate gratification
+¢ Located in the unconscious mind
+Ego ¢ Executive organ of the psyche/mind
+¢ Works on the reality principle
+¢ Creates balance between the id, superego, and the real world
+¢ Spans across
+o Conscious
+o Preconscious
+o Unconscious
+¢ Uses defense mechanisms
+o Tohandle stress
+o The majority of defense mechanisms lie in the unconscious mind
+Superego ¢ Moral compass
+¢ Insists on socially acceptable behaviour
+¢ Begins to develop at 5-6 years of age
+¢ Develops after the resolution of the Oedipus complex
+¢ Mostly in the unconscious mind
+¢ Some component in the conscious mind also
+Example of a structural model of the mind
+¢ Suppose a student has exams coming up
+e Idsays
+o Let'sgoout
+o Let'sparty
+o Let'shave fun
+o Wants immediate gratification
+¢ Superego says
+o Exams are coming
+o Weshould study
+Page 112
+
+## Page 113
+Psychology
+e Egocomes to the rescue
+o Tries to balance the id and the superego
+o Example:
+— Let's study for half a day
+— Then we will go out and have fun
+Defense Mechanisms
+« Used by the ego
+« Prevent the development of excessive anxiety
+* Create abalance between the id and the superego
+¢ The majority are unconscious
+¢ Categories Of Defense Mechanisms
+o Mnemonic: NIMN
+> N= Narcissistic
+— I= Immature
+— N= Neurotic
+— M= Mature
+Narcissistic Defense Mechanisms
+Projection — * Projecting one's owninner conflict/desire onto another person
+e Example:
+o Amanhimself has an extramarital affair
+o But heis convinced that his wife has an extramarital affair
+¢ Seeninpsychotic disorders like schizophrenia
+Denial « Notallowing reality to penetrate in
+e Example:
+o Alady hears on the radio that her husband, a soldier, has died in the war
+o She continues to cookas if nothing has happened
+¢ The mind does not allow news to reach awareness
+Splitting ¢ Black-or-white thinking
+¢ All-or-none thinking
+Immature Defense Mechanisms
+Acting out « Unconscious wishes/impulses are enacted in behaviour
+« Examples:
+o Apersonis very afraid while walking alone at night, but starts whistling or singing
+o Astudent is angry witha friend, but instead of saying it, throws abook at him
+¢ Seeninimpulse control disorders
+Page 113
+
+## Page 114
+Psychology
+Regression ¢ Returning to the earlier stage of development
+« Used to avoid the anxieties/hostilities of the later stage
+« Examples:
+o A10-year-old child who had bladder control starts bedwetting again after the birth of a
+younger sibling
+Neurotic Defense Mechanisms 00:11:00
+Mnemonic
+¢ Wewatched the movie 3 Idiots in 3D in the third row
+* Soremember:
+o 31's
+o 3D's
+o 3R's
+Three I's
+Intellectualization © Using intelligence/intellect to handle painful emotions
+¢ Example:
+o Patient is told he has agrade 4 pancreatic tumor
+o Instead of reacting emotionally, ask:
+~» Histopathology of the pancreas
+— Anatomy of the pancreas
+— Four stages of pancreatic tumor
+Inhibition ¢ Unconsciously limiting an aim and accepting partial fulfilment of desire
+¢ Example:
+o Aperson could not clear the MBBS entrance
+o Becomesaveterinary doctor instead
+Isolation Of Affect * Separating emotions froma stressful event
+¢ Reality is accepted
+« Example:
+o Aman tells his family he has lung cancer
+o Accepts it but without any emotion
+Three D's
+Displacement — © Unconscious shifting of impulses from one object to another
+¢ Example:
+o Husband scolded by boss
+o Shoutsat wife
+o Wifeshoutsatson
+o Sonpunches friend
+© Anger gets displaced downward
+Page 114
+
+## Page 115
+Psychology
+Undoing © Anact done to nullify aprevious act
+« Examples:
+o Whenanegative thought comes, the person says, “touch wood"
+o Aman sexually provoked by seeing awoman outside immediately buys flowers for his wife
+Dissociation ¢ Separation of one or more mental functions from the remaining functions to avoid distress
+« Example:
+o Akidnapped person says it was as if he was floating on the ceiling and watching the event
+happen to him
+Three R's
+Rationalization ¢ Giving arational explanation for his unacceptable behaviour
+« Examples:
+© Inantisocial behaviour a person says:
+— “It is good he has gone"
+— “He deserved to die"
+o Insubstance use disorder:
+~ "I drink alcohol because it kills all germs inmy body"
+¢ Insubstance use disorder, denial may also be seen
+o Example:
+~» Patient says he drinks only alittle
+— Family says one full bottle every day
+Reaction Formation « Unacceptable impulse transformed into its opposite
+« Example:
+o A boy fascinated by porn starts ananti-pornography campaign
+Repression © Anideaor feeling is eliminated from consciousness
+° Aperson cannot access it
+* You forget, and then you forget that you have forgotten it
+¢ Example:
+o Childis abused by the mother, and now has no memory of the abuse
+Mature Defense Mechanisms 00:15:13
+e Mnemonic: ASH
+0 A=3
+o S=2
+o H=1
+Page 115
+
+## Page 116
+Psychology
+Altruism ¢ Using constructive and gratifying service to others
+© May beharmful to self
+¢ Aperson handles their own emotions by doing service for others
+¢ Example:
+© Manjhi, the mountain man
+o Hecouldnot save his wife
+© Could not take her to the hospital at the right time
+o Hespent years building aroad through the mountain
+Anticipation ¢ Anticipating that something bad will happen in the future
+© Planning about it in advance
+¢ Example:
+o Agirl fails the exam
+o While walking home, she keeps thinking: What excuse will I give to mummy and papa?
+Asceticism ¢ Ascetic = monk-like
+¢ Eradicating the pleasurable effects of experience
+« Example:
+© Apersonis so engrossed in of fice work
+o He does not even have time to eat
+Sublimation © Channeling unacceptable impulses into socially acceptable behaviour
+¢ Example:
+o Achildis scolded by their mother
+o He feels very angry
+o Hegoesandscoresacentury for his team
+Suppression « Exception: Suppression is a conscious defense mechanism
+¢ Consciously deciding to postpone attention to an impulse or conflict
+¢ Example:
+o Astudent has studied for many days
+o He consciously decides:
+~ Today Iwill take a break and enjoy my day
+Humor e Using humor/comedy to deal with unpleasant emotions or situations
+¢ Example:
+o Astudent is badly scolded by the examiner in the viva
+o Comes out and narrates the whole event ina funny way
+Defense Mechanisms In Ocd 00:17:24
+¢ Mnemonic: RUDI
+o R=Reaction formation
+o U=Undoing
+o D=Displacement
+o I=Inhibition
+o I= Isolation of affect
+Page 116
+
+## Page 117
+Psychology
+PSYCHOSEXUAL STAGES OF DEVELOPMENT - SIGMUND FREUD 00:17:50
+¢ Freud proposed that all of us pass through 5 stages of psychosexual development
+¢ Sometimes development may get arrested at a particular stage
+¢ Thisis called fixation
+¢ Fixation at one stage may later lead to psychiatric disorders
+¢ These are hypotheses
+Psychosexual Stages Of Development
+Stage Age Main point Fixation may cause
+Oral Birth - 1.5 years Pleasure through the Schizophrenia, substance dependence
+oral cavity
+Anal 1.5 - 3 years Pleasure through OCD, OCPD
+excretion
+Phallic 3 - 5 years Pleasure by genital Hysteria/somatization-related disorders, sexual
+stimulation deviations
+Male child develops:
+Oedipus complex- Attraction towards the mother
+Castration anxiety- fear of castration by the
+father if he finds out the child's attraction
+towards the mother
+Female child develops:
+Electra complex- Attraction towards the father
+Penis envy- Discontent with the female genitalia
+following a fantasy that it resulted from the loss
+of a penis
+Latency 5-6 years to 11-13 Sexually quiescent Superego formation, mastery of skills
+years stage
+Genital 11-13 years - young = Maturation of genital Development of adult sexuality and identity
+adulthood function
+MCQs 00:20:50
+Q. Which of the following is not a defense mechanism?
+a. Regression
+b. Displacement
+c. Rationalization
+d. Replacement
+Ans: d
+Page 117
+
+## Page 118
+Psychology
+
+Q. A patient visiting the psychiatry OPD shows stubbornness and frugality. Fixation in which of the following
+stages is seen?
+a. Oral
+b. Anal
+c. Phallic
+d. latent
+Ans: b
+Q. During therapy, the therapist has mixed conscious and unconscious feelings towards the patient, regardless of
+the patient. Therapist keeps his own unmet needs towards the patient. This is known as?
+a. Transference
+b. Terapeutic alliance
+c. Countertransference
+d. Dissociation
+Ans: ¢
+Q. Allof the following are correct about the structural theory of mind except:
+a. Idworks on the pleasure principle
+b, Egouses defense mechanisms to relieve anxiety
+c. Superego is the moral compass
+d. Superego is present at birth and is in unconscious mind
+Ans: ¢
+
+Page 118
+
+## Page 119
+Forensic Psychiatry and Miscellaneous Topics
+MENTAL HEALTH CARE ACT 2017
+¢ Newlegislation dealing with the treatment and rights of patients with mental illness
+¢ Introduced the term "Mental Health Establishment" for hospitals where patients are treated
+Capacity
+¢ Assess the ability to make mental health care and treatment decisions
+¢ Assessment criteria:
+o Patient understands the information relevant to deciding on treatment or admission
+o Patient understands the consequences of the decision (or lack thereof)
+o Patient is able to communicate the decision
+Advance Directive INICET 2021
+© Anyone in India aged 18 and above canwrite one
+¢ Contents:
+o Desired treatment methods for future mental illness
+o Treatment methods to be avoided
+o Appointment of a Nominated Representative (NR)
+¢ Applicability: Active only if the person loses the capacity to make treatment decisions
+Nominated Representative
+¢ Every person can appoint a Nominated Representative.
+¢ If a person loses the capacity to make mental healthcare or treatment decisions, their Nominated
+Representative will help (or will take) in taking decisions about the treatment of the person
+Admission Types
+Independent Admission
+¢ When the patient himself wants to get admitted and has the capacity to make mental health and treatment
+decisions.
+Supported Admission
+¢ Apersonwho needs admission (Threatened/ Attempted Bodily Harm to himself/to others, or Unable to care for
+himself, leading to risk of harm to himself)
+¢ However, they have lost the capacity to make mental healthcare or treatment decisions, hence need a high level
+of support froma nominated representative who gives consent for admission in this case
+¢ Section 89: Admission and treatment with high support needs can be done for up to 30 days (extendable)
+Prohibited Procedures
+¢ Direct ECT: Electroconvulsive therapy without muscle relaxants and anesthesia is banned
+o Modified/Indirect ECT: Must be administered under anesthesia and muscle relaxants
+Page 119
+
+## Page 120
+Forensic Psychiatry and Miscellaneous Topics
+¢ ECT for Minors: Generally prohibited; requires informed consent from guardians and prior permission from the
+Mental Health Review Board.
+¢ Psychosurgery: Restricted; if the psychiatrist recommends, then he needs to obtain informed consent from the
+patient and approval from the Mental Health Review Board.
+Decriminalisation Of Suicide
+Previously punishable under Section 309 of the IPC
+¢ MHCA 2017 assumes a person attempting suicide is under tremendous stress
+¢ Section 309 IPC is now replaced by the Bharatiya Nyaya Sanhita (BNS)
+¢ Thereisno corresponding punishable section for suicide in the BNS
+LITHIUM 00:26:10
+¢ Classified as amood stabilizer FMGE 2022,
+© Studied extensively by John Cade Neet PG 2023
+¢ Itisamonovalent ion/element
+¢ 100% absorbed after oral administration
+© Does not bind to plasma proteins
+¢ Not metabolized in the body; excreted unchanged through the kidneys
+¢ Dosing in Renal Disease: | Kidney function — | Lithium dose to prevent toxicity.
+Therapeutic Range
+¢ Narrow therapeutic range: 0.5 to 1.5 mEq/L
+o Level<0.5— Noeffect
+o Level >1.5 — Signs of toxicity
+© Acute Mania: 1.0 to 1.5 mEq/L
+¢ Maintenance: 0.6 to 1.2 mEq/L
+Antisuicidal Properties
+Lithium possesses anti-suicidal properties
+¢ Other treatments with anti-suicidal properties: Clozapine (Antipsychotic), Ketamine/Esketamine
+(Antidepressant), and ECT
+Side Effects Of Lithium
+Mnemonic: LITHIUM
+¢ L-Loss of hair: Alopecia, acne, psoriasis, rash, and loss of appetite
+¢ I-Increase inLeucocyte count
+« T-Tremors
+o Fine
+o Postural tremors (8-12 Hz frequency)
+o Treatment: Beta-antagonists (e.g., Propranolol)
+¢ H-Hypothyroidism
+o Canalso cause Hyperthyroidism and hyperparathyroidism.
+© Clinical Scenario: Lithium — Hypothyroidism — Leads to rapid cycling bipolar disorder (requires Thyroid
+Function Test)
+¢ I-Increase in Urine output
+o Lithium-induced Diabetes Insipidus
+Page 120
+
+## Page 121
+Forensic Psychiatry and Miscellaneous Topics
+o Treatment: Thiazide and Potassium-sparing diuretics.
+o Interaction: Thiazides | renal clearance of Lithium — ¢ Lithium levels > Toxicity (requires | Lithium dose)
+¢ M- Miscellaneous:
+o Weight gain
+o ECG changes: Benign T-wave flattening or inversion
+o C/Lin Sick Sinus Syndrome (| sinus node activity)
+o Pregnancy: Causes Ebstein's anomaly in the fetus
+o ECTinteraction: Lithium lowers seizure threshold and may produce delirium; discontinue 2 days before ECT
+Initial Workup
+¢ Kidney Function Test (KFT), Thyroid Function Test (TFT), Serum electrolytes, CBC, ECG
+¢ Pregnancy test for females of childbearing age
+Check Ing Lithium Levels
+e T}-1day
+¢ Ptshould be at steady-state lithium dosing- After 5 days of constant dosing
+¢ Blood sample should be taken 12 hrs (+30 mins) after the last dose
+Toxicity
+© The body treats Lithium like Sodium (reabsorbs it during dehydration, vomiting, or diarrhea).
+© Mild to Moderate (1.5-2.0 mEq/L): Vomiting, abdominal pain, ataxia, nystagmus, muscle weakness
+© Moderate to Severe (2.0-2.5 mEq/L): Anorexia, nausea, vomiting, hyperactive deep tendon reflexes, convulsions,
+stupor, coma, circulatory failure
+¢ Severe (»2.5 mEq/L): Generalized convulsions, oliguria, renal failure, death
+Management Of Lithium Toxicity
+¢ First step: Withhold/stop Lithium
+© Correct hydration
+¢ Remove unabsorbed drug using PEG (Polyethylene Glycol) or Sodium Polystyrene Sulfonate
+¢ Activated charcoal has no role
+¢ Hemodialysis: Indicated in severe cases or if concentration >4 mEq/L
+MILSAPERIDONE 00:13:52
+© Approved by the FDA in 2024
+¢ 2" generation antipsychotic (converted into Iloperidone)
+¢ Indications: Schizophreniaand Bipolar I disorder (acute manic or mixed episodes)
+Mechanism Of Action
+¢ D2and5-HT2 antagonist
+© Alpha-1 adrenergic receptor antagonist
+Precautions and Side Effects
+¢ Intraoperative Floppy Iris Syndrome (during cataract surgery)
+¢ Priapism (due to Alpha-1 antagonism)
+© QTc prolongation, Neuroleptic Malignant Syndrome (NMS), leukopenia, agranulocytosis
+¢ Dizziness, somnolence, orthostatic hypotension, weight changes, metabolic effects
+Page 121
+
+## Page 122
+Forensic Psychiatry and Miscellaneous Topics
+SOMATIC TECHNIQUES 00:15:00
+e Non-invasive: ECT, rTMS,tDCS
+¢ Invasive: VNS, Deep Brain Stimulation, Psychosurgery
+Electroconvulsive Therapy
+¢ Uses electrical current to produce seizures/convulsions
+« Always administered as Modified ECT (with anesthesia and muscle relaxant)
+© Anesthetic Agents: Methohexital (most common); others include Thiopental, Etomidate, Ketamine, Alfentanil,
+Propofol
+¢ Muscle Relaxant: Succinylcholine (most common)
+Indications
+¢ Major Depressive Disorder (MDD): Most common; preferred for suicidal risk, stupor, agitation, catatonia, or
+psychotic symptoms
+© Manic Episode: Unresponsive to meds or a dangerous level of exhaustion
+¢ Schizophrenia: Catatonic type, medication resistance, or psychotic symptoms
+© Others: OCD, NMS, intractable seizure disorder, hypopituitarism, "on-off" phenomenon in Parkinson's
+rTMS
+¢ Repetitive Transcranial Magnetic Stimulation
+¢ Rapidly changing magnetic fields to induce small electric currents (eddy currents) in the cortex
+¢ Non-convulsive; no anesthesia required
+© Safer side effect profile; no cognitive/memory impairment
+¢ Common side effect: Scalp pain/discomfort.
+¢ FDA approved for: Depression (after failing one antidepressant) and smoking cessation in adults
++DCS
+¢ Transcranial Direct Current Stimulation
+e Uses
+o Transcranial Direct Current Stimulation FDA-approved "FL100" home brain stimulation device (Cranial
+Electrotherapy Stimulator)
+o Wornlike a headset to stimulate specific brain areas.
+o Indication: Moderate to severe MDD in adults (not treatment-refractory)
+Vagal Nerve Stimulation
+¢ Invasive; involves the left vagal nerve (mostly afferent fibers)
+¢ Pulse generators inthe chest stimulate serotonergic brain areas
+¢ Use: Long-term adjunctive treatment for chronic/recurrent depression (failure of 4+ antidepressants)
+Deep Brain Stimulation
+¢ Electrodes inserted into deeper brain areas
+¢ FDA approved for OCD (targets: Ventral Striatum or Ventral Capsule)
+Page 122
+
+## Page 123
+Forensic Psychiatry and Miscellaneous Topics
+
+PROJECTIVE PERSONALITY TESTS 00:20:33
+Principle
+¢ Patients are given ambiguous/non-specific stimuli. They project inner conflicts onto the stimuli.
+Rorschach Inkblot Test
+¢ Developed by Hermann Rorschach
+© Most frequent projective test
+© Consists of 10 symmetrical inkblot cards
+¢ Interpretation: Patient describes what they see
+
+(e.g., mask, pelvis, dogs) to assess unconscious mind content
+Thematic Apperception Test a iv ee
+© Consists of 20 pictures of individuals in activities 4
+¢ Patient tells ashort story (past, present, and future of the image) Ss - re)
+¢ Assesses personality and the unconscious mind \e @ y
+Bender Gestalt Test i: q
+© Screening tool for organic brain disorders 7
+¢ Patient is shown 9 images and asked to copy them
+¢ Assesses memory, sensory-motor, language,
+
+executive, arithmetic, and visual-spatial functions
+SCALES AND PROGRAMS 00:22:50
+¢ HAM-D: Hamilton Rating Scale for Depression (clinician-rated, requires expertise)
+e BDI: Beck Depression Inventory (patient-rated; used in community settings)
+¢ PANSS: Positive and Negative Syndrome Scale (used for Schizophrenia)
+¢ SPIKES Protocol: Used for breaking bad news
+¢ HEADS Approach: Used for assessing adolescent patients
+¢ Tele MANAS: National Tele Mental Health Program
+
+o Helpline: 14416
+
+o Stands for: Tele Mental Health Assistance and Networking Across States
+
+National Tele-Mental Health Programme
+AWD Tele
+SENS Tele MANAS
+ENTAL HEALTH ASSISTANCE & VETWORKING ACROSS STATES
+Page 123
+
+## Page 124
+Forensic Psychiatry and Miscellaneous Topics
+
+PYQs 00:24:14
+
+Q. A pregnant female diagnosed with bipolar disorder with a previous history of 4 episodes and no episode in the
+past 1 year, well controlled with Lithium 750 mg, is now in the third trimester, came to psychiatry. What is the
+next step in management?
+
+a. Increase lithium dose
+
+b. Decrease the lithium dose
+
+c. Switch to valproate
+
+d. Stop the drug and proceed drug-free
+
+Ans: b
+
+Q. Which of the following ECG changes is most likely to be associated with Lithium therapy?
+
+a. QT prolongation
+
+b. STelevation
+
+c. ST depression
+
+d. Twave inversion
+
+Ans: d
+
+Q.A female patient with bipolar disorder has been on lithium for the last 1 year. Which of the following side effects
+is least likely to occur?
+
+a. Hypothyroidism
+
+b. Tremors
+
+c. Tardive dyskinesia
+
+d. Diabetes insipidus
+
+Ans: ¢
+
+Q. A girl came with a history of schizophrenia to a PHC. Which of the following is a Tel Mental health program
+provided by the government for India to deliver mental health care services via telephone and online application?
+
+a. TeleMANAS
+
+b.U-WIN
+
+c. NIKUSHT
+
+d. NIKSHAY
+
+Ans: a
+
+Q. A patient was on lithium for bipolar disorder now fasting due to religious reasons for 2 days, developed vomiting,
+coarse tremors, and ataxia. Next best line of investigation?
+
+a. Serum Electrolytes
+
+b. Serum Lithium levels
+
+c. EEG
+
+d. MRI Brain
+
+Ans: b
+
+Page 124
+
+## Page 125
+Forensic Psychiatry and Miscellaneous Topics
+Q. What is the term used in MHCA 2017 for a person who makes a decision related to treatment for the patient,
+when the patient himself is not in the right state to make those decisions?
+a. Nominated representative
+b. Advanced directive
+c. Advanced nomination
+d. Nominated directive
+Ans: a
+Page 125
+

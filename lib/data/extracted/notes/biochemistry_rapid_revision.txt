@@ -1,0 +1,5347 @@
+Biochemistry Rapid Revision study notes
+Source pages: 123
+Material: rapid revision
+PDF is not included. Selectable text is preserved; OCR was applied to pages with sparse text.
+
+## Page 1
+PREP XI RR
+S T U D Y   N O T E S
+BIOCHEMISTRY
+9
+VIDEOS
+121
+PAGES
+P R E M I U M   S T U D Y   M A T E R I A L
+PREP XI RR
+APRIL 2026
+
+## Page 2
+INDEX
+Biochemistry
+#
+VIDEO / TOPIC
+PAGE
+RAPID REVISION
+1
+Rapid Revision Part 1
+3 – 13
+2
+Rapid Revision Part 2
+14 – 20
+3
+Rapid Revision Part 3
+21 – 34
+4
+Rapid Revision Part 4
+35 – 50
+5
+ETC and Protein
+51 – 65
+6
+Vitamins
+66 – 79
+7
+Clinical Biochemistry
+80 – 95
+8
+Genetics
+96 – 115
+9
+Graphs, Tests and Miscellaneous Topics
+116 – 123
+Prep Xi RR
+
+## Page 3
+Rapid Revision Part 1
+PATHWAY 00.02.45
+Pathway Site Others
+GLYCOLYSIS Cytoplasm * A process in which a 6C compound called Glucose is split to form 2
+products
+« Products are different in both aerobic and anaerobic cell
+Aerobic Anaerobic
+¢ 2moleculesof pyruvate © 2moleculesof lactate
+© 7ATP ° 2ATP
+¢ Significance- Generates ATP in the absence of oxygen
+TCA CYCLE- Mitochondria ¢ Links glycolysis and the TCA cycle
+Pyruvate
+Dehydrogenase 2 molecules of Pyruvate
+Complex Pyruvate
+dehydrogenase
+Acetyl CoA
+Citric acid
+cycle
+co,
+* Citric acid cycle is the final oxidative pathway, through which every
+fuel in the body gets oxidised as CO,
+GLYCOGEN Cytoplasm  Itincludes
+METABOLISM o Glycogen synthesis
+o Glycogenolysis
+GLUCO- Mitochondria, ¢ Reversal of Glycolysis
+NEOGENESIS Endoplasmic + 2molecules of pyruvate are used to synthesize 1 molecule of Glucose
+Reticulum/ «Pyruvate carboxylase converts Pyruvate to OAA
+Microsomes . QAA diffuses to cytoplasm, and the reversal of glycolysis occurs to
+form Glucose 6 phosphate
+* Glucose 6 phosphatase
+o Itconverts Glucose 6 phosphate to Glucose
+o Endoplasmic Reticulum / Microsomes
+229
+Page 3
+
+## Page 4
+Rapid Revision Part 1
+HMP SHUNT Cytoplasm * Glucose 6 phosphate enters HMP shunt
+« Enzyme involved is Glucose 6 phosphate dehydrogenase
+* Microsomal enzyme marker - Glucose 6 Phosphatase
+FATTY ACID Cytoplasm
+SYNTHESIS
+FATTY ACID Mitochondria Exception: VLCFA/BCFA oxidation occurs inPeroxisomes
+OXIDATION © Functions of Peroxisomes
+o Oxidation of Very long-chain fatty acid & Branched-chain fatty acid
+© Conjugation of glycine and taurine with Bile acids to form bile salts
+that help in lipid digestion- Bile acids are derivatives of cholesterol
+o Ether lipid synthesis
+DISORDERS OF PEROXISOMES
+° Zellweger syndrome
+o AKA Cerebrohepatorenal syndrome
+o Peroxisomal biogenesis disorder
+o Peroximes isnot generated
+© Clinical features
+— Rapidly progressive
+— Presents with severe hypotoniaat birth
+~ All the functions of peroxisomes are impaired
+« Refsum Disease
+o Defect in branched-chain fatty acid oxidation
+o Mainly the Phytanic acid
+o Deficiency of anenzyme is Phytanic acid oxidase
+© Clinical features- Retinitis pigmentosa
+KETONE BODY Mitochondria «Products of incomplete oxidation of fatty acid
+SYNTHESIS
+Complete oxidation of fatty acids
+nCFA (E.g. Palmitic acid- 16C, Stearic acid- 18C)
+Beta operon
+n/2 acetyl CoA
+Citric acid cycle
+co,
+Incomplete oxidation of fatty acids
+Diabetes, starvation
+t
+Acetyl CoA will not be able to enter the Citric acid cycle
+'
+230
+Page 4
+
+## Page 5
+Rapid Revision Part 1
+Accumulation of Acetyl CoA
+Accumulation of Acetyl Condensation of Acetyl CoA
+molecules to form ketone bodies
+Acetone acetate B-hydroxybutyrate Acetone
+CHOLESTEROL Cytoplasmand ¢ Cholesterol and Bile acids are steroids which are synthesized in
+SYNTHESIS SER Endoplasmic reticulum
+¢ Endoplasmic reticulum
+BILE ACID SER o RERwith Ribosomes- Protein synthesis
+SYNTHESIS o SER- Steroid synthesis
+UREA CYCLE Mitochondria, ¢ Organ— Liver
+Cytoplasm e Function
+o Amonia formed by oxidation of amino group of amino acids is
+detoxifed to urea
+HEME Mitochondria, ¢ Hemesynthesis for
+SYNTHESIS Cytoplasm o Haemoglobin
+o Myoglobin
+o Cytochrome P450 enzyme
+MARKER ENZYME 00.30.04
+Organelle Functions Marker enzyme
+Nucleus ¢ Have chromosomes ¢ DNA polymerase
+«© Chromosomes has centromere, e RNA polymerase
+short and long arm
+¢ Visualized as long double-stranded DNA
+¢ DNA condensed with protein
+e Function
+o Replication- DNA polymerase
+© Transcription- RNA polymerase
+Endoplasmic Reticulum/ Glucose 6 phosphate — Glucose Glucose 6-phosphatase
+Microsomes By the enzyme Glucose 6-phosphatase
+Golgi complex Glucosyl / Galactosyl transferase
+Mitochondria
+Outer membrane Monoamine oxidase
+Inner membrane Electron transport chain is present in inner Complex II- Succinate
+side of the inner mitochondrial membrane dehydrogenase
+Complex V- ATP Synthase
+231
+Page 5
+
+## Page 6
+Rapid Revision Part 1
+Matrix TCA cycle occurs Citrate synthase
+Lysosomes Cathepsin
+Cytoplasm Glycolysis occurs both aerobic and anaerobic Lactate dehydrogenase
+¢ In presence of oxygen - 2 molecules of
+pyruvate is formed from 1 glucose
+¢ Inabsence of oxygen - 2 molecules of lactate
+is formed from pyruvate
+Peroxisomes Generation of hydrogen peroxide. For its Catalase
+detoxification catalase is present
+ESTIMATION & TEST 00.36.10
+Types of Blood Collection Tubes
+COLOUR CODED COMPONENT ESTIMATION
+TUBE
+Red ¢ Clot activator present- Silica ¢ RFT(S.urea, S.creatinine)
+| | o Serum is separated ¢ Serumelectrolytes
+| a o Noclotting factors ¢ LFT (bilirubin, SGOPT, SGPT, ALP)
+S s ¢ Clotactivator absent ¢ Serum amylase, lipase
+eS eS o Plasmais separated ¢ Cardiac function test (CK-MB)
+Tha | o Have all clotting factors, ¢ Hormonal analysis (TFT)
+w Ww including fibrinogen
+Gray ¢ Sodium fluoride ¢ Glucose estimation
+fi] o Inhibits Enolase of RBC ¢ Lactate estimation
+, o Glycolysis is inhibited ¢ Blood alcohol estimation
+S o Prevents false low values o Quantitative estimation
+¢ Potassium oxalate © An ideal tube should contain sodium
+o Inhibits microbes fluoride and potassium dichromate
+(k.Cr,0;)
+a?
+Lavender ¢ KEDTA/K,EDTA ° CBC
+o Chelates calcium ¢ HbAic
+© Clotting does not occur o With the addition of hemolysate
+A o Inactivates protease ¢ Labile parameter
+1 q o Plasmais separated o PTH/ACTH- these are small peptides
+a degraded by protease
+1 \ o Afalse low value is observed
+ju) ¢ Ammonia
+o False high value in the presence of
+protease
+232
+Page 6
+
+## Page 7
+Rapid Revision Part 1
+Light blue ¢ 3.2% sodium citrate ¢ Coagulation assays
+° PT
+Vj ~ © oPTT
+Vv ¢ Fibrinogen
+2B === 4]
+« Factor assay
+Green ¢ Sodium heparin © Stat biochemical analysis
+& ; ¢ Lithium heparin o Plasmaelectrolyte
+ac ourep ,
+Wes o Intraoperative PTH
+@ ¢ Molecular diagnosis and cytogenetics
+Yellow * Clotactivator e RFT(S.urea, S.creatinine)
+° Gel ¢ Serumelectrolytes
+o Due to the difference in co e LFT (bilirubin, SGOPT, SGPT, ALP)
+‘a efficient of sedimentation ¢ Serumamylase, lipase
+Yip ie o Gel forms a mechanical © Cardiac function test (CK-MB)
+MG, Zp barrier between the cells ¢ Hormonal analysis (TFT)
+Pa (bottom) and serum (top) © Tumor markers
+after centrifugation .
+© Prevent contamination of Especially used when a sample has to be
+serum transported over a long distance and stored for
+a longer duration
+Important Information
+© Serumelectrolyte estimation - Red/yellow-topped tube
+¢ Plasmaelectrolytes - Green-topped tube
+© Therange for both serum and plasma electrolytes varies
+Order of draw 00:55:28,
+© Toavoidcontamination INICET May 2023
+¢ Tube which measure analyte, which is sensitive to contamination, is collected first
+¢ Tube containing the additive, which is notorious for causing contamination, is collected last
+¢ Order of collection: Culture tube (yellow)> Blue>Red> Gold (Gel & clot factor) > Green> Lavender > Gray
+METHODS FOR ESTIMATION OF ANALYTES 00:58:33,
+Analyte Method
+Glucose ° Glucose oxidase / Peroxidase
+Urea ¢ Glutamate dehydrogenase
+Creatinine ¢ Widely used
+o Kinetic Jaffe
+© Specific
+o Enzymatic assay
+233
+Page 7
+
+## Page 8
+Rapid Revision Part 1
+Bilirubin ¢ Vanden Bergh reaction / Diazo method
+Total protein ¢ Biuret method
+© Copper sulphate reacts with multiple peptide linkages to give a purple-colored complex
+Albumin ¢ BCG method
+Electrolyte e ISE(Ionselective electrodes) / potentiometry
+HbAic ¢ Widely used
+o Tonexchange chromatography
+e IFCC
+o Electrophoresis
+ESTIMATION OF SPECIAL ANALYTE 01.02.23
+Glycated Hemoglobin FMGE 2023, 2025
+¢ Proportion of hemoglobin that is irreversibly, non-enzymatically glycated with carbohydrate residue to the N-
+terminal valine of -globin chain of normal adult hemoglobin
+¢ Gives anestimation of glycemic control over 3 months
+¢ Limitation
+o Trondeficiency anemia
+— Falsely high value - Due to the increased life span of RBC
+— Following which dose of medication increased leads to hypoglycemia, especially in elderly women
+o Hemolytic anemia
+— Falsely low value
+Fructosamine
+© Glycated albumin
+¢ Used in patients with Iron deficiency anemia and Hemolytic anemia
+¢ Limitation
+o Gives anestimation of glycemic control over 3-4 weeks because of the life span of albumin
+NEET PG 2020
+Urine Colour Reaction 01.08.35
+Abnormal Colour reaction Observation
+constituent
+Reducing substance Benedict's test * Colour of urine changes from Blue to
+o Green
+o Yellow
+o Orange
+o Red
+¢ Depending on the amount of reducing sugar
+Ketone body Rothera's test ¢ Apurple-coloured ring is formed
+Protein Sulfosalicylic acid test * White precipitate
+Blood Benzidine test ¢ Dark green/Black precipitate
+234
+Page 8
+
+## Page 9
+Rapid Revision Part 1
+Bile salt Hay's test/Sulphur test © In the presence of bile salts in urine, surface tension is
+reduced, and sulphur sinks to the bottom
+
+Bile pigment Fouchet's test © Greenprecipitate in filter paper
+
+AMINO ACIDS, GROUPS & COLOR REACTIONS 01:14:40
+Amino acid Group Color reaction Color
+Phenylalanine Benzene Xanthoproteic acid test — ¢ Addition of dilute NO produce >
+yellow color
+¢ Addition of alkyl intensifies and
+forms Orange
+Tyrosine Phenol Xanthoproteic test Yellow — Orange
+Millon's test Red
+
+Tryptophan Indole Aldehyde test Purple
+
+Histidine Imidazole Pauly's test Cherry red
+
+Arginine Guanidine Sakaguchi test Red
+
+Proline Pyrrolidine Ninhydrin test Yellow
+MNEMONIC
+HIP - Histidine, Imidazole group, Pauly's test
+TIA - Tryptophan, Indole group, Aldehyde test
+AGS - Arginine, Guanidine group, Sakaguchi test
+MPS - Millon's test, Pauly's test, Sakaguchi test > Red
+PYQ 01.18.43
+Q. On prolonged starvation, which of the following tests will be positive?
+Answer: C
+
+235
+Page 9
+
+## Page 10
+Rapid Revision Part 1
+Q. The additive that is used in the given blood collection tube is?
+A. Sodium fluoride
+B.K2EDTA
+C. Heparin
+D. Silica
+Answer: D
+Q. Which of the following pathways only takes place in a cell's cytoplasm? FMGE JAN 2023
+A. Glycolysis
+B. Beta oxidation
+C. TCA
+D. Ureacycle
+Answer: A
+Q. The marker enzyme of microsomes is
+A. Galactosyl transferase
+B. Cathepsin
+C. Lactate dehydrogenase
+D. Glucose 6-phosphatase
+Answer: D
+Q. Mitochondrial matrix enzyme is? FMGE JAN 2024
+A.Citrate synthase
+B.Monoamino oxidase
+C.ATP synthase
+D.Catalase
+Answer: A
+Q. Zellweger syndrome is due to which of the following?
+A. Peroxisomes
+B. Nucleosomes
+C. Lysosomes
+D. Ribosomes
+Answer: A
+Q. Which of the following substances is used for sample collection in a tube for blood alcohol concentration
+measurement?
+A. Heparin+EDTA
+B. Sodium fluoride + Potassium dichromate
+C. Heparin
+236
+Page 10
+
+## Page 11
+Rapid Revision Part 1
+D. Sodium citrate
+Answer: B
+Q. Which color-coded collection tube is used for coagulation studies?
+A. Blue
+B. Green
+C. Lavender
+D. Red
+Answer: A
+Q. The most widely used technique for HbA1C estimation?
+A. Ton exchange chromatography
+B. Affinity chromatography
+C. Immunoassay
+D. Electrophoresis
+Answer: A
+Q. Long-term glycemic control in a person with hemolysis is assessed by estimating fructosamine.
+Fructosamine is a/an?
+A. Glycosaminoglycan
+B. Urea
+C. Fructose
+D. Protein
+Answer: D
+INICET May 2023
+Q. A young boy with Type 1 diabetes presents with unconsciousness. His urine is subjected to a test,
+and the result is provided below. What test is done?
+A, Benedict's test
+B. Rothera's test
+C. Biuret test
+D. Fouchet test
+Answer: B
+Q. The group present in Tryptophan is?
+A. Benzene
+B. Phenol
+C. Indole
+D. Imidazole
+Answer: C
+237
+Page 11
+
+## Page 12
+Rapid Revision Part 1
+Q. Which is the right order of blood draw?
+A. Yellow , Blue ,Grey ,Green ,Red ,Gold
+B. Yellow , Blue ,Red ,Gold, Green, Grey
+C. Grey ,Green Gold, Red , Blue , Yellow
+D. Gold ,Red , Green , Grey , Blue, Yellow
+Answer: B
+SUMMARY 01.25.31
+¢ Metabolism occurring in the cytoplasm
+o Glycolysis
+o Glycogen metabolism
+o HMP shunt
+o Fatty acid synthesis
+© Metabolism occurring inmitochondria
+o PDH complex
+o TCAcycle
+o Fatty acid oxidation
+o Ketone body synthesis
+¢ Metabolism occurs partly in the cytoplasm and mitochondria
+o Ureacycle
+o Heme synthesis
+¢ Metabolism occurring in SER
+o Cholesterol synthesis
+o Bileacid synthesis
+¢ Microsomal enzyme marker — Glucose 6-phosphatase
+¢ Lavender-topped tube used for the estimation of
+o HbAIC
+o Ammonia
+o PTH
+o ACTH
+¢ Detection of ketone bodies in urine
+o Rothera's test
+ERROR FILES 0127.12
+¢ Metabolism occurring in the peroxisome
+o Very long-chain fatty acid oxidation
+e Enzyme marker
+o Outer mitochondrial membrane + MAO
+o Inner mitochondrial membrane > ATP synthase
+o Mitochondrial matrix — Citrate synthase
+¢ Serum electrolytes — Red / Yellow
+¢ Plasma electrolytes > Green
+¢ Bloodalcohol estimation — grey, which contains sodium fluoride and potassium dichromate
+238
+Page 12
+
+## Page 13
+Rapid Revision Part 1
+¢ Bloodanalyte estimation
+o Creatinine estimation
+
+— Most commonly used — Kinetic Jaffe's method
+
+— Ideal method — Enzymatic method
+¢ Hemolytic anemia causes falsely low HbA1C values
+¢ IDA causes falsely high HbA 1c values
+¢ Bile pigments — blue or greenin the filter paper
+¢ Histidine has an imidazole group
+¢ Tryptophan has an indole ring
+
+239
+Page 13
+
+## Page 14
+Rapid Revision Part 2
+2. RAPID REVISION PART 2
+INTRODUCTION TO METABOLISM 00:01:36
+Process by which we assimilate the food we intake
+¢ Itincludes
+© Catabolism
+o Anabolism
+Catabolism 00:01:45
+¢ Process by which complex biomolecules are broken down into simpler substances by breaking the covalent linkage
+e Energy is released and trapped as ATP een
+© Importance of energy being trapped as ATP
+o If energy is not being trappedas ATP, it will be liberated as heat Yen
+o ATP being energy fuel and is required for other anabolic pathway
+© 2types substances
+o Basis: Depending on how energy is being trapped as ATP
+— Substrate-level phosphorylation
+~ Oxidative phosphorylation
+Substrate-level phosphorylation Oxidative phosphorylation
+¢ Process in which substrates are converted to © Process in which substrates are converted to
+products and energy released is trapped as ATP products and energy released is trapped as
+« Enzyme of this pathway ends witha kinase NADH/FADH2
+E.g. e¢ NADH/FADH2 enters ETC, where ATP is formed
+« Glycolysis « Enzyme of this pathway ends with
+o Phosphoglycerate kinase Dehydrogenase
+o Pyruvate kinase E.g.
+« TCAcycle ¢ Allother catabolic pathways
+© Succinyl thiokinase
+© Creatine kinase of muscle {Substrates} <>(Proauets ] | ADP. |
+oa ty
+EFFECT OF HORMONES —— - 00.08.09
+WELL-FED STATE Increased blood glucose “~~
++ 2
+Pathways Activated (Anabolic) Pathways inhibited (Catabolic)
+© Glycolysis  Glycogenolysis
+* Glycogen synthesis « Gluconeogenesis
+ FA/Cholesterol/TAG/Cholesterol « Peripheral lipolysis/Fatty acid and amino acid
+ester/Protein synthesis oxidation/ Protein breakdown
+240
+Page 14
+
+## Page 15
+Rapid Revision Part 2
+STARTVATION
+Decreased blood glucose ———-+ « Insulin inhibited
+« Counter regulatory hormones are released
+o Glucagon
+o GH
+o Norepinephrine
+o Cortisol
+Pathways activated (Catabolic) e Insulin inhibited
+* Glycogenolysis « Counter regulatory hormones are released
+¢ Gluconeogenesis o Glucagon
+¢ Peripheral lipolysis/Fatty acid and amino o GH
+acid oxidation/ Protein breakdown o Norepinephrine
+o Cortisol
+FATE OF GLUCOSE 00.14.08
+Low Energy state
+¢ Glucose entering through the cell is used through Glycolysis
+In the absence of oxygen In the presence of oxygen
+« Pyruvate — 2 molecules of lactate ¢ Glucose — 2 molecules of pyruvate
+o 2ATPis generated o 7ATPis generated
+¢ 2 molecules of pyruvate — 2 molecules of Acetyl CoA by
+Pyruvate dehydrogenase
+o 2NADHis generated from NAD
+o 5ATPis formed from2NADH
+e 2 molecules of acetyl-CoA are completely oxidized by entering
+the citric acid cycle, and the CO, generated is exhaled
+o 20ATPis formed
+High Energy state
+* Glucose — 2 Pyruvate — 2 Acetyl CoA
+* Glucose — Glucose 6 phosphate — Glycogen
+* Glucose — Glucose 6 phosphate — HMP shunt eae
+o HMP Shunt pathway is asource for nucleotide
+oO ome:
+— Source of Ribose phosphate pathway
+required for nucleotide synthesis
+© Acetyl-CoA (does not enter the TCA cycle) isasource for
+o Fatty acid synthesis is stored as TAG ;
+o Cholesterol synthesis is stored as cholesterol ester
+241
+Page 15
+
+## Page 16
+Rapid Revision Part 2
+DIFFERENCE BETWEEN NADH & NADPH NEET PG 2019
+Property NADH NADPH
+Uses « Enters ETC and © Actasacoenzyme for the reductive biosynthesis of Lipid
+generates 2.5 ATP o FA/Cholesterol/Bile acid/ Steroid synthesis
+¢ Regenerate Glutathione
+© Actsasanantioxidant inRBC
+e Required for the ribonucleotide reductase enzyme
+o RNA DNA
+© Cytochrome P.;.needs NADPHas a coenzyme
+Source ¢ Glycolysis ¢ HMP Shunt
+« PDH complex ¢ Cytoplasmic isocitrate dehydrogenase
+« TCA cycle o Mitochondrial isocitrate dehydrogenase — generates NADH
+¢ Amino acid / FA o Cytoplasmic isocitrate dehydrogenase — generates NADPH
+oxidation © Malic enzyme
+o Malate — Pyruvate
+Significance of NADPH in RBC
+¢ RBC carries maximum oxidative stress G6PD deficiency if é
+-— 1,0,
+* 0,>0,;>H,0, | 0, J |
+¢ H,0, can cause damage to the RBC membrane Limp shut GsH GSH C)
+and lead to hemolysis P | GPO
+© 2Glutathione+1H,O, >2H,0+65-SG 1 HO, 6
+o Enzyme- glutathione peroxidase UNADPH (2H,0) +68
+¢ Regeneration of glutathione J
+o Enzyme- Glutathione reductase
+o Requires NADPH ver
+¢ G6PD deficiency t
+o X-linkedrecessive 46SH —+ 1H,0,
+o TheHMP shunt pathway does not occur
+o Asaresult, NADPH is not formed
+o Glutathione is not regenerated
+o Clinical features- Hemolytic anemia on exposure to oxidative stress
+o Caused by the intake of Primaquine and Flava beans
+PREFERRED FUEL FOR A CELL 00.37.28
+¢ Cells utilize energy depending onwhether the cell is aerobic or anaerobic.
+¢ Anaerobic cell- Glucose
+o RBC,Retinal and Corneal cell utilizes energy from glucose because they lack mitochondria
+o White muscle fibre because they lack myoglobin, which is the storage form of RBC
+Important Information
+Isometric Exercise
+¢ Length remains the same, but Tension in the muscle increases
+© Contractionof muscle fibre — vasoconstriction of blood vessels
+242
+Page 16
+
+## Page 17
+Rapid Revision Part 2
+¢ Decreased oxygen to muscle
+o Red muscle fibre having myoglobin utilizes oxygen — Aerobic cell
+o White muscle fibre lacks myoglobin not utilize oxygen > Anaerobic cell
+o Renal medulla
+~ Blood supply is mainly by end arteries
+— Have decreased oxygen
+* Aerobic cell
+o Utilizes fatty acid or glucose
+© Cells utilizing fatty acids are
+— Cardiac muscle fibres > have more mitochondria
+— Red muscle fibres — presence of myoglobin
+— 106 ATP produced on the oxidation of Palmitic acid
+— 120 ATPis produced on the oxidation of Stearic acid
+© Cells utilizing glucose
+— Neuron — surrounded by BBB. FA bound to albumin cannot cross the BBB. So utilizes glucose
+~ 32 ATP are produced on oxidation
+Cell Fed state Starvation
+RBC Glucose Glucose
+Neuron Glucose Glucose, Ketone bodies
+Cardiac muscle fibre Fatty acid Fatty acid, Ketone bodies
+Skeletal muscle White muscle fibers- Glucose Fatty acid, Ketone bodies
+Red muscle fibers- Fatty acid
+Adipose tissue Glucose Fatty acid
+Liver Amino acid Fatty acid
+¢ Glucose kinase has alow affinity for glucose
+¢ Fatty acids absorbed as chylomicrons enters
+systemic circulation
+¢ Not absorbed through portal circulation, and
+the liver is not utilized
+GLYCOLYTIC ENZYME DEFECT 00.52.39
+¢ Deficiency of glycolytic enzymes affects only those cells that are indispensably dependent on glucose
+¢ Ttincludes RBC and white muscle fibre FMGE 2020, 2021 & 2023, INICET 2021, 2023
+Clinical features
+o RBC
+Absence of glycolysis
+L
+No ATP synthesized
+1
+Failure of Na’k'ATPase (responsible for pumping out 3 Na’ and pump in K’)
+243
+Page 17
+
+## Page 18
+Rapid Revision Part 2
+J
+Na’ accumulates in RBC
+J
+Sodium, being osmotically active, draws water
+J
+Cell swelling and hemolysis
+1
+Hemolytic anemia
+o White muscle fibre
+~ Exercise intolerance mainly to anaerobic exercise
+Important Information
+Metabolic causes of Hemolytic anemia
+© G6PD deficiency
+© Glycolytic enzyme defect
+o PFK-1defect
+— Glycogen storage disorder type VIT- Tarui's disease
+o Pyruvate kinase defect
+MCQ 00.58.40
+Q. Cells dependent on glycolysis are all except
+A. RBC
+B. Neuron
+C. White muscle fibres
+D. Cardiac muscle fibres
+Answer: D
+Q. The preferred fuel for hepatocytes in the fed state is
+A.Glucose
+B.Fatty acid
+C.Ketone Bodies
+D. Amino acid
+Answer: D
+PYQ 00.59.35
+Q. Primaquine can precipitate hemolytic anemia in individuals with an enzyme deficiency. The enzyme is related
+to which pathway? NEET 2022
+A, Gluconeogenesis
+B. Glycolysis
+C. HMP Shunt
+D. Glycogen metabolism
+Answer: C
+244
+Page 18
+
+## Page 19
+Rapid Revision Part 2
+Q. What is the metabolic fuel for RBC during starvation? INICET NOV 2021
+A. Amino acids
+B. Ketone bodies
+C. Glucose
+D. Fatty acids
+Answer: €
+Q. During starvation, which of the following hormones is primarily produced to maintain blood glucose levels?
+A.Glucagon
+B.Insulin
+C.Amylase
+D.Somatostatin
+Answer: A
+SUMMARY 01.00.43
+¢ Substrate-level phosphorylation
+o Glycolysis
+— Phosphoglycerate kinase
+— Pyruvate kinase
+o TCAcycle
+— Succinyl thiokinase
+© Creatine kinase of muscle
+¢ Well-fed state — Insulin released — Anabolic hormone
+¢ Fasting state — Glucagon released — Catabolic hormone
+¢ Anabolic pathways
+o Glycolysis
+~ Because it forms Acetyl CoA, which is used for FA and cholesterol synthesis
+o Gluconeogenesis
+— 11 high energy phosphate are used for the synthesis of glucose
+— Happening ina catabolic background
+¢ Source of NADPH
+o HMP Shunt
+© Cytoplasmic isocitrate dehydrogenase
+o Malic enzymes
+¢ Metabolic causes of Hemolytic anemia
+o G6PD deficiency — after exposure to oxidative stress
+© Glycolytic enzyme defect — accompanied by exercise intolerance
+¢ Preferred fuel inawell-fed state
+o RBC,Neuron— Glucose
+o Redmuscle fibres, cardiac muscle fibres > fatty acid
+o Liver — Amino acid
+¢ Preferred fuel inthe fasting state
+245
+Page 19
+
+## Page 20
+Rapid Revision Part 2
+o RBC-— Glucose
+o Neuron Ketone bodies
+o Red muscle fibres, cardiac muscle fibres — fatty acid, ketone bodies
+o Liver — fatty acid
+ERROR FILES 01.05.20
+¢ Substrate-level phosphorylation
+o Kinase
+¢ Oxidative phosphorylation
+o Dehydrogenase
+¢ Insulin— Anabolic
+* Glucagon Catabolic
+e Insulin
+o Hates Hormone-sensitive lipase
+o Loves — Lipoprotein lipase
+¢ Glucose
+o Onanaerobic glycolysis > 2 ATP
+o Onaerobic glycolysis > 7 ATP
+o Complete oxidation— 32 ATP
+¢ Preferred fuel for Red muscle fibres is Fatty acid
+¢ Preferred fuel for white muscle fibres is Glucose
+¢ Hemolytic anemia accompanied by exercise intolerance — Glycolytic enzyme defect
+¢ Hemolytic anemia on exposure to oxidative stress > G6PD deficiency
+246
+Page 20
+
+## Page 21
+Rapid Revision Part 3
+3. RAPID REVISION PART 3 - CARBOHYDRATE P|
+METABOLISM
+CHANGES IN STARVATION 00.02.10
+¢ Starvation isa state of fuel deficiency — Deficiency of Glucose, Fatty acid & Aminoacids
+¢ Plasma glucose is maintained by:
+o Dietary glucose — Maintains the blood glucose for 2-2.5 hours of previous meal
+o Liver glycogenolysis — Starts maintaining blood glucose after 2.5 hours of the previous meal and maintains
+till 12-18 hours of starvation
+o Gluconeogenesis — Starts maintaining blood glucose after 6 hours of the previous meal
+¢ Reversal of Glycolysis INICET 2021, 2022, 2023, 2024, 2025
+¢ Synthesis of glucose from non-carbohydrate precursors
+¢ Requirement
+o Substrate — Glycerol, Lactate, Alanine
+o Energy — 11 ATP
+© Gluconeogenesis is dependent on peripheral lipolysis to meet the requirement
+Peripheral Lipolysis
+In Adipose Tissue
+° TAG >FA+ Glycerol
+¢ Mediated by Hormone-Sensitive Lipase
+o Inhibited by — Insulin
+o Stimulated by — Glucagon, GH, Nor-epinephrine, Cortisol
+In Liver
+¢ FAand Glycerol reach the liver
+¢ Glycerol acts as asubstrate for gluconeogenesis and is converted to glucose
+¢ FAis oxidized to provide energy to gluconeogenesis
+Important Information
+¢ Pyruvate Oxaloacetate by an enzyme, Pyruvate Carboxylase
+o Instarvation, oxaloacetate is used for gluconeogenesis
+¢ During oxidation of Fatty acid —n/2 Acetyl CoA is formed
+o Instarvation, Acetyl CoA cannot enter the TCA cycle due to depletion of oxaloacetate, and acetyl CoA is
+converted to ketone bodies
+o Ketone bodies act asa fuel for the brain after 2 days of starvation
+¢ Other substrates are:
+o Lactate from anaerobic cell
+o Alanine from protein breakdown — Emaciation and reduction in muscle mass
+247
+Page 21
+
+## Page 22
+Rapid Revision Part 3
+FATES OF PYRUVATE 00.15.13
+(Prat
+Low energy state High energy state
+Aerobic Anaerobic Well fed state Starvation
+PDH LDH .
+is Transaminase Pyruvate
+carboxylase
+Pyruvate Acetyl CoA Pyruvate Lactate Pyruvate Alanine Pyruvate OAA
+Functions of Transaminases
+¢ Helps inamino acid breakdown
+© Requires Vitamin Bé / Pyridoxal phosphate as a cofactor
++ Eg
+o Aspartate + AlphaKetoglutarate — Glutamate +OAA
+— Enzyme - Aspartate Transaminase (AST)/ Serum Glutamate-Oxaloacetic Transaminase (SGOT)
+o Alanine + Alpha Ketoglutarate — Glutamate + pyruvate
+— Enzyme - Alanine Transaminase (ALT)/Serum Glutamate-Pyruvic Transaminase (SGPT)
+PYRUVATE DEHYDROGENASE COMPLEX 00.24.49
+© Pyruvate — Acetyl CoA
+o Formation of Acetyl CoA from Pyruvate is catalyzed by the enzyme Pyruvate Dehydrogenase
+¢ PDH complex is present in mitochondria
+¢ Irreversible step
+o Acetyl CoA and Even chain Fatty acid is never Gluconeogenic - only ketogenic
+© Catalyzes Oxidative Decarboxylation
+o Oxidation: Removes hydrogen from pyruvate and gives it to coenzyme NAD
+— Asaresult, NADH is formed
+o Decarboxylation: Releases Co2
+¢ Substrate — Pyruvate, NAD, CoA
+¢ Products — Acetyl CoA, NADH, Co2
+¢ 3 Subunits and 5 Coenzymes
+PDH
+Subunits Coenzymes
+E1 - Pyruvate Dehydrogenase / Pyruvate Vitamin B1 / Thiamine Pyrophosphate
+Decarboxylase
+E2 - Dihydrolipoyl Transacetylase Lipoamide
+CoA
+E3 - Dihydrolipoyl dehydrogenase NAD- Niacin
+FAD- Riboflavin
+¢ PDH complex is inhibited by Arsenite
+248
+Page 22
+
+## Page 23
+Rapid Revision Part 3
+Important Information
+© Arsenate inhibits Phosphoglycerate kinase
+RATE LIMITING ENZYMES 00.32.28
+Pathways Rate-limiting enzymes
+Glycolysis Phosphofructokinase 1
+TCA cycle Isocitrate Dehydrogenase
+Glycogen synthesis Glycogen synthase
+Glycogenolysis Glycogen phosphorylase
+Gluconeogenesis Fructose 1,6 Bisphosphatase
+HMP shunt Glucose 6-Phosphate Dehydrogenase
+GALACTOSE METABOLISM Galactose 00.34.06
+| Galactokinase
+Galactose 1 Phosphate
+| Gal PUT
+Keratan Sulphate
+GMM Ganglioside * —«*UDP Gelactose
+Myelin | Epimerase
+UDP Glucose ——» Glycogen
+¢ GALPUT— Galactose 1-phosphate uridyl transferase
+GALACTOSEMIA
+Enzyme deficient ¢ Galactokinase
+Clinical presentation ¢ Excess galactose in the blood
+¢ Galactose present in urine > Benedict's test positive
+¢ Galactose accumulates in the lens
+© Galactose — Galactitol by an enzyme Aldose Reductase 4
+© Galactitol attracts water leads to swelling of lens fibres A
+and cataractous changes — Oil drop cataract eet
+CLASSICAL GALACTOSEMIA
+Enzyme * Galactose 1-phosphate uridyl transferase
+deficient
+Clinical « Excess galactose 1-phosphate
+presentation « Feedback inhibition onGlucokinase — Excess Galactose
+* Galactose present inurine — Benedict's test positive
+¢ Galactose accumulates in the lens
+249
+Page 23
+
+## Page 24
+Rapid Revision Part 3
+© Galactose — Galactitol by an enzyme Aldose Reductase
+° Oildrop cataract
+« Phosphate is trapped — Hypophosphatemia— ATP deficiency Liver andPCT affected
+o Liver
+— Jaundice and Hepatomegaly
+~ Glycogen phosphorylase inactivated due to low phosphate ->» Glycogenolysis is
+impaired > Hypoglycemia
+o PCT
+~ Solutes are not reabsorbed Fanconi syndrome
+— Glucose , Phosphate ,HCO3', amino acid inurine , polyuria and polydipsia
+« Neonate presents with sepsis due to E.coli
+¢ Premature ovarian failure
+MUCOPOLYSACCHARIDES 00.44.28
+Structure
+¢ Long straight unbranched chains containing repetitive units of Uronic acid and Amino sugar
+o Except: Keratan sulphate — Galactose instead of Uronic acid
+¢ Uronic acid, present in all mucopolysaccharide is Glucuronic acid
+o Except: Heparin, Heparan sulphate, and Dermatan sulphate have Iduronic acid
+¢ Amino sugar present in all mucopolysaccharides is Glucosamine
+o Except: Chondroitin sulphate and Dermatan sulphate have Galactosamine
+¢ Allmucopolysaccharide is either sulphated or acetylated
+o Except: Hyaluronic acid is neither sulphated nor acetylated
+Important Information
+e Hyaluronic acid = Glucuronic acid + Glucosamine
+© Followsall rules
+¢ Dermatan sulphate = Iduronic acid + Galactosamine
+o Does not follow any rules
+LOCATION
+Mucopolysaccharide Location
+Hyaluronic acid Synovium and Vitreous
+Keratan sulphate I Cornea
+Keratan sulphate II Loose connective tissue
+Heparin Natural anticoagulant secreted by mast cells
+Heparan sulphate Glomerular basement membrane, Aortic wall
+Chondroitin sulphate Cartilages and Bone
+Dermatan sulphate Widely distributed- Universal
+250
+Page 24
+
+## Page 25
+Rapid Revision Part 3
+MUCOPOLYSACCHARIDOSIS
+Type Name Enzyme defect MPS accumulated
+I Hurler's disease L-Iduronidase Heparan sulphate
+Dermatan sulphate
+II Hunter's disease Iduronate sulphatase Heparan sulphate
+Dermatan sulphate
+III San Filippo A to D Heparan sulphate
+Iv Morquio A Galactose sulphatase Keratan sulphate
+Morquio B Beta galactosidase
+VI Morteaux-Lamy disease Aryl sulphatase Dermatan sulphate
+VII Sly syndrome Beta glucuronidase Heparan sulphate
+Chondroitin sulphate
+Dermatan sulphate
+Ix Natowicz disease Hyaluronidase Hyaluronic acid
+GLUT TRANSPORTERS 01.00.31
+¢ Belong to facilitated passive dif fusion
+GLUT Transporter Location
+GLUT 1 « Neurons, RBC, Placenta, Neoplastic cells
+¢ Haveahigh affinity to glucose
+GLUT 2 « Enterocytes, Hepatocytes, Beta cells, Renal Tubular cells
+GLUT 3 e Neurons, RBC, Placenta
+¢ Have a high affinity to glucose
+GLUT 4 ¢  Insulin-dependent glucose transporters
+¢ Skeletal muscle, Cardiac muscle, Adipose tissue
+GLUT 5 ¢ Fructose transporters
+« Enterocytes, Seminal vesicle
+Important Information
+° Warburgeffect:
+o Inneoplastic cells Glucose is converted to 2 molecules of Lactate even in the presence of oxygen
+— Due to the faster rate of ATP production
+— The intermediate of glycolysis is used for anabolism.
+— E.g: pyruvate formed is used for the synthesis of Alanine, which is used for protein synthesis
+¢ aGlucosidase defect — Pompe's disease
+¢  Glucosidase defect + Gaucher's disease
+251
+Page 25
+
+## Page 26
+Rapid Revision Part 3
+GLYCOGEN STORAGE DISORDER 01.07.59
+Type Name Enzyme defect
+9 Glycogen synthase deficiency
+I Von Gierke's disease Glucose 6 phosphatase
+IL Pompe's disease Acid maltase / Glucosidase
+III Cori's disease Debranching enzyme
+IV Anderson's disease Branching enzyme
+Vv Mc Ardle's disease Muscle phosphorylase
+VI Her's disease Hepatic Phosphorylase
+VIL Tarui's disease Phosphofructokinase 1
+POMPE'S DISEASE
+¢ BothGlycogenand Lysosomal storage disorder
+© 2%of glycogenis metabolized by Acidmaltase/ Glucosidase in skeletal muscle and cardiac muscle
+o Glycogen accumulates in cardiac muscle — Cardiomegaly, Cardiomyopathy, and Heart failure
+o Glycogen accumulates in skeletal muscle — Respiratory difficulty and Infantile floppy baby
+¢ Infantile floppy baby
+¢ Rapidly progressive disease death occurs within 2 years
+¢ Treatment — Enzyme Replacement therapy
+Important Information
+Liver Glycogenolysis and Gluconeogenesis maintains blood glucose
+* Glucose 6-phosphatase is the common enzyme of both pathways
+¢ Glycogenis stored in the liver and muscles
+¢ Liver glycogen maintains blood glucose in the fasting state
+o Absence of Glucose 6 phosphatase — Fasting Hypoglycemia
+¢ Muscle glycogen is used as a fuel for exercise
+o Absence of Glucose 6 phosphatase — Exercise Intolerance
+CLASSIFICATION OF GLYCOGEN STORAGE DISORDER
+¢ Disorder presents with fasting hypoglycemia
+o Typed
+o Typel
+o TypeIIL
+o Type VI
+¢ Disorder presents with exercise intolerance
+o TypeO
+o TypeIII
+o TypeV
+o Type VII
+252
+Page 26
+
+## Page 27
+Rapid Revision Part 3
+¢ Disorder presents with both Hypoglycemia and exercise intolerance
+o Typed
+o TypeIII
+¢ Disorder presents with neither hypoglycemia nor exercise intolerance
+o TypeIl
+o TypeIV
+Glycogen Storage Disorders With Hypoglycemia
+Type Name Features
+9 Glycogen synthase Fasting hypoglycemia
+deficiency ¢ Exercise intolerance (Anaerobic exercise)
+¢ Nohepatomegaly
+« Liver biopsy — no glycogen stored in liver
+I Von Gierke's disease » Fasting hypoglycemia that does not respond to counter-regulatory
+hormone administration
+III Cori's disease / Limit ¢ Fasting hypoglycemia
+dextrinosis ¢ Exercise intolerance
+¢ Presence of hepatomegaly
+Liver biopsy —- abnormal glycogen with branch point accumulates — Limit
+dextrin
+VI Her's disease ¢ Fasting hypoglycemia (mild- moderate) that responds to counter-
+regulatory hormone administration
+VON GIERKE'S DISEASE
+¢ Deficiency of Glucose 6 Phosphatase
+© Glucose 6-phosphate is directed to other pathways G6pase
+¢ Glucose 6 phosphate — 2 Pyruvate
+o 2Pyruvate— 2 Acetyl CoA —
+— Acetyl CoA — Fatty acid > TAG
+— Acetyl CoA — Cholesterol — Cholesterol ester
+~ Acetyl CoA Ketone bodies — Ketosis
+o 2Pyruvate — Lactate — Lactic acidosis
+¢ Glucose 6 phosphate HMP shunt — purine and
+pyrimidines — Uric acid
+¢ Clinical presentation:
+o Severe hypoglycemia not responding to counter-regulatory hormone administration
+o Lacticacidosis
+o Ketosis
+o Hypertriglyceridemia — Doll-like facies, hepatomegaly, and renomegaly
+o Hypercholesterolemia— Multiple xanthoma
+253
+Page 27
+
+## Page 28
+Rapid Revision Part 3
+ALOGORITHM
+FASTING HYPOGLYCEMIA
+Estimation of glucose
+blood sample , Total CK
+Total CK - elevated Total CK - normal
+Low glucose Fasting glucose - low
+t t
+Liver biopsy Response to Counter
+No glycogen - Type 0 regulatory hormone
+Limit dextrin - Type IIT No - Type
+Yes - Type VI
+GLYCOGEN STORAGE DISORDERS WITH EXERCISE INTOLERANCE
+Type Name Feature
+9 Glycogen synthase «Fasting hypoglycemia
+deficiency e Exercise intolerance
+¢ Nohepatomegaly
+« Liver biopsy — no glycogen stored in liver
+III Cori's disease / Limit » Fasting hypoglycemia
+dextrinosis ¢ Exercise intolerance
+¢ Presence of hepatomegaly
+« Liver biopsy — Limit dextrin
+V Mc Ardle's disease  »_ Exercise intolerance (Anaerobic exercise)
+¢ Muscle cramps due to sudden ATP depletion
+¢ Post exercise — Glucose and lactate level is low
+VII Tarui's disease ¢ Hemolytic anemia — Elevated LDH
+e Exercise intolerance to anaerobic exercise
+ALOGORITHM
+EXERCISE INTOLERANCE- EASY FATIGABILITY
+Estimation of glucose fasting blood sample , Total CK , LDH
+Total CK - elevated Total CK - elevated
+Low glucose Fasting glucose - Normal
+t +
+Liver biopsy LDH
+No glycogen - Type O High - Type VII
+Limit dextrin - Type III Normal - Type V
+254
+Page 28
+
+## Page 29
+Rapid Revision Part 3
+Glycogen Storage Disorders With Neither Hypoglycemia NOR Exercise Intolerance
+Type Name Features
+II Pompe's disease ¢ Cardiomegaly, Cardiomyopathy, and Heart Failure
+¢ Respiratory difficulty and Infantile floppy baby
+Iv Anderson's disease Hepatomegaly — Liver cirrhosis
+MCQs 01.44.04
+Q. Allof the following are fates of pyruvate except?
+A. Acetyl CoA
+B. Lactate
+C. Alanine
+D. Valine
+Answer: D
+© Pyruvate PDH — Acetyl CoA
+¢ Pyruvate LDH > Lactate
+¢ Pyruvate > Transminase — Alanine
+Q.AIl of the following are coenzymes of pyruvate dehydrogenase complex except?
+A.Thiamine
+B. Riboflavine
+C.Niacin
+D. Biotin
+Answer: D
+¢ Biotinis required for Carboxylase
+QIdentify E1 and E2 CoA: SH
+Identify Elan
+A. Pyruvate decarboxylase, Dehydrogenase Pyruvate Acetyl aan
+B. Pyruvate decarboxylase, Transacetylase »
+C.Transacetylase, Dehydrogenase co;
+D. Dehydrogenase, Decarboxylase NAD @
+Answer: B _ @
+Q.Which of the following is not aglucogenic substrate?
+A. Acetyl CoA
+B. Glycerol
+C.Lactate
+D. Alanine
+Answer: A
+255
+Page 29
+
+## Page 30
+Rapid Revision Part 3
+QA breast fed infant begins to vomit frequently and lose weight. Several days later, she is jaundiced, her liver is
+enlarged, and cataracts are noticed in her lenses. She is diagnosed with classical galactosemia. The enzyme
+responsible for cataract in this condition is?
+A. Galactose 1 Phosphate uridyl transferase
+B. Lactose
+C. Aldose reductase
+D. Aldolase B
+Answer: C
+Q.AIl the following are components of Mucopolysaccharides except?
+A. Uronic acid
+B. Amino sugar
+C. Sulphate
+D.NANA
+Answer: D
+¢ NANA isacomponent of Glycolipids
+Q.The mucopolysaccharide present in the glomerular basement membrane is? INICETNOV 2021
+A. Hyaluronic acid
+B. Heparan sulphate
+C. Dermatan sulphate
+D. Keratan sulphate
+Answer: B
+QA child was fatigued after exercise, and the blood sample collected soon after exercise showed low glucose and
+lactate levels. The probable diagnosis is?
+A. Mc Ardle's disease
+B. VonGierke's disease
+C. Tarui's disease
+D. Anderson's disease
+Answer: A
+Q.A 4 year old child has easy fatiguability. The mother also complained that the child was hungrier between meals,
+and the child recovered after eating. Liver examination revealed no glycogen. What is the deficiency?
+A. Branching enzyme NEET PG 2023
+B. Debranching enzyme
+C. Glucose 6 phosphatase
+D. Glycogen synthase
+Answer: D
+256
+Page 30
+
+## Page 31
+Rapid Revision Part 3
+
+Q.A man is trapped in a tunnel for 5 consecutive days without access to food, but survives. What is the primary
+source of energy for his brain during this period?
+A. Gluconeogenesis
+B. Glycogenolysis
+C. Ketosis
+D. Lipolysis
+Answer: C
+Q.Which of the following is excreted in the urine of patients with pentosuria?
+A.Lxylulose
+B. Dribose
+C.Dribulose
+D. Dlactose
+Answer: A
+¢ Essential pentosuria is caused by deficiency of Xylitol dehydrogenase and Xylulose reductase
+Q.A breastfed infant presents with lethargy, hepatomegaly, and cataracts. Which of the following enzyme
+deficiencies is most likely responsible for this presentation? FMGE JULY 2025
+A. Galactokinase
+B. Galactose-1-phosphate uridyltransferase (GALPUT)
+C. Aldolase B
+D. Fructokinase
+Answer: B
+¢ Classical galactosemia
+
+o Mother fed infant
+
+o Breast milk has Lactose — Galactose + Glucose
+
+o Galactose-1-phosphate uridyltransferase (GALPUT) deficiency
+
+o Oildrop cataract
+¢ Hereditary fructose intolerance
+
+o Infant started on complementary feeding
+
+o Sucrose — Fructose + glucose
+
+o Aldolase B deficiency
+
+o Nocataractous changes
+Q.Which vitamin deficiency can lead to lactic acidosis?
+A.Thiamine
+B. Riboflavin
+C.Niacin
+D. Biotin
+Answer: A
+
+257
+Page 31
+
+## Page 32
+Rapid Revision Part 3
+¢ Pyruvate dehydrogenase requires Thiamine for its metabolism
+¢ Inthiamine deficiency, pyruvate is not converted to acetyl-CoA
+¢ Asaresult, pyruvate is converted to lactate, causing Lactic acidosis
+QA child presents with abdominal distention and liver enlarged by 8cm below the costal margin. The liver is smooth
+on palpation. Which of the following is the most likely diagnosis?
+A. Glycogen storage disease
+B. Lysosomal storage disease
+C. Hepatocellular carcinoma
+D. Autoimmune hepatitis
+Answer: A
+¢ Lysosomal storage disease — Hepatosplenomegaly
+¢ Hepatocellular carcinoma — Nodular liver
+Q.Deficiency of which enzyme leads to increased 2,3-BPG levels and low glucose values in vitro?
+A. Pyruvate kinase INICET NOV 2022
+B. Phosphoglycerate kinase
+C.G6PD
+D. Hexokinase
+Answer: B
+¢ Deficiency of Phosphoglycerate kinase: Both glycolysis and gluconeogenesis are affected
+¢ Asaresult, 2,3-BPG levels are elevated, and blood glucose is lowered
+Glucose ate
+| Sie
+Glucose-6-P Hexose Monophosphate Shunt and
+Glucosephosphate Isomerase | Glutathione Metabolism: detoxification
+of oxidants generated by medications,
+Fructose-6-P - toxins, and infections
+| Git
+Fructose 1, 6-ppAO, Glucose-6-phosphate Dehydrogenase
+at ~—NAD
+Hap a GD
+Ss 63p “Nad Nabi
+Triosephosphate Isomerase J GS NADH
+fr 1,3 DPG
+Buildup of precursors “| ADP Purine nucleotide metabolism:
+proximal to Pyruvate 2,3-DPG MN | .
+Kinase, including 2,3-DP6 3.pG ATP maintenance of adenine nucleotide pool
+Modulation of Hemoglobin-
+| Oxygen Affinity
+P PEP
+Reduced activity of | Gi Reduced ATP production |
+Pyruvate Kinase in PKD P ATP
+mG NAD
+Lactate NADH
+258
+Page 32
+
+## Page 33
+Rapid Revision Part 3
+Q.A Child presents with fatigue and hepatomegaly; liver enzymes (ALT, AST) are elevated. Ketosis was significant.
+Liver biopsy shows excess glycogen accumulation. After feeding blood glucose level rises, but there is no rise in
+glucose after overnight fasting. Which of the following enzyme deficiencies is most likely responsible for this
+presentation?
+A.Glucose 6-phosphatase
+B.Liver phosphorylase
+C. Muscle phosphorylase
+D.Debranching enzyme
+Answer: A
+Q.Cancer cell take up excess glucose because?
+A. Lactate is produced even in the presence of oxygen
+B. High NADH/NAD ratio
+C.High GLUT 2
+D. Formation of acetyl-CoA from pyruvate
+Answer: A
+Q.A person gives blood sample for fasting plasma glucose estimation at 7 am. His last meal was dinner at 8 pm the
+previous night. The major source of plasma glucose is?
+A.Gluconeogenesis
+B.Liver Glycogenolysis
+C.Dietary glucose
+D.Ketone bodies
+Answer: B
+Q.During starvation, which of the following hormones is primarily produced to maintain the blood glucose level?
+A. Glucagon FMGE JAN 2025
+B. Insulin
+C. Amylase
+D. Somatostatin
+Answer: A
+¢ Other counter-regulatory hormones are GH, norepinephrine, and cortisol
+Q.The rate limiting enzyme of the HMP shunt is?
+A. Glucose 6-phosphatase
+B. Glucose 6-phosphate dehydrogenase
+C.Phosphofructokinase 1
+D. Glycogen Phosphorylase
+Answer: B
+259
+Page 33
+
+## Page 34
+Rapid Revision Part 3
+
+Q. A 8 month old infant presents with hypoglycemia. On examination, hepatomegaly was observed. Blood
+investigation revealed lactic acidosis, ketosis, and xanthomas on the buttocks. What is the probable enzyme
+deficiency? FMGE JUNE 2021
+A.Glucose 6-phosphatase
+B.Branching enzyme
+C.Debranching enzyme
+D.Myophosphorylase
+Answer: A
+¢ Myophosphorylase defect — Presents only with exercise intolerance
+¢ Debranching enzyme defect:
+
+o Liver Debranching Enzyme Defect: fasting hypoglycemia
+
+— Due to defect in liver glycogenolysis
+~ Gluconeogenesis is stimulated — Lactate |
+
+o Muscle Debranching Enzyme Defect: exercise intolerance
+QA child was fatigued after exercise, and blood sample collected soon after exercise showed low glucose and
+lactate levels. The probable diagnosis is?
+A. Mc Ardle's disease
+B. Von Gierke's disease
+C. Tarui's disease
+D. Anderson's disease
+Answer: A
+Q.Which receptor plays a crucial role in glucose uptake by skeletal muscle?
+A.GLUT1
+B.GLUT2
+C.GLUT3
+D.GLUT4
+Answer: D
+ERROR FILES 02.07.39
+¢ Pyruvate on transamination forms Alanine, OAA on transamination forms Aspartate
+¢ PDHis inhibited by Arsenite, Phosphoglycerate kinase is inhibited by Arsenate
+¢ Exercise intolerance + Post exercise low glucose is McArdle's disease
+¢ Exercise intolerance + Fasting hypoglycemia is Type O and Type IIT
+¢ The enzyme responsible for classical galactosemia is Galactose-1-phosphate uridyl transferase
+© The enzyme responsible for cataract formation in classical galactosemia is Aldose reductase
+¢ Energy fuel of brain
+
+© Tillday 2 of starvation — Glucose
+
+o From Day 3 to Day 5 — Glucose and Ketone bodies (60%)
+
+o >5 Days > Glucose and Ketone bodies (70-80%)
+
+260
+Page 34
+
+## Page 35
+Rapid Revision Part 4
+HEME STRUCTURE ” Ye coors
+Porphyrinogen | |
+¢ 4Pyrrole rings are connected by a single bond Hec— — CH,
+mM | Ni | 7
+NH HN
+P 1 HN 1 v
+HeC_ — CH,
+Porphyrin | |
+¢ 4Pyrrolerings are connected by double bond P ™
+© Significance of double bond Protoporphyrinagen TX
+o Absorb light at 400nm — Soret Band — Used as bedside M v
+test to detect porphyria
+- = cH
+Patient with H/O photosensitivity He \
+i mM Il N | 4
+Onexposure to sunlight
+| NH HN
+Itching, Burning sensation, Blister, Atrophic scar > 1 N —ly
+Hypertrichosis, Onycholysis He Vl _
+t
+Urine sample of the patient is collected
+J P M
+Placed in front of white light Protoporphyrin IX
+1
+Observation through spectroscope
+1
+At 400 nm
+{
+Dark band is visible
+Soret Band
+1
+Interpretation - sample contains Porphyrins
+o Emit light at 600 nm —corresponds to Red colour
+Congenital Erythropoietic Porphyria
+¢ A/K/A Vampire disease
+261
+Page 35
+
+## Page 36
+Rapid Revision Part 4
+¢ Onexposure to sunlight + Formation of blister and atrophic scarring seen — peripherally distributed beard
+¢ Porphyrin accumulates inteeth— red colour is being emitted— Red fluorescence of teeth Erythrodontia
+¢ Urine of the patient contains porphyrin — red colour is being emitted — Portwin appearance
+Photosensitivity
+¢ Porphyrins absorb shorter wavelengths photon and emit longer wavelength photons
+Energy « 1/wavelength
+¢ Porphyrins absorb higher energy and emits lower energy
+¢ Energy difference is liberated as heat > free energy > Excites Oxygen in medium — formation of superoxide
+radical — photooxidation
+HEME SYNTHESIS DISORDERS 00.07.06
+Important Information
+© Allenzymes of the Heme synthesis are partially defective except ALA Synthase type IT, which is completely
+defective
+© ALAsynthase II enzyme — present inRBC precursor and helps in heme synthesis
+Complete enzyme defect
+ALA Synthase IT
+e A/K/A X-linked sideroblastic anemia
+¢ Pathology -
+Defect in ALA Synthase type II enzyme
+Decreased Heme Decreased protoporphyrin
+Anemia Decreased chelation with Iron. as a result
+Iron accumulates in mitochondria
+Iron laden mitochondria surround the nucleus
+Ringed sideroblast
+Partial enzyme defect
+¢ Pathology
+Partial enzyme defect
+1
+Due to Feedback mechanism
+L
+Heme synthesis is occurs
+J
+No manifestation of anemia
+o Clinical manifestations seen — depending on type of precursor accumulation
+262
+Page 36
+
+## Page 37
+Rapid Revision Part 4
+¢ ALA/PBG/Both accumulate Neuropsychiatric Behaviour
+o Neurological features
+~ Peripheral sensory nerves gets affected —Paraesthesia—Acute Abdomen
+— Sensory nerve >Motor nerve—Autonomic nerve
+o Psychiatric features
+¢ Porphyrin accumulation — Photosensitivity
+¢ Classifications
+o TypeI— ALA/PBG accumulation Neuropsychiatric Behaviour
+o Type II— Porphyrin accumulation — Photosensitivity
+o Type III ALA/PBG/Porphyrin accumulation Neuropsychiatric Behaviour + photosensitivity
+Types of porphyria and enzyme defect
+ATIMS 2019
+Pathway
+Glycine AlAaranaee
+2 a Gann 2x Aminolevulinic acid(ALA)
+Succ CO Ho. A ALA dehydratase
+4xPorphobilinogen (PBG)
+HEME ANH, 4 Uroperphyrinoge-|
+Ferrochelatase
+Iramelspnthaes) | Hydroxymethylbilane
+(linear tetrapyrrol)
+Protoporphyrin-Iil Uroporphyrinogen-Ill J \ Gromaneons
+Protoporphyrinogen peeves
+oxidase Uroproporphyrinogen-ll Uroporphyrinegenst
+Protoporphyrinogen-lil J Uroporphyrinogen
+co, decarboxylase
+Coproporphyrinogen
+oxidase
+Coproporphyrinogen-Ill
+Classification of Porphyriyas
+Types of porphyria Enzymes defective Precursors accumulated Clinical features
+ALA Synthase IT ALA Synthase II- Complete X-linked sideroblastic
+defect enzyme defect anemia
+ALA Dehydratase ALA Dehydratase ALA Neuropsychiatric
+Defective Porphyria features
+Acute Intermittent — Uroporphyrinogen-I ALA & Porphobilinogen — Neuropsychiatric
+Porphyria synthase/Porphobilinogen features
+deaminase/
+Hydroxymethylbilane synthase
+Congenital Uroporphyrinogen-IIT Hydroxymethylbilane > Photosensitivity - Severe
+Erythropoietic synthase spontaneous oxidation to
+Porphyria Uroporphyrinogen-L
+263
+Page 37
+
+## Page 38
+Rapid Revision Part 4
+Porphyria cutanea Uroporphyrinogen Uroporphyrinogen- I and IIT Photosensitivity
+tarda decarboxylase
+Hereditary Coproporphyrinogen oxidase Coproporphyrinogen Neuropsychiatric
+Coproporphyria Inhibits ALA Dehydratase features
+through feedback mechanism > .
+ALA accumulation Photosensitivity
+Variegate Protoporphyrinogen oxidase Protoporphyrinogen Neuropsychiatric
+porphyria Inhibits ALA Dehydratase features
+through feedback mechanism > +
+ALA accumulation Photosensitivity
+Erythropoietic Ferrochelatase Protoporphyrin Photosensitivity
+protoporphyria
+LEAD POISONING 00.28.28
+¢ Lead inhibits 3 enzymes FMGE 2023, 2025
+o Ferrochelatase
+~ Iron cannot chelate with protoporphyrin; instead, zinc chelates with protoporphyrin
+o Coproporphyrinogen oxidase
+o ALA dehydratase
+Lab findings
+o Zinc protoporphyrin elevated
+© Coproporphyrinogen elevated
+o ALAelevated
+Q.A paint shopkeeper presents with anemia. Which of the following enzyme inhibitors causes anemia?
+A. ALA Synthase NEET PG 2022
+B. Uroporphyrinogen III Synthase
+C. UroporphyrinogenI Synthase
+D. Ferrochelatase
+Answer: D
+QA patient's relative sent a message on social media to the consulting doctor. He is unaware about the other
+investigations. But he mentioned that urinary Coproporphyrin is positive. What is the probable cause?
+A. Lead poisoning ier ieee
+B. Asbestosis
+C. Silicosis
+D. Mercury poisoning
+Answer: A
+LIPID CHEMISTRY 00:31:20
+Phosphatidyl Choline
+e A/K/ALecithin
+264
+Page 38
+
+## Page 39
+Rapid Revision Part 4
+¢ Produced by Type II Pneumocytes
+¢ Surfactants— Reduces surface tension of lung
+¢ Infant respiratory distress syndrome
+o In premature baby > Surfactants production is reduced — Surface tension of lung increased + Work of
+breathing of the lung is increased
+Diphosphatidyl glycerol
+¢ A/K/A cardiolipin
+Mutation of Tafazzeni gene
+1
+Codes for Acyl transferase
+J
+Synthesize Cardiolipin — present in mitochondrial membrane
+¢ Barthsyndrome
+o Mutation of Tafazzeni gene Defective cardiolipin
+© Dilated cardiomyopathy, Heart failure
+o Neutropenia
+FMGE 2019
+FATTY ACID OXIDATION 00:34:13,
+¢ Site— Mitochondria
+Important Information
+¢ Phosphatidyl choline — Lecithin
+¢ Phosphatidyl ethanolamine — Cephalin
+© Diphosphatidyl glycerol — Cardiolipin
+¢ All fatty acids are oxidized in Mitochondria except VLCFA and BCFA, which is oxidized in Peroxisomes
+— (ro)
+In cytoplasm
+* FA—AcylCoA
+o 2highenergy phosphate are used
+¢ Acyl CoA + Carnitine Acyl Carnitine + CoA
+o Enzyme — Carnitine Acyl Transferase 1(CAT 1) — Rate-limiting enzyme
+o Not dependent on ATP
+¢ Acyl Carnitine can cross the mitochondrial membrane
+In mitochondria
+¢ Acyl Carnitine+CoA— Acyl CoA + Carnitine
+265
+Page 39
+
+## Page 40
+Rapid Revision Part 4
+o Enzyme — Carnitine Acyl Transferase 2 (CAT 2)
+* Acyl CoA — FA oxidation (occurs in 2 Phases)
+© Phase1
+o nCFA = {(n/2)-1 cycle} n/2 Acetyl CoA > 4 ATP are produced
+© Phase 2
+o n/2 Acetyl CoA TCA Cycle — 10 ATP and 2 molecules of CO2 are produced
+Important Information
+© Palmiticacid — 16C
+o 7cyclesof FA Oxidation— 8 molecules of Acetyl CoA
+o Number of ATP produced ={n/2-1 }x4 +{n/2}x10 - 2
+= {16/2-1}x4+{16/2}x10 -2
+= 106 ATP
+© Stearicacid— 18C
+© 8cycles of FA Oxidation—9 molecules of Acetyl CoA
+o Number of ATP produced ={n/2-1 }x4 +{n/2}x10 - 2
+= {18/2-1}x4+{18/2}x10 -2
+= 120 ATP
+¢ FA Oxidation pathway is the source of energy for Gluconeogenesis
+o FAoxidation defects — Fasting hypoglycemia
+Clinical Features
+¢ Fasting Hypoglycemia No source of energy for Gluconeogenesis
+o Hypoglycemia due to FA oxidation defect > Non Ketotic Hypoglycemia
+¢ Cardiomegaly — Cardiac muscle fibres depend on FA
+¢ Easy fatigability + Red muscle fibres depend on FA
+¢ Hyperammonemia— Due to increased Amino acid Oxidation
+¢ Dicarboxylic aciduria
+Defective FA oxidation in mitochondria
+J
+Asa result enters Peroxisomes
+J
+Oxidised to Very short chain FA (E.g Butyric acid)
+1
+Enters Omega oxidation
+1
+Dicarboxylic acid is formed
+¢ Hypertriglyceridemia— because FA undergoes conjugation with glycerol + TAG
+Investigations
+© Hypoglycemia
+¢ Hyperammonemia
+¢ Dicarboxylic aciduria
+266
+Page 40
+
+## Page 41
+Rapid Revision Part 4
+¢ Hypertriglyceridemia
+¢ Biopsy Fat globules
+Rate Limiting Enzyme Of Lipid Metabolism 00.50.16
+Pathways Rate Limiting Enzyme NEET Pe 2025
+Fatty acid synthesis Acetyl CoA Carboxylase
+Fatty acid oxidation Carnitine Acyl Transferase I
+Cholesterol synthesis HMG CoA reductase
+Statins inhibit HMG CoA reductase
+Ketone body synthesis HMG CoA lyase/synthase
+Bile acid synthesis 7 Alpha hydroxylase
+HYPERLIPOPROTEINEMIAS 00:52:34
+¢ Friedrickson's classification > 6 types
+NEET PG 2021
+o Typel
+o Typelia
+o Typelib
+o TypeIII
+o TypeIV
+o TypeV
+¢ Hyperlipoproteinemias present with:
+o Hypercholesterolemia
+o Hypertriglyceridemia
+o Hypercholesterolemia+ Hypertriglyceridemia
+Types of Clinical manifestations Friedrickson's classification
+Hyperlipoproteinemias
+Hypercholesterolemia = * Tendon xanthomas Type IIa / Familial
+o Small eruptive lesions along the line of Hypercholesterolemia
+attachment of tendon
+¢ Accelerated atherosclerosis
+Hypertriglyceridemia ¢ Eruptive xanthomas Type I, IV, and V
+o Eruptive lesions along the extensor surface
+¢ Recurrent pancreatitis
+¢ Lipemiaretinalis
+Hypercholesterolemia + * Tendon xanthomas Type IIb and IIT
+Hypertriglyceridemia ¢ Eruptive xanthomas
+¢ Accelerated atherosclerosis
+ Lipemiaretinalis
+267
+Page 41
+
+## Page 42
+Rapid Revision Part 4
+Type I Hyperlipoproteinemia NEET PG 2019
+¢ A/K/A Familial Hyperchylomicronemia syndrome
+Pathology
+Dietary TAG
+L
+Chylomicrons
+(Apo CII , Apo B48 , Apo E)
+t
+Apo CII activates LPL Chylomicron remnants
+J
+Triacylglycerol/ TAG
+J
+FA + Glycerol
+FA is stored in extrahepatic tissue as TAG
+¢ Defect in Apo CITI or Lipoprotein lipase(LPL) causes hyperchylomicronemia— hypertriglyceridemia
+¢ Chylomicrons carry dietary/ exogenous TAG from intestine to the extrahepatic tissue
+%
+Clinical features _ <
+¢ Eruptive xanthomas t
+¢ Recurrent pancreatitis
+¢ Lipemiaretinalis
+Investigations Eruptive Xanthomas
+¢ Triglyceride levels are elevated >1500 mg/dL (normal - 150 mg/dL)
+¢ LPLactivity is low — Demonstrated by post heparinized blood sample
+Important Information
+¢ Heparin sulphate a mucopolysaccharide attaches LPL in the vessel wall
+Type-IIA Hyperlipoproteinemia
+¢ A/K/A Familial Hypercholesterolemia
+¢ Isolated elevation of cholesterol
+Pathology
+LDL receptors presents in the target tissue and the liver
+J
+Accepts Lipoprotein(LDL), which are having apo B100 receptors
+¢ Defect inLDL receptor -Hypercholesterolemia
+¢ Autosomal Dominant
+268
+Page 42
+
+## Page 43
+Rapid Revision Part 4
+Clinical features Dy & a
+¢ Tendon xanthoma i aw SS
+¢ Accelerated atherosclerosis ee {
+Tendon Xanthomas
+Type III Hyperlipoproteinemia
+« A/K/ARemnant disease / Broad Beta disease / Familial Dysbetalipoproteinemia
+Pathology
+¢ Normal -E3/E3
+© Type III Hyperlipoproteinemia - E2/E2
+Homozygos E2/E2
+J
+Defect in Apo E
+t
+Leads to defective clearance of remnants
+L
+Elevated Triglyceridemia and Hypercholesterolemia
+Clinical features Fr ft %
+¢ Elevation of cholesterol and triglycerides f ; ye fal
+¢ Palmar eruptive xanthoma A ,
+* Xanthoma Palmaris Striae > Yellowish discoloration
+of the palmar crease
+Palmar eruptive xanthomas Xanthoma palmaris striae
+INVESTIGATIONS
+¢ Onelectrophoresis — Broad Beta band is observed
+Type IV Hyperlipoproteinemia
+e A/K/A Familial Hypertriglyceridemia
+Pathology
+¢ Autosomal Dominant
+Increased VLDL synthesis and decreased VLDL catabolism
+L
+Increased VLDL catabolism
+t
+Increased Endogenous Triglycerides
+Type V Hyperlipoproteinemia
+e A/K/A Familial Hypertriglyceridemiawith Chylomicronemia
+269
+Page 43
+
+## Page 44
+Rapid Revision Part 4
+Pathology
+¢ Autosomal Dominant
+¢ Increased VLDL Increased endogenous Triglycerides
+e Increased Chylomicrons Apo CII defect and LPL Defect
+Important Information
+Autosomal Dominant mode of Inheritance
+© Type IIa hyperlipoproteinemia
+© Type LV hyperlipoproteinemia
+© Type Vhyperlipoproteinemia
+GLYCOSPHINGOLIPIDOSIS 01.14.01
+Enzyme defect Name of the Disorder aNICET 2021/2028
+NEET 2024, 2025
+Beta Galactosidase * GMI-—GM1 Gangliosidosis ———
+¢ Keratin Sulphate  Morquio B disease
+« Myelin— Krabbe's disease
+Alpha Galactosidase * Fabry's Disease
+Beta Glucosidase / Beta * Gaucher's Disease
+Glucosylcerebrosidase
+Alpha Glucosidase « Pompe's Disease / Type ITGSD
+Disorder Lipid Accumulation
+GM1 Gangliosidosis ¢ GMI Ganglioside
+GM2 Gangliosidosis: ¢ Tay Sachs Disease: GM2 Ganglioside
+¢ Sandhoff Disease: GM2 Ganglioside, Globoside
+Sialidosis / GM3 Gangliosidosis © GM3 Ganglioside
+Fabry's Disease © Globoside
+Gaucher's Disease ¢ Cerebroside
+Gaucher Disease 01.18.54
+¢ Enzyme defect — Beta Glucosidase / Beta Glucosylcerebrosidase
+« Lipid accumulated — Glucosylcerebroside
+Glucosylcerebroside accumulates in the membrane of RBC and Platelets
+J
+RBCs and Platelets are being engulfed by macrophages (fibrils)
+J
+Refractory anemia and Thrombocytopenia
+J
+Compensatory Erythropoiesis
+270
+Page 44
+
+## Page 45
+Rapid Revision Part 4
+J
+BM expansion and erosion — Bone pain
+Hepatosplenomegaly
+¢ Clinical features
+o Refractory anemia and Thrombocytopenia
+o Bone pain
+o Hepatosplenomegaly
+© Investigations
+o BM Biopsy — HPE = fibrils appearance on the RBC and Platelets membrane — Crumpled tissue paper
+appearance
+o X-ray of knee — Erlnermayer flask deformity
+Fabry's Disease 01.22.41
+e Enzyme defect — Alpha Galactosidase
+¢ Lipidaccumulated — Galactosyl ceramide (Globoside)
+¢ XLinked Recessive inheritance
+¢ Clinical features
+o Reddish purple spot -Angiokeratoma
+o Massive proteinuria + CKD
+o Early MI
+Farber's Disease 01.24.34
+¢ Defective ceramidase
+¢ Itisagranulomatous disorder
+Present as painful subcutaneous nodules and CKD
+Important Information
+© NocherryRed spotsin > KGF-M
+o Krabbe's Disease
+© Gaucher's Disease
+o Fabry's Disease
+o Metachromatic Leukodystrophy — Deficiency of arylsulphatase
+¢ Nomental retardation in — GF
+o Gaucher's Disease
+o Fabry's Disease
+¢ Noorganomegaly in
+o Tay Sachs Disease
+o Krabbe's Disease
+° Tay Sachs Disease
+o Neurological manifestations
+o Exaggerated startle reflex
+o Withor without organomegaly
+o Withcherry red spot
+¢ Niemann Pick disease
+o Neurological manifestations
+o Massive hepatosplenomegaly
+an
+Page 45
+
+## Page 46
+Rapid Revision Part 4
+PYQ 01.31.01
+Q. Barth syndrome presents with heart failure. Deficiency of which of the following structures in the mitochondrial
+membrane is the cause of this syndrome? TET UR
+A.Lysolecithin
+B.Plasmalogen
+CLecithin
+D.Cardiolipin
+Answer:D
+Q.Respiratory Distress Syndrome is caused by a deficiency of?
+A. Cephalin
+B. Sphingomyelin
+C. Lecithin
+D. Cardiolipin
+Answer:
+Q. Which of the following helps in transporting fatty acids across the inner mitochondrial membrane, for them to
+be utilized in mitochondria?
+A.Acyl carrier protein INICET MAY 2024
+B. LCAT
+C. Malate
+D. Carnitine
+Answer: DB
+Q.Patients with high TAG esterified with LCFA present with fatigue, and biopsy of muscle shows fat vacuoles.
+Which of the following is the diagnosis?
+A. Carnitine deficiency
+B. FA synthase defect
+C. LPLdefect
+D. LDL defect
+Answer: A
+Q. A 6 month old infant is brought to the emergency department with lethargy, vomiting, and poor feeding. The
+episode occurred after prolonged fasting. Laboratory results reveal hypoglycemia, low ketone levels (hypoketosis),
+and mild hepatomegaly. These findings suggest a defect in fat metabolism. Which of the following is the most likely
+underlying disorder?
+A. Her's disease FMGE JULY 2025
+B. Medium chain acyl -CoA dehydrogenase (MCAD) deficiency
+C. Hereditary fructose intolerance
+D. Glycogen storage disease type I (Von Gierke disease )
+Answer: B
+272
+Page 46
+
+## Page 47
+Rapid Revision Part 4
+Q.Which of the following is not true about the beta oxidation of fatty acids?
+A. Both CAT Land CAT IL are involved in the transport of fatty acids across mitochondrial membrane
+B. ATPisutilized in the transport of fatty acids across mitochondrial membrane
+C. CoA is released in the cytosol while formation of acyl carnitine
+D. Carnitine is released in the mitochondrial side
+Answer:B
+Q. Patient with xanthomas on the Achilles tendon. Which of the following is the diagnosis? NEETPG 2024
+A. Familial Hypercholesterolemia
+B. Tangier's disease
+C. Familial hyperchylomicronemia
+D. Familial dysbetalipoproteinemia
+Answer: A
+Q.Apatient came to the emergency room with severe pain in the abdomen. Serum triglyceride level was 1500 mg/dl.
+Identify the defect? NEETPG 2024
+A. Apo B48
+B. ApoB 100
+C. Apo CIT
+b. LDL receptor
+Answer: ¢
+Q. A patient has multiple tendon xanthomas. Serum cholesterol 398 mg/dL and LDL 220 mg/dL were found to be
+raised, What is the defect?
+A. Lipoprotein Lipase deficiency
+B. LDLreceptors defect
+C. ApoE defect
+Db. LCAT deficiency
+Answer: B
+Q. Aman presents with high VLDL and chylomicrons, with eruptive xanthomas. What is the most likely diagnosis?
+A. Familial hyperlipidemia FMGE JULY 2025
+B. Familial dysbetalipoproteinemia
+C. Familial hypertriglyceridemia
+D. Familial hypercholesterolemia
+Answer: €
+Q. A 25 year old male presents with hypercholesterolemia. His elder brother has also died of heart disease a few
+years back. LDL receptor defect was observed. What is the most probable cause?
+A. Abetalipoproteinemia
+B. Familial Hypercholesterolemia
+273
+Page 47
+
+## Page 48
+Rapid Revision Part 4
+C. Familial Combined Hyperlipidemia
+D. Apo E deficiency
+Answer: B
+Q.Which gene defect causes familial hypercholesterolemia? INICET MAY 2024
+A. ApoE
+B. Apo CIT
+C.LDLreceptor
+D. Apo B48
+Answer: C
+NEETPG 2024
+Q.Crumpled tissue paper appearance and pancytopenia are seen in which of the following enzyme defects?
+A. Alpha-glucosidase owe
+B. Gluco-cerebrosidase b 3 i
+C.Betagalactosidase BO eG !
+D. Alpha galactosidase Ot a
+Answer: B PN pee @
+Q.A child presented with refractory anemia. Below is provided the smear of the bone marrow biopsy of the child.
+What is the probable enzyme deficiency? INICET MAY 2024
+A. Beta Glucocerebrosidase : “om |
+B. 1,4 Alpha-glucosidase bp. ee a
+C. Hexosaminidase A ea hee
+an Sue a
+D. Hexosaminidase B "Te he
+° TELe Fe 20
+Answer: A e-. : —
+Q. Achild presented with difficulty in vision on examination, cherry red spots were seen on the macula. There was no
+organomegaly. Identify the disease
+A. Gaucher disease
+B. Hunter disease
+C. Tay-Sachs disease
+D. Niemann Pick disease
+Answer: C
+Q.When there is low Insulin: Glucagon ratio, which of the following enzymes is stimulated?
+A Lipoprotein Lipase
+B. Hormone-sensitive Lipase
+CPhosphofructokinase I
+D.Glycogen synthase
+Answer: B
+274
+Page 48
+
+## Page 49
+Rapid Revision Part 4
+
+¢ Lowinsulin > Lipoprotein Lipase is suppressed
+¢ Low insulin Hormone-sensitive lipase is stimulated
+Q. A young boy is having difficulty in breathing while running and is unable to rise from a squatting position. His
+fundus examination image is provided below. The probable condition is? NEET PG 2022
+A. Tay-Sachs Disease
+B. Gaucher's Disease
+C.Fabry's Disease
+D. Krabbe's Disease
+Answer: A
+QA child presents with anemia and thrombocytopenia. On examination, hepatosplenomegaly is observed. The child
+
+also complains of bony pain. Light microscopy reveals crumpled tissue paper appearance. The enzyme defect is?
+A. Alpha-glucosidase
+B. Beta-glucosidase
+C. Alpha-galactosidase
+D. Beta-galactosidase
+Answer: B
+Q.What is the diagnosis? INICETNOV 2022
+A. Wolman's Disease >
+B. Gaucher's Disease
+C. Tangier's Disease
+D. Tay Sachs Disease _ —
+Answer: C 3 ;
+
+Sw aed
+
+¢ Tangier's disease
+
+© Greyish orange tonsil
+
+o ABCAT defect — Defective HDL metabolism
+
+o Hepatosplenomegaly, Mononeuritis multiplex
+¢ Wolman's disease ;
+
+© Acid lipase defect +
+
+© Adrenal gland calcification ©.
+
+>.
+—
+
+¢ Gaucher's disease }
+
+o Beta-glucosidase defect | \
+
+o Erlenmeyer flask deformity | \
+
+\
+275
+Page 49
+
+## Page 50
+Rapid Revision Part 4
+QA child presents with hepatomegaly and a cherry red spot on the macula. Neurological regression is also noted.
+Startling reflex is exaggerated. These findings are suggestive of a lysosomal storage disorder. Which of the
+following enzyme deficiencies is most likely responsible?
+A. Aryl sulfatase A
+B. Hexosaminidase A
+C. Sphingomyelinase
+D.Galactocerebrosidase
+Answer: B
+Q.After ahigh-carbohydrate meal, weight gain is explained by all except?
+A. Malonyl CoA
+B. Tricarboxylate transporter
+C. Acetyl CoA carboxylase
+D. Mitochondrial carnitine
+Answer: D
+¢ Following ahigh-carbohydrate meal, insulin is secreted
+¢ Insulinstimulates
+o Phosphofructokinase
+— Glucose — Pyruvate
+o Pyruvate dehydrogenase complex
+— Pyruvate > Acetyl CoA — formed in Mitochondria
+o Tricarboxylate transporter
+— Acetyl-CoA enters the cytoplasm
+© Acetyl CoA carboxylase
+— Acetyl CoA — Malonyl CoA
+Important Information
+¢ Insulinstimulates LPL and inhibits HSL
+¢ Autosomal Dominant Hyperlipoproteinemia TypeIIa,IV,andV
+e CATLutilizes carnitine, and CAT II releases carnitine
+¢ Globosides accumulate in Fabry's disease
+* Cerebrosides accumulate in Gaucher's disease
+¢ GM2 gangliosides accumulate in Tay-Sachs disease, and GM2 ganglioside
+¢ Globosides accumulate in Sandhoff disease
+276
+Page 50
+
+## Page 51
+ETC and Protein
+ELECTRON TRANSPORT CHAIN 00:01:10
+Complexes Of Etc NEET PG 2022, INICET NOV 2024,
++ 5stationary complexes NEET PG AUGUST 2024, FMGE JAN 2023
+o Numbered inroman letters 1-5
+© 2mobile complexes
+Stationary Complexes
+Complex i e NADHlinked dehydrogenase
+¢ Electrons from NADH enter the electron chain
+Complex ii * Succinate dehydrogenase
+© Citric acid cycle linked
+Complex iii ¢ Cytochrome bandc1
+Complex iv © Cytochrome aand a3
+Complex v e ATPsynthase complex
+Mobile Complexes
+¢ Ubiquinone/ complex Q between 1 and 3
+¢ Cytochrome c between 3and4
+¢ Transports electrons from one complex to another
+Direction Of Transport Of Electron
+¢ I/c/oNADH linked electrons
+o Electrons start from complex 1 Complex Q— Complex 3 — Cyt C > Complex 4 — Final acceptor is molecular
+oxygen
+¢ I/c/o succinate dehydrogenase
+o FADH2 electrons enter the complex 2 directly + Complex Q — Complex 3 — Cyt C > Complex 4 — Final
+acceptor is molecular oxygen
+Inhibitors Of Etc
+¢ Theelectron transport between complex I and complex Q is inhibited by:
+o Amobarbital
+o PiericidinA
+o Rotenone
+¢ Complex IT or Succinate dehydrogenase is inhibited: Malonate
+¢ Theelectron transport between complex II and complex Qis inhibited by:
+o TIFA
+o Carboxin
+277
+Page 51
+
+## Page 52
+ETC and Protein
+¢ The electron transport between complex III and complex C is inhibited by:
+o BAL
+o Antimycin
+© The electron transport between complex IV and oxygenis inhibited by:
+o Hydrogen sulfide
+o Cyanide
+o Carbon monoxide
+Important Information
+¢ AIlETC inhibitors cause histotoxic hypoxia except Carbon monoxide
+¢ Carbon monoxide causes anemic hypoxia
+© COhas high affinity for Fe” in hemoglobin > Forms carboxyhemoglobin — | Oz delivery
+Uncouplers
+¢ ETC couples fuel oxidation with phosphorylation of ADP ATP giving out NADH and FADH2 (oxidative
+phosphorylation)
+¢ Theuncoupler uncouples oxidation from phosphorylation
+¢ Effects of uncouplers
+o | ATP: As phosphorylation is inhibited, ATP is not produced.
+o 7 Heat: Oxidation happens continuously and hence energy is produced. As energy is not used for
+phosphorylation, energy is liberated as heat. Hence high heat production.
+o Rate of Oxidation of all fuels: For want of ATP, more fuels get oxidised, increasing the rate of oxidation of
+all fuels
+Mechanism Of Action Of Uncouplers [are]
+¢ Uncouplers act as ionophores (H’* carriers/channels) ab
+¢ Insert into inner mitochondrial membrane ‘ie
+Allow H* to bypass ATP synthase (Complex V) Roy SS
+¢ H* move down their gradient (high — low concentration)
+o No ATP formation
+o Energy released as heat
+Examples Of Uncoupler
+Physiological Uncouplers
+¢ Thyroxine
+o Increases basal metabolic rate by upregulating the uncouplers in inner mitochondrial membrane
+¢ Brownadipose tissue
+o Brown adipose tissue is brown in color due to abundant mitochondria housing uncoupler proteins.
+o These proteins bypass ATP production, leading to heat generation instead
+o This mechanism, known as non-shivering thermogenesis, aids neonates and hibernating animals in heat
+production
+Artificial Uncouplers
+¢ Includes
+o 2,4,DNP
+278
+Page 52
+
+## Page 53
+ETC and Protein
+
+© Valinomycin
+
+o Nalinomycin
+
+o Nigaricin
+e These were once triedas anti-obesity drugs.
+
+o Inthe presence of these uncouplers, all the fuels will be oxidized, and energy will be liberated as heat,
+
+o No ATP productionand no anabolism.
+¢ Withdraw form market because of Intolerable heat production
+¢ Fuel oxidation is not inhibited
+Oligomycin
+
+[ane
+oe
+Fo]
+ADP HsAlP~
+
+¢ Inhibiting Fo component of ATP synthase complex
+¢ Notanuncoupler
+Atractyloside
+¢ Inhibits ATP/ADP translocator of inner mitochondrial membrane
+PYQS 00:17:31
+Q. Which of the following substances inhibits cytochrome complex IV, a component of the electron transport chain
+
+responsible for ATP synthesis?
+a. Cyanide
+b. Carbon dioxide
+c. Oligomycin
+d. Ouabain
+Ans: a.cyanide
+Q. A5 year old girl was washing her doll with shampoo containing rotenone. Her mother noticed her in an
+
+unconscious state. Which is inhibited by the above chemical?
+a. NADH dehydrogenase
+b. Succinate dehydrogenase
+c. Cytochrome C
+d. Cytochrome oxidase
+Ans: a.NADH dehydrogenase
+
+279
+Page 53
+
+## Page 54
+ETC and Protein
+
+Q. Apatient is being treated with phenobarbitone. Which of the following is inhibited?
+aI-Q
+b. II-Q
+c. III-C
+d.IV
+Ans: a.1-Q
+PROTEIN CHEMISTRY AND METABOLISM 00:19:10
+Amino'Acid Must/Know/Facts FMGE JUNE 2024, INICET NOV 2025
+¢ General Structure
+
+o Central carbon (CH) atom.
+
+o Attached to an amino group and a carboxy! group on either side.
+
+o Contains a variable side chain (R group).
+© Glycine
+
+o Simplest amino acid
+
+o Rgroup consists of just a hydrogen (H) atom
+
+o Two valencies are satisfied by the same hydrogen atom — no asymmetric carbon atom.
+
+o Does not exhibit stereoisomerism
+
+o Optically inactive
+¢ Aromatic Amino Acids
+
+o Include Phenylalanine, Tyrosine, and Tryptophan
+
+o Absorb UV light at 280 nm.
+¢ Purines and Pyrimidines
+
+o Absorb UV light at 260 nm.
+¢ Proline (Imino Acid)
+
+© Contains an NH group instead of an NH2 group
+
+o Has one less hydrogenatom
+
+o Cannot effectively take part in hydrogen bonding.
+
+o Alpha-Helix stabilized by intra-chain hydrogen bonding.
+
+~ Proline insertion disrupts the alpha-helix — due to one less hydrogen
+— Glycine insertion also disrupts the alpha-helix
+
+¢ Histidine
+
+o pKais 6 — close to the physiological pH of 7.4
+
+o Actsasaneffective physiological buffer
+Aminoacid Mnemonics
+e HIP
+
+o Histidine has an Imidazole group — answers Pauly's test.
+« TIA
+
+o Tryptophan has an Indole ring > answers Aldehyde test.
+° AGS
+
+o Arginine has a Guanidinium group — answers Sakaguchi test.
+e MPS
+
+© Color reactions yielding ared color.
+
+o Millon's test, Pauly's test, Sakaguchi test
+
+280
+Page 54
+
+## Page 55
+ETC and Protein
+Titration Curve Products
+© pKaof a functional group
+o pHof the medium at which 50% of functional groups are ionized and 50% are unionized
+o Substances act as effective buffers around their pKa— no change in pH despite adding strong acid or base
+¢ Isoelectric pH (pI)
+o pHatwhich the net charge carried by the particle is zero.
+o Electrophoretic mobility is zero — particles cannot move inan electrical field.
+o Solubility is the least — substances are soluble only when charged
+o Buffering capacity is the least — relies onan equal mix of ionized and unionized forms
+o Calculated as the average of the pKa of the two functional groups
+Titration Curve Graph Interpretation INICET MAY 2025
+Titration Curve for Glycine
+;
+12
+‘ =
+Es
+ia
+4
+ee
+0 05 1 15 2
+NaOH Mole Equivalents
+© Xaxis=number of equivalents of alkali added
+¢ Yaxis=changes in pH
+¢ Initial addition of alkali — minimal change in pH — substance is acting as an effective buffer (corresponds to pKa
+1, around pH 2)
+¢ Further addition of alkali — steep rise in pH — buffering activity is lost.
+¢ Continued addition of alkali pH stabilization — acts as an effective buffer again (corresponds to pKa 2, around
+pH 10)
+¢ Isoelectric pH (pI) = Average of pKa land pka2 > (2+10)/2=6
+AMINOACID METABOLISM 00:33:09
+Aa Breakdown FMGE JUNE 2021, DEC 2021, DEC 2021, JAN 2023
+During AA breakdown, the amino group is given of f first INI CET NOV 2021, JULY 2021, NOV 2022,
+o Mechanisms — Transamination or Deamination, MAY 2022, NOV 2023, MAY 2025, NOV 2022
+o Exceptions (neither transaminate nor deaminate directly) — Lysine, Threonine, Proline, Hydroxyproline
+© Deamination releases the amino group as ammonia.
+¢ Ammoniais highly toxic to neurons — require detoxification
+¢ Detoxification occurs in the liver via the Urea Cycle — converts ammonia to urea
+¢ Ammonia must be transported from peripheral tissues to the liver inanon-toxic form
+¢ Most common non-toxic transport form — Glutamate
+¢ Exceptions for transport:
+o Neurons form Glutamine instead of Glutamate
+o Muscles form Alanine instead of Glutamate
+281
+Page 55
+
+## Page 56
+ETC and Protein
+Urea Cycle 00:36:22
+e Location INICET NOV 2024, NEETPG 2023
+o Takes place in the liver.
+o Partly inmitochondria, partly in cytoplasm.
+o Two enzymes are mitochondrial — remaining are cytoplasmic
+¢ Mitochondrial Enzymes
+© Carbamoyl Phosphate Synthetase 1 (CPS-1).
+o Ornithine Transcarbamylase.
+Step 1: Formation Of Carbamoy! Phosphate
+© Catalyzed by CPS-1
+¢ Carbon donor — Carbon dioxide
+¢ Amino group donor > Ammonia
+¢ Phosphate donor > ATP
+¢ Consumes 2 ATP molecules
+Step 2: Formation Of Citrulline
+¢ Catalyzed by Ornithine Transcarbamylase
+¢ Ornithine + Carbamoyl Phosphate — Citrulline
+© Citrulline exits the mitochondria into the cytoplasm and Ornithine enters the mitochondria via Ornithine-
+Citrulline transporter
+¢ Urea Structure & Nitrogen Sources
+o Central C=O attached to two NH2 groups (N1 and N2).
+o Ntdonor— Ammonia
+o N2donor— Aspartate
+Step 3: Formation Of Argininosuccinic Acid
+¢ Catalyzed by Argininosuccinate Synthetase.
+¢ Aspartate reacts with Citrulline > Argininosuccinic Acid
+* Consumes 1 ATP — converted to AMP + PPi.
+o Equivalent to the utilization of 2 high-energy phosphates
+o Total high-energy phosphates invested so far = 4
+Step 4: Formation Of Arginine & Fumarate
+© Catalyzed by Argininosuccinate Lyase
+© Argininosuccinic Acid — Arginine + Fumarate
+¢ Fumarate Pathway:
+o Fumarate enters the Citric Acid (TCA) Cycle converted to Malate — converted to Oxaloacetate.
+o Malate Dehydrogenase step yields NADH — equivalent to 2.5 ATPs
+o Net ATPutilized in Urea Cycle = 4 ATPs invested - 2.5 ATPs recovered =1.5 ATPs
+¢ Oxaloacetate undergoes transamination with Glutamate — regenerates Aspartate
+¢ Direct link between Urea Cycle & Citric Acid Cycle > Fumarate
+© Amino acid link between Urea Cycle & Citric Acid Cycle > Aspartate
+282
+Page 56
+
+## Page 57
+ETC and Protein
+Step 5: Formation Of Urea
+* Catalyzed by Arginase.
+¢ Arginine Urea+ Ornithine.
+© Ornithine acts as a catalyst — gets regenerated to continue the cycle.
+Difference Between Cps 1 And Cps Ii
+Property Cps i Cps ii
+Pathway Urea Cycle Pyradine synthesis
+Location Mitochondria Cytoplasm
+Amino Group Donor NH3 Glutamine
+Regulate Allosterically stimulated by N- Inhibited via feedback mechanism by its end
+acetylglutamate. products (Pyrimidine nucleotides: Cytidine,
+Uridine, Thymidine)
+Urea Cycle Disorders
+© General Features FMGE 2018, 2024, 2025, NEET PG 2019, 2024
+o Any defect inthe urea cycle (e.g.,CPS-1, OTC, Arginase) leads to Hyperammonemia
+o Presents witha combination of Central Nervous System (CNS) stimulation and depression
+¢ CNS Stimulation Manifestations
+o Seizures.
+o Vomiting
+o Hyperventilation— Respiratory alkalosis
+o Mechanism: Ammonia is converted to Glutamate (an excitatory neurotransmitter) — excess causes seizures
+and convulsions.
+¢ CNS Depression Manifestations
+o Depression, apathy, comatose state.
+o EEGshows characteristic slowing of waves.
+o Mechanism: Ammonia sequesters hydrogen ions to form ammonium ions — without hydrogen ions, the electron
+transport chain cannot function — ATP cannot be generated — leads to CNS depression.
+Management & Diagnostic Steps For Hyperammonemia
+¢ Step 1: Dietary Management
+o Stop mixed balanced diet immediately — amino acid metabolism aggravates ammonia levels.
+o Start the patient on a glucose-only diet — alleviates features and reinforces the suspicion of
+hyperammonemia.
+© Step 2: Ammonia Estimation
+o Collect ablood sample to estimate plasma ammonia levels in the local laboratory
+o Expected result: High ammonia levels.
+© Step 3: Specialized Testing
+© Collect blood and urine samples
+o Send toaspecialized Inborn Errors of Metabolism (IEM) screening lab
+o Purpose: Rule out specific urea cycle disorders
+o The lab provides seven key values for interpretation
+283
+Page 57
+
+## Page 58
+ETC and Protein
+Urea Cycle Disorders
+© Type 1 Hyperammonemia
+o Defect: Carbamoyl Phosphate Synthetase 1 (CPS-1).
+© Biochemical Findings: High Ammonia, High Glutamate
+o Other values (Uracil, Orotic acid, Citrulline, etc.) are normal or low.
+© Type 2 Hyperammonemia
+o Defect: Ornithine Transcarbamylase (OTC).
+o Biochemical Findings: High Ammonia, High Glutamate, High Uracil, High Orotic acid
+o Mechanism: Accumulated carbamoyl phosphate leaves mitochondria — enters cytoplasm — acts as an
+intermediate for pyrimidine synthesis — increases Uracil and Orotic acid
+¢ Citrullinemia
+o Defect: Argininosuccinate Synthetase
+o Biochemical Findings: High Ammonia, High Glutamate, High Uracil, High Orotic acid, High Citrulline
+¢ Argininosuccinic Aciduria
+o Defect: Argininosuccinate Lyase
+o Biochemical Findings: High Ammonia, High Glutamate, High Uracil, High Orotic acid, High Citrulline, High
+Argininosuccinic acid
+o Clinical presentation: Trichorrhexis nodosa (tufted, knotted, brittle hair)
+¢ Argininemia
+o Defect: Arginase
+o Presentation is distinct from other disorders: presents around 2 months postnatally.
+o Does not typically present with CNS stimulation or depression
+o Presents with neurological deficits like spastic diplegia or spastic quadriplegia
+© Biochemical Findings: All values are high, including Arginine
+Important Information
+e Ureacycle disorder
+o Key Values Monitored: Ammonia, Glutamate, Uracil, Orotic acid, Citrulline, Argininosuccinic acid, Arginine
+o Interpretation should start from last value
+o If only Ammonia and glutamate are elevated — it can be either Type 1 Hyperammonemia or
+Decompensated liver disease
+¢ Decompensated Liver Disease vs Type 1 Hyperammonemia
+o Bothpresent with high Ammonia and high Glutamate.
+o Differentiated by liver function tests.
+o Decompensated liver disease: Elevated bilirubin, transaminases, alkaline phosphatase, GGT, prolonged
+prothrombin time, low albumin.
+o Type 1 Hyperammonemia: Normal liver function tests (apart from ammonia/glutamate)
+¢ Triple H Syndrome
+o Defect: Ornithine-Citrulline Transporter.
+o Stands for: Hyperammonemia, Hyperornithinemia, Homocitrullinemia.
+o Mechanism:
+— Transporter defect prevents ornithine from entering mitochondria (Hyperornithinemia) and stops the
+urea cycle (Hyperammonemia)
+— Carbamoy! phosphate reacts with lysine instead of ornithine to form Homocitrulline (Homocitrullinemia)
+284
+Page 58
+
+## Page 59
+ETC and Protein
+SPECIALISED PRODUCTS FROM AMINO ACIDS 01:06:55
+Amino acids Specialised products
+« Phenyalanine © Tyrosine
+© Tyrosine © Dopamine, NE, epinephrine, thyroid hormone and melanin
+¢ Tryptophan ¢ Niacin, serotonin, melatonin
+¢ Arginine e NO
+© Glycine ¢ Glutathione, collagen, heme synthesis, creatine synthesis
+¢ Purine ring formation
+* Tetrahydrofolate derivatives
+Glycine Clinical Significance
+¢ Glycine Cleavage System
+© Cleaves Glycine into: Carbon dioxide, Ammonia, and a CH2 (methylene) group
+o The CH2 group is accepted by tetrahydrofolate to form N5 N10-methylene tetrahydrofolate
+o Reversible reaction: Glycine canbe formed from these components
+Ammonia Scavenging Agents
+¢ Sodium Benzoate
+o Ifachild presents with seizures due to hyperammonemia, LV Sodium Benzoate can be administered.
+o Sodium Benzoate is conjugated in the liver with Glycine to form Hippuric Acid > excreted in urine
+o This process uses up Glycine — body shifts equilibrium to synthesize more Glycine using available Ammonia
+o One mole of Sodium Benzoate uses one mole of Glycine — scavenges one mole of Ammonia
+¢ Phenylacetate:
+o Conjugates with Glutamine
+o Forms Phenylacetylglutamine > excreted in urine
+o Body synthesizes more Glutamine using Alpha-ketoglutarate and two moles of Ammonia
+o One mole of Phenylacetate scavenges two moles of Ammonia (more effective).
+o Note: Scavenging agents are only used when the liver is functioning normally (not in decompensated liver
+disease)
+AROMATIC AMINOACID METABOLISM 01:17:00
+Phenyalanine Metabolism
+¢ Major Fate
+o Phenylalanine is converted to Tyrosine.
+o Enzyme: Phenylalanine Hydroxylase.
+o Mechanism:
+— One oxygen atom from an oxygen molecule is incorporated into Phenylalanine, forming Tyrosine
+— The other oxygen atom becomes water
+o Coenzyme required: Tetrahydrobiopterin (converts to Dihydrobiopterin during the reaction).
+o Regeneration step: Dihydrobiopterin is converted back to Tetrahydrobiopterin by Dihydrobiopterin
+Reductase.
+¢ Minor Fate
+285
+Page 59
+
+## Page 60
+ETC and Protein
+o Phenylalanine undergoes transamination to form Phenylpyruvate (a pheny| ketone).
+— Enzyme: Transaminase
+o Phenylpyruvate on reduction form Phenyllactate
+o Phenylpyruvate on oxidative decarboxylation form Phenylacetate (which can then conjugate with glutamine to
+form Phenylacetylglutamine, excreted inurine)
+Specialized Products From Tyrosine NEET PG 2018, FMGE 2018, 2023
+¢ Neurotransmitters FMGE JUNE 2024, INICET NOV 2024
+© Tyrosine — Dopa (via Tyrosine Hydroxylase)
+o Dopa— Dopamine (via Dopa Decarboxylase, requires Vitamin B6 / Pyridoxal Phosphate)
+o Dopamine — Norepinephrine (via Dopamine Beta-Hydroxylase, requires Vitamin C).
+o Norepinephrine on methylation — Epinephrine
+¢ Thyroid Hormones
+o Occurs in the thyroid gland follicles
+o Follicular cells release Thyroglobulin (a glycoprotein containing ~123 Tyrosine residues) into the colloid
+o Tyrosine residues undergo iodination Monoiodotyrosine (MIT) and Diiodotyrosine (DIT)
+o Coupling reactions:
+— MIT+DIT= T3 (Triiodothyronine)
+— DIT+ DIT= T4 (Thyroxine - maximum concentration)
+— DIT+ MIT= Reverse T3 (least concentration)
+¢ Melanin
+o Tyrosine — Dopa (via Tyrosinase).
+— Tyrosinase is a copper-dependent enzyme
+o Dopaundergoes aseries of non-enzyme-catalyzed reactions to form Melanin
+o Copper deficiency or Tyrosinase defect leads to depigmented hair
+Phenylketonuria 01:26:13
+¢ Occurs when Phenylalanine cannot be converted to Tyrosine, leading to accumulation of phenyl ketones
+(Phenylpyruvate) NEET PG 2021, AUGUST 2024, 2025
+Causes
+¢ Classical PKU: Defect in Phenylalanine Hydroxylase
+© Toxic PKU: Defect in Dihydrobiopterin Reductase
+o Leads to deficient Tetrahydrobiopterin.
+o Inactivates Phenylalanine Hydroxylase, Tyrosine Hydroxylase, and Tryptophan Hydroxylase
+o Results inno synthesis of dopamine, norepinephrine, epinephrine, serotonin, or melatonin
+o Presents with aggressive behavior and seizures
+Clinical Features
+¢ Mental Retardation
+o D/tlack of neurotransmitters, thyroid hormones,
+o Accumulation of phenyl ketones which cross the blood-brain barrier
+© Mousy Odor: D/t accumulation of Phenylacetate
+¢ Hypopigmentation (no Tyrosine — no Melanin)
+286
+Page 60
+
+## Page 61
+ETC and Protein
+Screening Tests
+¢ Ferric Chloride Test:
+o Done onurine
+o Ferric chloride added to urine forms a blue/green adsorption complex with phenyl ketones
+o Disadvantage: Not specific, as other ketones can give a positive result
+¢ Guthrie's Test:
+o Done onblood
+o Based on the growth of Bacillus subtilis ona colony plate when patient blood (containing high Phenylalanine) is
+added
+o Obsolete/crude test
+¢ Ideal Screening Test: HPLC with Tandem Mass Spectrometry (for any inborn error of metabolism)
+NEET PG AUGUST 2024
+Tyrosine Metabolism 01:34:28
+Normal pathway © Tyrosine > p-Hydroxyphenylpyruvate (via Tyrosine Transaminase).
+¢ p-Hydroxyphenylpyruvate — Homogentisic Acid (via p-Hydroxyphenylpyruvate
+Dioxygenase)
+© Homogentisic Acid - Maleylacetoacetate (via Homogentisate Oxidase)
+¢ Maleylacetoacetate — Fumarylacetoacetate (via cis-trans Isomerase)
+¢ Fumarylacetoacetate — Fumarate + Acetoacetate (via Fumarylacetoacetate
+Hydrolase)
+Type 1 tyrosinemia ¢ Defect: Fumarylacetoacetate Hydrolase
+(hepatorenal syndrome) » Mechanism: Fumarylacetoacetate accumulates and converts to Succinylacetone
+© Succinylacetone is toxic to live and Kidney — hepatorenal syndrome
+o Toxic to liver — Jaundice, hepatomegaly, hypoglycemia (fasting state),
+cirrhosis, hepatocellular carcinoma
+o Toxic to kidney — Fanconi syndrome, chronic kidney disease
+¢ Succinyl acetone Inhibits ALA Dehydratase — Accumulation of ALA (toxic to
+neurons) — Neuropsychiatric behavior mimicking Porphyria
+Type 2 tyrosinemia ¢ Defect: Tyrosine Transaminase
+(richner-hanhart ¢ Features: Oculocutaneous syndrome — Presents with painful corneal erosions and
+syndrome) palmar hyperkeratosis.
+Type 3 tyrosinemia © Defect: Loss of function mutation in p-Hydroxyphenylpyruvate Dioxygenase.
+¢ Presents with Intermittent seizures and ataxia.
+Hawkinsinuria ¢ Defect: Gain of function mutation in p-Hydroxyphenylpyruvate Dioxygenase
+¢ Features: "Swimming pool" odor of urine.
+Alkaptonuria ¢ Inbornerror of tyrosine metabolism
+© Defect: Homogentisate Oxidase.
+¢ Mechanism: Homogentisic acid accumulates — oxidizes to Benzoquinone acetate >
+polymerizes into melanin-like fibrils.
+¢ Features:
+287
+Page 61
+
+## Page 62
+ETC and Protein
+Alkaptonuria © Ochronosis: Pigment accumulates in cartilage — cartilage destruction. Patients
+FMGE JAN 2025, present in mid-age with intervertebral disc prolapse/bulges and joint pain
+NEET PG 2023 (elbow, knee, ankle)
+o Pigmentation of the tip of the nose, thenar/hypothenar eminences.
+© Osler's Sign:
+A 2
+aN _ a
+ —— ae |
+~ Brownish/blackish pigmentation of the sclera (first sign of Alkaptonuria).
+o Black Urine Disease: Urine turns dark on standing due to oxidation of
+homogentisic acid,
+Management:
+¢ High doses of Vitamin C (antioxidant) or Nitisinone
+¢ Nitisinone
+o Mechanism of Action: Inhibits p-Hydroxyphenylpyruvate Dioxygenase
+o Indications:
+— Type 1 Tyrosinemia (Major indication)
+— Alkaptonuria
+— Hawkinsinuria
+PYQS 01:47:30
+Q. Which of the following amino acids primarily acts as a buffer in blood due to its ability to accept and donate
+protons at physiological pH?
+a. Histidine
+b. Arginine
+c. Tryptophan
+d. Tyrosine
+Ans: a. HISTIDINE
+Q. Defect of Tyrosine Transaminase causes? FMGE JAN 2024
+a. Type I Tyrosinemia
+b. Type II Tyrosinemia
+c. Alkaptonuria
+d. Type IIT Tyrosinemia
+Ans: b. Type II tyrosinemia
+288
+Page 62
+
+## Page 63
+ETC and Protein
+Q. Which of the following is deficient in a patient with phenylketonuria with normal phenyl alanine hydroxylase
+levels? NEET PG 2024
+a. Tyrosine transaminase
+b. Dopa decarboxylase
+c.Tyrosine hydroxylase
+d. Dihydrobiopterine reductase
+Ans: d. Dihydrobiopterine reductase
+Q. A patient presents with arthritis, and arthroscopy reveals blackening of the joints. Which enzyme deficiency is
+most likely responsible for this condition?
+a. Homogentisate oxidase FIMGE TAN 2028
+b. Branched-chain alpha-ketoacid dehydrogenase
+C.Tyrosinase
+d. Fumarase
+Ans: a. Homogentisate oxidase
+Q. A 2-month-old infant presents with poor feeding, vomiting, and lethargy. Laboratory studies show
+hyperammonemia and elevated levels of orotic acid in the urine. Which of the following is the most likely enzyme
+deficiency?
+a. Carbamoyl phosphate synthetase I deficiency FIMGE JULY 2025
+b. Ornithine transcarbamylase (OTC) deficiency
+c.Orotidine 5'-phosphate decarboxylase deficiency
+d. Argininosuccinate lyase deficiency
+Ans: b. Ornithine transcarbamylase (OTC) deficiency
+INICET MAY 2025
+Q. Inthe given glycine titration curve, calculate or identify the pH at which molecules exist ina zwitter ion form?
+Titration Curve for Glycine
+a44
+c.9 * @s]_/
+d.2.2 a)
+6
+Ans: b. 6 :
+| ae
+Q. Melanin is synthesized from which of the following amino acid? ° veouien Enulvalents 1s 2
+a. Tyrosine
+b. Tryptophan FMGE JAN 2023
+c. Leucine
+d. Phenylalanine
+Ans: a. Tyrosine
+289
+Page 63
+
+## Page 64
+ETC and Protein
+
+Q. Nitric oxide is formed from which amino acid? FMGE JAN 2023
+a. Arginine
+b. Tryptophan
+c. Leucine
+d. Lysine
+Ans: a. Arginine
+Q. Which of the following is a precursor of niacin?
+a. Riboflavin FMGE JAN 2024
+b. Tryptophan
+c. Thiamine
+d. Pyridoxine
+Ans: b, Tryptophan
+Q. Heme is derived from which of the following aminoacids? EnBEdANeae
+a. Glutamine
+b. Glycine
+c. Glutamate
+d. Valine
+Ans: b. Glycine
+Q. Ammonia is transported from brain to liver in the form of which of the following aminoacids? FMGE JAN 2024
+a. Glutamate
+b. Alanine
+c. Glycine
+d. Glutamine
+Ans: d. Glutamine
+Q. Match the following amino acids with their derivatives:
+
+A. tyrosine i. Melatonin
+
+B. tryptophan ii, Taurine
+
+C. glycine iii, Thyroid hormones
+
+D. cysteine IV. Creatinine
+a. A-i,B-ii, C-iii, D-iv
+b. A-iii, B-i, C-iv, D-ii
+c. A-iv, B-ii, C-i, D-iii
+d, A-ii, B-i, C-iv, D-iii
+Ans: b. A-iii, B-i, C-iv, D-ii
+
+290
+Page 64
+
+## Page 65
+ETC and Protein
+Q. Which amino acid donates nitrogen to sodium benzoate when given for urea cycle disorders?
+a. Glutamine.
+b. Glutamate
+c. Glycine
+d. Arginine
+Ans: c. Glycine
+ERROR FILES 01:53:46
+¢ Amobarbital inhibits complex I Q, whereas Antimycin from Complex III > C
+¢ Valinomycin is an uncoupler, Oligamycin inhibits ATP synthase complex
+¢ Histidine has Imidazole group, Tryptophan has an Indole ring
+¢ Aromatic amino acids absorb UV at 280nm, nitrogenous bases at 260nm
+¢ Glutamine inneurons and Alanine in muscle
+¢ CPSTis involved in Urea cycle, CPSIT is pyrimidine synthesis
+¢ TypeI Tyrosinemiais hepatorenal syndrome, Type il is oculocutaneous syndrome
+291
+Page 65
+
+## Page 66
+Vitamins
+6. VITAMINS
+ONE-LINERS
+¢ Sulfur-containing vitamins: Thiamine and biotin
+¢ Theearliest manifestation of Vitamin A deficiency: Night blindness
+© Active form of vitamin D: 1,25-dihydroxyvitamin D
+¢ Rate-limiting enzyme of vitamin D synthesis: 1 alpha-hydroxylase, stimulated by PTH
+¢ Vitamin E isa chain-breaking antioxidant of the lipid phase type
+e Vitamin C is an aqueous-phase chain-breaking antioxidant
+¢ Vitamin Kis necessary for gamma-carboxylase as a coenzyme
+¢ Vitamin K-dependent proteins are clotting factors 2,7,9,10, proteinC & S, and Osteocalcin
+Vitamin C is necessary as a coenzyme for the post-translational modification of collagen synthesis
+© Copper is anessential nutrient for collagen maturation, as it helps with lysyl oxidase
+¢ Neurological manifestations are caused by vitamin B1,B3, B6, and B12 deficiencies, as well as vitamin B6 toxicity.
+¢ Biotinis necessary for carboxylases
+¢ Biotinis bound by avidin
+e Vitamin B6 is necessary for transaminases, decarboxylases, cystathionine beta-synthase, and kynureninase
+e The 2 coenzyme forms of vitamin B12 are adenosyl B12 and methyl B12
+* Coenzyme A is made up of adenosine 3'5' diphosphate, beta-mercaptoethylamine, and pantothenic acid
+¢ Burning food syndrome is caused by a deficiency of pantothenic acid
+THIAMINE 0:08:48
+NEET PG 2023
+
+Thiamine Dependent Enzymes
+¢ PDH (pyruvate dehydrogenase complex) converts pyruvate to acetyl-CoA
+¢ Alpha-ketoglutarate dehydrogenase
+¢ Branched-chain keto acid dehydrogenase
+¢ Transketolase
+Thiamine Deficiency
+¢ Inactive PDH: Pyruvate is converted to lactate rather than acetyl-CoA, causing lactic acidosis, leading to Wet
+
+beriberi
+
+© Lacticacidis anarterial dilator anda venoconstrictor, causing hypotension and tachycardia
+
+© High-output cardiac failure
+
+o Peripheral edema (increased hydrostatic pressure in capillaries, causing oozing of plasma into the
+
+interstitium)
+
+o Thiamine is present in the aleurone layer of whole grain, but it is deficient in polished rice
+¢ BCKADH deficiency causes maple syrup urine disease; thus, they are started on thiamine supplementation
+e RBCtransketolase activity to be assessed in suspected thiamine deficiency
+
+292
+Page 66
+
+## Page 67
+Vitamins
+ALCOHOL METABOLISM 00:13:29
+R- CH,OH ——————————-» RCHO ————————»_ RCOOH
+seep
+oN
+Effect of High Nadh
+¢ Pyruvate gets converted to lactate, causing lactic acidosis: Low
+pyruvate
+¢ Oxaloacetate gets converted to malate: Low oxaloacetate
+¢ Low pyruvate and low oxaloacetate impair gluconeogenesis,
+causing hypoglycemia
+Effects of High Energy
+¢ Achronic alcoholic is prone to deficiency of essential nutrients d/t skipping meals
+© Avery common micronutrient deficiency in alcoholics is thiamine deficiency because,
+o Empty calorie
+o Alcohol interferes with thiamine absorption
+© Alcohol interferes with magnesium absorption:
+— The active form of thiamine is thiamine pyrophosphate, and its synthesis requires thiamine kinase, which
+requires magnesium
+Thiamine Deficiency And Nerves
+¢ Neurons are most affected
+¢ Normally, glucose is utilized aerobically
+¢ In alcoholics, the PDH complex is inactive, and aerobic utilization of glucose does not occur, affecting the
+neuronal metabolism
+Thiamine Deficiency Forms:
+¢ Acute: Wernicke's encephalopathy
+o Caused by treating hypoglycemia with dextrose in chronic alcoholics without thiamine supplementation
+o Features: GOA
+~ Global confusion
+— Ophthalmoplegia
+> Ataxia
+o Itisreversible
+o T/t: Thiamine + Dextrose
+© Chronic: Korsakoff syndrome
+o Presents with retrograde and anterograde amnesia, confabulation (honest lying), and sensory agnosia
+o Itisirreversible
+o Onimaging: Mamillary and cerebellar body atrophy
+293
+Page 67
+
+## Page 68
+Vitamins
+PELLAGRA 00:27:10
+¢ 3D'sofPellagra FMGE 2021
+o Diarrhea
+o Dermatitis: Hyperpigmented lesions in sun-exposed areas known as Casal's necklace
+o Dementia
+¢ Caused by Vitamin B3 (niacin) deficiency
+Synthesis
+¢ Tryptophan is converted to niacin, serotonin, and melatonin
+¢ Kynureninase, an enzyme dependent on vitamin B6, converts tryptophan to quinolinate, and with QPRTase (inhibited
+by leucine), it is converted to niacin
+Causes
+Dietary deficiency of niacin
+Dietary deficiency of tryptophan: Maize-based diet
+¢ Tryptophan malabsorption syndrome: Hartnup's disease
+¢ Carcinoid syndrome: Increased production of serotonin and melatonin from tryptophan
+¢ Vitamin B6 deficiency: Kynureninase is inactive; thus, kynurenine is converted to xanthurenic acid (test for this
+inurine after tryptophan load)
+Leucine pellagra: Sorghum-based diet NEET PG 2024
+INICET 2023
+VITAMIN B6 00:34:45
+¢ Transaminase
+o OAT converts ornithine to y-glutamate semialdehyde, which enters the TCA cycle and comes out as Coz
+o The source of ornithine is arginase
+o Thus, OAT deficiency leads to increased ornithine, which is toxic to the retinal pigment epithelium, resulting
+ingyrate atrophy of the retina
+o Treatment:
++ Ornithine-restricted diet
+— Arginine-restricted diet
+~ Vitamin B6 supplementation
+¢ Decarboxylase
+o Glutamate decarboxylase (GAD) converts glutamate to GABA
+o In deficiency, glutamate accumulates, and GABA is not synthesized, leading to increased excitatory and
+decreased inhibitory NT, resulting in seizures
+o ALA synthase: The first step of heme synthesis, thus anemia gets corrected when supplemented with vitamin B6.
+ Kynureninase: Pellagra
+© Cytathionine beta synthase
+o Used in homocysteine metabolism
+o Themajority converted into cysteine, and the minority converted into methionine
+o Homocysteine + serine with cystathionine beta-synthase forms cystathionine, and with cystathioninase, it
+forms cysteine
+294
+Page 68
+
+## Page 69
+Vitamins
+o Homocysteine gets converted into methionine in the presence of methionine synthase, dependent on methyl
+B12 from methyl THFA
+o Type homocystinuria: A defect inthe major pathway
+> Cystathionine beta-synthase deficiency
+— Low cysteine and high methionine
+— Causes accelerated atherosclerosis, thrombosis, and skeletal deformities: Flat foot, charlie chaplin foot,
+ectopialentis
+— Treatment: Vitamin B6 supplementation
+o Type 2 homocystinuria: A defect inthe minor pathway
+— Methionine synthase defect
+~ Low methionine and high cysteine
+> Treatment: Vitamin B12 and folate administration
+VITAMIN B12 00:48:12
+* 2coenzyme forms,
+o Adenosyl B12,
+— Coenzyme for methylmalony!-CoA mutase
+Adenosyl B12
+Methylmalony!
+racemase
+Propionyl CoA
+carboxylase + Biotin
+— Inadenosyl B12 deficiency, methylmalonyl-CoA mutase is inactive, causing increased alpha-methylmalony|-CoA
+— Methylmalonic aciduria: This is to be tested after an overnight fast
+~» Neurological manifestations: This aciduria interferes with fatty acid synthesis, which interferes with
+myelin synthesis
+Important Information
+Vitamin deficiencies causing neurological manifestations are,
+¢ Thiamine deficiency (Dry beriberi)
+¢ Niacindeficiency
+¢ Vitamin B6 deficiency and also hypervitaminosis of B6
+¢ Vitamin B12 deficiency: starts as peripheral sensory neuropathy, then involves the spinothalamic tract and
+posterior column (subacute combined degeneration)
+o Methyl B12
+— Coenzyme for methionine synthase
+— Converts homocysteine to methionine
+— Methyl folate trap:
+© InB12 deficiency, all THFA is trapped as methyl-THFA because the methyl! group cannot be donated
+¢ Low THFA
+295
+Page 69
+
+## Page 70
+Vitamins
+
+Folate Deficiency
+¢ Causes macrocytic anemia
+¢ Dueto decreased THFA causing
+
+o LowN5,N10 methylene THFA: Helps in thymidine formation from uridine, therefore low thymidine
+
+o LowNt0 formy! THFA: C2 of the purine ring cannot be synthesized
+
+o Thus, without replication, cell division cannot happen, which causes macrocytic anemia
+Manifestations Of B12 Deficiency: 00:58:18
+¢ Methylmalonic aciduria
+¢ Neurological manifestations
+¢ Homocystinuria
+¢ Methyl folate trap (THFA deficiency)
+e Macrocytic anemia
+Foalte And B12 Deficiency
+
+FEATURES FOALTE VITAMIN B12
+Dietary history Non-vegetarian Vegan
+Neurological manifestations Absent Present
+Biochemical investigations Increased FIGLU in urine after Methymalonic aciduria after
+histidine load overnight fasting
+
+VITAMIN A 01:02:20
+Vitamin A Forms NEET PG 2022, 2024
+e Retinol: The form inwhich it is absorbed, transported, and stored in the liver FMGE 2023, 2024
+¢ Retinal: Seenin the eye as rhodopsin
+© Retinoic acid:
+
+© Alltrans retinoic acid (ATRA): Helps in the growth and differentiation of cells
+
+© 13-cis retinoic acid: Suppresses keratinization of epithelium
+Vitamin A Deficiency
+© Xerophthalmia: Conjunctival xerosis
+¢ Bitot's spot: Keratin debris accumulation (triangular foamy lesions)
+¢ Corneal xerosis
+¢ Keratomalacia
+¢ Cornealulcer
+¢ Corneal scar
+¢ Phrynoderma: Follicular hyperkeratosis along the extensor surfaces of the elbow
+VITAMIN BD 01:06:03
+Actions of Vitamin D NEET PG 2024
+e Intestine: Upregulation of calbindins, thus increasing the absorption FMGE 2021
+* Bone: Stimulates osteoblasts directly and stimulates osteoclasts indirectly
+Kidney: Increases calcium and phosphate reabsorption
+
+296
+Page 70
+
+## Page 71
+Vitamins
+
+Bioactivation of Vitamin D Sunlight ~
+¢ Intheskin, whenever UV light converts 7-DHC to cholecalciferol skin bat
+* Cholecalciferol reaches the liver, where 25-alpha hydroxylase ———
+
+converts it into 25-hydroxy cholecalciferol JP Dehdrocholesterl
+© 25-hydroxycholecalciferol reaches the kidney, where 1-alpha- recat!
+
+hydroxylase (rate-limiting enzyme) converts it into 1,25- | Dietary intake
+
+dihydroxycholecalciferol Pe. Varin 3 esheets)
+¢ 1,25-dihydroxycholecalciferol is the active form of vitamin D | ee
+ 1-alpha-hydroxylase is arate-limiting enzyme activated by PTH a marertenn Db,
+
+@ + 125-dihydroxyvitamin D,
+. " : . Kidney Maintains calcium balance
+Regulation of Vitamin D Synthesis atv body
+i)
+25 OH VITD 1,25 DH VITD
+ 1-alpha-hydroxylase is arate-limiting enzyme activated by PTH.
+¢ 1,25-dihydroxycholecalciferol increases both blood calcium and phosphate levels
+¢ Hyperphosphatemia directly inhibits 1-alpha-hydroxylase
+¢ Hypercalcemia suppresses PTH secretion, thus indirectly inhibiting 1-alpha-hydroxylase
+Vitamin D Deficiency
+Secondary
+hyperparathyroldism
+Increased calcium Phosphate
+reabsorption secretion
+
+¢ Normal level: 30-80 ng/mL
+
+o The parameter estimated is the Total 25 OH vitamin D, as its half-life is longer
+
+o Total=25OHD2+D3
+
+o b2:Ergocalciferol, manufactured and used for supplementation and fortification
+
+o D3:Cholecalciferol is endogenously synthesized by our bodies
+¢ Hypocalcemiaand hypophosphatemia
+¢ Lowcalcium stimulates PTH secretion, causing secondary hyperparathyroidism
+
+o PTHincreases calcium absorption and potassium secretion
+
+o Severe hypophosphatemia
+¢ Normal/near-normal calcium
+¢ Very low phosphate
+¢ HighPTH: Remodelling hormone of the bone, stimulates osteoblasts and osteoclasts, elevating ALP
+
+297
+Page 71
+
+## Page 72
+Vitamins
+
+Significance of 1,25 Dh Vitamin D
+¢ Chronic kidney disease: Decreased 1-alpha hydroxylase, thus decreasing 1,25-DH vitamin D as well
+¢ Hypoparathyroidism: 1,25-DH vitamin D cannot be synthesized, thus causing hypocalcemia
+© Sarcoidosis: Elevation of 1,25-DH vitamin D causing hypercalcemia
+© Todifferentiate
+
+o Vitamin D-dependent Rickets type 1: A defect in 1-alpha hydroxylase, thus decreasing 1,25-DH vitamin D as well
+
+o Vitamin D-dependent Rickets type 2: End-organ resistance (receptor failure), causing increased 1,25-DH vitamin D
+Hypophosphatemic Rickets
+© Mutation of the PHEX gene
+¢ Function of the PHEX protein
+
+o Degrades FGF-23:Phosphaturic effects
+
+o Degrades Osteopontin: Inhibits bone mineralisation
+¢ High FGF-23 causes an increased phosphaturic effect, thus causing hypophosphatemia
+¢ High osteopontin causes hypomineralized bones, causing rickets
+¢ Dx: Normal calcium and PTH
+VITAMIN DEFICIENCY DIAGNOSIS 01:24:52
+
+VITAMIN INVESTIGATION PREREQUISITE
+Thiamine RBC transketolase -
+Riboflavin (Bz) RBC glutathione reductase -
+B6 Xanthurinic acid After a tryptophan load
+Folate FIGLU After the histidine load
+Bi2 Methylmalonic acid Overnight fasting
+
+MCQs & PYQs 01:27:08
+Q. A patient presents with gum bleeding, petechiae, poor wound healing, and other related symptoms. Which of the
+
+following vitamin deficiencies is most likely responsible for this presentation?
+a. Vitamin A FMGE JAN 2025
+b. Vitamin B6
+c. Vitamin B3
+d. Vitamin C
+Ans: d. Vitamin C
+
+FMGE JAN 2025
+
+Q. Which of the following enzymes is ;
+
+dependent on vitamin C for its activity? Important ialianaitallen
+a. Lysyl dehydrogenase en" 15 necessecy, for:
+b. Lysyl oxidase *) Lysylloxidase ;
+c. Prolyl hydroxylase « SoD (Gbiteiangy Gauss neutropenia) ;
+d. Hydroxyprolyl kinase ¢ Tyrosinase (deficiency causes decreased melanin
+
+formation, causing depigmented hair)
+Ans. ¢. Prolyl hydroxylase * Ceruloplasmin (iron transport) (deficiency causing anemia)
+298
+Page 72
+
+## Page 73
+Vitamins
+
+Q. A patient presents with symptoms of dermatitis, dementia, and cognitive decline. Which micronutrient
+
+deficiency is most likely responsible?
+
+an NEET PG 2024
+
+a. Niacin
+b. Thiamine
+c. Tryptophan
+d. Retinol
+Ans. a. Niacin
+Q. A farmer is on a maize-based diet and develops skin rashes on the face, neck, and hands. Which of the following
+
+should be given? NEET PG 2024
+a. Niacin
+b. Thiamine
+c. Retinol
+d. Vitamin B12
+Ans. a. Niacin
+Q. Which micronutrient deficiency causes anemia, bleeding gums, and awhite line of Frenkel on an X-ray?
+a. Copper NEET PG 2024
+b. Iron
+c. Zinc
+d. Vitamin C
+Ans. d. Vitamin C
+Q. Which of the following are methanol poisoning derivatives? NEET PG 2024
+a. Formic acid + oxalic acid
+b. Formic acid+ lactic acid
+c. Glycolic acid + oxalic acid
+d. Oxalic acid+ lactic acid
+Ans. b. Formic acid + lactic acid : SEEP i ant
+Q. What is the source of vitamin B1 (thiamine)? \\
+aA ye x)
+b.B A
+dD , %
+Ans. b.A =
+Q. A patient with a history of binge alcohol intake presented to the emergency department with convulsions,
+
+altered sensorium, and a plasma glucose level of 45 mg/dL. Which of the following treatments is needed?
+a. Thiamine NEET PG 2024
+b. 25% dextrose
+c. Thiamine followed by dextrose
+d. Fomepizole
+Ans. c. Thiamine followed by dextrose
+
+299
+Page 73
+
+## Page 74
+Vitamins
+
+Q. A 45-year-old patient presented with joint pain and weakness. Patient is k/c/o homocystinuria. Which vitamin is
+
+required in the treatment?
+a. Vitamin B6 eer eae
+b. Vitamin B12
+c. Vitamin B1
+d. Vitamin B7
+Ans. a. Vitamin B6
+Q. Patient with anemia, neutropenia, and hypopigmentation of skinand hair. What is micronutrient deficiency?
+a. Zinc
+b. Fe NEET PG 2024
+c. Cu
+d. Se
+Ans. ¢.Cu
+Q. A child presented with the following deformity: |
+
+biochemical investigations are given below. Serum calcium
+
+is normal, PTH is normal, phosphate is low, and ALP is
+
+raised. What is the probable defect?
+a. Hypophosphatemic rickets
+b. VDDR type 1
+c. VDDR type 2 P|
+d. Vitamin D deficiency — ~
+Ans. a. Hypophosphatemic rickets
+
+. Defici ing a tingli ‘tion?
+Q eficiency causing a tingling sensation ERT
+a. Folicacid
+b. Thiamine
+c. Niacin
+d. Riboflavin
+Ans. b, Thiamine
+Q. A person has a history of alcoholism for 20 years, He avoids alcohol for 2 days and presents with agitation, global
+
+confusion, disorientation, hallucinations, fever, high BP, diaphoresis, and autonomic hyperactivity. The most common
+
+couse is FMGE DEC 2021
+a. Delirium tremens
+b. Wernicke's encephalopathy
+c. Korsakoff syndrome
+d. Pancreatitis
+Ans. a. Delirium tremens
+
+300
+Page 74
+
+## Page 75
+Vitamins
+Q. Aperson presents with diarrhea, dementia, and dermatitis. What is the probable cause?
+a. Pellagra FMGE JUN 2021
+b. Cystinuria
+c. Alkaptonuria
+d. Porphyria
+Ans. a. Pellagra
+Q. A patient presented to the OPD with complaints of diarrhea. The patient was later diagnosed with dementia and
+photosensitive dermatitis in sun-exposed areas. Which vitamin deficiency is responsible for this condition?
+a. Vitamin B6
+b. Niacin FMGE JAN 2023
+c. Ascorbicacid
+d. Biotin
+Ans. b. Niacin
+Q. A known patient of TB, on INH for 6 months, presents with a tingling sensation and paresthesia. Deficiency of
+which of the following vitamins is the most probable cause?
+a. Vitamin B6 NEET PG 2022
+b. Vitamin B3
+c. Vitamin B12
+d. Vitamin B7
+Ans. a. Vitamin B6
+Q. A woman with complaints of pain, tingling sensation, and numbness of the foot has a history of taking vitamin
+supplements. Which of the following is responsible for this patient's condition?
+a. Hypervitaminosis B6 FMGE JAN 2023
+b. Beriberi
+c. Increased vitamin B12
+d. Vitamin A toxicity
+Ans. a. Hypervitaminosis B6
+Q. The micronutrient that is deficient following a post-ileal resection is? FMGE JUN 2021
+a. B12
+b. Folate
+c. Iron
+d. Copper
+sans. 0.12 FMGE JUN 2021
+wv
+Q. A vegetarian patient presents with anemia and hypersegmented @ 9 °o
+neutrophils. What is the most probable cause? r*) oO
+a. Megaloblastic anemia re]
+b. Iron deficiency anemia » oO & GC
+c. Anemia of chronic disease oO
+d. Sideroblastic anemia Q rs)
+Ans. a. Megaloblastic anemia
+a. O0Daea
+301
+Page 75
+
+## Page 76
+Vitamins
+
+Q. Which of the following vitamin deficiencies causes the accumulation of methyl THFA and functional folate
+deficiency? INICET NOV 2021
+a. Folate
+b. B12
+c. Thiamine
+d. Riboflavin
+Ans. b. B12
+Q. Which of the following enzyme activities can be established in RBCs to diagnose vitamin B12 deficiency?
+a. Transketolase
+b. Glutathione reductase NEET PG 2022
+c. Kynureninase
+d. Pyruvate dehydrogenase
+Ans. b. Glutathione reductase
+Q. Which of the following activities are low in riboflavin deficiency? FMGE JUN 2021
+a. Transketolase
+b. Glycogen phosphorylase
+c. Propiony! CoA carboxylase
+d. Glutathione reductase
+Ans. d. Glutathione reductase FMGE TUN 2024
+Q. Which of the following plays a role in collagen maturation?
+a. Copper and zinc
+b. Copper and ascorbic acid
+c. Proline
+d. Phenylalanine
+Ans. b. Copper and ascorbic acid
+Q. Which of the following vitamin deficiencies causes the condition shown in the image? NEET 2022
+a. Vitamin A 4,
+b. Vitamin DB :
+c. Vitamin E ‘
+d. Vitamin K ‘be P|
+Ans. a. Vitamin A
+Q. A woman on antidepressants presents with bleeding. She gives a history of bulky stools that stick to the pan.
+Which of the following vitamin deficiencies can cause bleeding in this condition?
+a. Vitamin A NEET 2022
+b. Vitamin D
+c. Vitamin E
+d. Vitamin K
+Ans. d. Vitamin K
+302
+Page 76
+
+## Page 77
+Vitamins
+Q. A family consumes only polished rice. Which of the following combinations of vitamin deficiency and enzymatic
+defect will be present in this family? NEET PG 2023
+a. Riboflavin-glutathione reductase
+b. Thiamine-transketolase
+c. Thiamine-transaminase
+d. Riboflavin-transketolase
+Ans. b. Thiamine-transketolase
+Q. A child was brought with pedal edema and cheilosis. Cardiomegaly was present. What is the vitamin deficiency
+associated with the clinical presentation? NEET PG 2023
+a. Riboflavin
+b. Thiamine
+c. Pyridoxine
+d. Niacin
+Ans. b. Thiamine
+Q. What could be the potential diagnosis for a 34-year-old male who has been consuming maize as his main diet for
+an extended period and is now experiencing symptoms such as abdominal pain, decreased appetite, and diarrhea?
+Additionally, upon examination, glossitis (inflammation of the tongue) and a pigmented rash in sun-exposed areas
+were observed, along with the lesion on his neck,
+FMGE Dec 2021
+a. Pellagra
+b. Scurvy
+c. Megaloblastic anetnia
+d. Beriberi
+Ans. a. Pellagra
+Q. Xanthurenic aciduria may be treated with high doses of which vitamin? INICET Nov 2023
+a. Vitamin B6
+b. Vitamin B12
+c. Vitamin BS
+d. Vitamin B7
+Ans. a. Vitamin B6
+Q. An elderly patient who follows a vegetarian diet and exhibits symptoms of easy tiredness and paleness was
+examined. A peripheral blood smear revealed signs of macrocytic anemia. What could be the likely reason for
+anemia in this individual? Additional laboratory tests are as follows: Hb 9, MCV 110, serum homocysteine
+elevated, serum methylmalonic acid elevated
+a. Vitamin B6 deficiency ERLE Me2022
+b. Alcohol-induced macrocytosis
+c. Vitamin B12 deficiency
+d. Thiamine deficiency
+Ans. c. Vitamin B12 deficiency
+303
+Page 77
+
+## Page 78
+Vitamins
+Q. Achronic alcoholic patient presents with agitation, confusion, and gait abnormalities. What vitamin deficiency is
+most likely responsible for these symptoms? FINGE Ten 2024
+a. Thiamine deficiency
+b. Folate (Vitamin B9) deficiency
+c. Methylcobalamin (Vitamin B12) deficiency
+d. Tyrosinase
+Ans. a. Thiamine deficiency
+Q. A patient presents with anemia, a positive Romberg sign, and other neurological findings suggestive of vitamin B12
+deficiency. Laboratory findings show elevated homocysteine levels. Which amino acid is likely to be deficient in this
+patient? NEET PG 2025
+a. Cysteine
+b. Methionine
+c. Tyrosine
+d. Glutamate
+Ans. b. Methionine
+Q. A patient presents with follicular hyperkeratosis on the extensor aspect of the forearm and has a dietary
+history of vitamin A and C deficiency. What is the diagnosis?
+a. Phrynoderma NEET PG August 2024
+b. Scurvy
+c. Pellagra
+d. Keratosis pilaris
+Ans. a.Phrynoderma
+Q. Which of the subsequent stages in vitamin D metabolism necessitates exposure to sunlight?
+a. 1,25-dihydroxycholecalciferol to 7-dehydrocholesterol FMGE Dec 2021
+b. Cholecalciferol to 25-hydroxycholecalciferol
+c. 7-dehydrocholesterol to cholecalciferol
+d. 25-hydroxycholecalciferol to 1,25-dihydroxycholecalciferol
+Ans. c.7-dehydrocholesterol to cholecalciferol
+ERROR FILES
+* Carboxylases need biotin; decarboxylases need pyridoxal phosphate
+¢ Chronic alcoholism causes hypoglycemia because of high NADH and causes thiamine deficiency because of high
+energy status
+* Global confusion, ophthalmoplegia, and ataxia are features of Wernicke's encephalopathy; global confusion,
+hallucinations, nightmares, and tremors are features of delirium tremens
+¢ Adenosyl B12 isa coenzyme for methylmalonyl CoA mutase; methyl B12 is a coenzyme for methionine synthase
+304
+Page 78
+
+## Page 79
+Vitamins
+* Folate deficiency causes macrocytic anemia; B12 deficiency causes macrocytic anemia and neurological
+manifestations
+¢ Type 1 homocysteinuria is dependent on vitamin B6; type II homocysteinuria is dependent on vitamin B12 and folate
+¢ Retinol is the transport form; retinal is in the eye; retinoic acid suppresses keratinization of epithelium
+e Vitamin A toxicity causes pseudotumor cerebri, vitamin E toxicity causes bleeding, vitamin K toxicity causes
+hemolytic anemia, and vitamin D toxicity causes hypercalcemia.
+305
+Page 79
+
+## Page 80
+Clinical Biochemistry
+7. CLINICAL BIOCHEMISTRY
+ABG INTERPRETATION 00:01:25
+Normal Values NEET PG 2022
+© pH: 7.36-7.44 INICET 2024
+© PCO2: 36-44 mmHg FMGE 2025
+¢ HCOs": 21-27 mEq/L
+Steps
+Step 1: Check Ph ° pH< 7.36 > Acidosis
+© pH> 7.44 > Alkalosis
+¢ Normal pH does NOT exclude acid-base disorder
+© Seen in mixed disorders
+o Example:
+— Diabetic patient > DKA (metabolic acidosis)
+— Vomiting + metabolic alkalosis
+~ When DKA patient presents with vomiting - pH may be normal
+¢ Always evaluate:
+o HCOs"
+o PCO2
+o Anion gap
+Step 2: Determine Primary © Acidosis
+Disorder (metabolic Vs. o +HCOs — Metabolic acidosis
+Respiratory) o 1 PCO2 = Respiratory acidosis
+¢ Alkalosis
+o 1 HCOs — Metabolic alkalosis
+o + PCOz - Respiratory alkalosis
+Step 3: Evaluate Basics of Compensation
+Compensation e Rule 1: Compensation is parallel
+o Primary defect is 1 HCOs’ > Compesation is 1 PCOz
+o Primary defect is T HCO3 —> Compesation is t PCOz
+o Primary defect is 4 PCO2 + Compesation is  HCOs
+o Primary defect is t PCO2 -» Compesat-> Kidneys compensate
+¢ Metabolic acidosis compensation
+o LHCOs > + pH
+o Compensation — | PCOz (hyperventilation)
+o Mechanism: Kussmaul breathing
+— H* in CSF — stimulates central chemoreceptors >
+Hyperventilation > COz washout
+306
+Page 80
+
+## Page 81
+Clinical Biochemistry
+¢ Respiratory disorders compensation
+o Respiratory acidosis: | pH caused by an t in PCOz
+o Compensation will be an Increase in Bicarbonate
+o This compensation first happens quickly d/t Chemical equilibrium shift
+> C02 +H2O > H2COs
+~» HeCOs dissociates to form > H* + HCOs”
+— For every mole t in COz — equimolar rise in HCO
+o After sometime — renal compensation (slow)
+— Kidneys * HCO» reabsorption & generation
+o Chemical equilibrium shift is responsible for acute compensation
+o Kidneys are responsible for chronic compensation
+Calculate compensation
+¢ Metabolic acidosis: Winter's formula
+o Expected PCO: = (1.5 x HCOs)+ 8
+¢ Metabolic alkalosis
+o Expected PCOz = (0.9 x HCOs)+ 16
+¢ Example - Interpretation of compensation (Metabolic acidosis)
+o pH=7.34 > Acidosis
+o HCOs" = 18 — Metabolic acidosis
+o Expected compensation: | PCOz
+o Expected PCO: = 1.5 « 18 + 8 = 35 mmHg
+o Case 1: Actual PCO2 = 40
+~— No decrease from normal (40 - expected 35)
+—> No compensation > Uncompensated metabolic acidosis
+o Case 2: Actual PCO2 = 35
+— Expected = Actual > Compensated metabolic acidosis
+o Case 3: Actual PCO2 = 30
+— More decrease than expected
+— Body never overcompensates — Hidden disorder present
+(Respiratory alkalosis)
+— Mixed disorder: metabolic acidosis + respiratory alkalosis
+Compensation In Respiratory Disorders
+Disorder Acute Chronic
+Resp acidosis 1 3.5
+Resp alkalosis 2 5
+Respiratory Acidosis © TPCO2 > * HCOs
+« Acute:
+o For every 10 mmHg 7 in PCO2 > HCOs t by 1 mEq/L
+¢ Chronic:
+o For every 10 mmHg t in PCOz2 > HCO *t by 3.5 mEq/L
+307
+Page 81
+
+## Page 82
+Clinical Biochemistry
+Respiratory Alkalosis  « 4 PCOz > HCO;
+° Acute:
+o For every 10 mmHg ¥ in PCO2 > HCOs' 1 by 2 mEq/L
+© Chronic:
+o For every 10 mmHg ¥ in PCO2 > HCOs 1 by 5 mEq/L
+Examples
+© Apatient of COPD patient Presents with
+o pH=7.34— Acidosis
+o PCO2=60mmHg — Respiratory acidosis (chronic)
+o Forevery 10 mmHg‘ inPCO2 > HCO: t by 3.5 mEq/L
+o HerePCOz= 60 mmHg — 20mmHg increase
+o SoHCO: should? by 7 mEq/L = 24 +7 =31 mEq/L
+o Expected HCOs = 31 mEq/L
+© Case 1: ABG report shows an actual HCOs = 24
+o Nocompensation— Uncompensated chronic respiratory acidosis
+© Case 2: ABG report shows an actual HCOs = 31
+o Compensated chronic respiratory acidosis
+¢ Case 3: ABG report shows an actual HCOs = 35
+o More thanexpected > overcompensated — Hidden disorder (Metabolic alkalosis)
+~ Mixed disorder: respiratory acidosis + metabolic alkalosis
+Step 4: Anion Gap
+© Only in metabolic acidosis
+¢ To find cause of metabolic acidosis
+Anion Gap - Basics
+¢ Principle
+o Inany solution sum of cations = sum of anions
+¢ Cations of plasma:
+o Na’ (major)
+o Unmeasured cations
+* Cations of Anions:
+o cf
+o HCOx
+o Unmeasured anions
+Definition
+o Anion gap = Unmeasured anions - Unmeasured cations
+¢ Formula
+o AG=Na’ -(Cl'+HCOs’)
+Causes Of Metabolic Acidosis 00:26:54
+Increased Utilization Of © Due to production of abnormal acids (HA)
+Hcos™ e Reaction:
+o HA+HCOs > H2CO3 + A
+308
+Page 82
+
+## Page 83
+Clinical Biochemistry
+Increased Utilization Of * Effects:
+Heo” o VHCOs
+o 1 Unmeasured anion (A’)
+o High anion gap metabolic acidosis (HAGMA)
+¢ Inference
+o Presence of abnormal acid production
+HIGH ANION GAP METABOLIC ACIDOSIS (HAGMA)
+¢ D/t Production of abnormal acids
+¢ Important causes
+o Diabetic ketoacidosis (DKA)
+o Starvation ketosis
+© Lactic acidosis
+— Lactate accumulation — lactate anion >* anion gap
+o Hyperuricemia
+~ Uric acid > urate anion
+o Chronic kidney disease (CKD)
+— Retention of metabolic acids
+© Toxic alcohols
++ Ethanol — acetic acid > acetate anion
+— Methanol — formic acid > formate anion
+— Ethylene glycol > oxalic acid — oxalate anion
+Loss Of Hcos" ¢ Bicarbonate can be lost via GIT or Kidney
+¢ GI Loss: Diarrhea
+o Intestinal mucus is rich in HCO,
+o Diarrhea > loss of mucus — loss of HCO, + metabolic acidosis
+o Mechanism in diarrhea: HCO; secretion via HCOs/Cl exchanger — Cl
+reabsorbed — hyperchloremia
+e Renal Loss: Proximal Renal Tubular Acidosis (RTA)
+o Proximal Convoluted Tubule (PCT) fails to reclaim HCO,
+o HCO, is lost in urine > metabolic acidosis
+o Mechanism in RTA
+~ Proximal Convoluted Tubule (PCT) fails to reabsorb HCOs —>1 Na”
+reabsorption
+~ Na’ reabsorbed later with Cl (NKCC transporter) > Cl
+¢ In Both cases body reclaims chloride hence these 2 conditions are called as
+Hyperchloremic metabolic acidosis
+e Effect on anion gap
+o +HCOs compensated by t Cl > Anion gap remains normal
+e Inference: Normal AG metabolic acidosis
+o Patient is suffering from Diarrhea or Renal tubular acidosis
+DIABETES MELLITUS 00:37:00
+© Definition: Absolute or relative insulin deficiency. FMGE 2025
+¢ Insulin-Dependent Tissues (Glucose Uptake via GLUT4):
+o Skeletal muscle.
+309
+Page 83
+
+## Page 84
+Clinical Biochemistry
+© Cardiac muscle.
+o Adipose tissue.
+¢ Liver: Indirectly insulin-dependent: insulin stimulates Glucokinase for glucose uptake.
+¢ Pathophysiology of Hyperglycemia:
+o Insulin deficiency > dependent tissues cannot take up glucose -» glucose remains in circulation >
+Hyperglycemia.
+¢ Glucose Toxicity (Insulin-Independent Tissues):
+o Excess glucose enters tissues that do not require insulin for uptake.
+o Affected tissues: Lens, Endothelium, Neurons, Kidney, Retina
+Chronic Complications
+¢ Diabetic Cataract
+o Mechanism: Lens takes up excess glucose.
+o Polyol Pathway:
+~ Aldose Reductase (enzyme inlens) acts on glucose — converts it to Sorbitol (analcohol).
+— Sorbitol is trapped within the lens
+— Sorbitol is osmotically active > attracts water
+— Lens fibers swell — cataractous changes.
+o Takeaway: Aldose Reductase is the enzyme responsible, and Sorbitol is the alcohol responsible for diabetic
+cataracts
+© Other Tissues
+o Endothelium: Glucose toxicity microvascular and macrovascular complications
+o Neurons: Excess glucose entry > Neuropathy
+o Kidney: Excess glucose entry > Nephropathy
+o Retina: Excess glucose entry — Retinopathy
+Acute Complication- Diabetic Ketoacidosis (Dka)
+¢ Biochemical Basis:
+o Insulin deficiency + Activation of Hormone-Sensitive Lipase (HSL) in adipose tissue.
+o HSL (inhibited by insulin) cleaves Triacylglycerol (TAG) — Glycerol + Free Fatty Acids (FA).
+o FAand Glycerol enter circulation.
+¢ Adipose Tissue Impact: Peripheral lipolysis + weight loss.
+¢ Liver Processing:
+o Gluconeogenesis: Stimulated by high Glucagon (counter-regulatory hormone).
+o Glycerol is used asa substrate for gluconeogenesis
+o Beta-Oxidation: FA are oxidized in the liver to provide energy for gluconeogenesis.
+o FAoxidation— production of n/2 Acetyl-CoA
+¢ Ketogenesis:
+o Acetyl-CoA cannot enter the Citric Acid Cycle (TCA) due to lack of Oxaloacetate (OAA)
+o OAAis depleted because it is redirected for gluconeogenesis
+o Acetyl-CoA condenses — production of Ketone Bodies — Ketosis
+HBAI1C (Glycosylated Hemoglobin)
+¢ Definition: Irreversible, non-enzymatic addition of carbohydrate residues to the N-terminal Valine of the Beta-
+globin chain of adult hemoglobin (HbA)
+310
+Page 84
+
+## Page 85
+Clinical Biochemistry
+o Reflects glycemic control over the last 6-8 weeks.
+© Limitation:
+o Dependent onRed Blood Cell (RBC) lifespan (Normal: 120 days).
+© Interference with HbAIc Values:
+o Tron Deficiency Anemia: Body conserves RBCs — RBC lifespan f (»120 days) — prolonged exposure to
+carbohydrates > False t HbAIc
+o Hemolytic Anemia: RBC lifespan J (<120 days) reduced exposure to carbohydrates — False + HbA1c
+¢ Fructosamine (Glycated Albumin)
+o Used whenRBC lifespan is altered (e.g., Iron Deficiency or Hemolytic Anemia).
+o Reflects glycemic control over the last 3-4 weeks (based on Albumin's shorter lifespan)
+CONGENITAL ADRENAL HYPERPLASIA (CAH) 00:50:00
+¢ Definition: A group of disorders caused by defects in adrenal cortical hormone synthesis. INICET 2024
+¢ 21-BetaHydroxylase Deficiency: FMGE 2021
+o Most common cause of CAH.
+o Features:
+~ Salt wasting (1 Na’, hypotension)
+— Female pseudohermaphroditism
+¢ 17-AlphaHydroxylase Deficiency:
+o Enzyme required to convert cholesterol to male sex hormones.
+o 17a-hydroxylase deficiency > Male pseudohermaphroditismn.
+¢ Hypertensive CAH
+o 11P-hydroxylase deficiency
+© 17a-hydroxylase deficiency
+CONN'S SYNDROME (PRIMARY HYPERALDOSTERONISM) FMGE 2025
+¢ Hormone involved — Aldosterone
+¢ Excess aldosterone causes
+o 1Na’+water reabsorption— Hypertension
+o ?K excretion— Hypokalemia
+o tH excretion Metabolic alkalosis
+¢ Clinical features
+o Hypertension
+o Hypokalemia
+o Metabolic alkalosis
+o Noedema
+o Minimal hypernatremia
+¢ Escape phenomenon
+o Aldosterone — sodium and water reabsorption? intravascular Volume — Atrial stretch > Release of ANP >
++ Na’ + water excretion — Prevents edema
+WILSON'S & MENKE'S DISEASE 00:55:59
+Copper Metabolism INICET 2024
+¢ Absorption and Transport
+o Absorbed in the intestine via ATP7A
+311
+Page 85
+
+## Page 86
+Clinical Biochemistry
+o Enters portal circulation Reaches the liver
+Dietary copper
+¢ Liver Processing (ATP7B function) 2-5 mg/day
+o Secretion of copper into bile (maintains |
+copper balance) . . Acidic envronnent facilitates 20 —
+o Incorporation of copper into apoceruloplasmin absorption gore — \
+> Ceruloplasmin | ae oan
+o Ceruloplasmin stabilizes copper and carries it Intestine geo" =
+to tissues | po aci
+© Copper-Dependent Enzymes Feces ,
+a ; 2malday Urinary loss.
+o Lysyl oxidase: Necessary for collagen maturation 10-15 day
+o Tyrosinase
+o Superoxide dismutase
+Menkes Disease Se
+© Etiology: Defect inATP7A
+¢ Pathophysiology: Copper is not absorbed from the intestine — Copper deficiency
+© Impact: Lysyl oxidase becomes inactive —> No collagen maturation
+Clinical Features: Kinky hair, fractures, and hypotonia
+Wilson Disease (Copper Toxicity ) FMGE JULY 2025
+¢ Etiology: Defect in ATP7B
+¢ Pathophysiology
+o Copper is not secreted into bile > Copper toxicity
+© Copper is not incorporated into ceruloplasmin —> Low ceruloplasmin levels
+¢ Clinical Manifestations
+o Liver damage and damage to the lenticular nucleus
+— Also known as Hepatolenticular Degeneration.
+o Kayser-Fleischer (KF) ring: Copper accumulation in the Descemet's membrane of the cornea
+o Sunflower cataract: Copper accumulation in the lens
+¢ Laboratory Paradox
+o Copper toxicity disorder but presents with low serum copper (as copper is excreted in urine)
+o T Urinary copper levels
+¢ Diagnostic Investigations
+o Serum ceruloplasmin< 0.2 g/L.
+o Urinary copper > 100 \1g/24 hours,
+o Gold standard: Liver biopsy showing copper > 250 g/g of tissue
+FLUOROSIS 01:03:56
+¢ Fluoride Levels in Drinking Water FMGE 2025
+o Optimal: 0.5 to 1mg/L
+o Safe upper limit: 1.5 mg/L
+¢ Dental Fluorosis
+o Seenwhen levels are between 2 and 3 mg/L
+o Features: Mottled enamel, brownish discoloration, and pitting
+¢ Skeletal Fluorosis
+312
+Page 86
+
+## Page 87
+Clinical Biochemistry
+o Seenwhenlevels are > 3 mg/L
+o Mechanism: Fluoride incorporates hydroxyapatite crystals — Fluoroapatite crystals.
+© Fluoroapatite stimulates osteoblasts — Excessive mineralization
+© Clinical Features of Skeletal Fluorosis
+o Genu valgum (knock knees)
+o Compressive myelopathy
+— Distinction from Rickets: Rickets also has genu valgum but lacks compressive myelopathy.
+o Osteosclerosis: Thickened bones due to mineralization
+o Calcification of tendons, ligaments, and intermembranous spaces
+Clinical manifestations of skeletal fluorosis vs. Lathyrism
+¢ Skeletal fluorosis
+o Genuvalgum
+o Restricted joints
+o History > High fluoride water (e.g. Nalgonda)
+¢ Osteolathyrism
+o Genuvarum
+o Hypermobile joints
+o History >Lathyrus consumption
+LATHYRISM 01:09:00
+Feature Osteolathyrism Neurolathyrism
+Plant species Lathyrus odoratus Lathyrus sativus
+Toxin B-aminopropionitrile BOAA
+Mechanism Inhibits lysyl oxidase + Defective collagen Glutamate analog
+Features Genu varum, hypermobile joints Spastic paralysis (UMN type)
+Treatment Vitamin C + Copper
+LIVER FUNCTION TEST 01:11:25
+¢ Bilirubin Analysis
+o Conjugated hyperbilirubinemia > Obstructive jaundice
+o Unconjugated hyperbilirubinemia > Hemolytic jaundice
+¢ Transaminases (ALT & AST)
+o ALTis more specific for the liver (located in the cytoplasm)
+o ASTis less specific (also elevated in myocardial injury)
+o ASTis located in mitochondria.
+o AST>ALT (Ratio > 2): Indicates alcohol-induced liver injury (due to mitochondrial toxicity)
+o Massive Elevation (> 1000 U/L): Seen in viral hepatitis, ischemic liver damage, and drug-induced liver damage
+(e.g., paracetamol poisoning).
+¢ Alkaline Phosphatase (ALP)
+o Elevated incholestasis (obstruction)
+o Canalso be elevated in bone diseases
+313
+Page 87
+
+## Page 88
+Clinical Biochemistry
+o Differentiating liver vs. bone origin: CheckGGT
+* Gamma-Glutamyl Transferase (GGT)
+o Elevated GGT + Elevated ALP > Liver origin (cholestasis)
+o GGTis the most sensitive marker for alcohol consumption
+© Hypoalbuminemia & Prothrombin Time (PT)
+o Hypoalbuminemia: Indicates chronic liver dysfunction (due to impaired synthesis)
+o Elevated PT/ INR: The most sensitive indicator of acute liver dysfunction
+¢ Urobilinogen
+o Formed inthe intestine when bile pigments reach the colon.
+o Diagnostic Value:
+— Elevated inurine > Hemolytic jaundice
+~ Absent inurine > Obstructive jaundice (bile pigments cannot reach the intestine to form urobilinogen)
+Congenital hyperbilirubinemia FMGE 2025
+Unconjugated hyperbilirubinemias (gcc)
+¢ Causes: Gilbert Syndrome, Crigler-Najjar Syndrome Type 1, Crigler-Najjar Syndrome Type 2.
+¢ Defect: UDP-glucuronosyltransferase (UDP-GT) deficiency
+¢ Gilbert Syndrome:
+o Mild) inUDP-GTactivity
+o Usually asymptomatic but can present with mild jaundice during stress or infection
+Crigler-Najjar Syndrome
+Feature Type I Type II (Arias syndrome)
+Enzyme activity Complete absence of UDP-glucurony! Partial deficiency
+transferase
+Severity Severe Milder
+Serum bilirubin Very high (20-50 mg/dL) Moderate (<20 mg/dL)
+Risk of kernicterus Very high Rare
+Age of presentation Neonatal period Childhood / adolescence
+Response to No response Responds (Jbilirubin by 25-50%)
+phenobarbital
+Prognosis Often fatal without transplant Usually good
+Treatment Phototherapy, liver transplant Phenobarbital
+Conjugated Hyperbilirubinemias
+¢ Causes: Dubin-Johnson Syndrome, Rotor Syndrome
+Feature Dubin-Johnson Syndrome Rotor Syndrome
+Defect MRP2 defect OATP1B1 & OATP1B3 defect
+Liver color Black liver No pigmentation
+314
+Page 88
+
+## Page 89
+Clinical Biochemistry
+Pigment Melanin-like pigment deposition No pigment
+Urinary coproporphyrin Total CP: normal Total *
+Coproporphyrin I >80% Coproporphyrin III >80%
+CARDIAC FUNCTION TEST 01:25:00
+¢ Myoglobin
+o Earliest marker to rise (within 1-2 hours) after myocardial infarction
+o Rapidly normalizes (within 24 hours)
+o Not specific for cardiac tissue
+e CK-MB (Creatine Kinase-MB)
+o Rises within 3-6 hours
+o Normalizes within 2-3 days
+o Useful for assessing re-infarction
+¢ Troponin
+o Gold standard and most specific marker for myocardial infarction.
+o Riseswithin 3-4 hours.
+o Remains elevated for 7-10 days.
+¢ LDH (Lactate Dehydrogenase)
+o Normally,LDH2>LDH1
+o Inmyocardial infarction, a"flipped pattern" occurs: LDH1 >LDH2
+PANCREATIC FUNCTION TEST 01:28:25
+* Amylase INICET 2024
+o Not specific to the pancreas (also synthesized by salivary glands).
+o Rises early but normalizes within 5 days
+o Useful for assessing recurrent pancreatitis
+¢ Lipase
+o More specific and more sensitive for pancreatic injury
+o Rises within 4-8 hours but remain high till 8-14 days
+© Keyconcept
+o The magnitude of elevation for both amylase and lipase does not correlate with disease severity
+NEET PG 2024
+RENAL STONES 01:30:00
+Hexagonal Crystals Rhomboid Envelope shape
+pati
+Fp» Vena z »
+© Cystine stones > Cystinuria e Uric acid stones * Calcium oxalate dihydrate
+315
+Page 89
+
+## Page 90
+Clinical Biochemistry
+Dumbbell shape Needle-shaped Coffin lid -» Staghorn calculus
+es a he os CTS » w % 2
+ra eG ¥ %. SS Vida 2 ‘ i
+Phe we so aw :
+© Calcium oxalate monohydrate ¢ Calcium phosphate © Struvite ( Magnesium ammonium
+phosphate) stone
+PYQ 01:33:12
+Q. Identify the acid base disorder ina patient with the following values:
+° pH=72 NEET PG 2024
+¢ PO2=90mmHg
+© pCO2=80 mmHg
+¢ Bicarbonate = 35 mEq/L
+A. Metabolic alkalosis
+B. Metabolic acidosis
+C. Respiratory alkalosis
+D. Respiratory acidosis
+Answer: D
+Q. Interpret the ABG report
+© Blood pH: 7.30
+© pCOe: 29 mmHg
+¢ Plasma HCO3": 14 mEq/L
+A. Compensated metabolic acidosis
+B. Uncompensated metabolic acidosis
+C. Compensated respiratory acidosis
+D. Uncompensated respiratory acidosis
+Answer: A
+Q. Interpret the ABG report
+¢ Blood pH: 7.30
+© pCOz: 29 mmHg
+¢ Plasma HCOs": 14 mEq/L
+¢ Na*:130mEq/L
+© Ch:90 mEq/L
+A. Compensated increased anion gap metabolic acidosis
+B. Uncompensated increased anion gap metabolic acidosis
+C. Compensated normal anion gap metabolic acidosis
+D. Uncompensated normal anion gap metabolic acidosis
+Answer: A
+316
+Page 90
+
+## Page 91
+Clinical Biochemistry
+
+Q. Severe vomiting leads to? INICET MAY 2023
+A. Hypokalemia
+B. Hypochloremia
+C. Metabolic alkalosis
+D.Respiratory alkalosis
+Answer: A, B,C
+Q. 60-year-old diabetic patient presented with repeated vomiting following a recent dine out. Her blood pressure
+
+was 90/60. pH was 7.3, HCOs": 18 mEq/L, PCOz: 35 mmHg. Identify the acid base disorder.
+A. Metabolic acidosis NEET PG 2022
+B. Metabolic alkalosis
+C. Respiratory alkalosis
+D. Respiratory acidosis
+Answer: A
+Q. A7-week-old baby was brought by the mother with complaints of repeated projectile vomiting and pellet stools.
+
+The probable metabolic disturbance is: NEET PG 2022
+A. Normal anion gap metabolic acidosis
+B. Hypochloremic hypokalemic metabolic alkalosis
+C. Hyperchloremic hypokalemic metabolic alkalosis
+D. Respiratory acidosis
+Answer: B
+Q. The interpretation of the following ABG values is? INICET MAY 2024
+© pH=7.34
+¢ Na=135mEq/L
+© Cl=93 mEq/L
+¢ HCOs = 20 mEq/L
+A. Normal anion gap metabolic acidosis
+B. High anion gap respiratory acidosis
+C. High anion gap metabolic acidosis
+D. Normal anion gap respiratory acidosis
+Answer: C
+Q. The interpretation of the following ABG values is? INICET MAY 2024
+© pH=7.5
+© pCO2=50 mmHg
+¢ Bicarbonate = 30 mEq/L
+A. Metabolic alkalosis
+B. Metabolic acidosis
+C. Respiratory acidosis
+
+317
+Page 91
+
+## Page 92
+Clinical Biochemistry
+
+D. Respiratory alkalosis
+
+Answer: B
+
+Q. Ahyperventilating hysterical woman presents with carpopedal spasm. The cause is:
+
+A. High total calcium cattle
+
+B. Low total calcium
+
+C. Alkalosis
+
+D. Acidosis
+
+Answer: C
+
+Q. 26 year old male with colicky pain and the crystals in urine picture. Which of NEET PG 2024
+the following is the diagnosis?
+
+A. Cystinuria
+
+B. Glomerulonephritis
+
+C. Calcium oxalate stones
+
+D. ADPKD
+
+Answer: A
+
+Q. Ina village of Assam, a man is observed walking with the help of a stick and FMMGE JULY 2025
+has genu valgum. Many people in the same village present with similar I om —_ —
+symptoms. What is the most probable cause of this condition? > we > ft,
+
+A. Calcium deficiency ia | y
+
+B. Vitamin C deficiency xz 4
+
+C. Skeletal fluorosis | SQN aw
+
+D. Vitamin D deficiency (Osteomalacia) oe J . \
+
+Answer: C OO
+
+Q. 15-year-old boy presents with tremors, difficulty in speech, and behavioral changes. On examination, he has
+hepatomegaly and a golden-brown ring at the limbus of the cornea (Kayser-Fleischer ring). Wilson's disease is
+suspected. Which of the following is the best investigation to support the diagnosis? FMneTUEMaoes
+
+A. Serum ceruloplasmin
+
+B. Liver biopsy for copper estimation
+
+C. Serum copper
+
+D. Copper excretion inurine
+
+Answer: B
+
+Q. A4 day old neonate presents with a bilirubin of 15 mg/dL. The most probable cause is? FMGE JAN 2025
+
+A. Physiological jaundice
+
+B. Gilbert syndrome
+
+C. Hemolysis
+
+318
+Page 92
+
+## Page 93
+Clinical Biochemistry
+D. Crigler Najjar syndrome Type IL
+Answer: A
+Q. The development of cataracts in patients with Diabetes Mellitus is primarily due to the accumulation of which of
+the following substances in the lens? FMGE JAN 2025
+A. Sorbitol
+B. Dulcitol
+C. Mannitol
+D.Galactitol
+Answer: A
+Q. What is the primary mechanism behind tissue damage in long standing diabetes?
+A. Insulin resistance
+B. Sorbitol accumulation
+C. Hyperglycemia
+D. Decreased insulin secretion
+Answer: C
+Q. Adiabetic patient presents with high VLDL is due to combination of which of the following?
+A. High HSL, low LPL INICET NOV 2024
+B. High LPL, low HSL
+C.High HSL, high LPL
+D. Low LPL, low HSL
+Answer: A
+Q. True regarding pancreatitis:
+A. Lipase indicates severity
+B. Amylase remains high for 30 days
+C. Lipase is more specific than amylase
+D. Amylase is more specific than lipase
+Answer: C
+Q. Which of the following is true regarding serum calcium estimation?
+A. Clenching the fist is advised
+B, Tight tourniquet is to be applied
+C. Prolonged immobilization causes increased free and total calcium
+D. Citrate and oxalate tubes are to be used
+Answer: C
+319
+Page 93
+
+## Page 94
+Clinical Biochemistry
+
+Q. Deficiency of copper which is necessary of lysyl oxidase is seen in?
+A. Scurvy INICET NOV 2024
+B. Scoliosis
+C.Ehlers-Danlos syndrome
+D. Menkes disease
+Answer: D
+Q. Which of the following is not a high anion gap metabolic acidosis?
+A. Diabetic ketoacidosis
+B. Renal failure
+C. Diarrhea
+D. Inbornerrors of metabolism
+Answer: C
+Q. A hypertensive patient presents with hypernatremia, hypokalemia and metabolic alkalosis. What is the most
+
+likely diagnosis?
+A. Conn's syndrome
+B. Addison's syndrome
+C. Bartter's syndrome
+D. Gitelman's syndrome
+Answer: A
+Q. A male with hyperpigmentation, Tanner stage 5, presents with hypertension and precocious puberty. The
+
+causative defect is:
+A. 21 B hydroxylase deficiency
+B. 11 B hydroxylase deficiency
+C.17 B hydroxylase deficiency
+D.17 ahydroxylase deficiency
+Answer: B
+Q. A 2-month-old boy presented with ambiguous genitalia. His blood pressure was normal. The DHT value was low.
+
+The probable diagnosis is:
+A. 21 beta hydroxylase deficiency
+B. 11 beta hydroxylase deficiency
+C.17 alpha hydroxylase deficiency
+D. 3 beta hydroxy steroid dehydrogenase deficiency
+Answer: D
+ERROR FILES 01:57:10
+¢ Low pHand Low Bicarbonate is metabolic acidosis. Low pH and high PCO2 is respiratory acidosis
+
+320
+Page 94
+
+## Page 95
+Clinical Biochemistry
+
+¢ High pH and High HCO3 is Metabolic alkalosis
+¢ High pHand Low PCO2 is Respiratory alkalosis
+¢ High anion gap metabolic acidosis is caused by DKA, starvation, Lactic acidosis, Hyperuricemia, Alcohol poisoning
+¢ DiarrheaandRTA cause normal anion gap metabolic acidosis
+¢ Diarrhea causes metabolic acidosis, vomiting causes metabolic alkalosis
+¢ Conn's syndrome presents with hypernatremia, hypokalemia and metabolic alkalosis; Bartters and Gitelman's
+
+present with hyponatremia
+¢ Hypertensive form with male pseudohermaphroditismn is 17 alpha hydroxylase defect; Hypertensive form with
+
+male precocious pseudo puberty is 11 beta hydroxylase defect
+¢ Menke's ATP7A defect; Wilson's is ATP7B defect
+¢ Skeletal fluorosis presents with genu valgum and compressive myelopathy; rickets with genu valgum
+¢ Skeletal fluorosis presents with genu valgum; Osteolathyrism presents with genu varum
+¢ CKMGisused for reinfaction
+¢ Amylase for recurrent pancreatitis
+
+321
+Page 95
+
+## Page 96
+Genetics
+8. GENETICS
+CHROMOSOME & GENE ORGANISATION
+Levels Of Organization 00:01:30
+Nitrogenous base
++
+Nucleoside
++
+Nucleotide
+au
+Polynucleotide chain
+au
+Double-stranded DNA (dsDNA)
++
+Chromosome
+* 46 chromosomes = 46 long dsDNA molecules condensed with proteins
+¢ Genes:
+o Located within chromosomes as specific segments
+o Every chromosome has multiple genes
+¢ Gene Transcription mRNA > Translation Protein
+Nitrogenous Base
+¢ Two types:
+o Purines
+o Pyrimidines
+Purines
+e Smaller name, bigger structure
+¢ Two rings and nine atoms
+¢ Includes: Adenine & Guanine
+Sources Of Atoms
+¢ Nt: Derived from Aspartate
+¢ C2and C8 > Derived from Tetrahydrofolate (THF) derivatives
+¢ N3andN9- Derived from Glutamine
+¢ C4,C5,andN7- Derived from Glycine
+¢ C6 Derived from Co,
+322
+Page 96
+
+## Page 97
+Genetics
+Pyrimidines
+¢ Longer name, smaller structure
+¢ Single ring and six atoms
+e Mnemonic: CUT
+o Cytosine
+o Uracil
+o Thymine
+SOURCES OF ATOMS “ 7 T
+¢ Nt: Derived from Aspartate os nH Hin Mew ca]
+¢ C2:Derived from Co, He? ee ° H - H oe" seu
+¢ N3: Derived from Glutamine H 4 H
+© C4,C5,and C6: Derived from Aspartate Pyrimidine Sresine ) found in RNA) (found in DNA)
+NAD °
+Important Information H | t
+P Aim SN 4 Zoe <*
+
+« Nt (Aspartate) and N3 (Glutamine) are ,  & : - 8 en
+consistent sources for both purines and HNN Lae MB: ; tc y
+pyrimidines Purine” Adenine (A umnne
+
+Nucleosides And Sugars
+e Base + Ribose or Deoxyribose sugar — Nucleoside
+Sugar Structure
+Ribose: A pentose (5-carbon) carbohydrate
+© OHgroup at C1 (above ring), C2, C3, and C5 (outside ring)
+¢ Deoxyribose (2-deoxyribose): Lacks oxygen at the C2 position
+Linkage
+¢ Formed between the sugar and base via a Beta-N- Nt of = Nt of
+glycosidic linkage Purine Pyrimidi
+. . . imidine
+o Linkage point: C1 of sugar to N9 of Purine or
+Nt of Pyrimidine Ho AA PF gC |oH
+o "Beta" indicates the OH group is above the @ 1 @
+plane of the ring p 2
+OH OH OH OH
+Ribose 2- Deoxyribose
+Nucleotide
+¢ Nucleoside + Phosphate group (PO,) > NMP
+o The phosphate group attaches to the 5" hydroxyl (OH) group of the ribose sugar
+o Phosphoester linkage (formed between phosphate acid and sugar alcohol)
+Forms Important Information
+e Nucleotide monophosphate (NMP) ¢ In Polynucleotide Chains: Only the
+* NMP+PO,=NDP(Nucleotide diphosphate) monophosphate form (NMP) exists in DNA
+¢ NTP+PO,= NTP(Nucleotide triphosphate) or RNA chains (e.g., AMP, TMP, GMP, CMP)
+323
+Page 97
+
+## Page 98
+Genetics
+Structure Of Nucleotide Monophosphate
+¢ Nitrogenous base (purine base) attaches to sugar (ribose sugar) with a beta-N-glycosidic linkage
+© The phosphate group attaches to the 5"OH group with a phosphoester linkage
+NH
+|
+NN ECS
+yc ~N
+H—c ll |
+\ UC. ZC—H
+N77 SNA
+cH, oo Nitrogenous
+base
+t H
+Phosphate H H
+group
+OH OH
+Sugar
+Polynucleotide Chain Formation
+¢ Polymerization requires a free hydroxyl (OH) group
+© Inamonophosphate nucleotide:
+© C1,C2 (in deoxyribose), and C5 are unavailable for new links
+o Only the 3' Hydroxyl group remains free.
+Chain Linkage
+© 3' OHof one nucleotide links to the 5' Phosphate of the next nucleotide
+¢ Resulting linkage: 3'-5' Phosphodiester linkage
+Chain Directionality
+¢ Chains are synthesized from the 5' end to the 3' end
+¢ 5' end: Has a free 5' phosphate group
+* 3' end: Hasa free 3' hydroxyl group
+Nucleotide = NH,
+\" Nucleotide |
+ASce@sn pe NS
+° -@ig | ° ©) cx Il t
+ae \NONNZ oH o—p—o Hay N-ONNZ SH
+an Ce
+phosphate ¢ (1) Phosphate ¢ c (1)
+| aan | | sugar
+H H
+H CH ic c
+@) & |
+Or a
+Deoxyadenyiic acid Deoxyadenylic acid
+324
+Page 98
+
+## Page 99
+Genetics
+NH >
+-@Q. adenine
+Sena
+H
+@: ° purine bases
+phosphate H 5
+H: guanin
+deoxyribosé’s H H , a.
+He Ny
+HOCH x OH ij 8 cytosine
+K ‘ab ° vn
+| tte pyrimidine bases
+HO OH CH, Hoo
+ribose (in RNA) i, thymine
+a Pw 9 (in DNA)
+f ry 4 Me
+H . H 4 H
+uracil (in RNA) a,
+Rules Of Polymerization
+© Only linkage possible in polynucleotide chain is 3' > 5' phosphodiester linkage
+e New strands are always synthesized in the 5' > 3' direction. All polymerases (DNA and RNA) exhibit 5' > 3'
+activity
+© The Template strand must be anti-parallel, read in the 3' > 5' direction
+DNA STRUCTURE: WATSON AND CRICK 00:25:25
+Watson and Crick DNA Model
+Swecere base pars oestbere,vtosne |
+5 z ae
+sy a I sd
+F Ro i
+Ry Tine | 3.
+Z 4, |
+a \
+Strand Characteristics
+* Two strands are exactly complementary and anti-parallel
+¢ Complementarity
+o Adenine (A) on one strand pairs with Thymine (T) on the other; Guanine (6) pairs with Cytosine 9.
+¢ Anti-parallel: One strand runs in3'-5' direction; the other runs in 5'-3' direction
+Physical Orientation
+* Strands are oriented inaladder-like fashion
+¢ Backbone of the ladder:
+o Made of 3'-5' phosphodiester linkages with ribose or deoxyribose sugars
+325
+Page 99
+
+## Page 100
+Genetics
+
+Steps Of The Ladder
+¢ Made of nitrogenous bases linked by hydrogen bonds
+
+o Two hydrogen bonds link A and T
+
+o Three hydrogen bonds link Gand C
+Dna Bond Disruptions
+e Hydrogen Bond Breakage > Unwinding or Denaturation
+
+o Results in the formation of two single strands from a double-stranded DNA
+¢ B-NGlycosidic Linkage Breakage — Base Excision Error
+
+o Occurs between the base and the sugar
+
+o The backbone remains intact, but the base is lost
+¢ 3'-5' Phosphodiester Linkage Breakage — Double-Stranded DNA Break
+
+o Involves the breakage of the backbone on both strands
+Dna Packaging And Chromosome
+Chromosome Structure
+¢ Achromosome isa condensed, long, double-stranded DNA
+¢ Consists of acentromere, ashort arm,andalongarm
+Histones
+¢ Packaging is required because DNA (meters long) must fit into a nucleus (microns in diameter)
+¢ Histones are basic, positively charged proteins
+¢ DNA is negatively charged due to phosphate groups
+¢ Electrostatic attraction» Negatively charged DNA winds around positively charged histones
+e Five types of histones: H1, H2A,H2B, H3, and H4
+¢ Histone Octamer: Formed by dimers of H2A,H2B, H3, and H4 (all except H1)
+Nucleosome
+¢ String-on-bead appearance
+
+o Bead: The histone octamer
+
+o String: A segment of double-stranded DNA
+¢ Takeaway: Hi histone is NOT part of the nucleosome
+¢ Linker Fragment: Connects nucleosomes; contains the H1 histone
+Levels of Compactness
+© 10 nm fiber: The chain of nucleosomes
+© 30nm fiber: Created by folding the 10 nm fiber on itself (second level of compactness)
+Chromosome Scaffold
+¢ Scaffoldisacentral tubular protein
+¢ 46 scaffolds exist per nucleus (one per chromosome).
+¢ 30nm fiber forms loops 360 degrees around the scaffold and spirals around it
+¢ Outcome — Formation of ahighly condensed chromosome
+
+326
+Page 100
+
+## Page 101
+Genetics
+Gene Expression
+¢ Gene isasegment of achromosome coding for aprotein or RNA
+* Contains
+© Coding sequences
+o Non-coding intervening sequences (Introns)
+Transcription
+© Immediate product: Primary transcript or Heteronuclear RNA (HnRNA)
+o Occurs within the nucleus
+¢ HnRNA enters the nucleolus for post-transcriptional modification
+Post Transcriptional Modifications
+¢ 5' Capping: 7-methylguanosine cap added to the 5' end
+¢ 3' Tailing: Poly-A tail added to the 3' end
+* Splicing: Removal of introns and joining of exons
+¢ Modifications protect mRNA terminals > Formation of functional mRNA
+Translation
+¢ mRNA enters the cytoplasm
+¢ Ribosomes read mRNA from 5’ to 3'
+o Every codon, one by one, is read
+¢ Ribosomes recruit tRNA containing complementary anticodons
+o tRNA brings specific amino acids
+o Nucleotide sequence of mRNA > Amino acid sequence of apolypeptide chain
+o Polypeptide Growth: Occurs from the Amino (N) terminal to the Carboxy © terminal
+o 1" Amino Acid: Amino-terminal end
+o Last Amino Acid: Carboxy-terminal end
+DNA ERRORS AND REPAIR MECHANISMS 00:44:52
+Base Excision Error NEET PG 2021, 2025
+¢ Backbone is maintained normally, but the base is lost
+¢ Caused by breaking the beta-N glycosidic linkage
+¢ MCDNAerror is because the linkage is very labile
+Mismatch Error
+¢ Incorrect base pairing (e.g., A pairing with G or C)
+¢ Occurs during replication due to DNA polymerase mistakes
+Pyrimidine- Pyrimidine Dimerization
+© Caused by UV light exposure.
+* Twoadjacent pyrimidines dimerize > Creates an abnormal kink
+Double-stranded Dna Break INICET July 2021
+* Caused by ionizing radiation (e.g.,Gamma rays)
+¢ Breaks the 3'-5' phosphodiester backbone of both strands
+327
+Page 101
+
+## Page 102
+Genetics
+Repair Mechanisms
+¢ Base Excision Repair
+¢ Mismatch Repair
+e Nucleotide Excision Repair (NER)
+o UV-specific endonuclease makes two nicks
+o Excises the damaged nucleotide segment to remove the kink
+¢ Double-Stranded Break Repair
+Disorders Linked To Repair Mechanisms
+¢ Mismatch Repair Defect
+o HNPCC (Hereditary Non-Polyposis Colon Cancer) / Lynch Syndrome
+¢ Nucleotide Excision Repair (NER) Defect
+o XerodermaPigmentosa (Sunlight exposure — freckles — lesions)
+o Cockayne Syndrome
+¢ Double-stranded DNA break repair mechanism happens in response to ionising radiation
+o NHEJ (non-homologous end joining):
+— MCrrepair method
+— Sub-optimal method because helicase causes loss of nucleotide sequences
+— Tolerated because 98.5% of DNA is non-coding; only 1.5% is coding
+o HDR (Homologous DNA Repair):
+— Optimal repair method
+~ Uses the other chromosome copy (maternal or paternal) asa template
+— DNA polymerases use the normal sequence to fill the gap accurately.
+o Three disorders caused by defects in the double-strand DNA break repair mechanism (Mnemonic: ABF)
+~ A: Ataxia Telangiectasia
+— B: Bloom Syndrome
+~ F: Fanconi's Anemia
+Non-homologous End Joining Defect
+¢ Causes Ataxia Telangiectasia
+¢ Causes Severe Combined Immunodeficiency (SCID)
+Homologous Dna Repair Defect
+¢ Causes Bloom Syndrome
+© Causes Fanconi's Anemia
+¢ Causes Human Breast and Ovarian Cancer (specifically involving BRCA1 mutation).
+o BRCAL is involved in homologous DNA repair; a mutation makes a person prone to breast, ovarian, and colon
+cancers.
+TYPES OF CHROMATIN 00:55:47
+Euchromatin
+¢ Transcriptionally active region of achromosome
+¢ Uncondensed structure
+o Uncondensing is required for replication and transcription functions
+e Stains less densely
+328
+Page 102
+
+## Page 103
+Genetics
+
+Heterochromatin
+¢ Transcriptionally inactive region of a chromosome
+e Highly condensed to enable packaging when inactive
+¢ Stains more densely
+Types
+Constitutive Heterochromatin
+© Always inactive
+¢ Found inthe centromeric regionand telomeric ends
+
+o Centromeres are represented as dark dots due to being highly condensed and always inactive
+Facultative Heterochromatin
+e Sometimes active, sometimes inactive
+¢ Example: Female X chromosomes
+
+o Somatic cells in females have two X chromosomes, but only one is transcriptionally active.
+
+o The inactive X chromosome is highly condensed and stains densely as a Barr body
+
+o Barr body is used for sex determination; its presence indicates more than one X chromosome
+
+o Itis "facultative" because in one somatic cell, the paternal X may be inactive, while in another cell of the same
+
+female, the maternal X may be inactive
+
+Karyotyping
+¢ Imaging technique for chromosomes
+© Obtained by staining chromosomes with Giemsa stain
+¢ Displays alternating dark and light bands
+
+o Dark bands > Inactive regions
+
+o Light bands — Active regions
+Condensation And Uncondensation Of The Chromosome INICET Nov 2025
+* Condensation is required when the chromosome is idle
+e Uncondensation is required for replication or transcription
+
+© Silence is achieved by condensing the chromosome again
+Epigenetics And Gene Splicing
+¢ Alteration in gene expression not caused by DNA sequence changes
+© Gene silencing is caused by
+
+o Methylation of cytidine residues of CG islands
+
+o Deacetylation of histone
+DNA POLYMERASES 01:05:18
+Requirements For Dna Polymerase
+¢ Template Strand
+
+o Must bein the 3' to5' direction so the new strand can be synthesized in the 5' to 3' direction
+¢ Primer: Necessary to initiate the elongation of the DNA strand
+¢ Deoxyribonucleotide Triphosphates (dNTPs):
+
+329
+Page 103
+
+## Page 104
+Genetics
+
+o Thepolymerase recruits complementary nucleotides
+
+o While the final chain contains monophosphates, triphosphates are required during synthesis
+
+o Polymerase breaks the last two phosphate linkages — Releases energy > Used to form 3'-5' phosphodiester
+
+linkages
+* Catalyst: Requires Magnesium (Mg?*) or Manganese (Mn?*)
+¢ Buffer: To maintain optimal pH
+g 5'3’ Polymerase
+XNA 7 Activity
+3'5’ PDE
+aNTP
+
+¢ Synthesis occurs via5' to 3' polymerase activity.
+¢ Proofreading occurs via 3' to 5' exonuclease activity (removes defective strands from the opposite end)
+
+o Exception: DNA Polymerase 1 possesses both 3' to 5' AND 5' to 3' exonuclease activity
+Klenow Fragment
+¢ Afragment of Taq DNA Polymerase (Type 1) used in Polymerase Chain Reaction (PCR)
+¢ Taq DNA Polymerase 1 naturally has:
+
+o 5' to3' polymerase activity
+
+© 3'to5' exonuclease activity
+
+o 5' to3' exonuclease activity
+¢ The5' to 3’ exonuclease activity is detrimental to PCR because it would remove the newly synthesized strand as
+
+it is being made
+Synthesis of Klenow Fragment
+¢ Taq DNA polymerase is treated with the enzyme subtilisin
+* Subtilisin removes the subunit responsible for 5' to 3' exonuclease activity
+¢ Theremaining part is called the Klenow fragment
+POLYMERASE CHAIN REACTION 1:12:40
+¢ Anin-vitro amplification of a desired fragment of DNA
+« Possible by choosing specific primers complementary only to the flanking sequences of the desired fragment
+Steps Of Per INICET Nov 2021, 2024,2025
+Denaturation/unwinding
+¢ Double-stranded DNA is separated into two single strands
+
+© Carried out at high temperatures: 94-95°C
+
+o Heat breaks the hydrogen bonds between strands
+
+330
+Page 104
+
+## Page 105
+Genetics
+Annealing
+© Twoprimers are added
+¢ Primers hybridize to the flanking sequences of the target fragment
+© Carried out at an optimal temperature: 5°C below the melting temperature (Tm) of the primers.
+o If the temperature is too high > Primers melt and do not anneal
+o If the temperature is too low > Violation of Watson-Crick base pairing (A-T, G-C) > Primers anneal non-
+specifically Non-specific amplification
+Elongation
+¢ DNA polymerase elongates the new strands
+o Requires a thermostable enzyme: Taq DNA Polymerase (extracted from Thermus aquaticus, an organism living
+in hot springs)
+o Taq survives the cyclic heat of 95°C
+o Optimal elongation temperature: 72°C
+¢ Thermocyclers are used to maintain the optimum temperature
+Amplification Calculation
+¢ Thenumber of DNA copies doubles every cycle
+o Afterncycles, the total number of copies = 2"
+o Commonly set for 30-35 cycles
+Loop Mediated Amplification Assay/lamp Assay
+e Isolated temperature amplification technique
+¢ Bacillus stearothermophilus is used
+o Bioindicator for autoclave
+o Extract Bst DNA polymerase
+¢ I/C/O Bacillus Smithiis used
+o BsmDNA polymerase is extracted
+o Have more strand invasion ability even at 60° instead of 90°
+* Allstepswere carried out at a constant temperature of 60°
+* Incubator used over the thermocycler
+¢ Technical expertise not required to operate this machine
+331
+Page 105
+
+## Page 106
+Genetics
+MCQS AND PYQS 01:27:30
+Q. Pyrimidine ring is derived from all except:
+a. Carbon dioxide
+b. Glutamine
+c. Aspartate
+d. Glycine
+Ans. d. Glycine
+Q. A 39-year-old person presents with colon cancer. A tissue biopsy was sent to detect the presence of amismatch
+repair defect and microsatellite stability index, which was high. The geneticist, however, detects multiple base
+excisions in the DNA. The linkage that is broken to cause a base excision is:
+a. Phosphoester
+b. Beta glycosidic linkage
+c. 3'5' phosphodiester linkage
+d.5'3' phosphodiester linkage
+Ans. b. BetaN glycosidic linkage
+Q. DNA is extracted froma blood sample and is subjected to dehydration. The form of DNA that is expected is:
+a.BDNA
+b. ADNA
+c.ZDNA
+d.CDNA
+Ans. b. ADNA
+B TYPE (MC physiologic form) 10 Bp/turn Right-handed helix
+A TYPE 11 bp/turn Right-handed helix
+Z TYPE 12 bp/turn Left-handed helix
+Q. The process of gene regulation involves condensation and uncondensation of chromosomes. This occurs by the
+binding of avariety of proteins to DNA by charge interactions. At physiological pH, the charge on DNA is:
+a. Positive charge
+b. Negative charge
+c. Both
+d.No charge
+Ans. b. Negative charge
+Q. Barr body is an example of:
+a. Euchromatin
+b. Constitutive heterochromatin
+c. Facultative heterochromatin
+d. Hypersensitive heterochromatin
+Ans. ¢. Facultative heterochromatin
+332
+Page 106
+
+## Page 107
+Genetics
+
+Q. In a rheumatoid arthritis patient, synovial tissue shows increased expression of TNF-alpha and IL-6,
+contributing to inflammation. Which epigenetic change most likely explains this?
+
+a. Activation of DNA methylation TKEDER NED
+
+b. Inhibition of DNA methylation
+
+c. Activation of histone deacetylation
+
+d. Inhibition of histone acetylation
+
+Ans. b. Inhibition of DNA methylation
+
+Q. Cancer cells show increased length of a specific RNA transcript/fragment when compared to normal cells. The
+most likely reason for this is:
+
+a. Polyadenylation INICET Nov 2025
+
+b. Alternative RNA splicing
+
+c. Gene amplification
+
+d. Gene silencing
+
+Ans: b. Alternative RNA splicing
+
+¢ Polyadenylation- Adding a Poly-A tail
+
+¢ Alternative RNA splicing- Within a cell, an intron is considered an exon, which is not spliced out, leading to neoplasia
+o E.g.,BCL-XL acts as ananti-apoptotic protein when the length increases
+
+Q. All the following are true about Klenow fragment except
+
+a. It isa product of DNA polymerase I
+
+b. It has 5'3' polymerase activity
+
+c. It has 5'3' exonuclease activity
+
+d. It has 3'5' exonuclease activity
+
+Ans. c. It has 5'3' exonuclease activity
+
+Q. A person is working on finding out the polymorphisms of the Albumin gene. He wants a fragment of the albumin
+gene, which includes the 5" to 9” exons of the gene. He knows that human chromosomes can be unwound at 95
+degrees. He constructed two primers - the melting temperature of the forward primer is 64 degrees, and that
+of the reverse primer is 60 degrees. He uses Bacillus smithii DNA polymerase enzyme. The elongation step
+temperature that he would use for this setup is:
+
+a. 62 degrees
+
+b.72 degrees
+
+c. 57 degrees
+
+d. 60 degrees
+
+Ans: d. 60 degrees
+
+Q. Steps of PCRare:
+
+a. Denaturation — Annealing >Extension INICET Nov 2025
+
+b. Denaturation > Annealing > Extension > Hybridization
+
+c. Annealing > Extension Denaturation
+
+d. Extension > Denaturation > Annealing
+
+Ans: a. Denaturation — Annealing > Extension
+
+333
+Page 107
+
+## Page 108
+Genetics
+
+Q. After how many cycles of PCR, are we expected to have half the number of copies as found after 26 cycles?
+a.27 INICET May 2025
+b. 13
+c.25
+d.35
+Ans: c. 25
+Q. A patient who has been diagnosed with multiple colonic polyps and carcinoma with a positive family history of
+
+HNPCC has a defect of which of the following repair mechanisms?
+a. Mismatch repair NEET PG 2021
+b. Nucleotide excision repair
+c. Base excision repair
+d. Point mutation
+Ans: a. Mismatch repair
+Q. A woman with a strong family history of breast and ovarian cancer is being evaluated for BRCA1/BRCA2
+
+mutations. Which of the following is the most appropriate test to detect multiple mutations at different codons
+
+in these genes?
+a. qPCR - Measures BRCA1/2 expression levels
+b. RT-PCR-Detects RNA-level mutations SNECET May 2022
+c. Northern blot - Analyzes RNA expression
+d. Exome sequencing
+Ans: d. Exome sequencing
+GENE EXPRESSION 01:46:50
+
+TRANSCRIPTION
+TRANSLATION
+PROTEIN
+Levels Of Disease Pathogenesis
+e First level: Gene sequence alteration
+¢ Second level: mRNA sequencealterationor difference in mRNA expression level
+¢ Third level: Difference in protein sequence or protein expression
+334
+Page 108
+
+## Page 109
+Genetics
+Detection Methods
+Gene Level
+e Exome sequencing or gene sequencing to detect sequence alterations.
+mRNA LEVEL
+¢ Sequence alterations: Northern Blot (uses specific probes that fail to bind if the sequence is altered).
+¢ Expression changes: Reverse Transcriptase PCR (RT-PCR) followed by Real-Time PCR
+RT PCR gPCR/REALTIME PCR
+Abbreviation e Reverse transcriptase PCR © Quantifying PCR
+Use e RNA © Quantify nucleic acids
+Application e Theorganism is anRNA virus © Pathogen load detection
+e mRNA expression changes/sequence changes « RNA expression changes
+¢ Protein Level: Sequence alterations- Western Blot
+Blotting Techniques
+¢ Southern Blot: DNA identification
+¢ Northern Blot: RNA detection
+¢ Western Blot: Protein identification
+e Eastern Blot: Detection of protein modifications
+o Co-translational
+© Post-translational
+¢ South-Western Blot: DNA-Protein interactions
+¢ North-Western Blot: RNA-Protein interactions
+¢ Far-Western Blot: Protein-Protein interactions
+Q. Which of the following techniques are correctly matched with their uses? INICET May 2025
+a. Southern blot - RNA identification, Northern blot - DNA identification, Western blot - Protein identification
+b. Southern blot - DNA identification, Northern blot - Protein identification, Western blot - RNA identification
+c. Southern blot - Protein identification, Northern blot - RNA identification, Western blot - DNA identification
+d. Southern blot - DNA identification, Northern blot - RNA identification, Western blot Protein identification
+Ans. d, Southern blot - DNA identification, Northern blot - RNA identification, Western blot Protein identification
+Q. The strand of DNA used as the template for the transcription has the base sequence GATCTAC, What is the
+base sequence of the RNA product?
+a. CTAGATG
+b.GTAGATC
+C.GAUCUAC
+d. GUAGAUC
+Ans. d.GUAGAUC
+335
+Page 109
+
+## Page 110
+Genetics
+Replication V/s Transcription
+Replication
+¢ Parent double-stranded DNA undergoes unwinding
+¢ Bothstrands act as templates
+¢ Result Two new double-stranded DNA molecules
+Transcription
+¢ Goal — Synthesize single-stranded RNA froma double-stranded gene
+¢ Gene undergoes unwinding
+¢ Only the strand in the 3' to 5‘ direction acts as a template
+e Result» NewRNA synthesized inthe 5’ to 3' direction
+¢ Template Strand: The 3' to 5° strand used for synthesis
+© Coding Strand: The other 5' to 3' strand that does not participate in transcription
+o Has the same polarity and sequence as the new mRNA
+o Difference: Thymine (T) in the coding strand is replaced by Uracil (U) inRNA
+Predicting Rna Sequence From Dna Template
+Sequence Analysis Steps
+¢ Step 1: Check the polarity of the provided template strand
+* Step 2: Always write the template strand in the 3' to 5' direction
+e Step 3: Write the complementary bases
+© Step 4: Mark the product as 5' to 3'
+¢ Note: If no polarity is mentioned, it is implied to be 5' to 3' (standard rule)
+Coding Strand/gene Sequence
+o If the coding strand or gene sequence is given:
+o Maintain the polarity.
+o Maintain the sequence.
+o Simply replace TwithU
+Q. miRNA is used for? “< 24
+a. Gene Knockdown SNEED Dies
+b. Gene knock out
+c.Gene knock-in. RNA editing
+Ans. a. Gene Knockdown
+Sirna/gene Interference Rna
+¢ miRNA is aprecursor to siRNA (small interference RNA)
+siRNA interferes with gene expression at the translation level
+Mechanism
+e siRNA finds complementary sequences on functional mRNA
+e siRNA hybridizes with the 3' Untranslated Region (UTR)
+336
+Page 110
+
+## Page 111
+Genetics
+
+o 5' UTR: Sequences before the start codon (AUG)
+
+o Translated Region: From AUG to stop codon
+
+o 3' UTR: Sequences beyond the stop codon
+* The ribosome reaches the 3' end, finds the complex super secondary structure, and takes it as a signal to
+
+fragment the mRNA
+¢ Fragmented mRNA cannot be translated protein product
+
+o Result: Gene Knockdown (downregulation of gene expression)
+Gene Knockout V/s Knockin
+¢ Bothare gene editing mechanisms SAIEGET lon S081
+¢ Gene Knockout: Removal of adefective gene
+¢ Gene Knock- in: Replacing a defective gene with anormal gene (better)
+¢ Bothareachieved via CRISPR-mediated gene editing
+Repair Mechanism
+¢ Cas enzyme creates a double-stranded DNA break
+
+o Non-homologous end joining: Results in loss of nucleotide sequences + Gene Knockout
+
+o Homologous DNA repair: Uses anormal sequence to guide repair Gene Knock-in
+¢ Nobel Prize was awarded to Emmanuelle Charpentier for demonstrating this
+Q. miRNA binds to?
+a.5'UTR INICET Nov 2021
+b.3'UTR
+c. Gene promotor
+d. Gene exons
+Ans. b,3'UTR
+Q. Following CRISPR-mediated gene nicks, which of the following can result in gene knock-in?
+a. Non-Homologous End Joining
+b. Homologous DNA repair
+c. Interference
+d. Ku helicase-mediated repair
+Ans. b. Homologous DNA repair
+Q. Apaternal dispute case was filed by the mother. The forensic centre checked 5 VNTR systems.
+
+INDIVIDUAL VNTR1 VNTR2 VNTR3 VNTR4 VNTR5S
+
+CHILD 9/10 8/11 10/12 9/8 6/7
+MOTHER 7/9 8/9 11/10 9/11 6/9
+Which of the following repeats should be observed in the putative father's DNA for him to be considered as the
+biological father of the child?
+337
+Page 111
+
+## Page 112
+Genetics
+a. 7/8, 9/11, 11/12, 8/10,6/8
+b.7/8,9/11,10/12, 8/10, 6/8
+c.10/11, 11/10, 12/11, 8/7, 7/9
+d.10/11,11/10,11/10, 11/9, 9/10
+Ans. ¢, 10/11, 11/10, 12/11, 8/7, 7/9
+Satellite Dna Characteristics
+¢ AKA Highly repetitive sequences
+¢ Distributed at various loci
+o Thenumber of repeats is unique to every individual
+o Used for person identification and forensic applications
+o Clear paternal dispute cases
+Paternity Dispute Case Interpretation
+© Analyze the child's number of repeats at specific loci
+© One repeat must come from the mother; the other must match the biological father
+¢ Example: If the child has 9/10 repeats and the mother has 9, the biological father must possess the 10 repeat at
+that locus
+Q. A 21-year-old wants a molecular diagnosis of sickle cell anemia as three of his maternal cousins are diagnosed
+with sickle cell anemia. The intern knows a few steps involved in molecular diagnostics ina jumbled way. Help him
+choose appropriate steps and arrange them inthe right sequence.
+1.RT-PCR
+2. Sample collection
+3. FISH
+4. RFLP5. Cytogenetics
+6. Conventional PCR
+7. DNA extraction
+a.2,7,1,3
+b.2,7,6,4
+¢.7,2,1,3
+d.2,6,7,3
+Ans. b.2,7,6,4
+MOLECULAR DIAGNOSIS OF KNOWN MUTATION SITES (SICKLE CELL ANEMIA)
+* Sickle cell anemia is caused by a point mutation in the 6" codon of the beta-globin gene
+© Step 1: Blood sample collected
+¢ Step 2: DNA extraction; Extraction of all 46 chromosomes
+Step 3: Conventional PCR (Using specific primers to amplify the beta-globin fragment containing the 6” codon)
+Analysis
+¢ Sequencing: Direct identification of the mutation
+¢ RFLP (Restriction Fragment Length Polymorphism): Most common cost-effective method
+338
+Page 112
+
+## Page 113
+Genetics
+RFLP
+¢ Uses the restriction enzyme
+e Specific sites
+© Cuts the 6” codononly if it is normal
+o MSTITis the enzyme
+o Sickle Cell Disease (Mutant): MST II cannot cut
+o Normal 6" codon — Cut by MST II > Two fragments produced (0.2 kb and 1.2 kb)
+o Mutated 6” codon Not cut by MST2 — Single fragment remains (1.4 kb).
+¢ PCR fragments are incubated with MST IL and run through electrophoresis
+Longer fragments move slower; shorter fragments move faster
+o Length of base pair is 1.2 kb- Normal
+o Length of 1.4 kb (band does not move)- Mutated
+o 2bands- One is 1.2 kb, and the other is 1.4 kb- Heterozygous
+Summary Of Steps
+¢ Blood sample collection DNA extraction Conventional PCR — RFLP or Sequencing
+CYTOGENETICS 02:28:00
+e Used to detect defects at the chromosomal level
+¢ Identifies chromosomal aberrations, including:
+o Copy number variations (Trisomy 21, Trisomy 18)
+o Translocations (BCR-ABL)
+o Microdeletions or amplifications (Prader-Willi/Angelman Syndrome)
+Karyotyping
+¢ Bloodsample collection > Centrifugation Removal of buffy coat (contains WBCs)
+¢ WBC culture is maintained
+¢ Induction of Metaphase Arrest
+o Metaphase arrest is required because chromosomes are highly condensed and visible
+o Chromosomes are stained using Giemsa (G-banding)
+¢ Chromosomes show alternating dark and light bands
+¢ Arranged based on centromere location, arm size, and banding patterns
+¢ Copy number variations seen
+Fish
+¢ Fluorescent In-Situ Hybridization
+¢ Copy Number Variation (Trisomy 21):
+o Fluorescent labelled probe complementary to Chromosome 21 is added to metaphase-arrested cells.
+o Normal: 2 fluorescent signals
+© Trisomy 21:3 fluorescent signals
+¢ Translocation (BCR-ABL in Leukemia):
+o Two different probes were used: BCR (Green dye) and ABL (Red dye)
+o Normal: 2 separate green signals and 2 separate red signals from different chromosomes
+© Translocation: Green and red signals appear together on one chromosome — Structural alteration
+339
+Page 113
+
+## Page 114
+Genetics
+¢ Microdeletion (Prader-Willi/Angelman):
+o Fluorescent labelled probe complementary to the specific region of Chromosome 15
+o Normal: 2 signals (one per chromosome)
+© Microdeletion: Only 1 signal present
+Q. For mycobacterium species differentiation, the technique used is/are
+a. Line probe assay
+b. MIRU(mycobacterium interspersed repetitive units)
+c. Spoligotyping
+d. RFLP
+Ans. ALL 4 CHOICES
+e RFLP: Based on spacer and repeat sequences
+© Spoligotyping: Repeat sequence identification (lower resolution)
+e MIRU (Mycobacterium Interspersed Repetitive Unit): PCR-based detection of repeats
+e Line Probe Assay (LPA): Detects species and drug susceptibility patterns
+Q. The M13 bacteriophage vector has been used in molecular biology to identify specific gene sequences, such as
+those related to the SARS-CoV-2 (COVID- 19) spike protein, through expression of the inserted gene fragment.
+Which of the following terms best describes this type of expression system?
+a. Phage expression
+b. Bacterial expression
+c. Yeast expression
+d. Mammalian expression
+Ans: a. Phage expression
+Q. A patient presents with skin cancer and hyperpigmentation that worsens with sunlight exposure. Which of the
+following DNA repair mechanisms is most likely defective in this condition?
+a. Nucleotide excision repair
+b, Base excision repair
+c. Non-homologous end joining (NHEJ)
+d. Mismatch repair
+Ans. a. Nucleotide excision repair
+Q. What is the repair mechanism associated with CRISPR-Cas9
+a. Non-homologous end joining INICET May 2022
+b, Base excision repair
+c. Nucleotide excision repair
+d. Mismatch repair
+Ans. a. Non-homologous end joining
+340
+Page 114
+
+## Page 115
+Genetics
+Q. A scientist treats experimental cells with a histone acetylase inhibitor. Which of the following is the most
+immediate epigenetic change of this treatment?
+a. Increased expression of H3K9me2/3
+b. Increased acetylation of H3K9ac
+c. Chromatin condensation
+d. DNA methylation
+Ans. c. Chromatin condensation
+Q. Which of the following is used in diagnosing aneuploidy
+1. FISH
+2. Cytogenetics
+3. Sangers
+4,PCR
+a.1,2
+b.1,2,3
+c.2,3
+d.1,2,3,4
+Ans. a.1,2
+Q. Which of the following is the best test for quantitative analysis of anRNA sample?
+PCR: polymerase chain reaction
+¢ RTPCR: Reverse transcriptase polymerase chain reaction
+a. Real-time PCR
+b, Reverse transcriptase PCR
+c.PCR-restriction fragment length polymorphism
+d. RTPCR followed by real-time PCR
+Ans. d. RTPCR followed by real-time PCR
+ERROR FILES 02:42:30
+¢ RTPCRisused for detecting RNA, and qPCR is used for quantifying nucleic acids
+* Gene knockdown is caused by the interference phenomenon
+¢ Gene Knock Out is caused by NHET
+e Gene Knock-In is caused by HDR
+¢ Defect of Mismatch repair causes HNPCC
+¢ Defect of nucleotide excision repair causes Xeroderma Pigmentosa & Cockayne Syndrome
+¢ Defect of ds DNA break repair causes Ataxia Telangiectasia, Bloom Syndrome, and Fanconi's anemia
+341
+Page 115
+
+## Page 116
+Graphs, Tests and Miscellaneous Topics
+2. GRAPHS, TESTS & MISCELLANEOUS TOPICS
+LINEWEAVER BURK PLOT 00:01:32
+« Also called the Double Reciprocal plot.
+© Viis the maximum velocity achievable when all the available enzyme substrate binding sites have been saturated
+with the substrate.
+¢ K,is the substrate concentration at half maximal velocity.
+¢ If K,is high, then the affinity of the enzyme for the substrate is low, and hence high amount of substrate is
+needed to attain half maximal velocity. ‘0 -
+© Kimo 1/Affinity _, 08 Pa
+1 . =
+¢ To plot the Lineweaver-Burk Plot: = 06 aA
+- 7 St0p0 =K Vay
+o X-axis: 1/Substrate concentration = 04 ee
+o Y-axis: 1/Velocity 02 fe
+© 1/Vmax is the point where the straight line of aR 7 = = ae
+graph retraces & touches the Y-axis +k, ts), VmM
+o -1/Kmis the point where the straight line of graph retraces & touches the X-axis
+Uses
+* Toidentify types of enzyme inhibition:
+TYPES OF REVERSIBLE K, Vove Image
+INHIBITION
+Competitive Inhibition High Normal 10
+. 08
+®
+z 06
+= Slope =K.JVinax
+z= 04
+0.2
+mv.
+“2.5 0 25 5.0 75 10.0
+‘ “IK, 1S}, mM
+Uncompetitive Inhibition Low Low 10
+- 08
+2 06
+= ‘Slope =K./Vinox
+= 04
+2
+mv
+“2.5 0 2.5 5.0 75 10.0
+t “UK, ts], mM
+Page 116
+
+## Page 117
+Graphs, Tests and Miscellaneous Topics
+Mixed Inhibition High Low 1D
+- 08
+Z 06
+= os ‘Slope =K./Vna.
+02
+Rv...
+“2.5 0 25 5.0 75 10.0
+iS “UK, U{s], mM
+Non-Competitive Inhibition: Normal Low 10
+A special type of mixed 08
+inhibition x
+Z 06
+= °. Slope =K/Vaax
+LTV
+25t 0 25 5.0 75 10.0
+-UK,, US], mM
+GLUCOSE TOLERANCE TEST 00:15:33
+¢ Before the test:
+o O6TTuses 75g oral glucose dissolved in water (WHO standard)
+o The patient must fast for 8-12 hours before the test
+o Anormal carbohydrate diet (>= 150g/day) should be taken for at least 3 days prior to testing
+Interpretation
+NORMAL VALUES IMPAIRED GLUCOSE DIAGNOSTIC CRITERIA FOR DM
+TOLERANCE
+Fasting plasma glucose < 100 mg/dL 100 to 125 mg/dL 2126 mg/dL
+2-hour Postprandial < 140 mg/dL 140 to 199 mg/dL 2 200 mg/dL
+plasma glucose
+Normal Glucose Tolerance Test
+Normal glucose tolerance curve
+160.
+140 0 9
+a Xo 2
+2 80.
+Z 73
+3 60, 6
+8 40.
+20+——————————————————
+0
+Fasting, hr Thr = 1/,hrs  2hrs 27, hrs
+Time
+¢ Peak around 1 hour and come to baseline close to 2 hours
+Page 117
+
+## Page 118
+Graphs, Tests and Miscellaneous Topics
+Impaired Glucose Tolerance
+Glucose tolerance test
+200
+180
+= 160
+5S 0 ;
+E 120
+Ps
+z 60
+ar)
+20
+0
+0 1 2 3 4
+A " Time (hrs)
+Alimentary Glycosuria
+¢ Peak is reached in 30 minutes, followed by asteep 250
+fall in plasma glucose 200.
+© D_Lag type of glucose tolerance curve
+« Renal threshold: ~180mg/dL — Crossed in $ hour 3 150
+* Causes: E100
+o Thyrotoxicosis 8 50 D Lag type of glucose
+o Short bowel syndrome 2 tolerance curve
+3
+o Prolonged starvation a °
+0 hw 1 hm 2
+Fasting 7
+; jours
+Renal Glycosuria
+250:
++ 200:
+Renal threshold
+3 150 a
+Po fe
+3 100, —e Bnormal
+3
+> 50
+2
+3
+8
+a
+°o yt KR 2
+Fasting
+Hours —+
+¢ Renal glycosuria: Glucose in urine despite normal plasma glucose below renal threshold
+o Caused by the Proximal Convoluted Tubule damage.
+Oral Glucose Tolerance Test (OGTT)
+400 >
+=| —"
+300 ¢ ——_
+g ==
+i$ oo
+in Renal threshold
+150 ZL
+so Normal ESS
+0
+¢ A:Normal GTT curve Fasting V2hr thr = 1+1/2hr «hr 21/2
+a . Time in hour:
+e B:D-Lag curve of alimentary Glycosuria
+¢ C: Diabetes Mellitus
+« D: Severe Diabetes Mellitus
+Page 118
+
+## Page 119
+Graphs, Tests and Miscellaneous Topics
+SURFACE PLASMON RESONANCE GRAPH ace 0027:45
+1. Baseline value 22
+2. Increase inresonance: Association Phase cA 4
+3. State of Equilibrium 5 “Sy ) c . ee Ke
+4. Decrease in Resonance: Dissociation Phase . 2 pane
+5. Regain baseline value: RegenerationPhase ] Ke
+ue / \ 5 pas
+Principle & Use 1 (ve ‘|
+¢ X-axis: Time '
+«Y-axis: Resonance Units m
+¢ Itisused to study binding kinetics between two molecules
+© Protein-antibody interaction
+— Specificity
+o DNA-protein interaction
+¢ Onasurface (usually gold), when two molecules interact with each other, the resonance increases.
+Advantages Over Elisa:
+¢ Not dependent on labelling
+¢ Small sample volume is adequate
+Kinetics is understood
+MARFAN SYNDROME, ERHLER'S DANLOS SYNDROME & WILLIAM'S SYNDROME 00:32:19
+MARFAN ERHLER'S DANLOS WILLIAM'S SYNDROME
+SYNDROME SYNDROME
+GENETIC DEFECT Mutation of fibrillin Defective collagen Connective Tissue Disorder caused
+gene (FBNi Gene) — synthesis by Elastin mutation (chromosomal
+microdeletion of 7q11.23)
+INHERITAANCE Autosomal Dominant Autosomal Dominant Sporadic
+DEFECTIVE CONNECTIVE Fibrillin Collagen Elastin
+TISSUE PROTEIN
+BODY HABITUS Tall person Hyper-extensible skin Elephant facies (big lips & fuller
+Long face & joints mouth)
+JOINT'S FINDINGS Extensible joints — Hyper-extensible -
+joints
+SKIN FINDINGS Stretched skin Hyper-extensible skin -
+EYE FINDINGS B/L supero- - Stellate-like iris
+temporal dislocation
+of lens
+CARDIOVASCULAR Cystic medial Fragile blood Supravalvular aortic stenosis
+FINDINGS necrosis vessels
+Aortic Dissection
+Aortic Aneurysm
+INTELLIGENCE Normal Normal Mild Mental retardation
+Page 119
+
+## Page 120
+Graphs, Tests and Miscellaneous Topics
+ROS & ANTIOXIDANTS 00:40:21
+¢ 3reactive oxygen species:
+o Superoxide Radical
+o Hydrogen Peroxide
+o Peroxy! Radicals - Most potent
+¢ Major intracellular antioxidant: Glutathione
+¢ Major extra-cellular/plasma antioxidant: Uric acid
+* Major intracellular enzyme antioxidant: Glutathione peroxidase
+o Dependent onselenium
+o Selenium deficiency leads to low Glutathione Peroxidase enzyme activity
+¢ Superoxide dismutase is present inwhite blood cells
+o Superoxides are generated during respiratory burst
+o Superoxide dismutase converts superoxide to hydrogen peroxide
+o Hydrogen peroxide is detoxified by catalase present in Peroxisomes
+¢ Vitamin E (a- Tocopherol)
+© Major lipid-soluble antioxidant
+o Membrane protector
+« Vitaminc
+o Major water-soluble antioxidant in plasma
+o Helpsinregenerating VitaminE
+CHAIN INITIATION INHIBITORS CHAIN PROPAGATION INHIBITORS
+« Superoxide dismutase ¢ VitaminE
+* Catalase
+¢ Glutathione peroxidase
+NUTRITION 00:45:09
+Specific Dynamic Action
+¢ Diet-induced thermogenesis
+¢ Increase inenergy expenditure following food intake
+« Ahigh-protein diet causes thermogenesis soon after intake
+¢ Alcohol 7 kcal/g
+COMPONENT SPECIFIC DYNAMIC ACTION CALORIES
+Proteins 30% 4 kcal/g
+Carbohydrates 10% 4kcal/g
+Fats 5% 9 kcal/g
+Kwashiorkor Vs Marasmus 00:46:19
+KWASHIORKOR MARASMUS
+« Protein deficiency * Total calorie deficiency
+« Decreased serum oncotic pressure leadingtoedema »* Severemuscle wasting
+« Fattyliver « Noedema
+Page 120
+
+## Page 121
+Graphs, Tests and Miscellaneous Topics
+Reefeeding Syndrome
+¢ MCelectrolyte abnormality: Hypophosphatemia
+Respiratory Quotient = CO, released/O, utilized
+¢ Normal RQ of mixed balanced diet = 200/250=0.8
+COMPONENT RESPIRATORY QUOTIENT
+Proteins 0.8
+Carbohydrates 1
+Fats 0.7
+
+Important Information
+
+¢ Normal Kmin non-competitive inhibition; normal Vmax in competitive inhibition
+
+* Lag curve is a feature of alimentary glycosuria
+
+¢ SPR doesnot need labeling
+
+¢ FBNmutationin Marfan, Collagen synthesis defect in EDS, Elastin mutation in Williams’ syndrome
+
+¢ Major intracellular antioxidant is GSH; major extracellular antioxidant is Uric acid
+
+© Thehighest thermic effect for protein
+
+¢ Highest Qis for carbohydrates
+
+© The highest calorie source is fat
+PYQs 00:49:39
+Q. Name the graph and mention its application: oe
+
+“y
+3\ 4
+2 ~/ 2 fy
+/ 7
+xu | . pees
+A. ELISA, Antibody Concentration Time
+B. ELISA, Antibody affinity
+C. Plasma Resonance, Antibody Concentration
+D. Plasma Resonance, Antibody Affinity
+Answer: D) Plasma Resonance, Antibody Affinity
+Q. 2025 Nobel Prize inmedicine was awarded for?
+A, Peripheral Immune Tolerance
+B. Micro-RNA
+C. MRNA Vaccinee Technology
+D. Targeted Immunotherapy
+Answer: A. Peripheral Immune Tolerance
+Page 121
+
+## Page 122
+Graphs, Tests and Miscellaneous Topics
+¢ T-ragcellsare used inmanagement
+o Coded by FOX-P3 gene
+o Protects self-antigen
+
+Q. Which of the curves represents diabetes mellitus?
+A.a,b Normal glucose tolerance test (OGTT)
+B. c,d 400 =
+C.b,d 350|—
+D.de
+
+3300 pb ————
+Answer: D. d,e aad c
+
+$ 200} ———_47 —= >
+
+3 va een
+
+3 100} 4 See ieee
+
+A
+50
+0
+Fasting 1/2hr thr 1+1/2hr hr 2+1/2hr
+Time in hour
+Q. Which of the following acts as a major intracellular antioxidant and helps in detoxifying ROS?
+A. Glutathione
+B. Catalase
+C. Superoxide dismutase
+D. Peroxidases
+Answer: A. Glutathione
+Q. Which of the following enzymes is typically elevated in prostate cancer?
+A. Acid phosphatase
+B. Alkaline phosphatase
+C. Lactate dehydrogenase
+D. Alpha-fetoprotein
+Answer: A. Acid phosphatase
+« Alpha-fetoprotein is elevated in liver malignancies
+Q. Which of the following statements is true about thermic effects?
+A. Highest for fats
+B. Highest for carbohydrates
+C. Highest for protein
+D. Equal for all of result
+Answer: C. Highest in protein
+Q. Which of the statements below accurately describes the characteristics of the Michaelis-Menten graph?
+A. Kmis directly proportional to substrate concentration
+B. Km will vary with the enzyme concentration
+C. Kmis indirectly proportional to substrate concentration
+Page 122
+
+## Page 123
+Graphs, Tests and Miscellaneous Topics
+D. Km has no relation to substrate concentration
+Answer: D. Km has no relation to substrate concentration
+¢ Kmis substrate concentrationat Vmax
+¢ Kmis inversely proportional to affinity
+¢ Kmis fixed for enzyme concentration
+Q. Inthe given enzyme kinetics graphs, identify the types of inhibitors labeled as A and B?
+A. Competitive and Non-Competitive Inhibitors L Inhibited q >
+v :
+B. Uncompetitive and Non-competitive Inhibitors tnvbied
+C. Non-Competitive and Uncompetitive Inhibitors e
+D. Non-competitive and Competitive Inhibitors Unihibited \ eae ? Unihibited
+Answer: A. Competitive and Non-Competitive Inhibitors ra w4 ia
+Vinax Vinax
+t 1S} t 1s)
+1 “4
+Inhibited K m Km
+Lineweaver-Burke
+Lineweaver-Burke
+B
+Q. Inthe given graph, identify the type of inhibition: ‘
+A. Competitive TINA
+B. Non-competitive
+C. Mixed
+D. None of the above
+Answer: A. Competitive Inhibition
+0 tS]
+Page 123
+

@@ -1,0 +1,32 @@
+[
+  {
+    "question_number": 45,
+    "source_page": 117,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 6,
+    "source_page": 221,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 14,
+    "source_page": 333,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 23,
+    "source_page": 675,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 6,
+    "source_page": 1279,
+    "reason": "option boundaries ambiguous"
+  },
+  {
+    "question_number": 21,
+    "source_page": 1346,
+    "reason": "option boundaries ambiguous"
+  }
+]

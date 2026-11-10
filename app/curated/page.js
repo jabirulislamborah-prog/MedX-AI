@@ -61,31 +61,33 @@ export default function CuratedLibraryPage() {
 
   const fullNotes = catalog.notes.filter(note => note.kind === 'full')
   const rapidNotes = catalog.notes.filter(note => note.kind === 'rapid')
-  const heldCount = catalog.notes.filter(note => note.held).length
+  const blockedCount = catalog.notes.filter(note => !note.opened).length
+  const unreadableCount = catalog.notes.filter(note => note.opened && note.unresolved > 0).length
 
-  // A source is held when OCR could not recover some of its pages. It stays
-  // listed with the exact count, so the reason is visible rather than implied.
+  // "held" is what OCR measured; "opened" is whether this source serves. They
+  // differ only for sources opened despite the gate, and the count stays shown
+  // either way, so the reason is visible rather than implied.
   const renderSourceGroup = (title, notes) => notes.length === 0 ? null : (
     <div style={{ marginBottom: 16 }}>
       <h3 style={{ fontSize: '0.92rem', margin: '0 0 8px', color: '#A29BCC', fontWeight: 600 }}>{title}</h3>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
         {notes.map(note => {
           const reasons = []
-          if (note.held) reasons.push(`${note.unresolved} page(s) could not be read by OCR and need visual review.`)
-          else if (note.unresolved > 0) reasons.push(`${note.unresolved} page(s) contain only figures, with no readable text.`)
+          if (!note.opened) reasons.push(`${note.unresolved} page(s) could not be read by OCR and need visual review.`)
+          else if (note.unresolved > 0) reasons.push(`${note.unresolved} page(s) could not be read, which is usually a diagram with no text. They stay marked in the reader.`)
           if (!catalog.published) reasons.push('Opens once the library is published.')
           return (
             <button
               type="button"
               className="btn btn-ghost btn-sm"
               key={note.subject}
-              disabled={note.held || !catalog.published}
+              disabled={!note.opened || !catalog.published}
               title={reasons.join(' ') || undefined}
               onClick={() => loadNotePage(note.subject, 1)}
             >
               {note.subject} · {note.pages} pages
-              {note.held && <span style={{ color: '#FDCB6E' }}> · held ({note.unresolved} unreadable)</span>}
-              {!note.held && note.unresolved > 0 && <span style={{ color: '#A29BCC' }}> · {note.unresolved} figure pages</span>}
+              {!note.opened && <span style={{ color: '#FDCB6E' }}> · held ({note.unresolved} unreadable)</span>}
+              {note.opened && note.unresolved > 0 && <span style={{ color: '#FDCB6E' }}> · {note.unresolved} unreadable pages</span>}
             </button>
           )
         })}
@@ -108,8 +110,9 @@ export default function CuratedLibraryPage() {
           {catalog.notes.length > 0 && (
             <section className="card" style={{ padding: 20, marginBottom: 20 }}>
               <h2 style={{ fontSize: '1.2rem', marginTop: 0 }}>Text notes · OCR by page</h2>
-              {!catalog.published && <p style={{ color: '#FDCB6E' }}>This text library is not published yet, so nothing opens. Held sources need visual review of their unreadable pages first.</p>}
-              {catalog.published && heldCount > 0 && <p style={{ color: '#FDCB6E' }}>{heldCount} of {catalog.notes.length} sources are held: OCR could not read enough of their pages to trust the transcription. Individual unreadable pages are marked inside every source that opens.</p>}
+              {!catalog.published && <p style={{ color: '#FDCB6E' }}>This text library is not published yet, so nothing opens.</p>}
+              {catalog.published && blockedCount > 0 && <p style={{ color: '#FDCB6E' }}>{blockedCount} of {catalog.notes.length} sources are held: OCR could not read enough of their pages to trust the transcription.</p>}
+              {catalog.published && unreadableCount > 0 && <p style={{ color: '#FDCB6E' }}>{unreadableCount} of {catalog.notes.length} sources contain pages OCR could not read. Those pages are marked in the reader and no text was guessed to fill them.</p>}
               {renderSourceGroup(`Full textbooks · ${fullNotes.length}`, fullNotes)}
               {renderSourceGroup(`Rapid revision · ${rapidNotes.length}`, rapidNotes)}
               {noteLoading && <p role="status" style={{ color: '#A29BCC' }}>Loading OCR text…</p>}
@@ -147,7 +150,7 @@ export default function CuratedLibraryPage() {
             </div>
           )}
           {!loading && !error && assets.length === 0 && catalog.notes.length === 0 && catalog.questionBanks.length === 0 && (
-            <div className="card" style={{ padding: 24, color: '#A29BCC' }}>No reviewed materials are published yet.</div>
+            <div className="card" style={{ padding: 24, color: '#A29BCC' }}>No materials are published yet.</div>
           )}
           {!loading && !error && assets.length > 0 && (
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(260px,1fr))', gap: 16 }}>

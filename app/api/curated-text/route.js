@@ -128,6 +128,22 @@ async function unresolvedPageCount(subject) {
   return cached.get(key)
 }
 
+// Every entry carries its own gate state, filled from its file the first time
+// the source is asked about: `unresolved` is the number of pages OCR could not
+// read and `held` is whether that share is above the mechanical tolerance. Both
+// live on the entry, so the gate is per-source, and both are read back from the
+// file rather than declared by hand, so neither can go stale. This says nothing
+// about medical accuracy: a source that opens is readable, not reviewed.
+async function sourceState(subject) {
+  const entry = NOTES[subject]
+  if (!Object.hasOwn(entry, 'held')) {
+    const unresolved = await unresolvedPageCount(subject)
+    entry.unresolved = unresolved
+    entry.held = unresolved / entry.pages > UNREADABLE_TOLERANCE
+  }
+  return entry
+}
+
 function json(data, status = 200) {
   return Response.json(data, { status, headers: { 'Cache-Control': 'private, no-store' } })
 }
@@ -145,16 +161,15 @@ export async function GET(request) {
   if (type === 'catalog') {
     if (!cached.has('catalog')) {
       const notes = []
-      for (const [name, item] of Object.entries(NOTES)) {
-        const unresolved = await unresolvedPageCount(name)
-        const held = unresolved / item.pages > UNREADABLE_TOLERANCE
+      for (const name of Object.keys(NOTES)) {
+        const item = await sourceState(name)
         notes.push({
           subject: name,
           pages: item.pages,
           kind: item.kind,
-          held,
-          unresolved,
-          releasedReason: held ? RELEASED_WITH_REASON.get(name) ?? null : null,
+          held: item.held,
+          unresolved: item.unresolved,
+          releasedReason: item.held ? RELEASED_WITH_REASON.get(name) ?? null : null,
         })
       }
       cached.set('catalog', notes)
@@ -169,11 +184,10 @@ export async function GET(request) {
   if (type === 'notes') {
     if (!Object.hasOwn(NOTES, subject)) return json({ error: 'Choose a valid notes subject.' }, 400)
     if (!isPublished) return json({ error: 'This text library is not published yet.' }, 403)
-    const unresolved = await unresolvedPageCount(subject)
-    const held = unresolved / NOTES[subject].pages > UNREADABLE_TOLERANCE
-    if (held && !RELEASED_WITH_REASON.has(subject)) {
+    const source = await sourceState(subject)
+    if (source.held && !RELEASED_WITH_REASON.has(subject)) {
       return json({
-        error: `This source is held: ${unresolved} of ${NOTES[subject].pages} pages could not be read, which is above the ${UNREADABLE_TOLERANCE * 100}% review threshold.`,
+        error: `This source is held: ${source.unresolved} of ${source.pages} pages could not be read, which is above the ${UNREADABLE_TOLERANCE * 100}% review threshold.`,
       }, 403)
     }
     const page = Number(params.get('page') || 1)

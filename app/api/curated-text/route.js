@@ -132,6 +132,29 @@ async function sourceState(subject) {
   return entry
 }
 
+const escapeRegExp = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+
+// Count the matches a pattern makes in one page and note where the first one
+// starts, so a snippet can be cut around it.
+function scan(text, pattern) {
+  pattern.lastIndex = 0
+  let count = 0
+  let first = -1
+  let match
+  while ((match = pattern.exec(text)) !== null) {
+    if (first < 0) first = match.index
+    count += 1
+  }
+  return { count, first }
+}
+
+function snippetAround(text, index) {
+  const start = Math.max(0, index - 90)
+  const end = Math.min(text.length, index + 150)
+  const body = text.slice(start, end).replace(/\s+/g, ' ').trim()
+  return `${start > 0 ? '… ' : ''}${body}${end < text.length ? ' …' : ''}`
+}
+
 function json(data, status = 200) {
   return Response.json(data, { status, headers: { 'Cache-Control': 'private, no-store' } })
 }
@@ -183,6 +206,56 @@ export async function GET(request) {
     const result = pages.find(item => item.page === page)
     if (!result) return json({ error: 'This OCR page is missing from the extracted text.' }, 404)
     return json({ subject, page, totalPages: pages.length, text: result.text })
+  }
+
+  if (type === 'search') {
+    if (!isPublished) return json({ error: 'This text library is not published yet.' }, 403)
+    const query = (params.get('q') || '').replace(/\s+/g, ' ').trim()
+    const terms = [...new Set(query.toLowerCase().split(' ').filter(term => term.length >= 3))].slice(0, 6)
+    if (terms.length === 0) return json({ error: 'Search for a word of at least three letters.' }, 400)
+
+    // The index is the page list loadNotePages already parses and caches, so a
+    // hit always points at text the reader can serve and no prebuilt artifact
+    // can outlive a repair. Held sources are skipped before their pages are
+    // read: their words reach no result, no snippet and no count. A released
+    // source is searched, because the reader serves it.
+    const patterns = terms.map(term => new RegExp(escapeRegExp(term), 'gi'))
+    const phrase = terms.length > 1 ? new RegExp(terms.map(escapeRegExp).join('\\s+'), 'gi') : patterns[0]
+    const held = []
+    const hits = []
+
+    for (const name of Object.keys(NOTES)) {
+      const source = await sourceState(name)
+      if (source.held && !RELEASED_WITH_REASON.has(name)) {
+        held.push(name)
+        continue
+      }
+      for (const page of await loadNotePages(name)) {
+        if (page.text.startsWith('[No readable text detected')) continue
+        patterns[0].lastIndex = 0
+        if (!patterns[0].test(page.text)) continue
+        const termScans = patterns.map(pattern => scan(page.text, pattern))
+        if (termScans.some(result => result.count === 0)) continue
+        hits.push({
+          subject: name,
+          page: page.page,
+          exact: terms.length > 1 ? scan(page.text, phrase).count : termScans[0].count,
+          occurrences: termScans.reduce((sum, result) => sum + result.count, 0),
+          snippet: snippetAround(page.text, Math.min(...termScans.map(result => result.first))),
+        })
+      }
+    }
+
+    // Pages that contain the whole phrase rank first, then by how often the
+    // words appear, so a search answers with the page that answers the query.
+    hits.sort((a, b) => b.exact - a.exact || b.occurrences - a.occurrences || a.subject.localeCompare(b.subject) || a.page - b.page)
+    return json({
+      query,
+      matched: hits.length,
+      sources: new Set(hits.map(hit => hit.subject)).size,
+      results: hits.slice(0, 40),
+      heldExcluded: held,
+    })
   }
 
   if (type === 'questions') {

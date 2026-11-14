@@ -11,6 +11,10 @@ export default function CuratedLibraryPage() {
   const [selectedNote, setSelectedNote] = useState(null)
   const [notePage, setNotePage] = useState(null)
   const [noteLoading, setNoteLoading] = useState(false)
+  const [searchQuery, setSearchQuery] = useState('')
+  const [searchResult, setSearchResult] = useState(null)
+  const [searching, setSearching] = useState(false)
+  const [searchError, setSearchError] = useState('')
 
   const loadExtractedCatalog = useCallback(async () => {
     try {
@@ -58,6 +62,25 @@ export default function CuratedLibraryPage() {
     loadAssets()
     loadExtractedCatalog()
   }, [loadAssets, loadExtractedCatalog])
+
+  const runSearch = useCallback(async event => {
+    event.preventDefault()
+    const query = searchQuery.trim()
+    if (query.length < 3) return
+    setSearching(true)
+    setSearchError('')
+    setSearchResult(null)
+    try {
+      const response = await fetch(`/api/curated-text?type=search&q=${encodeURIComponent(query)}`, { cache: 'no-store' })
+      const data = await response.json()
+      if (!response.ok) throw new Error(data.error || 'Could not search the library.')
+      setSearchResult(data)
+    } catch (failure) {
+      setSearchError(failure.message)
+    } finally {
+      setSearching(false)
+    }
+  }, [searchQuery])
 
   const fullNotes = catalog.notes.filter(note => note.kind === 'full')
   const rapidNotes = catalog.notes.filter(note => note.kind === 'rapid')
@@ -116,6 +139,51 @@ export default function CuratedLibraryPage() {
             <section className="card" style={{ padding: 20, marginBottom: 20 }}>
               <h2 style={{ fontSize: '1.2rem', marginTop: 0 }}>Text notes · OCR by page</h2>
               {!catalog.published && <p style={{ color: '#FDCB6E' }}>This text library is not published yet, so nothing opens.</p>}
+              <form onSubmit={runSearch} style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 12 }}>
+                <input
+                  className="input"
+                  style={{ flex: '1 1 240px' }}
+                  value={searchQuery}
+                  onChange={event => setSearchQuery(event.target.value)}
+                  placeholder="Search every source by phrase"
+                  aria-label="Search the curated library"
+                  disabled={!catalog.published || searching}
+                />
+                <button type="submit" className="btn btn-primary btn-sm" disabled={!catalog.published || searching || searchQuery.trim().length < 3}>
+                  {searching ? 'Searching…' : 'Search'}
+                </button>
+              </form>
+              {searchError && <p role="alert" style={{ color: '#FCA5A5', fontSize: '0.85rem' }}>{searchError}</p>}
+              {searchResult && (
+                <div style={{ border: '1px solid rgba(255,255,255,0.08)', borderRadius: 10, padding: 12, marginBottom: 14 }}>
+                  <p style={{ margin: '0 0 8px', color: '#A29BCC', fontSize: '0.85rem' }}>
+                    {searchResult.matched === 0
+                      ? `No page matches “${searchResult.query}”.`
+                      : `${searchResult.matched} page${searchResult.matched === 1 ? '' : 's'} in ${searchResult.sources} source${searchResult.sources === 1 ? '' : 's'} match “${searchResult.query}”.`}
+                    {searchResult.heldExcluded.length > 0 && ` ${searchResult.heldExcluded.length} held source${searchResult.heldExcluded.length === 1 ? ' is' : 's are'} not searched.`}
+                  </p>
+                  {searchResult.results.length > 0 && (
+                    <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8 }}>
+                      {searchResult.results.map(hit => (
+                        <li key={`${hit.subject}:${hit.page}`}>
+                          <button
+                            type="button"
+                            className="btn btn-ghost btn-sm"
+                            style={{ display: 'block', width: '100%', textAlign: 'left' }}
+                            onClick={() => loadNotePage(hit.subject, hit.page)}
+                          >
+                            <strong>{hit.subject} · page {hit.page}</strong>
+                            <span style={{ display: 'block', color: '#A29BCC', fontSize: '0.82rem', marginTop: 2 }}>{hit.snippet}</span>
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {searchResult.matched > searchResult.results.length && (
+                    <p style={{ margin: '8px 0 0', color: '#A29BCC', fontSize: '0.8rem' }}>Showing the first {searchResult.results.length} pages.</p>
+                  )}
+                </div>
+              )}
               {catalog.published && heldNotes.length > 0 && (
                 <div style={{ border: '1px solid rgba(253,203,110,0.35)', borderRadius: 10, padding: 12, marginBottom: 12 }}>
                   <strong style={{ color: '#FDCB6E', display: 'block', marginBottom: 6 }}>

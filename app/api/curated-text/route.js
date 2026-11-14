@@ -117,29 +117,17 @@ const RELEASED_WITH_REASON = new Map([
   ],
 ])
 
-// Counted from the file itself, so the flag cannot drift away from what the
-// library actually contains after a repair.
-async function unresolvedPageCount(subject) {
-  const key = `u:${subject}`
-  if (!cached.has(key)) {
-    const text = await readFile(path.join(DATA_ROOT, 'notes', NOTES[subject].file), 'utf8')
-    cached.set(key, (text.match(UNREADABLE_RE) || []).length)
-  }
-  return cached.get(key)
-}
-
-// Every entry carries its own gate state, filled from its file the first time
-// the source is asked about: `unresolved` is the number of pages OCR could not
-// read and `held` is whether that share is above the mechanical tolerance. Both
-// live on the entry, so the gate is per-source, and both are read back from the
-// file rather than declared by hand, so neither can go stale. This says nothing
-// about medical accuracy: a source that opens is readable, not reviewed.
+// Each entry carries its own gate state, counted from its file the first time
+// that source is asked about and cached on the entry: `unresolved` pages and
+// the `held` flag they imply. Nothing is declared by hand, so the flag cannot
+// drift from the text the library actually ships. Readable is not reviewed:
+// this measures extraction quality, not clinical accuracy.
 async function sourceState(subject) {
   const entry = NOTES[subject]
-  if (!Object.hasOwn(entry, 'held')) {
-    const unresolved = await unresolvedPageCount(subject)
-    entry.unresolved = unresolved
-    entry.held = unresolved / entry.pages > UNREADABLE_TOLERANCE
+  if (entry.held === undefined) {
+    const text = await readFile(path.join(DATA_ROOT, 'notes', entry.file), 'utf8')
+    entry.unresolved = (text.match(UNREADABLE_RE) || []).length
+    entry.held = entry.unresolved / entry.pages > UNREADABLE_TOLERANCE
   }
   return entry
 }
@@ -159,23 +147,22 @@ export async function GET(request) {
   const subject = params.get('subject')
 
   if (type === 'catalog') {
-    if (!cached.has('catalog')) {
-      const notes = []
-      for (const name of Object.keys(NOTES)) {
-        const item = await sourceState(name)
-        notes.push({
-          subject: name,
-          pages: item.pages,
-          kind: item.kind,
-          held: item.held,
-          unresolved: item.unresolved,
-          releasedReason: item.held ? RELEASED_WITH_REASON.get(name) ?? null : null,
-        })
-      }
-      cached.set('catalog', notes)
+    // Projected from the entries on each request; the measurement itself is
+    // cached on the entry, so this costs no reads and cannot lag behind it.
+    const notes = []
+    for (const name of Object.keys(NOTES)) {
+      const { pages, kind, held, unresolved } = await sourceState(name)
+      notes.push({
+        subject: name,
+        pages,
+        kind,
+        held,
+        unresolved,
+        releasedReason: held ? RELEASED_WITH_REASON.get(name) ?? null : null,
+      })
     }
     return json({
-      notes: cached.get('catalog'),
+      notes,
       questionBanks: Object.entries(QBANKS).map(([name, item]) => ({ subject: name, questions: item.count })),
       published: isPublished,
     })

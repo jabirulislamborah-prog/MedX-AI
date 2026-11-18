@@ -57,6 +57,26 @@ const QBANKS = {
   Pharmacology: { file: 'pharmacology.json', count: 1277 },
 }
 const cached = new Map()
+const UNREADABLE_PREFIX = '[No readable text detected'
+
+// Per-page provenance, measured against each source PDF by
+// scripts/build-note-provenance.py: 'n' came from the PDF text layer, 'o' came
+// from OCR, 'x' is a page where nothing could be read. The marker in the text
+// stays the authority, so a stale file cannot call an unreadable page native.
+const PROVENANCE_FILE = path.join(DATA_ROOT, 'notes', 'provenance.json')
+const provenance = new Map()
+
+async function provenanceFor(subject) {
+  if (!provenance.has('all')) {
+    try {
+      provenance.set('all', JSON.parse(await readFile(PROVENANCE_FILE, 'utf8')))
+    } catch {
+      provenance.set('all', {})
+    }
+  }
+  const flags = provenance.get('all')[subject]
+  return typeof flags === 'string' && flags.length === NOTES[subject].pages ? flags : null
+}
 // Publication stays the owner's decision: nothing opens until this is set.
 const isPublished = process.env.CURATED_TEXT_LIBRARY_REVIEWED === 'true'
 const UNREADABLE_RE = /\[No readable text detected/g
@@ -205,7 +225,17 @@ export async function GET(request) {
     const pages = await loadNotePages(subject)
     const result = pages.find(item => item.page === page)
     if (!result) return json({ error: 'This OCR page is missing from the extracted text.' }, 404)
-    return json({ subject, page, totalPages: pages.length, text: result.text })
+
+    const unreadablePages = pages
+      .filter(item => item.text.startsWith(UNREADABLE_PREFIX))
+      .map(item => item.page)
+    const flags = await provenanceFor(subject)
+    const flag = flags?.[page - 1]
+    const provenanceOfPage = result.text.startsWith(UNREADABLE_PREFIX)
+      ? 'unreadable'
+      : flag === 'n' ? 'native' : flag === 'o' ? 'ocr' : 'unknown'
+
+    return json({ subject, page, totalPages: pages.length, text: result.text, provenance: provenanceOfPage, unreadablePages })
   }
 
   if (type === 'search') {
@@ -231,7 +261,7 @@ export async function GET(request) {
         continue
       }
       for (const page of await loadNotePages(name)) {
-        if (page.text.startsWith('[No readable text detected')) continue
+        if (page.text.startsWith(UNREADABLE_PREFIX)) continue
         patterns[0].lastIndex = 0
         if (!patterns[0].test(page.text)) continue
         const termScans = patterns.map(pattern => scan(page.text, pattern))

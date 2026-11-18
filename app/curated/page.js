@@ -153,6 +153,19 @@ export default function CuratedLibraryPage() {
   const partialNotes = catalog.notes.filter(note => !note.held && note.unresolved > 0)
   const percentOf = note => ((note.unresolved / note.pages) * 100).toFixed(1)
 
+  // Where this page's words came from, and a way to walk the pages where none
+  // were recovered instead of meeting them by chance.
+  const markedPages = notePage?.unreadablePages || []
+  const markedAt = notePage ? markedPages.indexOf(notePage.page) : -1
+  const previousMarked = notePage ? [...markedPages].reverse().find(page => page < notePage.page) : undefined
+  const nextMarked = notePage ? markedPages.find(page => page > notePage.page) : undefined
+  const provenanceNote = {
+    native: { label: 'Text from the PDF', colour: '#86EFAC', hint: 'This page came from the PDF text layer, so the words and spacing are the publisher\u2019s rather than OCR output.' },
+    ocr: { label: 'OCR text', colour: '#FDCB6E', hint: 'This page was read by OCR from a scan. Expect the occasional misread word.' },
+    unreadable: { label: 'No text recovered', colour: '#FCA5A5', hint: 'OCR could not read this page. It is usually a diagram or plate, and no text was guessed to fill it.' },
+    unknown: { label: 'Provenance unavailable', colour: '#A29BCC', hint: 'No provenance record exists for this page.' },
+  }[notePage?.provenance || 'unknown']
+
   // A source is held when OCR could not read enough of it. It is named here
   // with its count and ratio, so the reason is stated rather than implied, and
   // nothing is served past the gate without the owner deciding to. A released
@@ -277,6 +290,22 @@ export default function CuratedLibraryPage() {
                     <button type="button" className="btn btn-ghost btn-sm" disabled={notePage.page <= 1 || noteLoading} onClick={() => loadNotePage(selectedNote, notePage.page - 1)}>← Previous</button>
                     <span style={{ color: '#A29BCC' }}>{selectedNote} · Page {notePage.page} of {notePage.totalPages}</span>
                     <button type="button" className="btn btn-ghost btn-sm" disabled={notePage.page >= notePage.totalPages || noteLoading} onClick={() => loadNotePage(selectedNote, notePage.page + 1)}>Next →</button>
+                  </div>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap', marginBottom: 12 }}>
+                    <span title={provenanceNote.hint} style={{ border: `1px solid ${provenanceNote.colour}55`, color: provenanceNote.colour, borderRadius: 999, padding: '2px 10px', fontSize: '0.78rem' }}>
+                      {provenanceNote.label}
+                    </span>
+                    {markedPages.length > 0 && (
+                      <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+                        <span style={{ color: '#A29BCC', fontSize: '0.8rem' }}>
+                          {markedAt >= 0
+                            ? `Marked page ${markedAt + 1} of ${markedPages.length}`
+                            : `${markedPages.length} unreadable page${markedPages.length === 1 ? '' : 's'} in this source`}
+                        </span>
+                        <button type="button" className="btn btn-ghost btn-sm" title="Previous page with no readable text" disabled={previousMarked === undefined || noteLoading} onClick={() => loadNotePage(selectedNote, previousMarked)}>← Marked</button>
+                        <button type="button" className="btn btn-ghost btn-sm" title="Next page with no readable text" disabled={nextMarked === undefined || noteLoading} onClick={() => loadNotePage(selectedNote, nextMarked)}>Marked →</button>
+                      </div>
+                    )}
                   </div>
                   <pre style={{ whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', font: 'inherit', lineHeight: 1.65, color: '#E0DFF8', padding: 16, borderRadius: 12, background: 'rgba(255,255,255,0.035)' }}>{notePage.text}</pre>
                 </div>

@@ -1,7 +1,8 @@
 'use client'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import Sidebar from '@/components/layout/Sidebar'
+import { buildReadingLocation, parseReadingLocation } from '@/lib/curated/reading-location'
 
 export default function CuratedLibraryPage() {
   const [assets, setAssets] = useState([])
@@ -26,7 +27,7 @@ export default function CuratedLibraryPage() {
     }
   }, [])
 
-  const loadNotePage = useCallback(async (subject, page) => {
+  const loadNotePage = useCallback(async (subject, page, { syncUrl = true, replace = false } = {}) => {
     setNoteLoading(true)
     setError('')
     try {
@@ -36,6 +37,17 @@ export default function CuratedLibraryPage() {
       if (!response.ok) throw new Error(data.error || 'Could not load this OCR page.')
       setSelectedNote(subject)
       setNotePage(data)
+      if (syncUrl) {
+        window.history[replace ? 'replaceState' : 'pushState']({}, '', buildReadingLocation(subject, page))
+      }
+      // Fire and forget: a saved position must never hold up reading, and the
+      // route keeps it tied to the session user.
+      fetch('/api/curated-text/progress', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ subject, page }),
+        keepalive: true,
+      }).catch(() => {})
     } catch (loadError) {
       setError(loadError.message)
     } finally {
@@ -62,6 +74,58 @@ export default function CuratedLibraryPage() {
     loadAssets()
     loadExtractedCatalog()
   }, [loadAssets, loadExtractedCatalog])
+
+  // A link wins over the stored position, so a shared page opens as shared. It
+  // is not rewritten here: the address already says what is being read.
+  const resumeAttempted = useRef(false)
+  useEffect(() => {
+    if (resumeAttempted.current) return
+    const fromUrl = parseReadingLocation(window.location.search)
+    if (!fromUrl) return
+    resumeAttempted.current = true
+    loadNotePage(fromUrl.subject, fromUrl.page, { syncUrl: false })
+  }, [loadNotePage])
+
+  // With no link, resume the last page this user was on, once, after the
+  // catalog is known. A source that has since been held is not reopened; the
+  // gate stays the gate. The address is replaced so a refresh keeps the page.
+  useEffect(() => {
+    if (resumeAttempted.current || catalog.notes.length === 0) return
+    resumeAttempted.current = true
+    let cancelled = false
+    ;(async () => {
+      try {
+        const response = await fetch('/api/curated-text/progress', { cache: 'no-store' })
+        if (!response.ok) return
+        const data = await response.json()
+        const saved = data.progress
+        if (cancelled || !saved) return
+        const note = catalog.notes.find(item => item.subject === saved.subject)
+        if (!note || (note.held && !note.releasedReason)) return
+        const page = Math.min(Math.max(1, Number(saved.page) || 1), note.pages)
+        await loadNotePage(saved.subject, page, { replace: true })
+      } catch {
+        // Resume is a convenience; the library still loads without it.
+      }
+    })()
+    return () => { cancelled = true }
+  }, [catalog, loadNotePage])
+
+  // Back and forward follow the address, including leaving the reader.
+  useEffect(() => {
+    const onPopState = () => {
+      const fromUrl = parseReadingLocation(window.location.search)
+      if (fromUrl) {
+        loadNotePage(fromUrl.subject, fromUrl.page, { syncUrl: false })
+        return
+      }
+      setSelectedNote(null)
+      setNotePage(null)
+      setNoteLoading(false)
+    }
+    window.addEventListener('popstate', onPopState)
+    return () => window.removeEventListener('popstate', onPopState)
+  }, [loadNotePage])
 
   const runSearch = useCallback(async event => {
     event.preventDefault()

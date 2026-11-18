@@ -1,8 +1,46 @@
 // Stands in for Supabase and the rate limiter only. Everything that decides
 // access to the library — the session check, the plan check, the per-source
-// held rule and the page reads — still runs in the real route module.
+// held rule, page reads and reading positions — still runs in the real routes.
 
-// Both are synchronous in the app. The route awaits them, which is fine for
+const tables = new Map([
+  ['profiles', new Map([['gate-test-user', { id: 'gate-test-user', plan: 'all_access' }]])],
+])
+
+function storeFor(name) {
+  if (!tables.has(name)) tables.set(name, new Map())
+  return tables.get(name)
+}
+
+function table(name) {
+  const store = storeFor(name)
+  return {
+    select() {
+      let filter = null
+      const query = {
+        eq(field, value) {
+          filter = { field, value }
+          return query
+        },
+        async single() {
+          const row = [...store.values()].find(candidate => candidate[filter?.field] === filter?.value)
+          return row ? { data: row, error: null } : { data: null, error: { message: `No row in ${name}` } }
+        },
+        async maybeSingle() {
+          const row = [...store.values()].find(candidate => candidate[filter?.field] === filter?.value)
+          return { data: row ?? null, error: null }
+        },
+      }
+      return query
+    },
+    async upsert(row, options = {}) {
+      const key = options.onConflict || 'id'
+      store.set(row[key], { ...(store.get(row[key]) || {}), ...row })
+      return { data: row, error: null }
+    },
+  }
+}
+
+// Both are synchronous in the app. The routes await them, which is fine for
 // plain objects, but returning a promise here would break the .from() chain.
 export function createClient() {
   return {
@@ -13,15 +51,7 @@ export function createClient() {
 }
 
 export function createAdminClient() {
-  return {
-    from: () => ({
-      select: () => ({
-        eq: () => ({
-          single: async () => ({ data: { plan: 'all_access' }, error: null }),
-        }),
-      }),
-    }),
-  }
+  return { from: table }
 }
 
 export async function apiLimiter() {

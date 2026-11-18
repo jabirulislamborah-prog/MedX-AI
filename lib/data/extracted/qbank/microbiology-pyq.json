@@ -1,0 +1,4280 @@
+[
+  {
+    "id": "microbiology-pyq-1",
+    "subject": "Microbiology PYQ",
+    "topic": "Rickettsiaceae & Weil-Felix Reaction",
+    "exam": "FMGE",
+    "source": "FMGE Oct 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "In the Weil-Felix heterophile tube agglutination test used for the serodiagnosis of Rickettsial infections, a strongly positive agglutination titer exclusively with Proteus mirabilis OX-K antigen (with negative OX-19 and OX-2) is diagnostic of which disease?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Epidemic typhus (Rickettsia prowazekii)"
+      },
+      {
+        "id": "b",
+        "text": "Scrub typhus (Orientia tsutsugamushi)"
+      },
+      {
+        "id": "c",
+        "text": "Indian tick typhus (Rickettsia conorii)"
+      },
+      {
+        "id": "d",
+        "text": "Q fever (Coxiella burnetii)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Scrub typhus (Orientia tsutsugamushi)",
+    "explanation": "The Weil-Felix reaction is a heterophile agglutination test where patient antibodies against Rickettsia cross-react with O-polysaccharide antigens of non-motile Proteus strains (P. vulgaris OX-19, OX-2, and P. mirabilis OX-K). Scrub typhus (Orientia tsutsugamushi, transmitted by trombiculid chigger mites) shows isolated strong positivity for OX-K. Epidemic and endemic typhus are strongly positive for OX-19, Spotted fever group (R. rickettsii, R. conorii) is positive for both OX-19 and OX-2, whereas Q fever (Coxiella burnetii) and Trench fever (Bartonella quintana) are Weil-Felix negative."
+  },
+  {
+    "id": "microbiology-pyq-2",
+    "subject": "Microbiology PYQ",
+    "topic": "Herpesviruses (CMV)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 33-year-old HIV-positive male with a CD4 count <50 cells/µL undergoes tissue biopsy for persistent gastrointestinal and retinal symptoms. Histopathology demonstrates enlarged cells containing prominent basophilic intranuclear 'owl's-eye' inclusion bodies surrounded by a clear halo. Which is the causative virus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Epstein-Barr virus (EBV)"
+      },
+      {
+        "id": "b",
+        "text": "Cytomegalovirus (CMV)"
+      },
+      {
+        "id": "c",
+        "text": "Herpes simplex virus (HSV)"
+      },
+      {
+        "id": "d",
+        "text": "Human papillomavirus (HPV)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Cytomegalovirus (CMV)",
+    "explanation": "Cytomegalovirus (CMV / HHV-5) causes opportunistic retinitis ('pizza-pie' retinopathy), esophagitis (linear ulcers), and colitis in severely immunocompromised HIV patients (CD4 <50 cells/µL). Histopathology characteristically shows cytomegaly with large bilobed basophilic intranuclear inclusions surrounded by a perinuclear halo ('Owl's-eye' appearance). HSV and VZV produce Cowdry type A eosinophilic intranuclear inclusions and multinucleated giant cells on Tzanck smear; HPV produces koilocytes."
+  },
+  {
+    "id": "microbiology-pyq-3",
+    "subject": "Microbiology PYQ",
+    "topic": "Yersinia pestis & Zoonoses",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A rural village reports a sudden die-off of a large number of rats ('rat fall'). Shortly thereafter, several villagers develop high-grade fever, intensely painful swollen inguinal lymph nodes (buboes), and severe prostration. Which disease is of highest risk and how is it transmitted?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dengue fever — Aedes aegypti mosquito"
+      },
+      {
+        "id": "b",
+        "text": "Bubonic Plague — Yersinia pestis transmitted by rat flea (Xenopsylla cheopis)"
+      },
+      {
+        "id": "c",
+        "text": "Typhoid fever — Salmonella Typhi via contaminated water"
+      },
+      {
+        "id": "d",
+        "text": "Hepatitis A — Feco-oral transmission"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Bubonic Plague — Yersinia pestis transmitted by rat flea (Xenopsylla cheopis)",
+    "explanation": "An epizootic 'rat fall' preceding human fever and painful regional lymphadenitis (buboes) is the classic presentation of Bubonic Plague caused by Yersinia pestis, a Gram-negative coccobacillus showing bipolar 'safety-pin' staining on Wayson's or Giemsa stain. It is transmitted by the bite of the blocked oriental rat flea (Xenopsylla cheopis). Streptomycin or Gentamicin (and Doxycycline for prophylaxis/treatment) are the drugs of choice."
+  },
+  {
+    "id": "microbiology-pyq-4",
+    "subject": "Microbiology PYQ",
+    "topic": "Brucella & Zoonoses",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 34-year-old cattle handler presents with a 3-week history of undulating fever, malaise, weight loss, drenching night sweats, low back pain, and mild hepatosplenomegaly. He regularly assists in animal parturition and consumes unpasteurized milk. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leptospirosis"
+      },
+      {
+        "id": "b",
+        "text": "Brucellosis"
+      },
+      {
+        "id": "c",
+        "text": "Cutaneous Anthrax"
+      },
+      {
+        "id": "d",
+        "text": "Rabies"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Brucellosis",
+    "explanation": "Brucellosis (Malta fever / Undulant fever) is caused by Brucella melitensis (sheep/goats) or Brucella abortus (cattle), which are small facultative intracellular Gram-negative coccobacilli. Transmission occurs via ingestion of unpasteurized milk/cheese or direct contact with animal placenta/amniotic fluid (rich in erythritol). It presents with undulating fever, drenching moldy-smelling night sweats, sacroiliitis/spondylitis, and hepatosplenomegaly. Blood culture is performed in Castaneda biphasic medium; treatment is Doxycycline + Rifampicin (or Streptomycin)."
+  },
+  {
+    "id": "microbiology-pyq-5",
+    "subject": "Microbiology PYQ",
+    "topic": "Spirochetes (Leptospira)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Following heavy monsoon rainfall and flooding in Mumbai, a patient presents after walking barefoot in rat-infested floodwater with high fever, severe calf muscle tenderness, headache, conjunctival suffusion, jaundice, and acute kidney injury. Dark-field microscopy reveals tightly coiled spiral organisms with hooked ends ('umbrella-handle' appearance). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relapsing fever (Borrelia recurrentis)"
+      },
+      {
+        "id": "b",
+        "text": "Syphilis (Treponema pallidum)"
+      },
+      {
+        "id": "c",
+        "text": "Rat-bite fever (Spirillum minus)"
+      },
+      {
+        "id": "d",
+        "text": "Leptospirosis (Weil's disease — Leptospira interrogans)"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Leptospirosis (Weil's disease — Leptospira interrogans)",
+    "explanation": "Leptospirosis (Weil's disease in its severe icterohemorrhagic form) is caused by Leptospira interrogans, transmitted via percutaneous/mucosal contact with water contaminated by rodent urine. Clinical hallmarks include fever, gastrocnemius (calf) myalgia, pericorneal conjunctival suffusion, hepatorenal dysfunction, and pulmonary hemorrhage. Leptospires are thin, tightly coiled spirochetes with characteristic hooked ends; culture media include EMJH, Fletcher's, and Korthof's media, and the Microscopic Agglutination Test (MAT) is the gold standard serology."
+  },
+  {
+    "id": "microbiology-pyq-6",
+    "subject": "Microbiology PYQ",
+    "topic": "Bacillus anthracis Virulence",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 35-year-old leather and hide industry worker presents with a painless blackish necrotic skin lesion (malignant pustule/eschar) surrounded by extensive non-pitting edema. Which virulence factors are directly responsible for the necrotic eschar and massive edema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bacillus anthracis poly-D-glutamate capsule alone"
+      },
+      {
+        "id": "b",
+        "text": "Bacillus anthracis Edema Factor (EF) and Lethal Factor (LF)"
+      },
+      {
+        "id": "c",
+        "text": "Capsule and Streptolysin O"
+      },
+      {
+        "id": "d",
+        "text": "M protein and Exotoxin A"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Bacillus anthracis Edema Factor (EF) and Lethal Factor (LF)",
+    "explanation": "Bacillus anthracis possesses two major plasmids: pXO1 (encoding the tripartite anthrax toxin) and pXO2 (encoding the antiphagocytic poly-D-glutamic acid polypeptide capsule). The anthrax toxin consists of Protective Antigen (PA, receptor-binding translocator), Edema Factor (EF, a calmodulin-dependent adenylate cyclase that elevates intracellular cAMP causing massive edema), and Lethal Factor (LF, a zinc metalloprotease that cleaves MAPK kinases causing cell death and the central black necrotic eschar)."
+  },
+  {
+    "id": "microbiology-pyq-7",
+    "subject": "Microbiology PYQ",
+    "topic": "Free-Living Amoebae (Naegleria)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 25-year-old patient with a history of swimming and diving in a warm stagnant freshwater pond presents with fulminant meningoencephalitis (Primary Amoebic Meningoencephalitis). Which culture medium is used to isolate the causative agent from CSF?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Non-nutrient agar lawned with Escherichia coli"
+      },
+      {
+        "id": "b",
+        "text": "Diamond's medium"
+      },
+      {
+        "id": "c",
+        "text": "Blood agar"
+      },
+      {
+        "id": "d",
+        "text": "Lowenstein-Jensen (LJ) medium"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Non-nutrient agar lawned with Escherichia coli",
+    "explanation": "Primary Amoebic Meningoencephalitis (PAM) is caused by Naegleria fowleri ('brain-eating amoeba'), acquired when contaminated warm freshwater enters the nasal cavity and pierces the cribriform plate via the olfactory nerve. Both Naegleria fowleri and Acanthamoeba are cultivated on Non-nutrient agar (NNA) overlaid with a lawn of Escherichia coli (which serves as a food source for the feeding trophozoites). Naegleria also demonstrates a positive enflagellation test in distilled water."
+  },
+  {
+    "id": "microbiology-pyq-8",
+    "subject": "Microbiology PYQ",
+    "topic": "Rhinosporidiosis",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient from Southern India presents with a friable, strawberry-like vascular nasal polyp studded with white dots (sporangia) caused by Rhinosporidium seeberi. Which culture medium is used to grow this organism in the laboratory?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood agar"
+      },
+      {
+        "id": "b",
+        "text": "Sabouraud Dextrose Agar (SDA)"
+      },
+      {
+        "id": "c",
+        "text": "Lowenstein-Jensen (LJ) medium"
+      },
+      {
+        "id": "d",
+        "text": "Non-cultivable on artificial cell-free media"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Non-cultivable on artificial cell-free media",
+    "explanation": "Rhinosporidium seeberi (historically classified as a fungus, now placed in the hydrophilic protist clade Mesomycetozoea) is acquired from stagnant pond water and causes friable strawberry-like nasal/conjunctival polyps. Crucially, R. seeberi (along with Pneumocystis jirovecii and Lacazia loboi) cannot be cultured on synthetic cell-free media such as SDA; diagnosis relies on histopathology showing large thick-walled sporangia filled with thousands of endospores."
+  },
+  {
+    "id": "microbiology-pyq-9",
+    "subject": "Microbiology PYQ",
+    "topic": "Tissue Nematodes (Onchocerca)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 42-year-old resident of an endemic fast-flowing river basin in Sub-Saharan Africa presents with severe generalized pruritus ('leopard/lizard skin'), subcutaneous fibrous nodules (onchocercomata), and progressive visual impairment ('river blindness'). What is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Loa loa"
+      },
+      {
+        "id": "b",
+        "text": "Onchocerca volvulus"
+      },
+      {
+        "id": "c",
+        "text": "Wuchereria bancrofti"
+      },
+      {
+        "id": "d",
+        "text": "Dracunculus medinensis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Onchocerca volvulus",
+    "explanation": "Onchocerca volvulus causes Onchocerciasis ('River Blindness'), transmitted by the bite of the Simulium (blackfly), which breeds in fast-flowing oxygenated rivers. Microfilariae are unsheathed and non-periodic, migrating through the skin (diagnosed via bloodless skin snip biopsy) and ocular tissues (punctate/sclerosing keratitis and chorioretinitis). Treatment of choice is Ivermectin (plus Doxycycline targeting endosymbiotic Wolbachia bacteria)."
+  },
+  {
+    "id": "microbiology-pyq-10",
+    "subject": "Microbiology PYQ",
+    "topic": "Tissue Nematodes (Loa loa)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 45-year-old man who recently traveled to Central African rainforests presents with a crawling sensation in his eye and transient Calabar swellings. Slit-lamp examination reveals a thin, motile adult worm in the subconjunctival space, and diurnal peripheral blood smear shows sheathed microfilariae with nuclei extending continuously to the very tip of the tail. Identify the parasite:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Loa loa"
+      },
+      {
+        "id": "b",
+        "text": "Wuchereria bancrofti"
+      },
+      {
+        "id": "c",
+        "text": "Brugia malayi"
+      },
+      {
+        "id": "d",
+        "text": "Mansonella perstans"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Loa loa",
+    "explanation": "Loa loa (the African eye worm) is transmitted by Chrysops (deerfly/mango fly) and causes fugitive angioedematous 'Calabar swellings' and subconjunctival adult worm migration. Its microfilariae circulate with diurnal periodicity and are sheathed with somatic nuclei extending all the way to the tip of the tail. By contrast, Wuchereria bancrofti has a sheath with a nuclei-free tail tip, and Brugia malayi has a sheath with 2 distinct terminal nuclei at the tail tip."
+  },
+  {
+    "id": "microbiology-pyq-11",
+    "subject": "Microbiology PYQ",
+    "topic": "Dimorphic Fungi (Histoplasma)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 40-year-old HIV-positive patient with a low CD4 count presents with fever, cough, hepatosplenomegaly, and bilateral pulmonary infiltrates. Bone marrow biopsy reveals tiny intracellular oval yeast cells with narrow-based budding packed inside macrophages (Histoplasma capsulatum). What is the mode of transmission?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inhalation of microconidia from soil contaminated with bird or bat droppings"
+      },
+      {
+        "id": "b",
+        "text": "Bite of infected rodents"
+      },
+      {
+        "id": "c",
+        "text": "Ingestion of contaminated unpasteurized dairy products"
+      },
+      {
+        "id": "d",
+        "text": "Direct traumatic skin inoculation by thorns"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Inhalation of microconidia from soil contaminated with bird or bat droppings",
+    "explanation": "Histoplasma capsulatum is a thermally dimorphic fungus (mold with tuberculate macroconidia at 25°C; tiny 2–4 µm intracellular oval yeast inside macrophages at 37°C) that mimics tuberculosis ('Darling's disease'). It is acquired via inhalation of aerosolized microconidia from soil enriched with bat guano (caves) or bird (starling/chicken) droppings."
+  },
+  {
+    "id": "microbiology-pyq-12",
+    "subject": "Microbiology PYQ",
+    "topic": "Trematodes (Paragonimus westermani)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient from Manipur presents with chronic cough, rusty brown hemoptysis, and chest pain mimicking pulmonary TB. Sputum microscopy reveals golden-brown, thick-shelled operculated eggs of Paragonimus westermani. How many intermediate hosts are required in its life cycle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "One — Freshwater snail only"
+      },
+      {
+        "id": "b",
+        "text": "Two — 1st intermediate host Snail (Semisulcospira) and 2nd intermediate host Freshwater crab or crayfish"
+      },
+      {
+        "id": "c",
+        "text": "Three — Snail, crab, and aquatic plants"
+      },
+      {
+        "id": "d",
+        "text": "None — Direct feco-oral transmission"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Two — 1st intermediate host Snail (Semisulcospira) and 2nd intermediate host Freshwater crab or crayfish",
+    "explanation": "All hermaphroditic flukes (Paragonimus, Clonorchis, Fasciola, Fasciolopsis) require TWO intermediate hosts, whereas Schistosoma (diecious blood fluke) requires only ONE intermediate host (snail). For Paragonimus westermani (Oriental lung fluke, endemic in Northeast India), the 1st intermediate host is a freshwater snail (Semisulcospira) and the 2nd intermediate host is a freshwater crab or crayfish (humans acquire infection by eating raw/pickled crab containing metacercariae). Praziquantel is the drug of choice."
+  },
+  {
+    "id": "microbiology-pyq-13",
+    "subject": "Microbiology PYQ",
+    "topic": "Sterilization & Disinfection",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A central sterile supply department (CSSD) technician is performing routine biological quality control on a steam autoclave (121°C at 15 psi). Spores of which organism are used as the biological indicator?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geobacillus stearothermophilus"
+      },
+      {
+        "id": "b",
+        "text": "Bacillus subtilis / Bacillus atrophaeus"
+      },
+      {
+        "id": "c",
+        "text": "Clostridium tetani"
+      },
+      {
+        "id": "d",
+        "text": "Bacillus pumilus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Geobacillus stearothermophilus",
+    "explanation": "Bacterial spores are the gold-standard biological indicators for sterilization efficacy: (1) Steam Autoclave, Hydrogen Peroxide Plasma, & Peracetic Acid → Geobacillus stearothermophilus; (2) Hot Air Oven & Ethylene Oxide (ETO) → Bacillus atrophaeus (formerly B. subtilis var. niger / B. globigii) or Clostridium tetani (non-toxigenic strain for hot air oven); (3) Ionizing Radiation (Gamma rays) → Bacillus pumilus; (4) Membrane Filtration (0.22 µm) → Brevundimonas diminuta."
+  },
+  {
+    "id": "microbiology-pyq-14",
+    "subject": "Microbiology PYQ",
+    "topic": "Superantigens & Toxic Shock Syndrome",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents to the emergency department with high fever, refractory hypotension, a diffuse sunburn-like macular erythematous rash over the torso with subsequent desquamation of palms and soles, and multiorgan dysfunction mediated by polyclonal T-cell activation via superantigens. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Toxic Shock Syndrome (TSS)"
+      },
+      {
+        "id": "b",
+        "text": "Staphylococcal Scalded Skin Syndrome (SSSS)"
+      },
+      {
+        "id": "c",
+        "text": "Meningococcemia"
+      },
+      {
+        "id": "d",
+        "text": "Erythema multiforme"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Toxic Shock Syndrome (TSS)",
+    "explanation": "Toxic Shock Syndrome (TSS) is caused by Staphylococcus aureus TSST-1 (or Enterotoxins B/C, associated with prolonged tampon or nasal packing use) and Streptococcus pyogenes Pyrogenic Exotoxins (SPE-A, SPE-C). These toxins act as superantigens that cross-link the variable beta (Vβ) region of the T-cell receptor directly to MHC Class II outside the peptide-binding groove, activating up to 20% of all T-cells to unleash a massive cytokine storm (IL-1, IL-2, TNF-α, IFN-γ)."
+  },
+  {
+    "id": "microbiology-pyq-15",
+    "subject": "Microbiology PYQ",
+    "topic": "Clostridioides difficile",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 65-year-old female, 5 days after elective surgery and broad-spectrum intravenous clindamycin therapy, develops profuse foul-smelling watery diarrhea, abdominal cramping, and leukocytosis. What is the primary causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clostridioides difficile"
+      },
+      {
+        "id": "b",
+        "text": "Enterotoxigenic Escherichia coli (ETEC)"
+      },
+      {
+        "id": "c",
+        "text": "Salmonella enteritidis"
+      },
+      {
+        "id": "d",
+        "text": "Staphylococcus aureus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Clostridioides difficile",
+    "explanation": "Antibiotic-associated pseudomembranous colitis (classically triggered by clindamycin, 3rd-generation cephalosporins, fluoroquinolones, and ampicillin) is caused by Clostridioides difficile (an anaerobic, spore-forming Gram-positive rod). Pathogenesis is mediated by Toxin A (enterotoxin) and Toxin B (cytotoxin), which glucosylate and inactivate Rho-family GTPases, disrupting the actin cytoskeleton. Diagnosis uses a two-step algorithm (GDH antigen screen + Toxin A/B EIA or NAAT); first-line treatment is Oral Fidaxomicin or Oral Vancomycin."
+  },
+  {
+    "id": "microbiology-pyq-16",
+    "subject": "Microbiology PYQ",
+    "topic": "Vibrio cholerae Mechanism",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 35-year-old male presents with acute profuse, painless 'rice-water' stools and severe dehydration after consuming contaminated street food and water. What is the intracellular mechanism of action of the causative organism's enterotoxin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Permanent activation of Gs alpha subunit leading to increased intracellular cAMP"
+      },
+      {
+        "id": "b",
+        "text": "Activation of guanylate cyclase leading to increased intracellular cGMP"
+      },
+      {
+        "id": "c",
+        "text": "ADP-ribosylation of Elongation Factor-2 (EF-2) inhibiting protein synthesis"
+      },
+      {
+        "id": "d",
+        "text": "Proteolytic cleavage of SNARE proteins inhibiting neurotransmitter release"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Permanent activation of Gs alpha subunit leading to increased intracellular cAMP",
+    "explanation": "Vibrio cholerae secretes Cholera Toxin (choleragen), an AB5 toxin whose B-pentamer binds GM1 ganglioside receptors on intestinal epithelial cells. The A1 subunit catalyzes ADP-ribosylation of the Gsα (stimulatory G-protein) subunit, permanently activating adenylate cyclase and elevating intracellular cAMP. High cAMP activates CFTR chloride channels, causing massive efflux of Cl⁻, Na⁺, and water ('rice-water' stool). Note: Heat-labile toxin (LT) of ETEC shares this exact cAMP mechanism, whereas Heat-stable toxin (ST) of ETEC increases cGMP."
+  },
+  {
+    "id": "microbiology-pyq-17",
+    "subject": "Microbiology PYQ",
+    "topic": "Human Papillomavirus (HPV)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A sexually active patient presents with multiple soft, fleshy, verrucous, exophytic cauliflower-like papules over the external genitalia and perianal region (Condylomata acuminata). Which is the causative agent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Herpes simplex virus type 2 (HSV-2)"
+      },
+      {
+        "id": "b",
+        "text": "Treponema pallidum (Condylomata lata)"
+      },
+      {
+        "id": "c",
+        "text": "Human papillomavirus (HPV types 6 and 11)"
+      },
+      {
+        "id": "d",
+        "text": "Haemophilus ducreyi"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Human papillomavirus (HPV types 6 and 11)",
+    "explanation": "Anogenital warts (Condylomata acuminata) are soft, pedunculated, cauliflower-like verrucous lesions caused by low-risk Human Papillomavirus (HPV) genotypes 6 and 11 (non-enveloped dsDNA virus). By contrast, high-risk HPV genotypes 16, 18, 31, and 33 express E6 (degrades p53) and E7 (inhibits Rb) oncoproteins causing cervical/anogenital squamous cell carcinoma, while flat, moist, broad-based grey plaques (Condylomata lata) are seen in Secondary Syphilis."
+  },
+  {
+    "id": "microbiology-pyq-18",
+    "subject": "Microbiology PYQ",
+    "topic": "Culture Media (Castaneda Medium)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A microbiology laboratory uses a specialized culture bottle containing both an agar slant (solid phase) and broth (liquid phase) to minimize subculture contamination during blood culture of Brucella species. Identify this biphasic medium:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Castaneda's biphasic culture medium"
+      },
+      {
+        "id": "b",
+        "text": "Lowenstein-Jensen (LJ) medium"
+      },
+      {
+        "id": "c",
+        "text": "Loeffler's serum slope"
+      },
+      {
+        "id": "d",
+        "text": "Sabouraud dextrose agar (SDA)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Castaneda's biphasic culture medium",
+    "explanation": "Castaneda's medium is a biphasic blood culture bottle containing brain-heart infusion (BHI) agar on one narrow wall and BHI broth in the bottom. When tilted periodically, the broth flows over the agar slant, allowing automated subculture without opening the bottle (reducing laboratory-acquired Brucellosis via aerosols and preventing contamination)."
+  },
+  {
+    "id": "microbiology-pyq-19",
+    "subject": "Microbiology PYQ",
+    "topic": "Picornaviruses (Coxsackievirus)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 4-year-old child presents with low-grade fever, painful oral mucosal ulcers, and oval vesicular lesions on an erythematous base over the palms, soles, and buttocks (Hand-Foot-and-Mouth Disease). Which is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coxsackievirus A (A16 / Enterovirus A71)"
+      },
+      {
+        "id": "b",
+        "text": "Coxsackievirus B"
+      },
+      {
+        "id": "c",
+        "text": "Cytomegalovirus (CMV)"
+      },
+      {
+        "id": "d",
+        "text": "Parvovirus B19"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Coxsackievirus A (A16 / Enterovirus A71)",
+    "explanation": "Hand-Foot-and-Mouth Disease (HFMD) and Herpangina are caused by Coxsackievirus A (specifically Coxsackie A16 and Enterovirus A71, single-stranded positive-sense RNA Picornaviruses). Coxsackievirus B is classically associated with Pleurodynia (Bornholm disease / devil's grip), viral myocarditis/pericarditis, and pancreatitis."
+  },
+  {
+    "id": "microbiology-pyq-20",
+    "subject": "Microbiology PYQ",
+    "topic": "Corynebacterium minutissimum (Erythrasma)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 35-year-old man presents with a well-demarcated, asymptomatic reddish-brown scaly patch in the inguinal fold for 3 months. Wood's lamp examination reveals bright coral-red fluorescence. What is the diagnosis and treatment of choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tinea cruris — Oral Fluconazole"
+      },
+      {
+        "id": "b",
+        "text": "Scabies — Topical Permethrin"
+      },
+      {
+        "id": "c",
+        "text": "Erythrasma (Corynebacterium minutissimum) — Oral Erythromycin"
+      },
+      {
+        "id": "d",
+        "text": "Candidal intertrigo — Topical Clotrimazole"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Erythrasma (Corynebacterium minutissimum) — Oral Erythromycin",
+    "explanation": "Erythrasma is a superficial bacterial skin infection of intertriginous areas (groin, axilla, toe webs) caused by Corynebacterium minutissimum (a Gram-positive diphtheroid). The bacteria produce coproporphyrin III, which fluoresces bright 'coral-red' under a Wood's lamp (365 nm UV light). Treatment of choice is Oral Erythromycin (or topical clindamycin/fusidic acid)."
+  },
+  {
+    "id": "microbiology-pyq-21",
+    "subject": "Microbiology PYQ",
+    "topic": "Chlamydia trachomatis (LGV)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 25-year-old sexually active male presents with painful enlargement of both inguinal and femoral lymph nodes separated by Poupart's (inguinal) ligament, producing the classic 'Groove sign of Greenblatt'. What is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Treponema pallidum"
+      },
+      {
+        "id": "b",
+        "text": "Haemophilus ducreyi"
+      },
+      {
+        "id": "c",
+        "text": "Chlamydia trachomatis (serovars L1, L2, L3)"
+      },
+      {
+        "id": "d",
+        "text": "Klebsiella granulomatis"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Chlamydia trachomatis (serovars L1, L2, L3)",
+    "explanation": "Lymphogranuloma Venereum (LGV) is a sexually transmitted infection caused by invasive serovars L1, L2, and L3 of Chlamydia trachomatis. It begins with a transient, painless herpetiform genital ulcer followed 2–6 weeks later by painful suppurative inguinofemoral lymphadenopathy (buboes) above and below the inguinal ligament ('Groove sign of Greenblatt'). Treatment is Doxycycline 100 mg BD for 21 days."
+  },
+  {
+    "id": "microbiology-pyq-22",
+    "subject": "Microbiology PYQ",
+    "topic": "Subcutaneous Mycoses (Eumycetoma)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An agricultural worker presents with a chronic painless foot swelling (Madura foot), woody induration, and multiple discharging sinuses extruding black granules. Crush preparation microscopy of the granules shows broad septate fungal hyphae (Eumycetoma). What is the most appropriate management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate primary amputation"
+      },
+      {
+        "id": "b",
+        "text": "Antibiotic therapy (Cotrimoxazole + Amikacin) alone"
+      },
+      {
+        "id": "c",
+        "text": "Long-term antifungal therapy (Itraconazole) combined with surgical debridement"
+      },
+      {
+        "id": "d",
+        "text": "Reassurance and observation"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Long-term antifungal therapy (Itraconazole) combined with surgical debridement",
+    "explanation": "Mycetoma ('Madura foot') is characterized by the triad of painless subcutaneous tumefaction, multiple discharging sinuses, and grains/granules. Black grains with broad septate hyphae (2–6 µm) indicate Eumycetoma (commonly Madurella mycetomatis), which requires prolonged antifungal therapy (Itraconazole/Voriconazole) combined with surgical debridement. By contrast, Actinomycetoma (caused by filamentous bacteria like Nocardia or Actinomadura, showing fine <1 µm filaments and red/white/yellow grains) responds to Welsh regimen (Cotrimoxazole + Amikacin)."
+  },
+  {
+    "id": "microbiology-pyq-23",
+    "subject": "Microbiology PYQ",
+    "topic": "Orientia tsutsugamushi (Scrub Typhus)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A farmer from a hilly region presents with 7 days of high fever, severe headache, myalgia, generalized lymphadenopathy, and a painless black crusted 'punched-out' ulcer (eschar) surrounded by an erythematous halo on his arm. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Epidemic Typhus"
+      },
+      {
+        "id": "b",
+        "text": "Scrub Typhus"
+      },
+      {
+        "id": "c",
+        "text": "Dengue fever"
+      },
+      {
+        "id": "d",
+        "text": "Leptospirosis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Scrub Typhus",
+    "explanation": "Scrub typhus is caused by Orientia tsutsugamushi and transmitted by the bite of larval trombiculid mites (chiggers, Leptotrombidium deliense) in scrub vegetation/hilly terrains ('tsutsugamushi triangle'). A painless necrotic eschar with an erythematous rim at the chigger bite site is pathognomonic (though Epidemic typhus and Murine typhus lack an eschar). Drug of choice is Doxycycline (or Azithromycin in pregnancy)."
+  },
+  {
+    "id": "microbiology-pyq-24",
+    "subject": "Microbiology PYQ",
+    "topic": "Tissue Nematodes (Dracunculus medinensis)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which water-borne parasitic infection associated with stepwells and Cyclops (copepods) has been officially eradicated/eliminated from India, and was historically treated by slowly winding the emerging adult female worm around a wet matchstick?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Guinea worm (Dracunculus medinensis)"
+      },
+      {
+        "id": "b",
+        "text": "Whipworm (Trichuris trichiura)"
+      },
+      {
+        "id": "c",
+        "text": "Hookworm (Ancylostoma duodenale)"
+      },
+      {
+        "id": "d",
+        "text": "Roundworm (Ascaris lumbricoides)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Guinea worm (Dracunculus medinensis)",
+    "explanation": "Dracunculus medinensis (Guinea worm / Medina worm) is the longest nematode infecting humans. Humans acquire infection by drinking unfiltered water from stepwells containing Cyclops (crustacean intermediate host) harboring infective L3 larvae. About 1 year later, the gravid female migrates to the lower extremity skin, forming a painful blister that ruptures on contact with water. India was certified free of Guinea worm disease by the WHO in February 2000."
+  },
+  {
+    "id": "microbiology-pyq-25",
+    "subject": "Microbiology PYQ",
+    "topic": "Bacillus anthracis (Cutaneous Anthrax)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with a painless ulcer over the leg featuring a characteristic central coal-black necrotic eschar surrounded by marked non-pitting edema ('malignant pustule'). Which is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "b",
+        "text": "Clostridium perfringens"
+      },
+      {
+        "id": "c",
+        "text": "Rickettsia conorii"
+      },
+      {
+        "id": "d",
+        "text": "Bacillus anthracis"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Bacillus anthracis",
+    "explanation": "Cutaneous anthrax ('Hide porter's disease') accounts for >95% of anthrax cases and presents as a 'malignant pustule'—ironically neither malignant nor purulent—characterized by a painless central black eschar with an erythematous vesicular rim and extensive surrounding non-pitting edema caused by Bacillus anthracis."
+  },
+  {
+    "id": "microbiology-pyq-26",
+    "subject": "Microbiology PYQ",
+    "topic": "Bacterial Genetics (Transduction & Conjugation)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which mechanism of horizontal gene transfer in bacteria is mediated by a bacteriophage transferring bacterial DNA from a donor bacterium to a recipient bacterium?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transformation"
+      },
+      {
+        "id": "b",
+        "text": "Transduction"
+      },
+      {
+        "id": "c",
+        "text": "Conjugation"
+      },
+      {
+        "id": "d",
+        "text": "Transposition"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Transduction",
+    "explanation": "Transduction is bacteriophage-mediated transfer of bacterial DNA between bacteria (Generalized transduction transfers any lytic packaging fragment; Specialized/restricted transduction transfers specific adjacent chromosomal genes via aberrant prophage excision, responsible for Diphtheria toxin, Cholera toxin, Shiga-like toxin, and Erythrogenic toxin). Transformation is uptake of naked free DNA from the environment (Griffith's experiment in S. pneumoniae), and Conjugation is direct cell-to-cell plasmid transfer via the F-pilus (sex pilus)."
+  },
+  {
+    "id": "microbiology-pyq-27",
+    "subject": "Microbiology PYQ",
+    "topic": "Opportunistic Fungi (Pneumocystis jirovecii)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An HIV-positive patient with CD4 count <200 cells/µL presents with progressive exertional dyspnea, non-productive dry cough, fever, and diffuse bilateral 'ground-glass' perihilar infiltrates on chest CT. Bronchoalveolar lavage (BAL) stained with Gomori Methenamine Silver (GMS) demonstrates black cup-shaped cysts. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Histoplasma capsulatum"
+      },
+      {
+        "id": "b",
+        "text": "Candida albicans"
+      },
+      {
+        "id": "c",
+        "text": "Pneumocystis jirovecii"
+      },
+      {
+        "id": "d",
+        "text": "Mycobacterium tuberculosis"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Pneumocystis jirovecii",
+    "explanation": "Pneumocystis jirovecii (formerly P. carinii) causes Pneumocystis pneumonia (PCP) in HIV patients with CD4 <200 cells/µL. Because it does not grow in fungal culture, diagnosis relies on bronchoalveolar lavage (BAL) microscopy using Gomori Methenamine Silver (GMS) stain, which reveals dark 'crushed ping-pong ball' or cup-shaped cysts. High-dose Trimethoprim-Sulfamethoxazole (Cotrimoxazole) is the drug of choice for both treatment and prophylaxis."
+  },
+  {
+    "id": "microbiology-pyq-28",
+    "subject": "Microbiology PYQ",
+    "topic": "Chlamydia trachomatis Serovars",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with a transient painless genital ulcer followed by painful unilateral inguinal lymphadenopathy (buboes) diagnosed as Lymphogranuloma Venereum (LGV). Which serovars of Chlamydia trachomatis are responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serovars A, B, Ba, C"
+      },
+      {
+        "id": "b",
+        "text": "Serovars D to K"
+      },
+      {
+        "id": "c",
+        "text": "Serovars L1, L2, L3"
+      },
+      {
+        "id": "d",
+        "text": "Serovars B, C, D"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Serovars L1, L2, L3",
+    "explanation": "Chlamydia trachomatis serovars are strictly biovar-specific: Serovars A, B, Ba, and C cause Endemic Blinding Trachoma; Serovars D–K cause Nongonococcal Urethritis (NGU), cervicitis, PID, neonatal inclusion conjunctivitis, and infant pneumonia; Serovars L1, L2, and L3 invade lymphatics to cause Lymphogranuloma Venereum (LGV)."
+  },
+  {
+    "id": "microbiology-pyq-29",
+    "subject": "Microbiology PYQ",
+    "topic": "Clostridium botulinum & Foodborne Intoxication",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient develops diplopia, dysphagia, dysarthria, and descending symmetric acute flaccid paralysis 18 hours after consuming improperly home-canned food containing Clostridium botulinum neurotoxin. Epidemiologically, what is this mode of transmission?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Direct contact transmission"
+      },
+      {
+        "id": "b",
+        "text": "Droplet transmission"
+      },
+      {
+        "id": "c",
+        "text": "Vehicle-borne transmission"
+      },
+      {
+        "id": "d",
+        "text": "Biological vector-borne transmission"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Vehicle-borne transmission",
+    "explanation": "Foodborne botulism is an intoxication acquired by ingesting preformed botulinum neurotoxin (which cleaves SNARE proteins to block presynaptic acetylcholine release at the neuromuscular junction) via contaminated food—an example of indirect vehicle-borne transmission (where food, water, blood, or fomites serve as inanimate vehicles)."
+  },
+  {
+    "id": "microbiology-pyq-30",
+    "subject": "Microbiology PYQ",
+    "topic": "Candida albicans (Oral Thrush)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A bronchial asthma patient using high-dose inhaled corticosteroids without rinsing the mouth presents with adherent curdy-white plaques over the soft palate and tonsillar pillars that leave an erythematous bleeding base when scraped. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral lichen planus"
+      },
+      {
+        "id": "b",
+        "text": "Oral pseudomembranous candidiasis (Thrush)"
+      },
+      {
+        "id": "c",
+        "text": "Aphthous ulcers"
+      },
+      {
+        "id": "d",
+        "text": "Hairy leukoplakia"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Oral pseudomembranous candidiasis (Thrush)",
+    "explanation": "Inhaled corticosteroids suppress local mucosal immunity, predisposing to Oral Pseudomembranous Candidiasis (Thrush) caused by Candida albicans. Unlike oral hairy leukoplakia (EBV-mediated lateral tongue plaques that cannot be scraped off), candidal plaques scrape off to reveal a raw erythematous surface and show budding yeast cells with pseudohyphae on Gram/KOH stain."
+  },
+  {
+    "id": "microbiology-pyq-31",
+    "subject": "Microbiology PYQ",
+    "topic": "Epstein-Barr Virus (Infectious Mononucleosis)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A teenager presents with fever, exudative pharyngitis, posterior cervical lymphadenopathy, and splenomegaly. Peripheral blood smear shows numerous atypical lymphocytes with abundant basophilic cytoplasm indented by surrounding RBCs ('ballerina-skirt' / Downey cells). What is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cytomegalovirus (CMV)"
+      },
+      {
+        "id": "b",
+        "text": "Epstein-Barr virus (EBV / HHV-4)"
+      },
+      {
+        "id": "c",
+        "text": "Human herpesvirus 6 (HHV-6)"
+      },
+      {
+        "id": "d",
+        "text": "Adenovirus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Epstein-Barr virus (EBV / HHV-4)",
+    "explanation": "Epstein-Barr virus (EBV / HHV-4) infects B-lymphocytes via the CD21 (CR2) receptor, causing Infectious Mononucleosis ('kissing disease'). The reactive CD8+ cytotoxic T-lymphocytes responding to EBV-infected B-cells appear on peripheral blood smear as atypical lymphocytes (Downey Type II cells with scalloped 'ballerina-skirt' cytoplasm)."
+  },
+  {
+    "id": "microbiology-pyq-32",
+    "subject": "Microbiology PYQ",
+    "topic": "Mycoplasma pneumoniae",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which cell-wall-deficient organism causes 'walking' atypical pneumonia, is intrinsically resistant to beta-lactam antibiotics, requires cholesterol for membrane stability, and produces characteristic 'fried-egg' colonies on Eaton's PPLO agar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chlamydia pneumoniae"
+      },
+      {
+        "id": "b",
+        "text": "Mycoplasma pneumoniae"
+      },
+      {
+        "id": "c",
+        "text": "Legionella pneumophila"
+      },
+      {
+        "id": "d",
+        "text": "Ureaplasma urealyticum"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Mycoplasma pneumoniae",
+    "explanation": "Mycoplasma pneumoniae (Eaton's agent) is the smallest free-living prokaryote, completely lacking a peptidoglycan cell wall (making it pleomorphic, Gram-non-reactive, and resistant to penicillins/cephalosporins) and containing sterols (cholesterol) in its cytoplasmic membrane. On PPLO agar, its colonies grow biphasically with a dense central core embedded in the agar and a lighter peripheral zone ('fried-egg' colonies). It is also associated with cold agglutinins (IgM against I-antigen on RBCs)."
+  },
+  {
+    "id": "microbiology-pyq-33",
+    "subject": "Microbiology PYQ",
+    "topic": "Heterophile Agglutination (Paul-Bunnell Test)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "The Paul-Bunnell heterophile antibody test (using sheep RBCs) and Monospot test (using horse RBCs) are primarily used for the serodiagnosis of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cytomegalovirus (CMV) mononucleosis"
+      },
+      {
+        "id": "b",
+        "text": "Epstein-Barr Virus (EBV) Infectious Mononucleosis"
+      },
+      {
+        "id": "c",
+        "text": "Herpes Simplex Virus (HSV) infection"
+      },
+      {
+        "id": "d",
+        "text": "Rubella infection"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Epstein-Barr Virus (EBV) Infectious Mononucleosis",
+    "explanation": "In EBV Infectious Mononucleosis, polyclonal B-cell activation produces IgM heterophile antibodies that agglutinate sheep RBCs (Paul-Bunnell test) or horse RBCs (Monospot test). In the differential Davidson absorption test, EBV heterophile antibodies are absorbed by guinea pig kidney cells No (they are NOT absorbed by guinea pig kidney cells, whereas Forssman antibodies ARE absorbed by guinea pig kidney cells) and ARE absorbed by ox/beef RBCs. CMV causes heterophile-negative mononucleosis."
+  },
+  {
+    "id": "microbiology-pyq-34",
+    "subject": "Microbiology PYQ",
+    "topic": "Haemophilus influenzae Growth Factors",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which fastidious pleomorphic Gram-negative coccobacillus requires both Factor X (Hemin) and Factor V (NAD) for aerobic growth, grows well on Chocolate agar, and demonstrates 'satellitism' around a Staphylococcus aureus streak on sheep blood agar?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Haemophilus influenzae"
+      },
+      {
+        "id": "b",
+        "text": "Haemophilus ducreyi"
+      },
+      {
+        "id": "c",
+        "text": "Bordetella pertussis"
+      },
+      {
+        "id": "d",
+        "text": "Brucella melitensis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Haemophilus influenzae",
+    "explanation": "Haemophilus influenzae (Pfeiffer's bacillus) requires both Factor X (heat-stable Hemin) and Factor V (heat-labile NAD) for growth. Unheated sheep blood agar contains free Factor X but very little free Factor V (trapped inside intact RBCs, plus sheep blood NADase). Heating blood agar to 80°C (Chocolate agar) lyses RBCs to release Factor V and inactivates NADase. On blood agar, S. aureus lyses RBCs and secretes NAD, allowing H. influenzae to grow as larger 'satellite' colonies adjacent to the S. aureus streak. (Note: H. ducreyi requires only Factor X; H. parainfluenzae requires only Factor V)."
+  },
+  {
+    "id": "microbiology-pyq-35",
+    "subject": "Microbiology PYQ",
+    "topic": "Cestodes (Taenia solium)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 20-year-old female presents with mild abdominal discomfort and passage of flat, white motile proglottid segments in her stool after consuming undercooked barbecue pork. Which is the causative parasite?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Taenia solium"
+      },
+      {
+        "id": "b",
+        "text": "Hymenolepis nana"
+      },
+      {
+        "id": "c",
+        "text": "Enterobius vermicularis"
+      },
+      {
+        "id": "d",
+        "text": "Taenia saginata"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Taenia solium",
+    "explanation": "Ingestion of undercooked pork containing Cysticercus cellulosae larvae leads to adult intestinal tapeworm infection with Taenia solium (pork tapeworm, armed scolex with rostellum and hooklets, 7–13 lateral uterine branches in gravid proglottids). Crucially, if a human ingests T. solium eggs via feco-oral contamination or autoinfection, it causes Neurocysticercosis (the most common parasitic CNS infection causing adult-onset seizures in India). Ingestion of undercooked beef causes Taenia saginata (unarmed scolex, 15–30 uterine branches)."
+  },
+  {
+    "id": "microbiology-pyq-36",
+    "subject": "Microbiology PYQ",
+    "topic": "Haemophilus ducreyi (Chancroid)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with multiple painful, soft, non-indurated genital ulcers with ragged undermined edges that bleed easily on touch, accompanied by tender suppurative unilateral inguinal lymphadenopathy. Gram stain shows 'school of fish' or 'railroad track' Gram-negative coccobacilli. What is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chlamydia trachomatis"
+      },
+      {
+        "id": "b",
+        "text": "Haemophilus ducreyi"
+      },
+      {
+        "id": "c",
+        "text": "Klebsiella granulomatis"
+      },
+      {
+        "id": "d",
+        "text": "Treponema pallidum"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Haemophilus ducreyi",
+    "explanation": "Chancroid ('soft sore') is caused by Haemophilus ducreyi. Unlike the single painless indurated hard chancre of primary syphilis (T. pallidum), chancroid presents with painful soft ulcers and painful inguinal buboes. Gram stain demonstrates pleomorphic Gram-negative rods arranged in parallel rows ('school of fish' or 'railroad track' appearance), and it requires Factor X (hemin) for growth. Treatment is single-dose Azithromycin 1 g PO or Ceftriaxone 250 mg IM."
+  },
+  {
+    "id": "microbiology-pyq-37",
+    "subject": "Microbiology PYQ",
+    "topic": "Nematodes (Cutaneous Larva Migrans)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 25-year-old male who walked barefoot on a sandy beach frequented by dogs and cats presents with an intensely pruritic, erythematous, serpiginous (creeping) track advancing several millimeters per day on his foot. What is the most common causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strongyloides stercoralis (Larva currens)"
+      },
+      {
+        "id": "b",
+        "text": "Ancylostoma braziliense (Dog/cat hookworm — Cutaneous Larva Migrans)"
+      },
+      {
+        "id": "c",
+        "text": "Necator americanus"
+      },
+      {
+        "id": "d",
+        "text": "Sarcoptes scabiei"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Ancylostoma braziliense (Dog/cat hookworm — Cutaneous Larva Migrans)",
+    "explanation": "Cutaneous Larva Migrans ('creeping eruption') is caused by the filariform larvae of non-human hookworms—most commonly Ancylostoma braziliense and Ancylostoma caninum—penetrating intact human skin from contaminated sandy soil. Because humans are an accidental dead-end host, the larvae cannot penetrate the epidermal basement membrane and wander aimlessly in the epidermis, creating a serpiginous track. Treatment is Albendazole or Ivermectin."
+  },
+  {
+    "id": "microbiology-pyq-38",
+    "subject": "Microbiology PYQ",
+    "topic": "Streptococcus pyogenes (Necrotizing Fasciitis)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which organism is the most common cause of monomicrobial (Type II) necrotizing fasciitis ('flesh-eating bacteria') in otherwise healthy individuals following minor skin trauma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Streptococcus pyogenes (Group A Beta-Hemolytic Streptococcus)"
+      },
+      {
+        "id": "b",
+        "text": "Staphylococcus epidermidis"
+      },
+      {
+        "id": "c",
+        "text": "Pseudomonas aeruginosa"
+      },
+      {
+        "id": "d",
+        "text": "Klebsiella pneumoniae"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Streptococcus pyogenes (Group A Beta-Hemolytic Streptococcus)",
+    "explanation": "Necrotizing fasciitis is classified into Type I (polymicrobial — mixed anaerobes like Bacteroides/Clostridium plus facultative anaerobes like E. coli in diabetics/post-surgical patients) and Type II (monomicrobial), which is most commonly caused by Streptococcus pyogenes (Group A Streptococcus, mediated by pyrogenic exotoxins SPE-A/B/C and M-protein). Urgent surgical debridement plus IV Penicillin G + Clindamycin (which suppresses toxin synthesis via 50S ribosomal inhibition — Eagle effect bypass) is mandatory."
+  },
+  {
+    "id": "microbiology-pyq-39",
+    "subject": "Microbiology PYQ",
+    "topic": "Herpesviruses (Tzanck Smear)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A Tzanck smear prepared from the base of an unroofed painful vesicular skin lesion demonstrates multinucleated giant cells (Tzanck cells) with faceted/molded nuclei. This bedside test is diagnostic of infection with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Herpes simplex virus (HSV-1/HSV-2) and Varicella-zoster virus (VZV)"
+      },
+      {
+        "id": "b",
+        "text": "Molluscum contagiosum virus"
+      },
+      {
+        "id": "c",
+        "text": "Human papillomavirus (HPV)"
+      },
+      {
+        "id": "d",
+        "text": "Coxsackievirus A16"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Herpes simplex virus (HSV-1/HSV-2) and Varicella-zoster virus (VZV)",
+    "explanation": "A Giemsa- or Wright-stained Tzanck smear scraped from the base of a fresh vesicle shows acantholytic cells and syncytial multinucleated giant cells (Tzanck cells) with nuclear molding and Cowdry type A intranuclear inclusions in Herpes Simplex Virus (HSV-1, HSV-2) and Varicella-Zoster Virus (VZV) infections."
+  },
+  {
+    "id": "microbiology-pyq-40",
+    "subject": "Microbiology PYQ",
+    "topic": "Coccidian Parasites (Cystoisospora belli)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An HIV-positive patient presents with chronic profuse watery diarrhea. Modified Ziehl-Neelsen (acid-fast) staining of stool reveals large, oval/ellipsoidal acid-fast oocysts measuring 20–33 µm in length containing two sporoblasts. Identify the parasite:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cryptosporidium parvum"
+      },
+      {
+        "id": "b",
+        "text": "Cyclospora cayetanensis"
+      },
+      {
+        "id": "c",
+        "text": "Cystoisospora belli (Isospora belli)"
+      },
+      {
+        "id": "d",
+        "text": "Microsporidia"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Cystoisospora belli (Isospora belli)",
+    "explanation": "The three intestinal acid-fast coccidian parasites causing chronic diarrhea in AIDS are differentiated by oocyst size and morphology on Modified ZN stain: (1) Cryptosporidium parvum: tiny 4–6 µm round oocysts (treatment: Nitazoxanide); (2) Cyclospora cayetanensis: intermediate 8–10 µm round oocysts that autofluoresce blue-green under UV light; (3) Cystoisospora (Isospora) belli: large 20–33 µm oval/ellipsoidal oocysts containing 2 sporocysts. Uniquely among the three, Cotrimoxazole (TMP-SMX) is the drug of choice for both Cyclospora and Cystoisospora."
+  },
+  {
+    "id": "microbiology-pyq-41",
+    "subject": "Microbiology PYQ",
+    "topic": "Poxviruses (Molluscum Contagiosum)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A child presents with multiple dome-shaped, pearly-white, flesh-colored papules with central umbilication on the trunk and face. Expression of the central cheesy core reveals large eosinophilic intracytoplasmic inclusion bodies (Henderson-Paterson bodies). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Verruca vulgaris (HPV)"
+      },
+      {
+        "id": "b",
+        "text": "Molluscum contagiosum (Poxvirus)"
+      },
+      {
+        "id": "c",
+        "text": "Chickenpox (Varicella-zoster virus)"
+      },
+      {
+        "id": "d",
+        "text": "Herpes simplex infection"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Molluscum contagiosum (Poxvirus)",
+    "explanation": "Molluscum contagiosum is caused by the Molluscum contagiosum virus, a brick-shaped double-stranded DNA Poxvirus (the largest animal virus family, which replicates exclusively in the host cell cytoplasm). Lesions are pearly, dome-shaped papules with central umbilication; histopathology shows pathognomonic large eosinophilic intracytoplasmic 'molluscum bodies' (Henderson-Paterson bodies)."
+  },
+  {
+    "id": "microbiology-pyq-42",
+    "subject": "Microbiology PYQ",
+    "topic": "Clostridium perfringens (Gas Gangrene)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Following a crush injury contaminated with soil in a road traffic accident, a patient develops severe limb pain, bronze discoloration, foul-smelling serosanguinous discharge, and subcutaneous crepitus (Gas Gangrene / Clostridial myonecrosis). Which organism and toxin are primarily responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Clostridium perfringens — Alpha toxin (lecithinase / phospholipase C)"
+      },
+      {
+        "id": "b",
+        "text": "Clostridium tetani — Tetanospasmin"
+      },
+      {
+        "id": "c",
+        "text": "Staphylococcus aureus — Panton-Valentine leukocidin"
+      },
+      {
+        "id": "d",
+        "text": "Pseudomonas aeruginosa — Exotoxin A"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Clostridium perfringens — Alpha toxin (lecithinase / phospholipase C)",
+    "explanation": "Gas gangrene (clostridial myonecrosis) is most commonly caused by Clostridium perfringens (an anaerobic, non-motile, box-car-shaped Gram-positive bacillus showing target double-zone hemolysis on blood agar). Its primary virulence factor is Alpha toxin (phospholipase C / lecithinase), which hydrolyzes cell membrane lecithin to cause myonecrosis and hemolysis, detected via the Nagler reaction (opalescence on egg-yolk agar inhibited by anti-alpha toxin) and positive reverse CAMP test."
+  },
+  {
+    "id": "microbiology-pyq-43",
+    "subject": "Microbiology PYQ",
+    "topic": "Coxiella burnetii (Q Fever)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A veterinarian who recently assisted in sheep and goat deliveries (with exposure to amniotic fluid and placenta) presents with atypical pneumonia, granulomatous hepatitis, and culture-negative endocarditis. The causative intracellular organism does not require an arthropod vector and is negative on the Weil-Felix test. Identify the organism:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coxiella burnetii (Q fever)"
+      },
+      {
+        "id": "b",
+        "text": "Brucella melitensis"
+      },
+      {
+        "id": "c",
+        "text": "Rickettsia rickettsii"
+      },
+      {
+        "id": "d",
+        "text": "Bartonella quintana"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Coxiella burnetii (Q fever)",
+    "explanation": "Q ('Query') fever is caused by Coxiella burnetii, an obligate intracellular Gram-negative bacterium concentrated in sheep/goat/cattle placenta and birth fluids. Unlike true Rickettsiae, C. burnetii forms endospore-like small cell variants that survive pasteurization (requiring flash pasteurization at 72°C for 15 sec), is transmitted via aerosol inhalation without an arthropod vector, causes no rash, and is Weil-Felix negative. Acute Q fever presents with pneumonia/hepatitis (anti-Phase II antibodies), while chronic Q fever causes culture-negative endocarditis (anti-Phase I IgG)."
+  },
+  {
+    "id": "microbiology-pyq-44",
+    "subject": "Microbiology PYQ",
+    "topic": "Staphylococcus aureus (Endocarditis & Mycotic Aneurysm)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which organism is the single most common overall cause of acute native-valve infective endocarditis (especially in IV drug users affecting the tricuspid valve) and mycotic aneurysms?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "b",
+        "text": "Streptococcus viridans"
+      },
+      {
+        "id": "c",
+        "text": "Staphylococcus epidermidis"
+      },
+      {
+        "id": "d",
+        "text": "Enterococcus faecalis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Staphylococcus aureus",
+    "explanation": "Staphylococcus aureus (catalase-positive, coagulase-positive Gram-positive cocci in clusters) is the most common cause of acute infective endocarditis on healthy native valves, right-sided endocarditis in IV drug users, and septic emboli leading to mycotic aneurysms. Viridans streptococci cause subacute endocarditis on previously damaged/rheumatic valves after dental procedures, and S. epidermidis causes early prosthetic valve endocarditis."
+  },
+  {
+    "id": "microbiology-pyq-45",
+    "subject": "Microbiology PYQ",
+    "topic": "Enterotoxigenic E. coli (ETEC)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Several attendees at a street festival consume pani puri prepared with contaminated water and develop acute watery diarrhea without blood or pus within 24–48 hours ('traveler's diarrhea'). What is the most common bacterial cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enterotoxigenic Escherichia coli (ETEC)"
+      },
+      {
+        "id": "b",
+        "text": "Enterohemorrhagic Escherichia coli (EHEC O157:H7)"
+      },
+      {
+        "id": "c",
+        "text": "Enteropathogenic Escherichia coli (EPEC)"
+      },
+      {
+        "id": "d",
+        "text": "Campylobacter jejuni"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Enterotoxigenic Escherichia coli (ETEC)",
+    "explanation": "Enterotoxigenic Escherichia coli (ETEC) is the most common cause of Traveler's diarrhea (watery diarrhea acquired from contaminated street food/water). It adheres via Colonization Factor Antigens (CFA) and secretes Heat-Labile toxin (LT, increases cAMP) and/or Heat-Stable toxin (ST, increases cGMP) without invading the intestinal mucosa."
+  },
+  {
+    "id": "microbiology-pyq-46",
+    "subject": "Microbiology PYQ",
+    "topic": "Immunoglobulins (Primary Immune Response)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which immunoglobulin class is the first to be synthesized by a neonate, the first antibody to appear during a primary humoral immune response to an acute infection, and the most potent activator of the classical complement pathway?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IgG"
+      },
+      {
+        "id": "b",
+        "text": "IgM"
+      },
+      {
+        "id": "c",
+        "text": "IgA"
+      },
+      {
+        "id": "d",
+        "text": "IgE"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "IgM",
+    "explanation": "IgM is a pentamer joined by a J-chain with a molecular weight of ~900 kDa (millionaire molecule, intravascular). Having 10 antigen-binding sites, it possesses the highest avidity of all immunoglobulins, is the earliest antibody produced in a primary immune response (making pathogen-specific IgM a marker of acute/congenital infection), and is the most efficient fixer of complement via the classical pathway."
+  },
+  {
+    "id": "microbiology-pyq-47",
+    "subject": "Microbiology PYQ",
+    "topic": "Pneumocystis jirovecii Morphology",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "On Gomori Methenamine Silver (GMS) staining of bronchoalveolar lavage fluid, 'crushed ping-pong ball' or helmet-shaped cysts are characteristic of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pneumocystis jirovecii"
+      },
+      {
+        "id": "b",
+        "text": "Cryptococcus neoformans"
+      },
+      {
+        "id": "c",
+        "text": "Histoplasma capsulatum"
+      },
+      {
+        "id": "d",
+        "text": "Aspergillus fumigatus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Pneumocystis jirovecii",
+    "explanation": "Pneumocystis jirovecii cysts (4–7 µm) stain brownish-black on Gomori Methenamine Silver (GMS) stain and frequently partially collapse, giving the pathognomonic 'crushed ping-pong ball', 'cup-and-saucer', or 'helmet' appearance alongside frothy eosinophilic alveolar exudates on H&E."
+  },
+  {
+    "id": "microbiology-pyq-48",
+    "subject": "Microbiology PYQ",
+    "topic": "Candida Speciation (CHROMagar)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which chromogenic selective and differential agar medium is used in the clinical mycology laboratory for rapid speciation of different Candida species (such as C. albicans, C. tropicalis, C. krusei, and C. auris) based on colony color?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CHROMagar Candida"
+      },
+      {
+        "id": "b",
+        "text": "Birdseed (Niger seed / Staib) agar"
+      },
+      {
+        "id": "c",
+        "text": "Cornmeal agar (Dalmau plate)"
+      },
+      {
+        "id": "d",
+        "text": "Czapek-Dox agar"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "CHROMagar Candida",
+    "explanation": "CHROMagar Candida contains chromogenic substrates cleaved by species-specific fungal enzymes to yield distinct colony colors within 24–48 hours: Candida albicans (light green), Candida tropicalis (metallic blue), Candida krusei (pink, fuzzy/rough — intrinsically resistant to fluconazole), and Candida glabrata (mauve/purple). Cornmeal agar demonstrates chlamydospores in C. albicans, while Birdseed agar turns C. neoformans brown-black via phenol oxidase."
+  },
+  {
+    "id": "microbiology-pyq-49",
+    "subject": "Microbiology PYQ",
+    "topic": "Staphylococcus aureus Food Poisoning",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A man consumes potato salad, cheese, and creamy pastries at a picnic and develops violent projectile vomiting and abdominal cramps within 3 hours, resolving within 24 hours without fever. What is the causative agent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Staphylococcus aureus (preformed heat-stable enterotoxin)"
+      },
+      {
+        "id": "b",
+        "text": "Clostridium perfringens"
+      },
+      {
+        "id": "c",
+        "text": "Salmonella enteritidis"
+      },
+      {
+        "id": "d",
+        "text": "Vibrio parahaemolyticus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Staphylococcus aureus (preformed heat-stable enterotoxin)",
+    "explanation": "Food poisoning presenting within 1–6 hours with predominant upper GI symptoms (profuse vomiting) after eating dairy products, mayonnaise/salads, or custard/pastries handled by a food worker with nasal/hand colonization is caused by Staphylococcus aureus preformed heat-stable enterotoxin (especially Enterotoxin A). The toxin acts as a superantigen and stimulates vagal nerve endings in the stomach to trigger the medullary vomiting center."
+  },
+  {
+    "id": "microbiology-pyq-50",
+    "subject": "Microbiology PYQ",
+    "topic": "Subcutaneous Mycoses (Culture Media)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which standard primary fungal culture medium (pH 5.6, containing peptone and 4% dextrose) is used at 25°C to isolate the mold form of Sporothrix schenckii?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sabouraud Dextrose Agar (SDA)"
+      },
+      {
+        "id": "b",
+        "text": "Lowenstein-Jensen (LJ) medium"
+      },
+      {
+        "id": "c",
+        "text": "MacConkey agar"
+      },
+      {
+        "id": "d",
+        "text": "Thayer-Martin medium"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Sabouraud Dextrose Agar (SDA)",
+    "explanation": "Sabouraud Dextrose Agar (SDA) has an acidic pH (~5.6) and high sugar concentration (4% dextrose) that inhibits bacterial growth while supporting medical fungi. Sporothrix schenckii is a thermally dimorphic fungus: on SDA at 25–28°C it grows as a mold with slender hyphae and flower-like ('daisy-head' / rosette) clusters of conidia, while on Blood/BHI agar at 37°C it converts to cigar-shaped budding yeast cells."
+  },
+  {
+    "id": "microbiology-pyq-51",
+    "subject": "Microbiology PYQ",
+    "topic": "Herpes Simplex Virus (Herpetic Whitlow)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An ungloved dentist develops a cluster of intensely painful, deep-seated vesicular lesions on an erythematous base over the distal phalanx of his index finger (Herpetic whitlow). Which is the most likely causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Herpes simplex virus type 1 (HSV-1)"
+      },
+      {
+        "id": "b",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "c",
+        "text": "Candida albicans"
+      },
+      {
+        "id": "d",
+        "text": "Human papillomavirus (HPV-2)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Herpes simplex virus type 1 (HSV-1)",
+    "explanation": "Herpetic whitlow is an occupational HSV infection of the fingers seen in dentists, anesthetists, and nurses resulting from contact with oral/respiratory secretions containing HSV-1 (or genital secretions with HSV-2). Unlike a bacterial felon, surgical incision and drainage is contraindicated as it worsens symptoms and causes viremia; treatment is oral Acyclovir."
+  },
+  {
+    "id": "microbiology-pyq-52",
+    "subject": "Microbiology PYQ",
+    "topic": "Staphylococcus aureus (SSSS)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A neonate presents with fever, irritability, generalized tender scarlatiniform erythema, and flaccid bullae that slough off in sheets upon gentle pressure (positive Nikolsky sign), completely sparing the oral and ocular mucous membranes. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Staphylococcal Scalded Skin Syndrome (SSSS / Ritter's disease)"
+      },
+      {
+        "id": "b",
+        "text": "Toxic Epidermal Necrolysis (TEN)"
+      },
+      {
+        "id": "c",
+        "text": "Pemphigus vulgaris"
+      },
+      {
+        "id": "d",
+        "text": "Bullous impetigo"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Staphylococcal Scalded Skin Syndrome (SSSS / Ritter's disease)",
+    "explanation": "Staphylococcal Scalded Skin Syndrome (SSSS, or Ritter's disease in neonates) is caused by Staphylococcus aureus Exfoliative (Epidermolytic) Toxins A and B (ETA, ETB). These serine proteases cleave Desmoglein-1 (Dsg-1) in the stratum granulosum of the epidermis, producing intraepidermal splitting and a positive Nikolsky sign. Because mucous membranes express Desmoglein-3 rather than Desmoglein-1 alone, mucosa is strictly spared in SSSS (differentiating it from drug-induced SJS/TEN)."
+  },
+  {
+    "id": "microbiology-pyq-53",
+    "subject": "Microbiology PYQ",
+    "topic": "Rabies Virus Diagnosis",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Following a rabid dog bite, what is the gold-standard confirmatory laboratory test for diagnosing Rabies virus antigen in a nuchal skin biopsy (hair follicles at the nape of the neck) or postmortem brain tissue?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Direct Fluorescent Antibody (DFA) test"
+      },
+      {
+        "id": "b",
+        "text": "Seller's stain for Negri bodies"
+      },
+      {
+        "id": "c",
+        "text": "Paul-Bunnell test"
+      },
+      {
+        "id": "d",
+        "text": "Widal test"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Direct Fluorescent Antibody (DFA) test",
+    "explanation": "The Direct Fluorescent Antibody (DFA) test detecting rabies viral nucleoprotein antigen in a full-thickness nuchal skin biopsy (taken from the nape of the neck containing hair-follicle peripheral nerves), corneal impression smear, or brain biopsy (hippocampus/cerebellum) is the rapid gold-standard diagnostic test for Rabies. Seller's stain demonstrates eosinophilic intracytoplasmic Negri bodies in Ammon's horn of the hippocampus and cerebellar Purkinje cells."
+  },
+  {
+    "id": "microbiology-pyq-54",
+    "subject": "Microbiology PYQ",
+    "topic": "Free-Living Amoebae (Acanthamoeba Keratitis)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 20-year-old girl on a beach vacation presents with severe disproportionate eye pain, photophobia, and blurred vision. She wears soft contact lenses while swimming and rinses them with tap water. Slit-lamp examination reveals radial keratoneuritis and a stromal ring-shaped infiltrate. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acanthamoeba keratitis"
+      },
+      {
+        "id": "b",
+        "text": "Aspergillus keratitis"
+      },
+      {
+        "id": "c",
+        "text": "Herpes simplex dendritic keratitis"
+      },
+      {
+        "id": "d",
+        "text": "Pseudomonas corneal ulcer"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Acanthamoeba keratitis",
+    "explanation": "Acanthamoeba keratitis is classically associated with soft contact lens wearers who swim in lenses or use homemade saline/tap water. Clinical hallmarks are severe ocular pain out of proportion to clinical signs, radial perineural infiltrates, and a central paracentral ring ulcer. Microscopy shows trophozoites with spiky acanthopodia and double-walled polygonal cysts (stained with Calcofluor white); treatment uses topical Polyhexamethylene biguanide (PHMB) or Chlorhexidine plus Propamidine."
+  },
+  {
+    "id": "microbiology-pyq-55",
+    "subject": "Microbiology PYQ",
+    "topic": "Staphylococcus epidermidis (Prosthetic Biofilms)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which organism is the most common causative agent of early prosthetic heart valve endocarditis (within 12 months of valve surgery), central venous catheter sepsis, and ventriculoperitoneal shunt infections due to slime/biofilm formation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "b",
+        "text": "Staphylococcus epidermidis"
+      },
+      {
+        "id": "c",
+        "text": "Streptococcus viridans"
+      },
+      {
+        "id": "d",
+        "text": "Enterococcus faecalis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Staphylococcus epidermidis",
+    "explanation": "Staphylococcus epidermidis (a coagulase-negative, novobiocin-sensitive, catalase-positive Gram-positive coccus that is normal skin flora) produces an extracellular polysaccharide intercellular adhesin (glycocalyx slime layer) that enables biofilm formation on prosthetic cardiac valves, orthopedic implants, IV catheters, and CSF shunts."
+  },
+  {
+    "id": "microbiology-pyq-56",
+    "subject": "Microbiology PYQ",
+    "topic": "Subcutaneous Mycoses (Sporothrix schenckii)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A gardener presents with a painless ulcerated nodule on his index finger followed by a linear chain of subcutaneous nodules along the lymphatic drainage channel of his forearm after a rose thorn prick. Which is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sporothrix schenckii"
+      },
+      {
+        "id": "b",
+        "text": "Blastomyces dermatitidis"
+      },
+      {
+        "id": "c",
+        "text": "Cryptococcus neoformans"
+      },
+      {
+        "id": "d",
+        "text": "Coccidioides immitis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Sporothrix schenckii",
+    "explanation": "Sporotrichosis ('Rose gardener's disease') is caused by the thermally dimorphic fungus Sporothrix schenckii. Traumatic inoculation via rose thorns or splinters produces a primary lesion followed by ascending nodular lymphangitis ('sporotrichoid spread'). Histopathology reveals 'cigar-shaped' yeast cells and eosinophilic star-like Splendore-Hoeppli phenomenon ('Asteroid bodies'). Oral Itraconazole (or saturated solution of potassium iodide, SSKI) is the treatment of choice."
+  },
+  {
+    "id": "microbiology-pyq-57",
+    "subject": "Microbiology PYQ",
+    "topic": "Pseudomonas aeruginosa",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Culture of pus from a burn wound on nutrient agar yields diffusible bluish-green colonies with a metallic sheen and a sweet, fruity grape-like (corn-taco) odor. The organism is a Gram-negative rod, non-lactose fermenting, and strongly oxidase-positive. Identify the bacterium:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pseudomonas aeruginosa"
+      },
+      {
+        "id": "b",
+        "text": "Klebsiella pneumoniae"
+      },
+      {
+        "id": "c",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "d",
+        "text": "Proteus mirabilis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Pseudomonas aeruginosa",
+    "explanation": "Pseudomonas aeruginosa is an obligate aerobic, motile, non-lactose-fermenting, oxidase-positive Gram-negative rod that grows at 42°C. It produces water-soluble diffusible pigments—blue pyocyanin and yellow-green pyoverdin (fluorescein)—which combine to give a characteristic blue-green pus/agar color, along with 2-aminoacetophenone responsible for the sweet grape-like odor. Its selective medium is Cetrimide agar."
+  },
+  {
+    "id": "microbiology-pyq-58",
+    "subject": "Microbiology PYQ",
+    "topic": "Mycobacterium tuberculosis Culture Media",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which egg-based selective solid medium containing malachite green (as an inhibitory agent), glycerol, L-asparagine, and mineral salts is standardly used for the cultivation of Mycobacterium tuberculosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lowenstein-Jensen (LJ) medium"
+      },
+      {
+        "id": "b",
+        "text": "MacConkey's agar"
+      },
+      {
+        "id": "c",
+        "text": "Blood agar"
+      },
+      {
+        "id": "d",
+        "text": "Chocolate agar"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Lowenstein-Jensen (LJ) medium",
+    "explanation": "Lowenstein-Jensen (LJ) medium is the standard solid medium for Mycobacterium tuberculosis. It is solidified by inspissation (80–85°C for 45 minutes) of hen's egg albumin (no agar is present), contains malachite green to inhibit contaminating flora, and glycerol (which enhances M. tuberculosis growth into rough, tough, and buff 'eugonic' colonies after 4–8 weeks)."
+  },
+  {
+    "id": "microbiology-pyq-59",
+    "subject": "Microbiology PYQ",
+    "topic": "Leptospira Serology (MAT)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "The Microscopic Agglutination Test (MAT), which uses live serovar panels read under dark-field microscopy, is the gold-standard reference serological test for:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Leptospirosis (Leptospira interrogans)"
+      },
+      {
+        "id": "b",
+        "text": "Syphilis (Treponema pallidum)"
+      },
+      {
+        "id": "c",
+        "text": "Tuberculosis (Mycobacterium tuberculosis)"
+      },
+      {
+        "id": "d",
+        "text": "Anthrax (Bacillus anthracis)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Leptospirosis (Leptospira interrogans)",
+    "explanation": "The Microscopic Agglutination Test (MAT) reacts serial dilutions of patient serum with live panels of Leptospira interrogans serovars and evaluates 50% agglutination/clearance under dark-field microscopy; it is the gold standard serology and is serovar-specific."
+  },
+  {
+    "id": "microbiology-pyq-60",
+    "subject": "Microbiology PYQ",
+    "topic": "Shigella & EHEC (Hemolytic Uremic Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 4-year-old child with acute bloody dysentery develops microangiopathic hemolytic anemia (schistocytes), thrombocytopenia, and acute renal failure (Hemolytic Uremic Syndrome). Which organisms and toxins are implicated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shigella dysenteriae type 1 (Shiga toxin) and Enterohemorrhagic E. coli O157:H7 (Verotoxin)"
+      },
+      {
+        "id": "b",
+        "text": "Vibrio cholerae (Cholera toxin)"
+      },
+      {
+        "id": "c",
+        "text": "Salmonella Typhi (Vi antigen)"
+      },
+      {
+        "id": "d",
+        "text": "Campylobacter jejuni"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Shigella dysenteriae type 1 (Shiga toxin) and Enterohemorrhagic E. coli O157:H7 (Verotoxin)",
+    "explanation": "Hemolytic Uremic Syndrome (HUS — triad of MAHA, thrombocytopenia, and AKI) following bloody diarrhea is triggered by Shiga toxin (from Shigella dysenteriae type 1) or Shiga-like toxin / Verotoxin (from EHEC O157:H7, non-sorbitol fermenter on Sorbitol MacConkey agar). Both AB5 toxins bind Gb3 (globotriaosylceramide) receptors on glomerular capillary endothelium and cleave the 28S rRNA of the 60S ribosomal subunit to halt protein synthesis."
+  },
+  {
+    "id": "microbiology-pyq-61",
+    "subject": "Microbiology PYQ",
+    "topic": "Antigens (Heterophile Antigens)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "In the Weil-Felix reaction for diagnosing Rickettsial typhus, antigens from non-motile Proteus strains (OX-19, OX-2, OX-K) are used to detect anti-Rickettsial antibodies. What is this class of shared cross-reacting antigens across phylogenetically unrelated species called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sequestered antigen"
+      },
+      {
+        "id": "b",
+        "text": "Superantigen"
+      },
+      {
+        "id": "c",
+        "text": "Isoantigen"
+      },
+      {
+        "id": "d",
+        "text": "Heterophile antigen"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Heterophile antigen",
+    "explanation": "Heterophile antigens are antigens of closely identical specificity shared by phylogenetically unrelated species, allowing antibodies formed against one to cross-react with the other. Classic microbiology examples include: (1) Weil-Felix test (Rickettsia vs Proteus OX-19/OX-2/OX-K); (2) Paul-Bunnell test (EBV vs sheep RBCs); (3) Cold agglutinin test (Mycoplasma pneumoniae vs human O-group RBC I-antigen); (4) VDRL/RPR (Treponema pallidum vs beef heart cardiolipin)."
+  },
+  {
+    "id": "microbiology-pyq-62",
+    "subject": "Microbiology PYQ",
+    "topic": "Hepatitis B Serology",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient's viral hepatitis serological profile reveals positive HBsAg, positive HBeAg, and positive IgM anti-HBc. What is the clinical interpretation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute Hepatitis B infection with high infectivity and active viral replication"
+      },
+      {
+        "id": "b",
+        "text": "Immunity following Hepatitis B vaccination"
+      },
+      {
+        "id": "c",
+        "text": "Chronic inactive carrier state with low infectivity"
+      },
+      {
+        "id": "d",
+        "text": "Window period of Hepatitis B infection"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Acute Hepatitis B infection with high infectivity and active viral replication",
+    "explanation": "In Hepatitis B serology: HBsAg indicates active infection (acute or chronic >6 months); IgM anti-HBc is the definitive marker of ACUTE HBV infection (and the sole marker present during the 'window period' when HBsAg disappears before anti-HBs appears); and HBeAg (along with HBV DNA) is the qualitative marker of active viral replication and high infectivity ('super-infective'). Isolated anti-HBs positivity indicates vaccine-induced immunity."
+  },
+  {
+    "id": "microbiology-pyq-63",
+    "subject": "Microbiology PYQ",
+    "topic": "Salmonella & Widal Test Interpretation",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient's Widal tube agglutination test shows titers of TO (Somatic O antigen) = 1:20, TH (Flagellar H antigen) = 1:320, AH = 1:20, and BH = 1:20. What does a significantly elevated TH titer with low TO, AH, and BH titers indicate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Infection by Salmonella Typhi (or past S. Typhi infection / anamnestic response)"
+      },
+      {
+        "id": "b",
+        "text": "Acute Salmonella Paratyphi A infection"
+      },
+      {
+        "id": "c",
+        "text": "Acute Salmonella Paratyphi B infection"
+      },
+      {
+        "id": "d",
+        "text": "Early first-week enteric fever before H antibodies form"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Infection by Salmonella Typhi (or past S. Typhi infection / anamnestic response)",
+    "explanation": "In the Widal test, TO represents the somatic O antigen shared across Salmonella groups, while TH, AH, and BH represent species-specific flagellar H antigens for S. Typhi, S. Paratyphi A, and S. Paratyphi B, respectively. Somatic O antibodies (IgM) appear early and disappear within 3–6 months, whereas Flagellar H antibodies (IgG) appear later and persist for years. An isolated high TH (>1:300) with negative AH and BH points specifically to Salmonella Typhi (either late-stage typhoid or past infection/immunization)."
+  },
+  {
+    "id": "microbiology-pyq-64",
+    "subject": "Microbiology PYQ",
+    "topic": "Bacterial Cell Wall Structure",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which structural component of the bacterial cell wall is directly responsible for its mechanical rigidity, osmotic stability, and characteristic cell shape?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lipid A of lipopolysaccharide"
+      },
+      {
+        "id": "b",
+        "text": "Teichoic acid"
+      },
+      {
+        "id": "c",
+        "text": "Peptidoglycan (Murein / Mucopeptide)"
+      },
+      {
+        "id": "d",
+        "text": "Outer phospholipid membrane"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Peptidoglycan (Murein / Mucopeptide)",
+    "explanation": "Peptidoglycan (murein) is a cross-linked polymer of alternating N-acetylglucosamine (NAG) and N-acetylmuramic acid (NAM) linked by β(1→4) glycosidic bonds (cleaved by lysozyme) and tetrapeptide side chains cross-linked by transpeptidases (inhibited by beta-lactam antibiotics). It provides mechanical rigidity and shape to both Gram-positive (thick 50–100 layers) and Gram-negative (thin 1–2 layers) bacteria."
+  },
+  {
+    "id": "microbiology-pyq-65",
+    "subject": "Microbiology PYQ",
+    "topic": "Cryptococcus neoformans Management",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "What is the induction treatment of choice for Cryptococcal meningitis in an HIV-positive patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral Fluconazole monotherapy"
+      },
+      {
+        "id": "b",
+        "text": "Liposomal Amphotericin B + Flucytosine (5-FC) for 2 weeks, followed by Fluconazole consolidation"
+      },
+      {
+        "id": "c",
+        "text": "Intravenous Voriconazole"
+      },
+      {
+        "id": "d",
+        "text": "Intravenous Caspofungin"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Liposomal Amphotericin B + Flucytosine (5-FC) for 2 weeks, followed by Fluconazole consolidation",
+    "explanation": "Cryptococcal meningitis in AIDS requires fungicidal induction therapy with Liposomal Amphotericin B plus Oral Flucytosine (5-fluorocytosine) for at least 2 weeks, followed by oral Fluconazole consolidation (8 weeks) and maintenance therapy until immune reconstitution. Note that Echinocandins (Caspofungin) are completely ineffective against Cryptococcus neoformans."
+  },
+  {
+    "id": "microbiology-pyq-66",
+    "subject": "Microbiology PYQ",
+    "topic": "Bacillus cereus Food Poisoning",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A student consumes reheated fried rice at a Chinese restaurant and presents with acute nausea, abdominal cramps, and profuse vomiting 3–6 hours later. Which organism is the most likely cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shigella dysenteriae"
+      },
+      {
+        "id": "b",
+        "text": "Bacillus cereus"
+      },
+      {
+        "id": "c",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "d",
+        "text": "Clostridium botulinum"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Bacillus cereus",
+    "explanation": "Bacillus cereus (a motile, spore-forming, aerobic Gram-positive rod growing on MYPA medium) causes two distinct syndromes: (1) Emetic form (1–6 hr incubation, linked to reheated Chinese fried rice) mediated by preformed heat-stable 'cereulide' toxin acting on 5-HT3 vagal receptors; and (2) Diarrheal form (8–16 hr incubation, linked to meat/vegetables/gravies) mediated by heat-labile enterotoxin increasing cAMP."
+  },
+  {
+    "id": "microbiology-pyq-67",
+    "subject": "Microbiology PYQ",
+    "topic": "SARS-CoV-2 Diagnosis",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which molecular test on a nasopharyngeal/oropharyngeal swab is the gold-standard investigation of choice for confirming acute SARS-CoV-2 (COVID-19) infection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Real-Time Reverse Transcriptase Polymerase Chain Reaction (rRT-PCR)"
+      },
+      {
+        "id": "b",
+        "text": "Rapid Lateral Flow Antibody test (IgM/IgG)"
+      },
+      {
+        "id": "c",
+        "text": "Widal agglutination test"
+      },
+      {
+        "id": "d",
+        "text": "Viral culture on Vero E6 cells in routine labs"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Real-Time Reverse Transcriptase Polymerase Chain Reaction (rRT-PCR)",
+    "explanation": "SARS-CoV-2 is an enveloped, positive-sense single-stranded RNA Coronavirus (Betacoronavirus). Real-Time Reverse Transcriptase PCR (rRT-PCR) targeting viral genes (such as the E gene for screening and RdRp, ORF1ab, or N genes for confirmation) on a nasopharyngeal swab is the diagnostic gold standard."
+  },
+  {
+    "id": "microbiology-pyq-68",
+    "subject": "Microbiology PYQ",
+    "topic": "Toxoplasma gondii (Congenital Triad)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A neonate born to a mother who acquired a primary protozoal infection during pregnancy (from cat feces / undercooked meat) presents with the classic Sabin's triad of diffuse intracerebral calcifications, bilateral chorioretinitis, and hydrocephalus. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Congenital Toxoplasmosis (Toxoplasma gondii)"
+      },
+      {
+        "id": "b",
+        "text": "Congenital Cytomegalovirus (CMV) infection"
+      },
+      {
+        "id": "c",
+        "text": "Congenital Rubella Syndrome"
+      },
+      {
+        "id": "d",
+        "text": "Congenital Syphilis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Congenital Toxoplasmosis (Toxoplasma gondii)",
+    "explanation": "Congenital Toxoplasmosis (caused by transplacental transmission of Toxoplasma gondii tachyzoites; definitive host: cat) classically presents with Sabin's triad: Chorioretinitis, Hydrocephalus, and Diffuse intracranial calcifications. By contrast, Congenital CMV causes periventricular calcifications and sensorineural hearing loss. Maternal infection in the 1st trimester causes the most severe fetal damage, whereas 3rd-trimester infection has the highest transmission rate. First-trimester maternal prophylaxis uses Spiramycin; confirmed fetal infection (>14–18 wks) is treated with Pyrimethamine + Sulfadiazine + Folinic acid."
+  },
+  {
+    "id": "microbiology-pyq-69",
+    "subject": "Microbiology PYQ",
+    "topic": "Primary Immunodeficiency (SCID)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 6-month-old boy presents with recurrent severe bacterial, viral, and fungal (oral thrush, PCP) infections, chronic diarrhea, failure to thrive, and absent thymic shadow on chest X-ray. He is diagnosed with autosomal recessive Severe Combined Immunodeficiency (SCID). Deficiency of which enzyme is the most common metabolic cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phosphomannose isomerase"
+      },
+      {
+        "id": "b",
+        "text": "Ornithine transcarbamylase"
+      },
+      {
+        "id": "c",
+        "text": "Hypoxanthine-guanine phosphoribosyltransferase (HGPRT)"
+      },
+      {
+        "id": "d",
+        "text": "Adenosine deaminase (ADA)"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Adenosine deaminase (ADA)",
+    "explanation": "Severe Combined Immunodeficiency (SCID) involves defective maturation of both T-cells and B-cells ('Swiss-type agammaglobulinemia'). While X-linked SCID is caused by mutations in the common gamma chain (IL2RG) of cytokine receptors, the most common autosomal recessive cause is Adenosine Deaminase (ADA) deficiency, which leads to toxic accumulation of deoxyATP (dATP) that inhibits ribonucleotide reductase and triggers lymphocyte apoptosis."
+  },
+  {
+    "id": "microbiology-pyq-70",
+    "subject": "Microbiology PYQ",
+    "topic": "Hypersensitivity Reactions (Type I Anaphylaxis)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 10-year-old boy is stung by a bee and within minutes develops generalized urticaria, laryngeal edema, bronchospasm, hypotension, and distributive shock. What is the immunologic mechanism of this reaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IgG-mediated cytotoxic reaction (Type II)"
+      },
+      {
+        "id": "b",
+        "text": "IgA-mediated mucosal reaction"
+      },
+      {
+        "id": "c",
+        "text": "IgE-mediated mast cell and basophil degranulation (Type I Hypersensitivity)"
+      },
+      {
+        "id": "d",
+        "text": "CD4+ T-cell-mediated delayed reaction (Type IV)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "IgE-mediated mast cell and basophil degranulation (Type I Hypersensitivity)",
+    "explanation": "Systemic anaphylaxis following a bee sting is a classic Type I (Immediate) Hypersensitivity reaction. Cross-linking of FcεRI-bound IgE antibodies on presensitized mast cells and basophils triggers immediate degranulation of preformed mediators (histamine, tryptase) and synthesis of leukotrienes (LTC4, LTD4) and prostaglandins (PGD2). Intramuscular Epinephrine (1:1000) into the anterolateral thigh is the immediate life-saving treatment."
+  },
+  {
+    "id": "microbiology-pyq-71",
+    "subject": "Microbiology PYQ",
+    "topic": "Normal Conjunctival Flora",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following bacteria is most commonly isolated as resident normal commensal flora of the healthy human conjunctival sac?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Staphylococcus aureus"
+      },
+      {
+        "id": "b",
+        "text": "Staphylococcus epidermidis (along with Corynebacterium diphtheroids)"
+      },
+      {
+        "id": "c",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "d",
+        "text": "Pseudomonas aeruginosa"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Staphylococcus epidermidis (along with Corynebacterium diphtheroids)",
+    "explanation": "The normal commensal microbiota of the healthy human conjunctiva consists predominantly of coagulase-negative staphylococci—specifically Staphylococcus epidermidis—and non-pathogenic Corynebacterium species (such as C. xerosis / diphtheroids) and Cutibacterium acnes."
+  },
+  {
+    "id": "microbiology-pyq-72",
+    "subject": "Microbiology PYQ",
+    "topic": "Salmonella Typhi Diagnosis (BASU Mnemonic)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with step-ladder pyrexia, relative bradycardia, and coated tongue during the FIRST week of illness suspected to be Enteric (Typhoid) fever. Which diagnostic test has the highest sensitivity in the 1st week?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood culture"
+      },
+      {
+        "id": "b",
+        "text": "Urine culture"
+      },
+      {
+        "id": "c",
+        "text": "Widal serology test"
+      },
+      {
+        "id": "d",
+        "text": "Stool culture"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Blood culture",
+    "explanation": "The temporal diagnostic timeline for Typhoid fever (Salmonella Typhi) follows the classic 'BASU' mnemonic by week of illness: Week 1 → Blood culture (~90% positive, gold standard in week 1; Bone marrow culture remains >90% sensitive even after antibiotics); Week 2 → Antibodies (Widal test); Week 3 → Stool culture; Week 4 → Urine culture."
+  },
+  {
+    "id": "microbiology-pyq-73",
+    "subject": "Microbiology PYQ",
+    "topic": "Plasmodium falciparum Morphology",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Giemsa-stained peripheral blood smear of a febrile patient shows crescent-shaped (banana-shaped) gametocytes along with multiple delicate ring forms per RBC. Which species of Plasmodium is responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Plasmodium vivax"
+      },
+      {
+        "id": "b",
+        "text": "Plasmodium ovale"
+      },
+      {
+        "id": "c",
+        "text": "Plasmodium malariae"
+      },
+      {
+        "id": "d",
+        "text": "Plasmodium falciparum"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Plasmodium falciparum",
+    "explanation": "Plasmodium falciparum has pathognomonic peripheral smear findings: (1) Banana-shaped / crescentic / sausage-shaped gametocytes; (2) Multiple ring trophozoites inside a single normal-sized RBC; (3) Headphone-shaped (double chromatin dot) rings and marginal 'accole/applique' forms; (4) Maurer's clefts in RBC cytoplasm; and (5) Absence of schizonts in peripheral blood (sequestered in deep visceral capillaries)."
+  },
+  {
+    "id": "microbiology-pyq-74",
+    "subject": "Microbiology PYQ",
+    "topic": "Arthropod Vectors of Rickettsiae",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "What is the arthropod vector responsible for transmitting Orientia tsutsugamushi (the causative agent of Scrub typhus)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Human body louse (Pediculus humanus corporis)"
+      },
+      {
+        "id": "b",
+        "text": "Rat flea (Xenopsylla cheopis)"
+      },
+      {
+        "id": "c",
+        "text": "Trombiculid mite larva (Chigger — Leptotrombidium deliense)"
+      },
+      {
+        "id": "d",
+        "text": "Hard tick (Rhipicephalus / Dermacentor)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Trombiculid mite larva (Chigger — Leptotrombidium deliense)",
+    "explanation": "Vector matching for Rickettsial and related infections is high-yield for FMGE: Scrub typhus (Orientia tsutsugamushi) → Trombiculid mite larva (Chigger); Epidemic typhus (R. prowazekii) & Trench fever (B. quintana) → Body louse; Endemic/Murine typhus (R. typhi) → Rat flea; Rocky Mountain Spotted Fever & Indian Tick Typhus (R. rickettsii, R. conorii) → Hard tick; Rickettsialpox (R. akari) → Gamasid mite."
+  },
+  {
+    "id": "microbiology-pyq-75",
+    "subject": "Microbiology PYQ",
+    "topic": "Corynebacterium diphtheriae Toxin",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "What is the molecular mechanism of action of Diphtheria exotoxin (encoded by the tox gene of beta-corynephage)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Activation of adenylate cyclase increasing cAMP"
+      },
+      {
+        "id": "b",
+        "text": "Inhibition of presynaptic GABA and glycine release"
+      },
+      {
+        "id": "c",
+        "text": "Inhibition of presynaptic acetylcholine release"
+      },
+      {
+        "id": "d",
+        "text": "ADP-ribosylation of Elongation Factor-2 (EF-2) leading to irreversible inhibition of eukaryotic protein synthesis"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "ADP-ribosylation of Elongation Factor-2 (EF-2) leading to irreversible inhibition of eukaryotic protein synthesis",
+    "explanation": "Diphtheria toxin (from Corynebacterium diphtheriae) and Pseudomonas aeruginosa Exotoxin A share the exact same intracellular mechanism: both catalyze the NAD+-dependent ADP-ribosylation of diphthamide on eukaryotic Elongation Factor-2 (EF-2), irreversibly halting polypeptide chain elongation and causing cell death (leading to the pharyngeal pseudomembrane, myocarditis, and demyelinating polyneuropathy)."
+  },
+  {
+    "id": "microbiology-pyq-76",
+    "subject": "Microbiology PYQ",
+    "topic": "Vibrio cholerae Culture Media",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with acute watery diarrhea. Hanging-drop microscopy of the stool demonstrates 'darting' (shooting-star) motility that ceases upon adding specific antiserum. Which selective agar medium is used to isolate this organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "TCBS agar (Thiosulfate-Citrate-Bile Salts-Sucrose agar)"
+      },
+      {
+        "id": "b",
+        "text": "Bordet-Gengou agar"
+      },
+      {
+        "id": "c",
+        "text": "Regan-Lowe medium"
+      },
+      {
+        "id": "d",
+        "text": "Thayer-Martin medium"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "TCBS agar (Thiosulfate-Citrate-Bile Salts-Sucrose agar)",
+    "explanation": "Vibrio cholerae is a comma-shaped Gram-negative rod with a single polar flagellum producing 'darting' or 'shooting-star' motility. Its selective plating medium is TCBS (Thiosulfate-Citrate-Bile Salts-Sucrose) agar (pH 8.6), on which V. cholerae ferments sucrose to form flat golden-yellow colonies (whereas non-sucrose-fermenting Vibrio parahaemolyticus forms green colonies). Alkaline Peptone Water (APW) is used as enrichment broth, and Venkatraman-Ramakrishnan (VR) or Cary-Blair medium is used for transport."
+  },
+  {
+    "id": "microbiology-pyq-77",
+    "subject": "Microbiology PYQ",
+    "topic": "Dermatophytes (Epidermophyton floccosum)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Lactophenol Cotton Blue (LPCB) mount of a dermatophyte culture grown from a patient with tinea cruris and tinea unguium shows smooth, thin-walled, club-shaped (clavate) macroconidia (1–5 cells) arranged in banana-like clusters, with complete ABSENCE of microconidia. Identify the dermatophyte:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trichophyton rubrum"
+      },
+      {
+        "id": "b",
+        "text": "Epidermophyton floccosum"
+      },
+      {
+        "id": "c",
+        "text": "Microsporum canis"
+      },
+      {
+        "id": "d",
+        "text": "Trichosporon beigelii"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Epidermophyton floccosum",
+    "explanation": "Dermatophyte genera are differentiated by tissue tropism and LPCB conidial morphology: (1) Epidermophyton floccosum infects skin and nails (NEVER hair) and shows club-shaped macroconidia in clusters of 2–4 with NO microconidia; (2) Microsporum infects hair and skin (NEVER nails) and shows numerous thick-walled, rough, spindle-shaped (fusiform) multicellular macroconidia with sparse microconidia; (3) Trichophyton infects hair, skin, and nails and shows abundant microconidia with sparse pencil-shaped/cylindrical macroconidia."
+  },
+  {
+    "id": "microbiology-pyq-78",
+    "subject": "Microbiology PYQ",
+    "topic": "Mpox (Monkeypox) Diagnosis",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with fever, prominent painful cervical/inguinal lymphadenopathy, and deep-seated umbilicated vesiculopustular skin lesions all in the same stage of evolution. What is the diagnostic test of choice to confirm Mpox (Monkeypox) virus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum IgM ELISA alone"
+      },
+      {
+        "id": "b",
+        "text": "Polymerase Chain Reaction (PCR) from skin lesion roof/exudate swab"
+      },
+      {
+        "id": "c",
+        "text": "Hemagglutination inhibition test"
+      },
+      {
+        "id": "d",
+        "text": "Tzanck smear"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Polymerase Chain Reaction (PCR) from skin lesion roof/exudate swab",
+    "explanation": "Mpox (Monkeypox virus, an Orthopoxvirus) is clinically distinguished from Varicella (chickenpox) by prominent lymphadenopathy and synchronous monomorphic centrifugal lesions. Because Orthopoxviruses exhibit extensive serological cross-reactivity, WHO guidelines specify Real-Time PCR on lesion swab/crust material as the definitive diagnostic test of choice."
+  },
+  {
+    "id": "microbiology-pyq-79",
+    "subject": "Microbiology PYQ",
+    "topic": "Entamoeba histolytica Cyst Morphology",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Stool iodine wet-mount examination of a patient with flask-shaped colonic ulcers and dysentery reveals spherical cysts (10–20 µm) containing 4 nuclei with central karyosomes and cigar-shaped chromatoid bodies with rounded ends. What is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Entamoeba histolytica"
+      },
+      {
+        "id": "b",
+        "text": "Entamoeba coli"
+      },
+      {
+        "id": "c",
+        "text": "Giardia lamblia"
+      },
+      {
+        "id": "d",
+        "text": "Balantidium coli"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Entamoeba histolytica",
+    "explanation": "The infective stage of Entamoeba histolytica is the mature quadrinucleate (4-nucleated) spherical cyst (whereas commensal Entamoeba coli has an 8-nucleated cyst with splintered chromatoid bodies, and Giardia lamblia has an oval quadrinucleate cyst). Active invasive E. histolytica trophozoites demonstrate finger-like pseudopodia and ingested RBCs (erythrophagocytosis)."
+  },
+  {
+    "id": "microbiology-pyq-80",
+    "subject": "Microbiology PYQ",
+    "topic": "Paramyxoviruses (Nipah Virus)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 14-year-old boy from Kerala presents with acute high-grade fever, headache, dizziness, myoclonus, and rapidly progressive fatal encephalitis after consuming raw date-palm sap / fruit partially eaten by fruit bats (Pteropus). Which virus is responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dengue virus"
+      },
+      {
+        "id": "b",
+        "text": "Nipah virus"
+      },
+      {
+        "id": "c",
+        "text": "Kyasanur Forest Disease (KFD) virus"
+      },
+      {
+        "id": "d",
+        "text": "Chikungunya virus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Nipah virus",
+    "explanation": "Nipah virus (a Biosafety Level-4 Henipavirus in the family Paramyxoviridae) is a zoonotic RNA virus whose natural reservoir is the fruit bat (flying fox, Pteropus genus). Outbreaks in Kerala and West Bengal have been linked to consumption of fruit or raw date-palm sap contaminated with bat saliva/urine, followed by person-to-person droplet transmission causing fulminant encephalitis and ARDS."
+  },
+  {
+    "id": "microbiology-pyq-81",
+    "subject": "Microbiology PYQ",
+    "topic": "Cryptococcus neoformans",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 45-year-old HIV-positive patient presents with subacute headache, confusion, fever, and neck stiffness. Lumbar puncture reveals markedly elevated CSF opening pressure, lymphocytic pleocytosis, and round budding yeast cells surrounded by a wide clear refractile halo on India ink / Nigrosin negative staining. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute bacterial meningitis"
+      },
+      {
+        "id": "b",
+        "text": "Herpes simplex viral encephalitis"
+      },
+      {
+        "id": "c",
+        "text": "Cryptococcal meningitis (Cryptococcus neoformans)"
+      },
+      {
+        "id": "d",
+        "text": "Tuberculous meningitis"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Cryptococcal meningitis (Cryptococcus neoformans)",
+    "explanation": "Cryptococcus neoformans is an encapsulated true yeast (the only pathogenic fungus with a polysaccharide capsule composed of glucuronoxylomannan, stained red by Mayer's mucicarmine and demonstrated as a clear halo on India ink negative stain). It is acquired by inhaling dried pigeon droppings and causes subacute meningoencephalitis in HIV patients (CD4 <100/µL). Cryptococcal Antigen (CrAg) latex agglutination/lateral flow assay in CSF/serum is >99% sensitive."
+  },
+  {
+    "id": "microbiology-pyq-82",
+    "subject": "Microbiology PYQ",
+    "topic": "Leishmania donovani (Kala-azar in India)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "What is the primary natural reservoir of Visceral Leishmaniasis (Kala-azar, caused by Leishmania donovani and transmitted by Phlebotomus argentipes) in India?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Humans (Anthroponotic)"
+      },
+      {
+        "id": "b",
+        "text": "Foxes"
+      },
+      {
+        "id": "c",
+        "text": "Dogs"
+      },
+      {
+        "id": "d",
+        "text": "Rodents"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Humans (Anthroponotic)",
+    "explanation": "Uniquely, Indian Kala-azar (Leishmania donovani transmitted by the sandfly Phlebotomus argentipes) is strictly ANTHROPONOTIC—humans (especially patients with Post-Kala-azar Dermal Leishmaniasis, PKDL) are the ONLY reservoir in India. By contrast, Mediterranean/Chinese/New World visceral leishmaniasis (L. infantum / L. chagasi) is zoonotic with dogs and foxes as reservoirs. Single-dose Liposomal Amphotericin B (10 mg/kg) is the drug of choice in India."
+  },
+  {
+    "id": "microbiology-pyq-83",
+    "subject": "Microbiology PYQ",
+    "topic": "Cestodes (Echinococcus granulosus)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 40-year-old sheep farmer with pet dogs presents with right upper quadrant pain and hepatomegaly. Abdominal ultrasound and CT reveal a large well-defined cystic liver lesion containing multiple internal septations and daughter cysts ('spoke-wheel' / 'water-lily' sign). What is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Echinococcus granulosus (Hydatid cyst)"
+      },
+      {
+        "id": "b",
+        "text": "Taenia solium"
+      },
+      {
+        "id": "c",
+        "text": "Fasciola hepatica"
+      },
+      {
+        "id": "d",
+        "text": "Entamoeba histolytica"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Echinococcus granulosus (Hydatid cyst)",
+    "explanation": "Hydatid cyst disease (Cystic Echinococcosis) is caused by the larval stage of Echinococcus granulosus (dog tapeworm), where the Dog is the definitive host and Sheep (or accidental Human) is the intermediate host after ingesting embryonated eggs from dog feces. The cyst consists of an outer pericyst, middle acellular laminated ectocyst, and inner germinal endocyst producing brood capsules and 'hydatid sand' (protoscoleces). Management is Albendazole + PAIR (Puncture, Aspiration, Injection of scolicidal hypertonic saline/cetrimide, Re-aspiration)."
+  },
+  {
+    "id": "microbiology-pyq-84",
+    "subject": "Microbiology PYQ",
+    "topic": "Candida Vulvovaginitis",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 28-year-old female presents with intense vulvar pruritus, dysuria, and thick, odorless 'curdy-white' (cottage-cheese-like) vaginal discharge with a normal vaginal pH (<4.5). Gram stain and KOH wet mount demonstrate oval budding yeast cells and pseudohyphae. Identify the causative organism:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Candida albicans"
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas vaginalis"
+      },
+      {
+        "id": "c",
+        "text": "Gardnerella vaginalis"
+      },
+      {
+        "id": "d",
+        "text": "Chlamydia trachomatis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Candida albicans",
+    "explanation": "Vulvovaginal candidiasis presents with intense pruritus, thick curdy-white cottage-cheese discharge, normal acidic vaginal pH (4.0–4.5), and Gram-positive budding yeasts with pseudohyphae. Candida albicans confirms positivity via the Reynolds-Braude phenomenon (germ tube formation within 2 hours in human serum at 37°C) and chlamydospore formation on Cornmeal agar. Treatment is oral single-dose Fluconazole 150 mg or topical azoles."
+  },
+  {
+    "id": "microbiology-pyq-85",
+    "subject": "Microbiology PYQ",
+    "topic": "Mycobacterium tuberculosis (CBNAAT / GeneXpert)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient suspected of pulmonary tuberculosis undergoes sputum testing via CBNAAT (Cartridge-Based Nucleic Acid Amplification Test / Xpert MTB/RIF). What does CBNAAT simultaneously detect within 2 hours?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mycobacterium tuberculosis complex DNA only"
+      },
+      {
+        "id": "b",
+        "text": "Mycobacterium tuberculosis DNA and Rifampicin resistance (rpoB gene mutations)"
+      },
+      {
+        "id": "c",
+        "text": "Mycobacterium tuberculosis DNA and Isoniazid resistance (katG / inhA genes)"
+      },
+      {
+        "id": "d",
+        "text": "Mycobacterium tuberculosis DNA and Pyrazinamide resistance (pncA gene)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Mycobacterium tuberculosis DNA and Rifampicin resistance (rpoB gene mutations)",
+    "explanation": "CBNAAT (Xpert MTB/RIF) is a fully automated, cartridge-based semi-nested real-time PCR assay endorsed by NTEP/WHO. Within 2 hours, it detects Mycobacterium tuberculosis complex DNA AND simultaneously screens for mutations in the 81-bp Rifampicin Resistance-Determining Region (RRDR) of the rpoB gene (which encodes the beta-subunit of bacterial RNA polymerase). Line Probe Assay (LPA) detects both Rifampicin (rpoB) and Isoniazid (katG, inhA) resistance."
+  },
+  {
+    "id": "microbiology-pyq-86",
+    "subject": "Microbiology PYQ",
+    "topic": "Streptococcus viridans (Subacute Endocarditis)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient with pre-existing rheumatic mitral valve disease undergoes an unprophylaxed dental extraction and 3 weeks later develops low-grade fever, malaise, Roth spots, and cardiac murmur. Blood culture grows catalase-negative, alpha-hemolytic Gram-positive cocci in chains that are optochin-resistant and bile-insoluble. What is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Viridans group streptococci (e.g., Streptococcus mutans / S. sanguinis)"
+      },
+      {
+        "id": "b",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "c",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "d",
+        "text": "Staphylococcus aureus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Viridans group streptococci (e.g., Streptococcus mutans / S. sanguinis)",
+    "explanation": "Viridans streptococci (S. mutans, S. sanguinis, S. mitis) are normal oral flora that synthesize extracellular dextrans (glucans) from sucrose, enabling them to adhere to fibrin-platelet aggregates on previously damaged/rheumatic heart valves after dental manipulation, causing Subacute Bacterial Endocarditis (SBE). They are alpha-hemolytic on blood agar and distinguished from S. pneumoniae by being Optochin-resistant, Bile-insoluble, and non-capsulated."
+  },
+  {
+    "id": "microbiology-pyq-87",
+    "subject": "Microbiology PYQ",
+    "topic": "Sterilization Indicators (Ethylene Oxide)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which bacterial spore is used as the biological control indicator to validate the sterilization efficacy of an Ethylene Oxide (ETO) gas sterilizer used for heat-sensitive heart-lung machines, sutures, and catheters?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bacillus atrophaeus (Bacillus globigii / Bacillus subtilis var. niger)"
+      },
+      {
+        "id": "b",
+        "text": "Geobacillus stearothermophilus"
+      },
+      {
+        "id": "c",
+        "text": "Clostridium botulinum"
+      },
+      {
+        "id": "d",
+        "text": "Brevundimonas diminuta"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Bacillus atrophaeus (Bacillus globigii / Bacillus subtilis var. niger)",
+    "explanation": "Ethylene Oxide (ETO) is an alkylating cold-sterilization gas used for heat-labile medical equipment. Its biological indicator is spores of Bacillus atrophaeus (also referred to as Bacillus globigii or B. subtilis var. niger), which is also used for Dry Heat (Hot Air Oven)."
+  },
+  {
+    "id": "microbiology-pyq-88",
+    "subject": "Microbiology PYQ",
+    "topic": "Immunohematology (Bombay Blood Group)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient is diagnosed with the rare Bombay blood group (Oh phenotype, hh genotype), which lacks the H antigen (fucosyltransferase deficiency) on RBCs and possesses preformed natural anti-A, anti-B, and potent anti-H antibodies in serum. If this patient requires a packed RBC transfusion, blood from which donor group can be safely transfused?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Blood group A"
+      },
+      {
+        "id": "b",
+        "text": "Blood group B"
+      },
+      {
+        "id": "c",
+        "text": "Blood group O"
+      },
+      {
+        "id": "d",
+        "text": "Bombay blood group (Oh) donor only (or autologous blood)"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Bombay blood group (Oh) donor only (or autologous blood)",
+    "explanation": "Normal Group O RBCs contain the highest concentration of unmodified H antigen on their surface. Patients with the Bombay phenotype (hh genotype) lack H antigen on their RBCs and carry potent complement-fixing IgM/IgG anti-H antibodies in their plasma. Therefore, transfusing standard Group O blood into a Bombay blood group patient triggers severe acute intravascular hemolytic transfusion reaction; they can ONLY receive blood from another Bombay (Oh) donor."
+  },
+  {
+    "id": "microbiology-pyq-89",
+    "subject": "Microbiology PYQ",
+    "topic": "Vibrio cholerae Receptor",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which specific cell-surface receptor on human small intestinal enterocytes binds the B-subunit of Cholera toxin to facilitate toxin entry?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GM1 ganglioside receptor"
+      },
+      {
+        "id": "b",
+        "text": "GM2 ganglioside receptor"
+      },
+      {
+        "id": "c",
+        "text": "Gb3 (Globotriaosylceramide) receptor"
+      },
+      {
+        "id": "d",
+        "text": "ICAM-1 receptor"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "GM1 ganglioside receptor",
+    "explanation": "The B-pentamer of Vibrio cholerae toxin (and ETEC heat-labile toxin LT) binds specifically to monosialoganglioside GM1 receptors on the brush border of jejunal and ileal enterocytes, allowing endocytosis and translocation of the catalytic A1 subunit."
+  },
+  {
+    "id": "microbiology-pyq-90",
+    "subject": "Microbiology PYQ",
+    "topic": "Flagellates (Giardia lamblia)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A child presents with chronic foul-smelling, greasy, steatorrheic malabsorptive diarrhea without blood. Saline wet mount of duodenal aspirate/stool reveals tear-drop / pear-shaped trophozoites with two sucking discs, two nuclei ('old man with eyeglasses' appearance), 4 pairs of flagella, and 'falling-leaf' motility. Identify the parasite:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giardia lamblia (Giardia duodenalis)"
+      },
+      {
+        "id": "b",
+        "text": "Trichomonas vaginalis"
+      },
+      {
+        "id": "c",
+        "text": "Cystoisospora belli"
+      },
+      {
+        "id": "d",
+        "text": "Balantidium coli"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Giardia lamblia (Giardia duodenalis)",
+    "explanation": "Giardia lamblia colonizes the duodenum and upper jejunum, adhering via its ventral sucking disc and causing villous blunting and fat malabsorption (steatorrhea). Its pyriform trophozoite is bilaterally symmetrical with 2 nuclei, 2 axostyles, 4 pairs of flagella, and characteristic 'falling-leaf' motility (detected via stool wet mount or the Entero-Test duodenal string test). Metronidazole or Tinidazole is the treatment of choice."
+  },
+  {
+    "id": "microbiology-pyq-91",
+    "subject": "Microbiology PYQ",
+    "topic": "Dermatophytes (Trichophyton rubrum)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Fungal culture of skin scrapings on SDA shows velvety white colonies with a characteristic deep wine-red pigment on the reverse side. LPCB mount reveals tear-drop microconidia arranged along hyphae ('birds on a fence') and sparse thin, smooth pencil-shaped macroconidia. What is the organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trichophyton rubrum"
+      },
+      {
+        "id": "b",
+        "text": "Microsporum audouinii"
+      },
+      {
+        "id": "c",
+        "text": "Epidermophyton floccosum"
+      },
+      {
+        "id": "d",
+        "text": "Aspergillus niger"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Trichophyton rubrum",
+    "explanation": "Trichophyton rubrum is the most common cause of dermatophytosis (tinea corporis, tinea cruris, tinea pedis, onychomycosis) worldwide. Its diagnostic hallmarks are wine-red reverse pigment on SDA, abundant tear-drop microconidia, sparse cylindrical 'pencil-shaped' macroconidia, and a negative hair perforation test and negative urease test (differentiating it from T. mentagrophytes, which is urease-positive and hair-perforation-positive)."
+  },
+  {
+    "id": "microbiology-pyq-92",
+    "subject": "Microbiology PYQ",
+    "topic": "Vibrio parahaemolyticus (Kanagawa Phenomenon)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient develops acute abdominal cramps and watery/bloody diarrhea 12 hours after consuming raw oysters and undercooked sea crab. The isolated halophilic bacterium forms green colonies on TCBS agar and demonstrates beta-hemolysis on high-salt human blood agar (Wagatsuma agar), known as the 'Kanagawa phenomenon'. Identify the organism:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vibrio cholerae O139"
+      },
+      {
+        "id": "b",
+        "text": "Vibrio parahaemolyticus"
+      },
+      {
+        "id": "c",
+        "text": "Vibrio vulnificus"
+      },
+      {
+        "id": "d",
+        "text": "Aeromonas hydrophila"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Vibrio parahaemolyticus",
+    "explanation": "Vibrio parahaemolyticus is a halophilic (salt-loving) marine vibrio that causes acute seafood/oyster-associated gastroenteritis. It does not ferment sucrose (producing green colonies on TCBS agar). Pathogenic clinical strains produce a thermostable direct hemolysin (TDH) that lyses human RBCs on high-salt mannitol medium (Wagatsuma agar)—termed the positive Kanagawa phenomenon."
+  },
+  {
+    "id": "microbiology-pyq-93",
+    "subject": "Microbiology PYQ",
+    "topic": "Streptococcus agalactiae (Group B Streptococcus)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 3-day-old neonate is admitted with sepsis and meningitis. CSF culture yields beta-hemolytic, catalase-negative Gram-positive cocci in chains that are Bacitracin-resistant, hippurate-hydrolysis positive, and show arrow-head enhanced hemolysis when streaked perpendicular to Staphylococcus aureus (CAMP test positive). Identify the organism:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Streptococcus agalactiae (Group B Streptococcus)"
+      },
+      {
+        "id": "b",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "c",
+        "text": "Listeria monocytogenes"
+      },
+      {
+        "id": "d",
+        "text": "Streptococcus pyogenes (Group A Streptococcus)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Streptococcus agalactiae (Group B Streptococcus)",
+    "explanation": "Streptococcus agalactiae (Group B Streptococcus, GBS) colonizes the maternal birth canal and is the leading cause of neonatal meningitis and sepsis. Unlike S. pyogenes (Group A, Bacitracin-sensitive, PYR-positive), S. agalactiae is Bacitracin-resistant, hydrolyzes sodium hippurate, and produces the CAMP factor (a diffusible protein that acts synergistically with S. aureus beta-lysin sphingomyelinase to create an 'arrow-head' zone of enhanced beta-hemolysis on sheep blood agar)."
+  },
+  {
+    "id": "microbiology-pyq-94",
+    "subject": "Microbiology PYQ",
+    "topic": "Rickettsia prowazekii (Weil-Felix OX-19)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient living in overcrowded, louse-infested conditions presents with high fever and a centrifugal maculopapular rash sparing the palms, soles, and face. The Weil-Felix test is strongly positive with a high OX-19 titer and negative OX-K titer. Which organism is responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rickettsia prowazekii"
+      },
+      {
+        "id": "b",
+        "text": "Orientia tsutsugamushi"
+      },
+      {
+        "id": "c",
+        "text": "Bartonella henselae"
+      },
+      {
+        "id": "d",
+        "text": "Mycoplasma pneumoniae"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Rickettsia prowazekii",
+    "explanation": "Epidemic typhus is caused by Rickettsia prowazekii (transmitted by the human body louse Pediculus humanus corporis via rubbing infectious louse feces into the bite wound; reactivation years later causes Brill-Zinsser disease). On the Weil-Felix test, R. prowazekii (and R. typhi) shows strong isolated agglutination with Proteus vulgaris OX-19 (++++), low/negative OX-2, and negative OX-K."
+  },
+  {
+    "id": "microbiology-pyq-95",
+    "subject": "Microbiology PYQ",
+    "topic": "Bioterrorism Agents",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "According to the CDC classification of bioterrorism agents, Bacillus anthracis (Anthrax) and Yersinia pestis (Plague) belong to which category?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Category A (Highest priority)"
+      },
+      {
+        "id": "b",
+        "text": "Category B (Second highest priority)"
+      },
+      {
+        "id": "c",
+        "text": "Category C (Emerging pathogens)"
+      },
+      {
+        "id": "d",
+        "text": "Category D"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Category A (Highest priority)",
+    "explanation": "Category A bioterrorism agents are the highest-priority pathogens because they are easily disseminated or transmitted person-to-person, result in high mortality rates, and cause public panic. The 6 Category A agents are: Bacillus anthracis (Anthrax), Yersinia pestis (Plague), Clostridium botulinum toxin (Botulism), Francisella tularensis (Tularemia), Variola major (Smallpox), and Viral Hemorrhagic Fevers (Filoviruses like Ebola/Marburg and Arenaviruses like Lassa). Category B includes Burkholderia mallei/pseudomallei, Brucella, Coxiella burnetii, and Rickettsia prowazekii; Category C includes Nipah virus and Hantavirus."
+  },
+  {
+    "id": "microbiology-pyq-96",
+    "subject": "Microbiology PYQ",
+    "topic": "Coccidian Parasites Staining",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An HIV-positive patient with a low CD4 count presents with chronic profuse watery diarrhea. Which staining technique is used on stool smears to identify the red/pink oocysts of Cryptosporidium parvum, Cystoisospora belli, and Cyclospora cayetanensis against a blue background?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Modified Ziehl-Neelsen (Kinyoun / Cold acid-fast) staining using 1% H2SO4 decolorizer"
+      },
+      {
+        "id": "b",
+        "text": "Lugol's iodine wet mount"
+      },
+      {
+        "id": "c",
+        "text": "Albert's stain"
+      },
+      {
+        "id": "d",
+        "text": "Sabouraud dextrose agar"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Modified Ziehl-Neelsen (Kinyoun / Cold acid-fast) staining using 1% H2SO4 decolorizer",
+    "explanation": "Intestinal coccidian protozoan oocysts (Cryptosporidium, Cyclospora, and Cystoisospora) are acid-fast and stain bright pink-red against a methylene-blue background using Modified Ziehl-Neelsen (or Kinyoun cold acid-fast) staining decolorized with 0.5–1% sulfuric acid."
+  },
+  {
+    "id": "microbiology-pyq-97",
+    "subject": "Microbiology PYQ",
+    "topic": "Differential Culture Media (MacConkey Agar)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which selective and differential culture medium containing peptone, lactose, bile salts, and neutral red pH indicator is used to differentiate Lactose Fermenters (pink colonies) from Non-Lactose Fermenters (colorless/pale colonies)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bile salt agar"
+      },
+      {
+        "id": "b",
+        "text": "Thayer-Martin agar"
+      },
+      {
+        "id": "c",
+        "text": "Sabouraud dextrose agar"
+      },
+      {
+        "id": "d",
+        "text": "MacConkey agar"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "MacConkey agar",
+    "explanation": "MacConkey agar (mnemonic: PLT-N — Peptone, Lactose, Taurocholate/bile salts, Neutral red indicator) is both selective (bile salts inhibit Gram-positive bacteria) and differential: Lactose Fermenters (E. coli, Klebsiella, Enterobacter, Citrobacter — late LF: Shigella sonnei, Serratia, Vibrio cholerae) produce acid from lactose, turning the neutral red indicator pink/red, whereas Non-Lactose Fermenters (Salmonella, Shigella, Proteus, Pseudomonas, Yersinia) form colorless/pale colonies."
+  },
+  {
+    "id": "microbiology-pyq-98",
+    "subject": "Microbiology PYQ",
+    "topic": "Treponema pallidum (Primary Syphilis)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A long-distance truck driver presents with a single painless, indurated, clean-based genital ulcer (hard chancre) and painless rubbery bilateral inguinal lymphadenopathy 3 weeks after unprotected sexual intercourse. Which is the most specific direct microscopic investigation of exudate from the lesion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dark-field (dark-ground) microscopy"
+      },
+      {
+        "id": "b",
+        "text": "HSV-2 IgG antibody serology"
+      },
+      {
+        "id": "c",
+        "text": "Albert's stain"
+      },
+      {
+        "id": "d",
+        "text": "Ziehl-Neelsen acid-fast stain"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Dark-field (dark-ground) microscopy",
+    "explanation": "Primary syphilis (caused by Treponema pallidum) presents with a single painless indurated 'hard chancre' and painless shotty regional lymphadenopathy. Because T. pallidum is extremely thin (~0.1–0.2 µm, below the resolution of ordinary bright-field light microscopy) and cannot be Gram-stained, serous exudate from the primary chancre (before VDRL/RPR seroconversion) is examined directly via Dark-field microscopy (showing corkscrew-motile spirochetes with flexion-extension motility) or Direct Fluorescent Antibody (DFA-TP) staining."
+  },
+  {
+    "id": "microbiology-pyq-99",
+    "subject": "Microbiology PYQ",
+    "topic": "Acid-Fast Organisms",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following bacteria is an acid-fast organism due to high mycolic acid content in its cell wall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "b",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "c",
+        "text": "Mycobacterium avium-intracellulare (MAC)"
+      },
+      {
+        "id": "d",
+        "text": "Actinomyces israelii"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Mycobacterium avium-intracellulare (MAC)",
+    "explanation": "Acid-fastness is due to long-chain mycolic acids in the cell wall. Mycobacterium tuberculosis and Mycobacterium avium complex (MAC) are strongly acid-fast (resisting 20–25% H2SO4 or 3% acid-alcohol). Remember the important contrast: Nocardia species are partially acid-fast (1% H2SO4), whereas Actinomyces israelii (which causes cervicofacial 'lumpy jaw' with yellow sulfur granules) is a strict anaerobe and is NON-acid-fast."
+  },
+  {
+    "id": "microbiology-pyq-100",
+    "subject": "Microbiology PYQ",
+    "topic": "Immunoglobulin Properties (Serum Concentration)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which class of immunoglobulin is present in the highest concentration (75–80% of total immunoglobulins, ~1000–1200 mg/dL) in normal human serum and is the only antibody that crosses the human placenta?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IgG"
+      },
+      {
+        "id": "b",
+        "text": "IgM"
+      },
+      {
+        "id": "c",
+        "text": "IgA"
+      },
+      {
+        "id": "d",
+        "text": "IgE"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "IgG",
+    "explanation": "Serum concentration of human immunoglobulins follows the mnemonic 'GAMED': IgG (~75–80%, longest half-life of 21–23 days, crosses placenta via FcRn—except subclass IgG2 which crosses poorly) > IgA (~10–15% in serum, most abundant in mucosal secretions as dimeric secretory IgA) > IgM (~5–10%) > IgD (~0.2%) > IgE (~0.002%, lowest concentration, shortest half-life of 2–3 days, heat-labile homocytotropic antibody)."
+  },
+  {
+    "id": "microbiology-pyq-101",
+    "subject": "Microbiology PYQ",
+    "topic": "Sterilization (Hydrogen Peroxide Gas Plasma)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Low-temperature gas plasma sterilization (STERRAD system), used for moisture- and heat-sensitive surgical instruments such as arthroscopes and ureteroscopes, utilizes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ethylene oxide gas"
+      },
+      {
+        "id": "b",
+        "text": "Gamma irradiation"
+      },
+      {
+        "id": "c",
+        "text": "Vaporized Hydrogen Peroxide (H2O2)"
+      },
+      {
+        "id": "d",
+        "text": "Ultraviolet-C rays"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Vaporized Hydrogen Peroxide (H2O2)",
+    "explanation": "Gas plasma sterilization (STERRAD) vaporizes 58% Hydrogen Peroxide (H2O2) in a vacuum chamber and applies radiofrequency energy to generate reactive free-radical plasma at low temperature (37–50°C) in ~45–75 minutes, breaking down into non-toxic water and oxygen (note: cannot be used for cellulose/linen or long narrow dead-end lumens; biological indicator: Geobacillus stearothermophilus)."
+  },
+  {
+    "id": "microbiology-pyq-102",
+    "subject": "Microbiology PYQ",
+    "topic": "Salmonella Selective Media (Wilson & Blair)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which highly selective agar medium is used for the isolation of Salmonella Typhi from stool specimens, on which S. Typhi reduces sulfite to sulfide in the presence of glucose to form characteristic jet-black colonies with a surrounding metallic sheen?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PLET medium"
+      },
+      {
+        "id": "b",
+        "text": "BCYE (Buffered Charcoal Yeast Extract) medium"
+      },
+      {
+        "id": "c",
+        "text": "Wilson and Blair's Bismuth Sulphite medium"
+      },
+      {
+        "id": "d",
+        "text": "Stuart's medium"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Wilson and Blair's Bismuth Sulphite medium",
+    "explanation": "Wilson and Blair's Bismuth Sulphite Agar (BSA) is the most selective medium for Salmonella Typhi, producing jet-black colonies with a metallic rabbit-eye sheen due to H2S production reducing bismuth sulfite to black bismuth sulfide (S. Paratyphi A does not produce H2S and forms green colonies). PLET medium is used for Bacillus anthracis; BCYE agar is used for Legionella pneumophila."
+  },
+  {
+    "id": "microbiology-pyq-103",
+    "subject": "Microbiology PYQ",
+    "topic": "Trematodes (Schistosoma Skin Penetration)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following parasites infects humans by direct active penetration of intact skin via free-swimming fork-tailed cercariae in fresh water?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Schistosoma mansoni (and S. haematobium, S. japonicum)"
+      },
+      {
+        "id": "b",
+        "text": "Dracunculus medinensis"
+      },
+      {
+        "id": "c",
+        "text": "Wuchereria bancrofti"
+      },
+      {
+        "id": "d",
+        "text": "Onchocerca volvulus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Schistosoma mansoni (and S. haematobium, S. japonicum)",
+    "explanation": "Schistosoma species (blood flukes: S. haematobium with terminal-spined egg causing hematuria/squamous cell bladder cancer; S. mansoni with lateral-spined egg; S. japonicum with rudimentary lateral knob) release free-swimming fork-tailed (furcocercous) cercariae from freshwater snails that directly penetrate intact human skin (causing 'swimmer's itch'). Other parasites that penetrate intact skin as L3 filariform larvae are Hookworms (Ancylostoma, Necator) and Strongyloides stercoralis."
+  },
+  {
+    "id": "microbiology-pyq-104",
+    "subject": "Microbiology PYQ",
+    "topic": "Treponema pallidum (Secondary Syphilis)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 45-year-old man with multiple sexual partners presents with a generalized, symmetrical, non-pruritic maculopapular rash involving the palms and soles, generalized painless lymphadenopathy (including epitrochlear nodes), and flat moist perianal plaques (condylomata lata). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Guttate psoriasis"
+      },
+      {
+        "id": "b",
+        "text": "Secondary syphilis"
+      },
+      {
+        "id": "c",
+        "text": "Meningococcemia"
+      },
+      {
+        "id": "d",
+        "text": "Stevens-Johnson syndrome"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Secondary syphilis",
+    "explanation": "Secondary syphilis develops 4–8 weeks after the primary chancre due to hematogenous dissemination of Treponema pallidum. Its classic clinical tetrad includes: (1) Non-pruritic coppery maculopapular rash involving the palms and soles; (2) Condylomata lata (broad-based, flat, moist, highly infectious papules in intertriginous areas); (3) Mucous patches ('snail-track' oral ulcers); and (4) Generalized painless lymphadenopathy (especially epitrochlear nodes). Serology (VDRL/RPR and TPHA/FTA-ABS) is 100% reactive in secondary syphilis (though extremely high titers can cause a false-negative VDRL due to the prozone phenomenon unless serum is diluted)."
+  },
+  {
+    "id": "microbiology-pyq-105",
+    "subject": "Microbiology PYQ",
+    "topic": "Viral Hepatitis (Feco-Oral Transmission)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following hepatitis viruses is a non-enveloped RNA virus transmitted primarily via the feco-oral route that causes self-limiting acute hepatitis without progressing to chronic liver disease?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hepatitis A virus (HAV)"
+      },
+      {
+        "id": "b",
+        "text": "Hepatitis B virus (HBV)"
+      },
+      {
+        "id": "c",
+        "text": "Hepatitis C virus (HCV)"
+      },
+      {
+        "id": "d",
+        "text": "Hepatitis D virus (HDV)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Hepatitis A virus (HAV)",
+    "explanation": "The two enterically (feco-orally) transmitted hepatitis viruses are Hepatitis A virus (HAV — Picornavirus, Enterovirus 72) and Hepatitis E virus (HEV — Hepevirus / Calicivirus-like). Both are non-enveloped ssRNA viruses that cause acute self-limiting hepatitis and generally do not cause chronic carrier states (remember the mnemonic: 'Vowels A and E hit the Bowels'). HBV, HCV, and HDV are parenterally/sexually/perinatally transmitted and cause chronic hepatitis."
+  },
+  {
+    "id": "microbiology-pyq-106",
+    "subject": "Microbiology PYQ",
+    "topic": "Legionella pneumophila (Pontiac Fever & Legionnaires' Disease)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 70-year-old chronic smoker staying at a centrally air-conditioned hotel presents with high fever with relative bradycardia, dry cough progressing to patchy bilateral pneumonia, confusion, watery diarrhea, hyponatremia (serum Na+ 126 mEq/L), and deranged transaminases. Sputum shows many neutrophils but no organisms on standard Gram stain. Identify the causative organism:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "b",
+        "text": "Legionella pneumophila"
+      },
+      {
+        "id": "c",
+        "text": "Pneumocystis jirovecii"
+      },
+      {
+        "id": "d",
+        "text": "Klebsiella pneumoniae"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Legionella pneumophila",
+    "explanation": "Legionnaires' disease (caused by Legionella pneumophila, transmitted via aerosols from air-conditioning cooling towers, humidifiers, and showers—NO person-to-person transmission) presents with the classic clinical triad of Atypical Pneumonia + GI symptoms (watery diarrhea) + Hyponatremia (SIADH, Na+ <130 mEq/L) and neurological confusion. It stains poorly on Gram stain (visualized with Dieterle silver stain), grows on Buffered Charcoal Yeast Extract (BCYE) agar supplemented with L-cysteine and iron, and is rapidly diagnosed via the Urinary Legionella Antigen test (for serogroup 1). Treatment of choice is a Macrolide (Azithromycin) or Respiratory Fluoroquinolone (Levofloxacin)."
+  },
+  {
+    "id": "microbiology-pyq-107",
+    "subject": "Microbiology PYQ",
+    "topic": "Bartonella henselae (Cat-Scratch Disease)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with low-grade fever and an erythematous papule/pustule on the dorsum of the hand, followed 2 weeks later by tender regional axillary lymphadenopathy. Lymph node biopsy demonstrates stellate necrotizing granulomas and pleomorphic bacilli on Warthin-Starry silver stain. Which exposure history is most relevant?",
+    "options": [
+      {
+        "id": "a",
+        "text": "History of rat bite"
+      },
+      {
+        "id": "b",
+        "text": "History of scratch or bite from a kitten/cat (Bartonella henselae)"
+      },
+      {
+        "id": "c",
+        "text": "Family history of tuberculosis"
+      },
+      {
+        "id": "d",
+        "text": "History of human body louse infestation"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "History of scratch or bite from a kitten/cat (Bartonella henselae)",
+    "explanation": "Cat-scratch disease is caused by Bartonella henselae, a fastidious Gram-negative bacillus visualised using Warthin-Starry silver impregnation stain. In immunocompetent patients, a kitten scratch produces a primary skin papule and regional lymphadenitis with stellate necrotizing granulomas (treated with Azithromycin). In immunocompromised HIV patients (CD4 <100/µL), B. henselae causes Bacillary Angiomatosis (vascular proliferative skin lesions mimicking Kaposi sarcoma, treated with Erythromycin or Doxycycline)."
+  },
+  {
+    "id": "microbiology-pyq-108",
+    "subject": "Microbiology PYQ",
+    "topic": "Flagellates (Trichomonas vaginalis)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A female patient presents with foul-smelling, frothy greenish-yellow vaginal discharge, intense vulvar pruritus, vaginal pH >4.5, and punctate mucosal hemorrhages on the ectocervix ('strawberry cervix' / colpitis macularis). Saline wet mount shows jerky/twitching motile pyriform organisms. Which statement about the causative organism is FALSE?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It exists in both cyst and trophozoite stages in its life cycle"
+      },
+      {
+        "id": "b",
+        "text": "It is an obligate sexually transmitted protozoan parasite requiring simultaneous partner treatment"
+      },
+      {
+        "id": "c",
+        "text": "Culture on Diamond's / Lash's / CPLM medium or NAAT is highly sensitive for diagnosis"
+      },
+      {
+        "id": "d",
+        "text": "The drug of choice for treatment is Metronidazole"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "It exists in both cyst and trophozoite stages in its life cycle",
+    "explanation": "Trichomonas vaginalis (a flagellated protozoan with 4 anterior flagella and an undulating membrane extending halfway down the body, exhibiting jerky/twitching motility) exists EXCLUSIVELY as a trophozoite—it has NO cyst stage in its life cycle! Because it lacks a hardy cyst stage, it cannot survive outside the human body and is transmitted directly via sexual intercourse (requiring simultaneous treatment of both sexual partners with Metronidazole or Tinidazole)."
+  },
+  {
+    "id": "microbiology-pyq-109",
+    "subject": "Microbiology PYQ",
+    "topic": "Sterilization (Hot Air Oven)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which sterilization method and holding time-temperature combination is recommended for sterilizing dry glassware (such as glass Petri dishes, all-glass syringes, flasks, and test tubes), liquid paraffin, and dusting powders?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Steam autoclave at 121°C for 30–60 minutes"
+      },
+      {
+        "id": "b",
+        "text": "Hot air oven (Dry heat) at 160°C for 120 minutes (2 hours)"
+      },
+      {
+        "id": "c",
+        "text": "Flash autoclave at 134°C for 3 minutes"
+      },
+      {
+        "id": "d",
+        "text": "Hot air oven at 121°C for 30 minutes"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Hot air oven (Dry heat) at 160°C for 120 minutes (2 hours)",
+    "explanation": "Dry glassware (Petri dishes, pipettes, flasks, all-glass syringes), sharp surgical instruments (ophthalmic scalpels), anhydrous oils/fats, liquid paraffin, and sulfonamide/dusting powders are impermeable to moist steam or corroded by moisture, so they are sterilized by Dry Heat in a Hot Air Oven (kills via oxidative damage) at a holding temperature of 160°C for 2 hours (120 minutes) or 170°C for 1 hour (60 minutes)."
+  },
+  {
+    "id": "microbiology-pyq-110",
+    "subject": "Microbiology PYQ",
+    "topic": "Orthomyxoviruses (Antigenic Drift vs Shift)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following statements accurately describes 'Antigenic Drift' in the Influenza virus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gradual sequential minor change in antigenic structure (HA/NA) due to point mutations, causing seasonal epidemics"
+      },
+      {
+        "id": "b",
+        "text": "Abrupt major change due to genetic reassortment of segmented RNA genomes, causing global pandemics"
+      },
+      {
+        "id": "c",
+        "text": "Occurs exclusively in Influenza A virus and never in Influenza B virus"
+      },
+      {
+        "id": "d",
+        "text": "Produces a completely novel subtype with zero cross-reactivity to prior antibodies"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Gradual sequential minor change in antigenic structure (HA/NA) due to point mutations, causing seasonal epidemics",
+    "explanation": "Influenza viruses (Orthomyxoviridae — 8 negative-sense ssRNA segments in Influenza A & B; 7 segments in Influenza C) undergo two types of antigenic variation in Hemagglutinin (HA) and Neuraminidase (NA): (1) Antigenic DRIFT: gradual minor sequential change due to point mutations in HA/NA genes, seen in both Influenza A and B, causing periodic seasonal epidemics; (2) Antigenic SHIFT: abrupt major change due to genetic reassortment of RNA segments between human and avian/swine strains (e.g., in pigs as a mixing vessel), seen ONLY in Influenza A, causing pandemics."
+  },
+  {
+    "id": "microbiology-pyq-111",
+    "subject": "Microbiology PYQ",
+    "topic": "Retroviruses (HIV Co-Receptors)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "During initial mucosal transmission of HIV-1, macrophage-tropic (M-tropic / R5) strains bind to the primary CD4 receptor via gp120 and subsequently require which host cell chemokine co-receptor for viral fusion and entry?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CCR7"
+      },
+      {
+        "id": "b",
+        "text": "CCR5"
+      },
+      {
+        "id": "c",
+        "text": "CD6"
+      },
+      {
+        "id": "d",
+        "text": "CD8"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "CCR5",
+    "explanation": "HIV gp120 first binds to the CD4 molecule on helper T-cells and macrophages/monocytes, inducing a conformational change that exposes a binding site for a chemokine co-receptor: (1) CCR5 is used by Macrophage-tropic (M-tropic / R5) strains responsible for initial mucosal sexual transmission (individuals with a homozygous 32-bp deletion in CCR5, CCR5-Δ32, are highly resistant to HIV-1 infection; blocked by the drug Maraviroc); (2) CXCR4 is used by T-cell-tropic (T-tropic / X4) syncytium-inducing strains in late-stage disease."
+  },
+  {
+    "id": "microbiology-pyq-112",
+    "subject": "Microbiology PYQ",
+    "topic": "Shigella Classification (Mannitol Fermentation)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 4-year-old boy presents with tenesmus, abdominal cramps, and mucoid bloody dysentery. Stool culture isolates a Gram-negative rod that is non-motile, oxidase-negative, non-lactose fermenting, H2S-negative, and MANNITOL NON-FERMENTING. Which species is implicated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shigella dysenteriae (Serogroup A)"
+      },
+      {
+        "id": "b",
+        "text": "Escherichia coli"
+      },
+      {
+        "id": "c",
+        "text": "Salmonella enterica"
+      },
+      {
+        "id": "d",
+        "text": "Shigella sonnei (Serogroup D)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Shigella dysenteriae (Serogroup A)",
+    "explanation": "All Shigella species are non-motile, non-capsulated, non-lactose-fermenting (except S. sonnei which is a late lactose fermenter), and H2S-negative. Mannitol fermentation splits the genus: Shigella dysenteriae (Group A, the most virulent species producing Shiga exotoxin) is the ONLY species that is Mannitol NON-fermenting, whereas S. flexneri (Group B, most common in India), S. boydii (Group C), and S. sonnei (Group D, most common in developed countries, ONPG positive) are all Mannitol fermenters."
+  },
+  {
+    "id": "microbiology-pyq-113",
+    "subject": "Microbiology PYQ",
+    "topic": "Superficial Mycoses (Malassezia furfur)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 24-year-old woman presents with asymptomatic hypopigmented and hyperpigmented finely scaling macules over her upper chest and back (Pityriasis versicolor). A 10% KOH mount of skin scrapings reveals clusters of thick-walled round budding yeast cells and short, curved septate hyphae ('Spaghetti and meatball' or 'Banana and grapes' appearance). Identify the causative fungus:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malassezia furfur (Malassezia globosa)"
+      },
+      {
+        "id": "b",
+        "text": "Trichophyton schoenleinii"
+      },
+      {
+        "id": "c",
+        "text": "Exophiala werneckii"
+      },
+      {
+        "id": "d",
+        "text": "Candida albicans"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Malassezia furfur (Malassezia globosa)",
+    "explanation": "Pityriasis (Tinea) versicolor is a chronic superficial fungal infection of the stratum corneum caused by the lipophilic yeast Malassezia furfur / M. globosa. Diagnostic features include: (1) Golden-yellow fluorescence under Wood's lamp; (2) 'Spaghetti and meatballs' appearance (short curved hyphae + spherical yeast clusters) on 10% KOH mount; and (3) Requirement for lipid supplementation—growing on SDA overlaid with sterile olive oil resulting in 'fried-egg' colonies."
+  },
+  {
+    "id": "microbiology-pyq-114",
+    "subject": "Microbiology PYQ",
+    "topic": "Plasmodium falciparum (Ring & Accole Forms)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 55-year-old man presents with high-grade fever, chills, hypotension, and altered sensorium. Peripheral blood smear demonstrates normal-sized RBCs parasitized by multiple delicate ring trophozoites (2–3 rings per RBC) and marginal 'accole' (applique) forms along the RBC periphery. Which is the causative agent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Plasmodium vivax"
+      },
+      {
+        "id": "b",
+        "text": "Plasmodium falciparum"
+      },
+      {
+        "id": "c",
+        "text": "Plasmodium ovale"
+      },
+      {
+        "id": "d",
+        "text": "Plasmodium malariae"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Plasmodium falciparum",
+    "explanation": "Multiple ring forms per normal-sized RBC, double-chromatin 'headphone' rings, marginal 'accole/applique' forms clinging to the RBC membrane, and banana-shaped gametocytes are pathognomonic of Plasmodium falciparum (which infects RBCs of all ages and causes cerebral malaria and blackwater fever via PfEMP-1 knob-mediated cytoadherence)."
+  },
+  {
+    "id": "microbiology-pyq-115",
+    "subject": "Microbiology PYQ",
+    "topic": "Opportunistic Mycoses (Mucormycosis)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with facial pain, periorbital swelling, proptosis, foul-smelling black nasal discharge, and a black necrotic eschar eroding the nasal turbinates and hard palate (Rhinocerebral mucormycosis). Biopsy shows broad, ribbon-like, aseptate (pauciseptate) hyphae branching at right angles (90°) with angioinvasion. What is the single most important predisposing risk factor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hypothyroidism"
+      },
+      {
+        "id": "b",
+        "text": "Uncontrolled Diabetes Mellitus / Diabetic Ketoacidosis (DKA)"
+      },
+      {
+        "id": "c",
+        "text": "Essential hypertension"
+      },
+      {
+        "id": "d",
+        "text": "Nasal foreign body"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Uncontrolled Diabetes Mellitus / Diabetic Ketoacidosis (DKA)",
+    "explanation": "Rhino-orbital-cerebral Mucormycosis (caused by Zygomycetes: Rhizopus arrhizus, Mucor, Lichtheimia) is strongly predisposed by Diabetic Ketoacidosis (DKA), corticosteroid therapy (including post-COVID-19), neutropenia, and deferoxamine iron chelation therapy (acidosis releases free iron from transferrin, fueling Rhizopus growth via ketone reductase). Histopathology shows broad (10–20 µm), ribbon-like aseptate/pauciseptate hyphae with 90° right-angle branching (unlike Aspergillus, which has narrow 3–5 µm septate hyphae with 45° dichotomous branching). Treatment requires urgent surgical debridement + Liposomal Amphotericin B (or Posaconazole/Isavuconazole; note that Voriconazole is INEFFECTIVE against Mucorales)."
+  },
+  {
+    "id": "microbiology-pyq-116",
+    "subject": "Microbiology PYQ",
+    "topic": "Parvovirus B19 (Erythema Infectiosum)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 3-year-old boy develops a fiery-red erythematous rash on both cheeks ('slapped-cheek' appearance) with circumoral pallor, followed by a lacy reticular rash over the trunk and limbs after a mild prodromal fever. The causative virus is the smallest human DNA virus and possesses a single-stranded DNA (ssDNA) genome. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scarlet fever"
+      },
+      {
+        "id": "b",
+        "text": "Erythema infectiosum (Fifth disease — Parvovirus B19)"
+      },
+      {
+        "id": "c",
+        "text": "Exanthema subitum (Roseola infantum — HHV-6)"
+      },
+      {
+        "id": "d",
+        "text": "Rubeola (Measles)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Erythema infectiosum (Fifth disease — Parvovirus B19)",
+    "explanation": "Parvovirus B19 is the ONLY human pathogenic DNA virus with a single-stranded DNA (ssDNA) genome (and is the smallest DNA virus, ~18–26 nm, non-enveloped icosahedral). It binds the Erythrocyte P-antigen (globoside) on erythroid progenitor cells, causing: (1) Erythema infectiosum ('Fifth disease' / 'slapped-cheek' rash) in children; (2) Transient aplastic crisis in sickle cell/hemolytic anemia patients; (3) Non-immune hydrops fetalis in pregnancy; and (4) Symmetric polyarthropathy in adults."
+  },
+  {
+    "id": "microbiology-pyq-117",
+    "subject": "Microbiology PYQ",
+    "topic": "Paramyxoviruses (Mumps Virus)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An unimmunized 12-year-old boy presents with fever, earache, painful bilateral swelling obliterating the angle of the mandible (parotitis), and painful unilateral testicular swelling (epididymo-orchitis). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Croup (Parainfluenza virus)"
+      },
+      {
+        "id": "b",
+        "text": "Mumps"
+      },
+      {
+        "id": "c",
+        "text": "Infectious mononucleosis"
+      },
+      {
+        "id": "d",
+        "text": "Herpangina"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Mumps",
+    "explanation": "Mumps virus (a single-stranded negative-sense RNA Paramyxovirus possessing both Hemagglutinin-Neuraminidase HN and Fusion F spikes) causes acute nonsuppurative bilateral parotitis. Its most common extrasalivary complication in post-pubertal males is unilateral Epididymo-orchitis (20–30%), while aseptic meningitis is the most common CNS complication."
+  },
+  {
+    "id": "microbiology-pyq-118",
+    "subject": "Microbiology PYQ",
+    "topic": "Listeria monocytogenes (Tumbling Motility)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 45-year-old cardiac transplant recipient on immunosuppressive therapy develops acute meningitis after consuming soft unpasteurized cheese. CSF culture isolates small catalase-positive, beta-hemolytic Gram-positive rods that exhibit differential motility—non-motile at 37°C but showing characteristic 'tumbling motility' at 22–25°C. Identify the organism:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Listeria monocytogenes"
+      },
+      {
+        "id": "b",
+        "text": "Streptococcus agalactiae"
+      },
+      {
+        "id": "c",
+        "text": "Corynebacterium jeikeium"
+      },
+      {
+        "id": "d",
+        "text": "Erysipelothrix rhusiopathiae"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Listeria monocytogenes",
+    "explanation": "Listeria monocytogenes is a facultative intracellular, non-spore-forming Gram-positive rod transmitted via refrigerated soft cheeses, deli meats, and unpasteurized milk (capable of 'cold enrichment' growth at 4°C). Because it expresses peritrichous flagella at room temperature (20–25°C) but downregulates flagellin at 37°C (using intracellular actin-polymerization 'comet tails' via ActA protein at 37°C), it exhibits classic 'tumbling motility' at 25°C and umbrella-like growth in semi-solid agar. It is CAMP-test positive; treatment of choice is Ampicillin (+ Gentamicin), which is why Ampicillin is added to empirical meningitis regimens in neonates, pregnant women, the elderly (>50 yr), and immunocompromised hosts."
+  },
+  {
+    "id": "microbiology-pyq-119",
+    "subject": "Microbiology PYQ",
+    "topic": "Streptococcus Differentiation (Alpha-Hemolytic)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with fever, splinter hemorrhages under the fingernails, and mitral valve vegetations on echocardiography. Blood culture grows Gram-positive cocci in chains producing green alpha-hemolysis on sheep blood agar that are Optochin-resistant (<14 mm zone) and Bile-insoluble. Which bacterium is implicated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "b",
+        "text": "Streptococcus sanguinis (Viridans group streptococci)"
+      },
+      {
+        "id": "c",
+        "text": "Streptococcus pneumoniae"
+      },
+      {
+        "id": "d",
+        "text": "Streptococcus agalactiae"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Streptococcus sanguinis (Viridans group streptococci)",
+    "explanation": "Alpha-hemolytic streptococci are differentiated by two classic tests: Streptococcus pneumoniae is Optochin-sensitive (≥14 mm zone), Bile-soluble (lysed by 10% sodium deoxycholate), inulin-fermenting, and capsulated (Quellung positive), whereas Viridans streptococci (e.g., S. sanguinis, S. mutans, S. mitis) are Optochin-resistant, Bile-insoluble, non-inulin-fermenting, and cause subacute bacterial endocarditis."
+  },
+  {
+    "id": "microbiology-pyq-120",
+    "subject": "Microbiology PYQ",
+    "topic": "Corynebacterium diphtheriae Diagnosis",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An unimmunized 5-year-old child presents with low-grade fever, severe cervical adenitis ('bull neck'), and a tough, adherent greyish-white tonsillopharyngeal pseudomembrane that bleeds upon attempted removal. Smear stained with Albert's stain shows green bacilli arranged at acute angles ('Chinese-letter' / cuneiform arrangement) with bluish-black polar metachromatic (Babes-Ernst) granules. Identify the organism:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parvovirus B19"
+      },
+      {
+        "id": "b",
+        "text": "Human herpesvirus 6"
+      },
+      {
+        "id": "c",
+        "text": "Corynebacterium diphtheriae"
+      },
+      {
+        "id": "d",
+        "text": "Streptococcus pyogenes"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Corynebacterium diphtheriae",
+    "explanation": "Corynebacterium diphtheriae is a club-shaped Gram-positive bacillus with polymetaphosphate storage granules (volutin / Babes-Ernst metachromatic granules) stained bluish-black by Albert's, Neisser's, or Ponder's stain. Key culture media: Loeffler's serum slope (rapid growth in 6–8 hours for rich granule production) and Potassium Tellurite blood agar / McLeod's / Tinsdale medium (selective medium where C. diphtheriae reduces tellurite to form jet-black colonies in 48 hours). Toxigenicity is confirmed by Elek's gel precipitation test; immediate administration of Diphtheria Antitoxin (DAT) + Penicillin/Erythromycin is critical."
+  },
+  {
+    "id": "microbiology-pyq-121",
+    "subject": "Microbiology PYQ",
+    "topic": "Mycobacterium tuberculosis Drug Resistance",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "In the context of FMGE Dec 2021 recall, a tuberculosis patient whose isolate is resistant to Isoniazid, Rifampicin, a fluoroquinolone (Ofloxacin/Levofloxacin), and a second-line injectable/Group A drug (Amikacin / Bedaquiline / Linezolid) is classified as having:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mono-drug resistant TB"
+      },
+      {
+        "id": "b",
+        "text": "Multi-drug sensitive TB"
+      },
+      {
+        "id": "c",
+        "text": "Extensively drug-resistant TB (XDR-TB)"
+      },
+      {
+        "id": "d",
+        "text": "Rifampicin-resistant TB (RR-TB) only"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Extensively drug-resistant TB (XDR-TB)",
+    "explanation": "Drug-resistant TB definitions: (1) MDR-TB = resistance to both Isoniazid (H) and Rifampicin (R); (2) Pre-XDR-TB (updated WHO definition) = MDR/RR-TB plus resistance to any Fluoroquinolone (levofloxacin/moxifloxacin); (3) XDR-TB = MDR/RR-TB plus resistance to any Fluoroquinolone AND at least one additional Group A drug (Bedaquiline or Linezolid; historically defined as second-line injectable Amikacin/Kanamycin/Capreomycin)."
+  },
+  {
+    "id": "microbiology-pyq-122",
+    "subject": "Microbiology PYQ",
+    "topic": "Mycobacterium tuberculosis Staining",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which standard hot acid-fast staining technique using carbol fuchsin, heat mordant, 25% sulfuric acid (or 3% acid-alcohol) decolorizer, and Loeffler's methylene blue counterstain is used for the microscopic diagnosis of Mycobacterium tuberculosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gomori Methenamine Silver (GMS) stain"
+      },
+      {
+        "id": "b",
+        "text": "Perls' Prussian blue stain"
+      },
+      {
+        "id": "c",
+        "text": "Ziehl-Neelsen (ZN) stain"
+      },
+      {
+        "id": "d",
+        "text": "Masson-Fontana stain"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Ziehl-Neelsen (ZN) stain",
+    "explanation": "Ziehl-Neelsen (ZN) hot acid-fast staining (requires ~10,000 bacilli/mL of sputum for positivity) and Auramine-Rhodamine fluorescent staining (more sensitive, screened at 25x/40x under LED fluorescence microscope in NTEP) are the primary microscopic methods for M. tuberculosis."
+  },
+  {
+    "id": "microbiology-pyq-123",
+    "subject": "Microbiology PYQ",
+    "topic": "Antibody-Dependent Cellular Cytotoxicity (ADCC)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "In addition to Natural Killer (NK) cells (via CD16 / FcγRIII), which of the following innate immune effector cells express Fc receptors and are capable of performing Antibody-Dependent Cellular Cytotoxicity (ADCC)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "B-lymphocytes only"
+      },
+      {
+        "id": "b",
+        "text": "CD8+ cytotoxic T-lymphocytes only"
+      },
+      {
+        "id": "c",
+        "text": "Neutrophils, eosinophils, and macrophages"
+      },
+      {
+        "id": "d",
+        "text": "Erythrocytes and platelets"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Neutrophils, eosinophils, and macrophages",
+    "explanation": "Antibody-Dependent Cellular Cytotoxicity (ADCC — a Type II hypersensitivity mechanism) occurs when Fc receptors on innate effector cells bind the Fc portion of antibodies coating a target cell. While NK cells (via CD16 / FcγRIII binding IgG1/IgG3) are the classic mediators against virus-infected and tumor cells, Macrophages, Neutrophils, and Eosinophils (via FcεRI/II binding IgE to kill helminthic parasites via Major Basic Protein) also mediate ADCC."
+  },
+  {
+    "id": "microbiology-pyq-124",
+    "subject": "Microbiology PYQ",
+    "topic": "Klebsiella granulomatis (Donovanosis)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 21-year-old female presents with a painless, slowly progressive, beefy-red exuberant granulomatous genital ulcer that bleeds readily on contact, without regional lymphadenopathy (pseudobuboes only). Giemsa/Leishman-stained tissue crush smear reveals intracellular encapsulated coccobacilli with bipolar 'closed safety-pin' appearance inside large histiocytes (Donovan bodies). What is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chlamydia trachomatis"
+      },
+      {
+        "id": "b",
+        "text": "Klebsiella granulomatis (Calymmatobacterium granulomatis)"
+      },
+      {
+        "id": "c",
+        "text": "Haemophilus ducreyi"
+      },
+      {
+        "id": "d",
+        "text": "Herpes simplex virus type 2"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Klebsiella granulomatis (Calymmatobacterium granulomatis)",
+    "explanation": "Donovanosis (Granuloma inguinale) is caused by Klebsiella granulomatis (formerly Calymmatobacterium granulomatis). It presents with painless, beefy-red, highly vascular ulcers and subcutaneous granulomas ('pseudobuboes' without true lymphadenitis). Tissue crush preparation stained with Giemsa, Wright, or Leishman stain demonstrates intracytoplasmic 'Donovan bodies' (bipolar-staining safety-pin bacteria inside large mononuclear macrophages). Treatment of choice is Azithromycin or Doxycycline."
+  },
+  {
+    "id": "microbiology-pyq-125",
+    "subject": "Microbiology PYQ",
+    "topic": "Yersinia pestis (Wayson's Stain)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A farmer bitten by fleas in a grain godown develops high fever, hypotension, and painful inguinal buboes. Smear of the bubo aspirate demonstrates short, plump Gram-negative coccobacilli with prominent bipolar 'safety-pin' staining. Which special stain is specifically used to demonstrate this bipolar staining of Yersinia pestis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neisser's stain"
+      },
+      {
+        "id": "b",
+        "text": "Wayson's stain (methylene blue + basic fuchsin)"
+      },
+      {
+        "id": "c",
+        "text": "Albert's stain"
+      },
+      {
+        "id": "d",
+        "text": "McFadyean's polychrome methylene blue reaction"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Wayson's stain (methylene blue + basic fuchsin)",
+    "explanation": "Wayson's stain (a modified methylene blue and carbol fuchsin stain) and Giemsa stain classically demonstrate the blue polar bodies ('closed safety-pin' bipolar staining) of Yersinia pestis (and Burkholderia mallei/pseudomallei). By contrast, McFadyean's reaction (polychrome methylene blue showing amorphous purple capsular material around blue bacilli) is specific for Bacillus anthracis, and Albert's/Neisser's stains show metachromatic granules in Corynebacterium diphtheriae."
+  },
+  {
+    "id": "microbiology-pyq-126",
+    "subject": "Microbiology PYQ",
+    "topic": "Herpes Simplex Virus (Mollaret's Meningitis)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient has experienced 4 self-limiting recurrent episodes of benign aseptic lymphocytic meningitis over the past 4 years (Mollaret's meningitis), each resolving spontaneously within 3–5 days. PCR of CSF reveals the most common viral cause of recurrent aseptic meningitis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Measles virus"
+      },
+      {
+        "id": "b",
+        "text": "Mumps virus"
+      },
+      {
+        "id": "c",
+        "text": "Herpes simplex virus (predominantly HSV-2)"
+      },
+      {
+        "id": "d",
+        "text": "Rubella virus"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Herpes simplex virus (predominantly HSV-2)",
+    "explanation": "Recurrent benign lymphocytic aseptic meningitis (Mollaret's meningitis, showing large fragile endothelial/monocytic 'Mollaret cells' with footprint nuclei in CSF) is most commonly caused by reactivation of Herpes Simplex Virus type 2 (HSV-2, and occasionally HSV-1). Conversely, sporadic necrotizing hemorrhagic temporal lobe encephalitis is most commonly caused by HSV-1."
+  },
+  {
+    "id": "microbiology-pyq-127",
+    "subject": "Microbiology PYQ",
+    "topic": "Flaviviruses (Dengue Antibody-Dependent Enhancement)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "In which viral infection does secondary infection with a DIFFERENT viral serotype (heterotypic reinfection) trigger severe hemorrhagic fever and shock syndrome via 'Antibody-Dependent Enhancement' (ADE), where pre-existing non-neutralizing IgG antibodies facilitate viral entry into Fcγ-receptor-bearing monocytes/macrophages?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dengue virus (DEN-1, DEN-2, DEN-3, DEN-4)"
+      },
+      {
+        "id": "b",
+        "text": "Rabies virus"
+      },
+      {
+        "id": "c",
+        "text": "Measles virus"
+      },
+      {
+        "id": "d",
+        "text": "Mumps virus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Dengue virus (DEN-1, DEN-2, DEN-3, DEN-4)",
+    "explanation": "Dengue virus (a Flavivirus transmitted by day-biting Aedes aegypti) has 4 distinct serotypes (DEN-1 to DEN-4). Primary infection with one serotype provides lifelong homotypic immunity to that serotype, but only transient heterotypic protection. Subsequent secondary infection with a different serotype (especially DEN-2 following DEN-1) triggers Antibody-Dependent Enhancement (ADE): non-neutralizing cross-reactive IgG opsonizes the new serotype and enhances uptake into macrophages via Fcγ receptors, amplifying viral replication and cytokine storm to cause Dengue Hemorrhagic Fever (DHF) and Dengue Shock Syndrome (DSS). Early diagnosis (<5 days) uses NS1 antigen ELISA or RT-PCR; after day 5, MAC-ELISA (IgM) is used."
+  },
+  {
+    "id": "microbiology-pyq-128",
+    "subject": "Microbiology PYQ",
+    "topic": "Arboviruses (Zika Virus Vector)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2020",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following mosquito species serves as a primary vector for transmitting Zika virus (a Flavivirus associated with congenital microcephaly and Guillain-Barré syndrome)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anopheles stephensi"
+      },
+      {
+        "id": "b",
+        "text": "Aedes albopictus (and Aedes aegypti)"
+      },
+      {
+        "id": "c",
+        "text": "Culex tritaeniorhynchus"
+      },
+      {
+        "id": "d",
+        "text": "Mansonia annulifera"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Aedes albopictus (and Aedes aegypti)",
+    "explanation": "Aedes aegypti and Aedes albopictus (the Asian tiger mosquito) transmit Dengue, Chikungunya, Zika virus, and Yellow fever (note: Yellow fever is not present in India despite the presence of the vector). Culex tritaeniorhynchus transmits Japanese Encephalitis (JE) and West Nile virus; Anopheles transmits Malaria."
+  },
+  {
+    "id": "microbiology-pyq-129",
+    "subject": "Microbiology PYQ",
+    "topic": "Streptococcus pyogenes (Erysipelas)",
+    "exam": "FMGE",
+    "source": "FMGE Aug 2020",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with fever and an acutely painful, fiery-red, indurated plaque on the lower leg/face with sharply demarcated, raised advancing borders ('peau d'orange' appearance) and superficial blisters, diagnosed as Erysipelas (St. Anthony's fire). Which is the causative organism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Group B Streptococcus (Streptococcus agalactiae)"
+      },
+      {
+        "id": "b",
+        "text": "Group A Streptococcus (Streptococcus pyogenes)"
+      },
+      {
+        "id": "c",
+        "text": "Staphylococcus epidermidis"
+      },
+      {
+        "id": "d",
+        "text": "Haemophilus influenzae type b"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Group A Streptococcus (Streptococcus pyogenes)",
+    "explanation": "Erysipelas is a superficial dermis and upper cutaneous lymphatic infection with sharply demarcated raised edges (unlike deeper cellulitis, which has indistinct borders), caused almost exclusively by Group A Beta-Hemolytic Streptococcus (Streptococcus pyogenes). Penicillin G / Amoxicillin is the treatment of choice."
+  },
+  {
+    "id": "microbiology-pyq-130",
+    "subject": "Microbiology PYQ",
+    "topic": "Paramyxoviruses (Measles / Koplik Spots)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2019",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Clustered bluish-white 'grains of salt' lesions on an erythematous base located on the buccal mucosa opposite the lower 1st and 2nd molar teeth (Koplik spots) are pathognomonic of the prodromal phase of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Measles (Rubeola)"
+      },
+      {
+        "id": "b",
+        "text": "Mumps"
+      },
+      {
+        "id": "c",
+        "text": "Diphtheria"
+      },
+      {
+        "id": "d",
+        "text": "Rubella (German measles)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Measles (Rubeola)",
+    "explanation": "Koplik spots are pathognomonic enanthems of Measles (Rubeola, an RNA Morbillivirus in the Paramyxoviridae family), appearing on the buccal mucosa opposite the lower 1st/2nd molars 1–2 days before the maculopapular rash (which starts behind the ears and spreads cephalocaudally). Histopathology of measles lymphoid tissue demonstrates Warthin-Finkeldey multinucleated giant cells; a late fatal complication years later is Subacute Sclerosing Panencephalitis (SSPE)."
+  },
+  {
+    "id": "microbiology-pyq-131",
+    "subject": "Microbiology PYQ",
+    "topic": "Encapsulated Bacteria & Post-Splenectomy Sepsis",
+    "exam": "FMGE",
+    "source": "FMGE June 2019",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Patients undergoing elective or post-traumatic splenectomy (or patients with functional asplenia in sickle cell anemia) are at high risk of Overwhelming Post-Splenectomy Infection (OPSI) and must receive mandatory vaccination against which classical triad of polysaccharide-encapsulated bacteria?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Streptococcus pneumoniae, Haemophilus influenzae type b, and Neisseria meningitidis"
+      },
+      {
+        "id": "b",
+        "text": "Staphylococcus aureus, Streptococcus pyogenes, and Pseudomonas aeruginosa"
+      },
+      {
+        "id": "c",
+        "text": "Mycobacterium tuberculosis, Listeria monocytogenes, and Salmonella Typhi"
+      },
+      {
+        "id": "d",
+        "text": "Corynebacterium diphtheriae, Clostridium tetani, and Bordetella pertussis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Streptococcus pneumoniae, Haemophilus influenzae type b, and Neisseria meningitidis",
+    "explanation": "The spleen is the primary site for clearing opsonized polysaccharide-encapsulated bacteria via marginal-zone B-cells (IgM) and splenic macrophages. Splenectomized patients require vaccination (ideally at least 2 weeks before elective splenectomy) against the three classic encapsulated bacteria: Streptococcus pneumoniae, Haemophilus influenzae type b (Hib), and Neisseria meningitidis (mnemonic: SHiN)."
+  },
+  {
+    "id": "microbiology-pyq-132",
+    "subject": "Microbiology PYQ",
+    "topic": "Transport Media (Salmonella & Enteric Pathogens)",
+    "exam": "FMGE",
+    "source": "FMGE June 2019",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which transport medium is specifically used to preserve fecal specimens suspected of containing Salmonella or Shigella when there is a delay in processing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sachs' buffered glycerol saline (or Cary-Blair medium)"
+      },
+      {
+        "id": "b",
+        "text": "Pike's medium"
+      },
+      {
+        "id": "c",
+        "text": "Stuart's medium"
+      },
+      {
+        "id": "d",
+        "text": "Venkatraman-Ramakrishnan (VR) medium"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Sachs' buffered glycerol saline (or Cary-Blair medium)",
+    "explanation": "High-yield transport media matching for FMGE: (1) Salmonella & Shigella (Enteric bacilli) → Sachs' buffered glycerol saline or Cary-Blair medium; (2) Vibrio cholerae → Venkatraman-Ramakrishnan (VR) medium, Cary-Blair medium, or Autoclaved sea water; (3) Streptococcus pyogenes (throat swab) → Pike's medium; (4) Neisseria gonorrhoeae / meningitidis → Stuart's transport medium or Amies medium (with charcoal); (5) Bordetella pertussis → Regan-Lowe or Casamino acid medium."
+  },
+  {
+    "id": "microbiology-pyq-133",
+    "subject": "Microbiology PYQ",
+    "topic": "Tropheryma whipplei (Whipple's Disease)",
+    "exam": "FMGE",
+    "source": "FMGE June 2019",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A middle-aged male presents with malabsorptive diarrhea, steatorrhea, weight loss, migratory arthralgia, and generalized lymphadenopathy. Small intestinal mucosal biopsy reveals distended villi packed with foamy macrophages containing Periodic Acid-Schiff (PAS)-positive, diastase-resistant rod-shaped granules. What is the causative bacterium?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tropheryma whipplei"
+      },
+      {
+        "id": "b",
+        "text": "Mycobacterium avium-intracellulare"
+      },
+      {
+        "id": "c",
+        "text": "Giardia lamblia"
+      },
+      {
+        "id": "d",
+        "text": "Yersinia enterocolitica"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Tropheryma whipplei",
+    "explanation": "Whipple's disease is a systemic multisystem infection caused by the Gram-positive actinomycete Tropheryma whipplei. Small bowel lamina propria biopsy shows foamy macrophages stuffed with PAS-positive, acid-fast-negative bacilli (differentiating it from Mycobacterium avium complex in AIDS, which is both PAS-positive and acid-fast positive). Treatment is IV Ceftriaxone followed by long-term oral Cotrimoxazole (TMP-SMX) for 1 year."
+  },
+  {
+    "id": "microbiology-pyq-134",
+    "subject": "Microbiology PYQ",
+    "topic": "Hepatitis E Virus in Pregnancy",
+    "exam": "FMGE",
+    "source": "FMGE June 2019",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which enterically transmitted hepatitis virus is notorious for causing fulminant hepatic failure (acute liver failure) and DIC with a 20–30% case-fatality rate among pregnant women in the third trimester?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hepatitis A virus (HAV)"
+      },
+      {
+        "id": "b",
+        "text": "Hepatitis B virus (HBV)"
+      },
+      {
+        "id": "c",
+        "text": "Hepatitis C virus (HCV)"
+      },
+      {
+        "id": "d",
+        "text": "Hepatitis E virus (HEV)"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Hepatitis E virus (HEV)",
+    "explanation": "Hepatitis E virus (HEV, a non-enveloped ssRNA Hepevirus) is the most common cause of epidemic waterborne acute hepatitis in India. While self-limiting in most adults, HEV infection during the 3rd trimester of pregnancy carries a 20–30% mortality rate due to Fulminant Hepatic Failure and hepatic encephalopathy."
+  },
+  {
+    "id": "microbiology-pyq-135",
+    "subject": "Microbiology PYQ",
+    "topic": "Subcutaneous Mycoses (Chromoblastomycosis)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2018",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A barefoot rural farmer presents with slow-growing verrucous, cauliflower-like warty plaques over the lower leg following a wood splinter injury. Histopathology of the skin biopsy demonstrates pathognomonic dark-brown, thick-walled, spherical septate bodies that divide by planate septation ('Copper-penny' / Medlar / sclerotic bodies). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chromoblastomycosis (Fonsecaea pedrosoi / Phialophora verrucosa)"
+      },
+      {
+        "id": "b",
+        "text": "Sporotrichosis"
+      },
+      {
+        "id": "c",
+        "text": "Rhinosporidiosis"
+      },
+      {
+        "id": "d",
+        "text": "Actinomycetoma"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Chromoblastomycosis (Fonsecaea pedrosoi / Phialophora verrucosa)",
+    "explanation": "Chromoblastomycosis is a chronic subcutaneous fungal infection caused by dematiaceous (melanin-producing brown/black pigmented) fungi such as Fonsecaea pedrosoi, Cladophialophora carrionii, and Phialophora verrucosa. Histopathology shows pathognomonic dark-brown, round, thick-walled muriform cells with transverse/longitudinal septa called 'Sclerotic bodies', 'Medlar bodies', or 'Copper-penny bodies'."
+  },
+  {
+    "id": "microbiology-pyq-136",
+    "subject": "Microbiology PYQ",
+    "topic": "Bacillus anthracis Morphology",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2018",
+    "source_page": null,
+    "difficulty": null,
+    "question": "What is the characteristic microscopic morphology of Bacillus anthracis on Gram stain and special media?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Large Gram-positive, non-motile, spore-forming rods with square ends arranged in long chains ('bamboo-stick' / box-car appearance)"
+      },
+      {
+        "id": "b",
+        "text": "Motile Gram-negative curved rods with polar flagella"
+      },
+      {
+        "id": "c",
+        "text": "Gram-positive cocci in grape-like clusters"
+      },
+      {
+        "id": "d",
+        "text": "Pleomorphic Gram-negative coccobacilli showing bipolar staining"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Large Gram-positive, non-motile, spore-forming rods with square ends arranged in long chains ('bamboo-stick' / box-car appearance)",
+    "explanation": "Bacillus anthracis is a large, non-motile (unlike B. cereus which is motile), facultatively anaerobic Gram-positive bacillus with square/truncated ends and central oval non-bulging endospores arranged in long chains ('bamboo-stick' or 'box-car' appearance). Other classic appearances: 'Medusa head' (curled hair-lock) colonies on nutrient agar, 'Inverted fir-tree' growth in gelatin stab culture, and 'String of pearls' appearance on penicillin agar."
+  },
+  {
+    "id": "microbiology-pyq-137",
+    "subject": "Microbiology PYQ",
+    "topic": "Bacterial Growth Curve (Sporulation)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2018",
+    "source_page": null,
+    "difficulty": null,
+    "question": "During which phase of the standard bacterial growth curve does endospore formation (sporulation) occur due to nutrient depletion and accumulation of toxic metabolites?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stationary phase (and late log phase as nutrients deplete)"
+      },
+      {
+        "id": "b",
+        "text": "Lag phase"
+      },
+      {
+        "id": "c",
+        "text": "Early Exponential (Log) phase"
+      },
+      {
+        "id": "d",
+        "text": "Phase of cell enlargement only"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Stationary phase (and late log phase as nutrients deplete)",
+    "explanation": "The bacterial growth curve consists of 4 phases: (1) Lag phase: metabolic preparation, maximum cell size at the end of lag phase, no cell division; (2) Log (Exponential) phase: uniform rapid binary fission, thin cell wall, bacteria are maximally susceptible to beta-lactam antibiotics and best for Gram staining; (3) Stationary phase: division rate equals death rate due to nutrient exhaustion—this is when SPORULATION, exotoxin production, bacteriocin synthesis, and metachromatic granule formation occur; (4) Decline (Death) phase: autolysis and involution forms."
+  },
+  {
+    "id": "microbiology-pyq-138",
+    "subject": "Microbiology PYQ",
+    "topic": "Leishmaniasis Treatment of Choice in India",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2018",
+    "source_page": null,
+    "difficulty": null,
+    "question": "What is the single-dose first-line drug of choice recommended under the National Vector Borne Disease Control Programme (NVBDCP) in India for the treatment of Visceral Leishmaniasis (Kala-azar)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Liposomal Amphotericin B (single IV infusion of 10 mg/kg)"
+      },
+      {
+        "id": "b",
+        "text": "Sodium stibogluconate"
+      },
+      {
+        "id": "c",
+        "text": "Pentamidine"
+      },
+      {
+        "id": "d",
+        "text": "Paromomycin alone"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Liposomal Amphotericin B (single IV infusion of 10 mg/kg)",
+    "explanation": "Due to widespread resistance to pentavalent antimonials (Sodium stibogluconate) in Bihar, single-dose Liposomal Amphotericin B (AmBisome 10 mg/kg IV) is the first-line treatment of choice for Kala-azar in India (achieving >95% cure rate). Oral Miltefosine (for 12 weeks) is the regimen of choice for Post-Kala-azar Dermal Leishmaniasis (PKDL)."
+  }
+]

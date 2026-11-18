@@ -175,6 +175,62 @@ function snippetAround(text, index) {
   return `${start > 0 ? '… ' : ''}${body}${end < text.length ? ' …' : ''}`
 }
 
+// A contents list is derived, not published: it reads the first line of each
+// page, keeps lines that look like a heading, and keeps one entry per run. A
+// line qualifies when it repeats as a running header or carries a topic
+// delimiter, which is what separates a heading from the prose under it.
+const CONTENT_PREFIX = /^(?:Q\s?\d|Correct Answer|Explanation|Ans\b|Reference|INDEX|Table|Fig|Note\b|PREP\s)/i
+const NOISE_CHARS = /[@/\\_|<>{}]/
+const BULLET_PREFIX = /^[¢©«*\-–—•·\u2018\u2019\u2022\s]+/u
+
+function headingOf(text) {
+  const firstLine = text.split('\n').map(line => line.trim()).find(Boolean) || ''
+  const line = firstLine.replace(BULLET_PREFIX, '').trim()
+  if (line.length < 3 || line.length > 90) return ''
+  if (line.startsWith(UNREADABLE_PREFIX) || CONTENT_PREFIX.test(line) || NOISE_CHARS.test(line)) return ''
+  if (/[.?:;,)]$/.test(line)) return ''
+  const words = line.split(/\s+/)
+  if (words.length > 12) return ''
+  const dense = line.replace(/\s+/g, '')
+  const letters = [...dense].filter(char => /\p{L}/u.test(char)).length
+  if (!dense.length || letters < dense.length * 0.55) return ''
+  if (line === line.toUpperCase() && words.length <= 4) return ''
+  return line
+}
+
+async function contentsFor(subject) {
+  const key = `c:${subject}`
+  if (!cached.has(key)) {
+    const headings = (await loadNotePages(subject)).map(page => ({ page: page.page, heading: headingOf(page.text) }))
+    const counts = new Map()
+    for (const { heading } of headings) {
+      if (heading) counts.set(heading.toLowerCase(), (counts.get(heading.toLowerCase()) || 0) + 1)
+    }
+    const entries = []
+    let previous = ''
+    for (const { page, heading } of headings) {
+      if (!heading) continue
+      const title = heading.toLowerCase()
+      if ((counts.get(title) || 0) < 2 && !/[-–]/.test(heading)) continue
+      if (title === previous) continue
+      entries.push({ title: heading, page })
+      previous = title
+    }
+    cached.set(key, entries)
+  }
+  return cached.get(key)
+}
+
+// One refusal path for every text endpoint, so a held source cannot be
+// described through a side door such as its contents list.
+async function gateResponse(subject) {
+  const source = await sourceState(subject)
+  if (!source.held || RELEASED_WITH_REASON.has(subject)) return null
+  return json({
+    error: `This source is held: ${source.unresolved} of ${source.pages} pages could not be read, which is above the ${UNREADABLE_TOLERANCE * 100}% review threshold.`,
+  }, 403)
+}
+
 function json(data, status = 200) {
   return Response.json(data, { status, headers: { 'Cache-Control': 'private, no-store' } })
 }
@@ -214,12 +270,8 @@ export async function GET(request) {
   if (type === 'notes') {
     if (!Object.hasOwn(NOTES, subject)) return json({ error: 'Choose a valid notes subject.' }, 400)
     if (!isPublished) return json({ error: 'This text library is not published yet.' }, 403)
-    const source = await sourceState(subject)
-    if (source.held && !RELEASED_WITH_REASON.has(subject)) {
-      return json({
-        error: `This source is held: ${source.unresolved} of ${source.pages} pages could not be read, which is above the ${UNREADABLE_TOLERANCE * 100}% review threshold.`,
-      }, 403)
-    }
+    const refused = await gateResponse(subject)
+    if (refused) return refused
     const page = Number(params.get('page') || 1)
     if (!Number.isInteger(page) || page < 1 || page > NOTES[subject].pages) return json({ error: 'Page is out of range.' }, 400)
     const pages = await loadNotePages(subject)
@@ -236,6 +288,19 @@ export async function GET(request) {
       : flag === 'n' ? 'native' : flag === 'o' ? 'ocr' : 'unknown'
 
     return json({ subject, page, totalPages: pages.length, text: result.text, provenance: provenanceOfPage, unreadablePages })
+  }
+
+  if (type === 'contents') {
+    if (!Object.hasOwn(NOTES, subject)) return json({ error: 'Choose a valid notes subject.' }, 400)
+    if (!isPublished) return json({ error: 'This text library is not published yet.' }, 403)
+    const refused = await gateResponse(subject)
+    if (refused) return refused
+    return json({
+      subject,
+      derived: true,
+      basis: 'the first heading on each page',
+      entries: await contentsFor(subject),
+    })
   }
 
   if (type === 'search') {

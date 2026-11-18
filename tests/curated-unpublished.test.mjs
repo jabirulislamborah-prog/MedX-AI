@@ -45,6 +45,13 @@ test('question banks refuse while unpublished', async () => {
   assert.equal(body.questions, undefined)
 })
 
+test('contents refuse while unpublished', async () => {
+  const { status, body } = await get('type=contents&subject=Medicine%20(Full%20Notes)')
+  assert.equal(status, 403)
+  assert.match(body.error, PUBLICATION_REASON)
+  assert.equal(body.entries, undefined)
+})
+
 test('search refuses while unpublished and returns no page list', async () => {
   const { status, body } = await get('type=search&q=hypertrophic')
   assert.equal(status, 403)

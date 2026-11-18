@@ -16,6 +16,8 @@ export default function CuratedLibraryPage() {
   const [searchResult, setSearchResult] = useState(null)
   const [searching, setSearching] = useState(false)
   const [searchError, setSearchError] = useState('')
+  const [contents, setContents] = useState({ entries: [], loading: false, error: '' })
+  const [contentsOpen, setContentsOpen] = useState(false)
 
   const loadExtractedCatalog = useCallback(async () => {
     try {
@@ -74,6 +76,25 @@ export default function CuratedLibraryPage() {
     loadAssets()
     loadExtractedCatalog()
   }, [loadAssets, loadExtractedCatalog])
+
+  // Contents belong to the source, so they are fetched when the source changes
+  // rather than on every page turn.
+  useEffect(() => {
+    if (!selectedNote) return
+    let cancelled = false
+    setContents({ entries: [], loading: true, error: '' })
+    ;(async () => {
+      try {
+        const response = await fetch(`/api/curated-text?type=contents&subject=${encodeURIComponent(selectedNote)}`, { cache: 'no-store' })
+        const data = await response.json()
+        if (!response.ok) throw new Error(data.error || 'Could not load the contents.')
+        if (!cancelled) setContents({ entries: data.entries || [], loading: false, error: '' })
+      } catch (failure) {
+        if (!cancelled) setContents({ entries: [], loading: false, error: failure.message })
+      }
+    })()
+    return () => { cancelled = true }
+  }, [selectedNote])
 
   // A link wins over the stored position, so a shared page opens as shared. It
   // is not rewritten here: the address already says what is being read.
@@ -286,6 +307,38 @@ export default function CuratedLibraryPage() {
               {noteLoading && <p role="status" style={{ color: '#A29BCC' }}>Loading OCR text…</p>}
               {notePage && selectedNote && (
                 <div style={{ marginTop: 20 }}>
+                  <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, flexWrap: 'wrap', marginBottom: 8 }}>
+                    <button type="button" className="btn btn-ghost btn-sm" aria-expanded={contentsOpen} onClick={() => setContentsOpen(open => !open)}>
+                      {contentsOpen ? 'Hide contents' : `Contents${contents.entries.length > 0 ? ` · ${contents.entries.length}` : ''}`}
+                    </button>
+                    <span style={{ color: '#A29BCC', fontSize: '0.78rem' }}>Derived from page headings, not an official syllabus.</span>
+                  </div>
+                  {contentsOpen && (
+                    <div style={{ border: '1px solid rgba(255,255,255,0.08)', borderRadius: 10, padding: 12, marginBottom: 12, maxHeight: 280, overflowY: 'auto' }}>
+                      {contents.loading && <p role="status" style={{ color: '#A29BCC', margin: 0 }}>Reading headings…</p>}
+                      {contents.error && <p role="alert" style={{ color: '#FCA5A5', margin: 0 }}>{contents.error}</p>}
+                      {!contents.loading && !contents.error && contents.entries.length === 0 && (
+                        <p style={{ color: '#A29BCC', margin: 0 }}>No headings were detected in this source. Previous and Next still page through it.</p>
+                      )}
+                      {contents.entries.length > 0 && (
+                        <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 4 }}>
+                          {contents.entries.map(entry => (
+                            <li key={`${entry.page}:${entry.title}`}>
+                              <button
+                                type="button"
+                                className="btn btn-ghost btn-sm"
+                                style={{ display: 'flex', width: '100%', justifyContent: 'space-between', gap: 12, textAlign: 'left' }}
+                                onClick={() => loadNotePage(selectedNote, entry.page)}
+                              >
+                                <span>{entry.title}</span>
+                                <span style={{ color: '#A29BCC', flexShrink: 0 }}>page {entry.page}</span>
+                              </button>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  )}
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, marginBottom: 12 }}>
                     <button type="button" className="btn btn-ghost btn-sm" disabled={notePage.page <= 1 || noteLoading} onClick={() => loadNotePage(selectedNote, notePage.page - 1)}>← Previous</button>
                     <span style={{ color: '#A29BCC' }}>{selectedNote} · Page {notePage.page} of {notePage.totalPages}</span>

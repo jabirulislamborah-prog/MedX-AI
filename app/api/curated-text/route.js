@@ -52,6 +52,7 @@ const NOTES = {
   'Surgery Rapid Revision': { file: 'surgery_rapid_revision.txt', pages: 424, kind: 'rapid' },
 }
 const QBANKS = {
+  'ENT PYQ': { file: 'ent-pyq.json', count: 125 },
   'Microbiology PYQ': { file: 'microbiology-pyq.json', count: 138 },
   'Pathology PYQ': { file: 'pathology-pyq.json', count: 114 },
   Psychiatry: { file: 'psychiatry.json', count: 428 },

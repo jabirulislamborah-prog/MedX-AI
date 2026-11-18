@@ -15,6 +15,7 @@ const BASE = 'http://localhost/api/curated-text'
 const LETTERS = ['a', 'b', 'c', 'd']
 
 const BANKS = [
+  { subject: 'ENT PYQ', file: 'ent-pyq.json', slug: 'ent-pyq' },
   { subject: 'Microbiology PYQ', file: 'microbiology-pyq.json', slug: 'microbiology-pyq' },
   { subject: 'Pathology PYQ', file: 'pathology-pyq.json', slug: 'pathology-pyq' },
 ]
@@ -60,10 +61,10 @@ test('every PYQ question has four options, a valid key and an explanation', () =
   }
 })
 
-test('the catalog offers both PYQ banks beside the existing three', async () => {
+test('the catalog offers every PYQ bank beside the existing three', async () => {
   const { status, body } = await get('type=catalog')
   assert.equal(status, 200)
-  assert.equal(body.questionBanks.length, 5)
+  assert.equal(body.questionBanks.length, 6)
   for (const { subject } of BANKS) {
     const listed = body.questionBanks.find(item => item.subject === subject)
     assert.deepEqual(listed, { subject, questions: stored.get(subject).length })

@@ -20,12 +20,36 @@ if (!SOURCE || !SUBJECT || !OUTPUT) {
 const LETTERS = ['a', 'b', 'c', 'd']
 const SLUG = SUBJECT.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
 
-const html = await readFile(SOURCE, 'utf8')
-const start = html.indexOf('const QUESTIONS = ')
-const end = html.indexOf('\n];', start)
-if (start < 0 || end < 0) throw new Error('No QUESTIONS array found in the page.')
+// The array literal is found by bracket matching rather than by assuming the
+// page's whitespace, since the pages do not all format the declaration alike.
+function extractArray(html, marker) {
+  const at = html.indexOf(marker)
+  if (at < 0) throw new Error(`No ${marker} declaration found in the page.`)
+  const start = html.indexOf('[', at)
+  if (start < 0) throw new Error(`No array literal after ${marker}.`)
+  let depth = 0
+  let quote = ''
+  let escaped = false
+  for (let index = start; index < html.length; index += 1) {
+    const char = html[index]
+    if (quote) {
+      if (escaped) escaped = false
+      else if (char === '\\') escaped = true
+      else if (char === quote) quote = ''
+      continue
+    }
+    if (char === '"' || char === "'" || char === '`') quote = char
+    else if (char === '[') depth += 1
+    else if (char === ']') {
+      depth -= 1
+      if (depth === 0) return html.slice(start, index + 1)
+    }
+  }
+  throw new Error('Unterminated array literal.')
+}
 
-const embedded = JSON.parse(html.slice(start + 'const QUESTIONS = '.length, end) + ']')
+const html = await readFile(SOURCE, 'utf8')
+const embedded = JSON.parse(extractArray(html, 'const QUESTIONS ='))
 if (!Array.isArray(embedded) || embedded.length === 0) throw new Error('QUESTIONS is not a non-empty array.')
 
 const seenIds = new Set()

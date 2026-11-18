@@ -53,6 +53,7 @@ const NOTES = {
 }
 const QBANKS = {
   'Microbiology PYQ': { file: 'microbiology-pyq.json', count: 138 },
+  'Pathology PYQ': { file: 'pathology-pyq.json', count: 114 },
   Psychiatry: { file: 'psychiatry.json', count: 428 },
   Physiology: { file: 'physiology.json', count: 890 },
   Pharmacology: { file: 'pharmacology.json', count: 1277 },

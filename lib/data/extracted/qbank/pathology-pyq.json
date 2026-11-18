@@ -1,0 +1,3536 @@
+[
+  {
+    "id": "pathology-pyq-1",
+    "subject": "Pathology PYQ",
+    "topic": "Lung Tumors & Paraneoplastic Syndromes (LEMS)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 62-year-old male chronic smoker presents with gradually worsening proximal lower-limb weakness (difficulty rising from a chair and climbing stairs) and autonomic dryness of mouth. Notably, his muscle strength transiently improves after repeated voluntary contraction (Lambert-Eaton Myasthenic Syndrome). Chest CT reveals a central hilar mass. Which histological type of lung carcinoma is most strongly associated with this paraneoplastic syndrome?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Squamous cell carcinoma"
+      },
+      {
+        "id": "b",
+        "text": "Large cell carcinoma"
+      },
+      {
+        "id": "c",
+        "text": "Small cell lung carcinoma (SCLC / Oat cell carcinoma)"
+      },
+      {
+        "id": "d",
+        "text": "Adenocarcinoma"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Small cell lung carcinoma (SCLC / Oat cell carcinoma)",
+    "explanation": "Lambert-Eaton Myasthenic Syndrome (LEMS) is caused by paraneoplastic autoantibodies against presynaptic P/Q-type voltage-gated calcium channels (VGCC), impairing acetylcholine release at the neuromuscular junction (which improves with repetitive high-frequency stimulation). Small Cell Lung Carcinoma (SCLC, a neuroendocrine tumor positive for Chromogranin, Synaptophysin, CD56, and INSM1, showing 'salt-and-pepper' chromatin and Azzopardi effect) is the classic cause of LEMS, SIADH (ADH), and Ectopic Cushing syndrome (ACTH). Squamous cell carcinoma causes hypercalcemia via PTHrP."
+  },
+  {
+    "id": "pathology-pyq-2",
+    "subject": "Pathology PYQ",
+    "topic": "SLE & Lupus Nephritis (Type III Hypersensitivity)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 24-year-old female presents with generalized edema, facial puffiness, hypertension, and frothy urine (proteinuria 4.2 g/day). She reports recurrent oral ulcers, malar photosensitivity, and arthralgia. Labs reveal positive ANA, positive anti-dsDNA antibodies, and decreased serum C3 and C4 complement levels. What is the primary immunopathological mechanism responsible for her glomerular injury?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ANCA-associated pauci-immune small-vessel vasculitis"
+      },
+      {
+        "id": "b",
+        "text": "T-lymphocyte-mediated delayed cytotoxicity (Type IV hypersensitivity)"
+      },
+      {
+        "id": "c",
+        "text": "Formation and subendothelial/subepithelial deposition of antigen-antibody immune complexes with classical complement activation (Type III hypersensitivity)"
+      },
+      {
+        "id": "d",
+        "text": "Autoantibodies directed against the alpha-3 chain of Type IV collagen (Anti-GBM)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Formation and subendothelial/subepithelial deposition of antigen-antibody immune complexes with classical complement activation (Type III hypersensitivity)",
+    "explanation": "Lupus nephritis in Systemic Lupus Erythematosus (SLE) is the prototype of Type III (Immune Complex-Mediated) Hypersensitivity. Circulating DNA–anti-dsDNA immune complexes deposit in the glomeruli (producing a 'full-house' immunofluorescence pattern positive for IgG, IgA, IgM, C3, and C1q, and 'wire-loop' lesions in Class IV diffuse proliferative lupus nephritis), consuming complement C3 and C4 via the classical pathway."
+  },
+  {
+    "id": "pathology-pyq-3",
+    "subject": "Pathology PYQ",
+    "topic": "Large-Vessel Vasculitis (Takayasu Arteritis)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 24-year-old woman presents with fatigue, intermittent low-grade fever, dizziness, and claudication/weakness of her left upper limb during exertion. Examination reveals a markedly diminished left radial pulse ('pulseless disease') and a >20 mmHg systolic blood pressure discrepancy between her right and left arms. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Granulomatosis with polyangiitis (Wegener's)"
+      },
+      {
+        "id": "b",
+        "text": "Takayasu arteritis"
+      },
+      {
+        "id": "c",
+        "text": "Polyarteritis nodosa (PAN)"
+      },
+      {
+        "id": "d",
+        "text": "Giant cell (temporal) arteritis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Takayasu arteritis",
+    "explanation": "Takayasu arteritis ('Pulseless disease' / aortic arch syndrome) is a granulomatous large-vessel vasculitis of the aorta and its major branches (subclavian, carotid, and renal arteries) classically affecting young females (<40 years, especially in Asia). Transmural fibrous thickening and intimal hyperplasia narrow the vessel lumen, causing upper extremity claudication, asymmetric/absent radial pulses, and renovascular hypertension. Giant cell arteritis shares granulomatous histology but affects branches of the carotid/ophthalmic arteries in patients >50 years."
+  },
+  {
+    "id": "pathology-pyq-4",
+    "subject": "Pathology PYQ",
+    "topic": "Colorectal Adenocarcinoma (APC–KRAS–TP53 Sequence)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 58-year-old man presents with progressive weight loss, altered bowel habits, and hematochezia for 4 months. Colonoscopy reveals an ulceroproliferative napkin-ring lesion in the sigmoid colon confirmed as colonic adenocarcinoma. In the classic Vogelstein adenoma-carcinoma sequence, activating point mutation of which proto-oncogene drives the transition from early adenoma to intermediate/late adenoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RB1"
+      },
+      {
+        "id": "b",
+        "text": "RET"
+      },
+      {
+        "id": "c",
+        "text": "KRAS"
+      },
+      {
+        "id": "d",
+        "text": "BRCA1"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "KRAS",
+    "explanation": "The chromosomal instability (APC/β-catenin) adenoma-carcinoma sequence follows the 'AK-53' progression: (1) Loss of APC tumor suppressor gene (5q21, 'first hit/gatekeeper') → aberrant crypt foci & early tubular adenoma; (2) Activating mutation of KRAS proto-oncogene (12p12) → intermediate/late villous adenoma; (3) Loss of SMAD2/SMAD4 (18q21) and homozygous loss of TP53 (17p13, 'guardian of the genome') → invasive adenocarcinoma."
+  },
+  {
+    "id": "pathology-pyq-5",
+    "subject": "Pathology PYQ",
+    "topic": "Lynch Syndrome (HNPCC) & Mismatch Repair",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient diagnosed with right-sided mucinous colorectal carcinoma has a strong family history of colorectal and endometrial cancers across two generations (Amsterdam criteria). Which molecular genetic test is most appropriate to screen for the underlying hereditary cancer syndrome?",
+    "options": [
+      {
+        "id": "a",
+        "text": "KRAS mutation analysis alone"
+      },
+      {
+        "id": "b",
+        "text": "Germline TP53 mutation analysis (Li-Fraumeni syndrome)"
+      },
+      {
+        "id": "c",
+        "text": "DNA Mismatch Repair (MMR) gene testing (MLH1, MSH2, MSH6, PMS2) and Microsatellite Instability (MSI)"
+      },
+      {
+        "id": "d",
+        "text": "APC gene mutation analysis (Familial Adenomatous Polyposis)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "DNA Mismatch Repair (MMR) gene testing (MLH1, MSH2, MSH6, PMS2) and Microsatellite Instability (MSI)",
+    "explanation": "Hereditary Non-Polyposis Colorectal Cancer (HNPCC / Lynch syndrome) is an autosomal dominant syndrome caused by germline mutations in DNA Mismatch Repair (MMR) genes—most commonly MSH2 and MLH1 (as well as MSH6 and PMS2)—leading to Microsatellite Instability (MSI-High). Colorectal cancer is the #1 malignancy, and Endometrial carcinoma is the most common extracolonic malignancy in Lynch syndrome."
+  },
+  {
+    "id": "pathology-pyq-6",
+    "subject": "Pathology PYQ",
+    "topic": "Cell Cycle Checkpoints",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following is the primary rate-limiting 'restriction point' (first major checkpoint) in the eukaryotic cell cycle regulated by RB phosphorylation and p53/p21?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At the beginning of G0 phase"
+      },
+      {
+        "id": "b",
+        "text": "Between S phase and G2 phase"
+      },
+      {
+        "id": "c",
+        "text": "At the metaphase-anaphase transition"
+      },
+      {
+        "id": "d",
+        "text": "Between late G1 phase and S phase (G1/S checkpoint)"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Between late G1 phase and S phase (G1/S checkpoint)",
+    "explanation": "The cell cycle has two main DNA-damage checkpoints: (1) The G1/S checkpoint (Restriction point, between late G1 and S phase) is the primary rate-limiting checkpoint that checks for DNA damage before DNA replication begins; Cyclin D–CDK4/6 and Cyclin E–CDK2 phosphorylate RB to release E2F, whereas DNA damage activates p53 → p21 (CDKN1A) to arrest the cell in G1; (2) The G2/M checkpoint monitors completion of DNA replication before mitosis."
+  },
+  {
+    "id": "pathology-pyq-7",
+    "subject": "Pathology PYQ",
+    "topic": "Ewing Sarcoma Translocation",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 14-year-old boy presents with a 2-month history of diaphyseal pain and swelling in his lower leg mimicking osteomyelitis. X-ray shows a laminated 'onion-skin' periosteal reaction, and biopsy reveals sheets of small round blue cells rich in cytoplasmic glycogen (PAS-positive, diastase-sensitive) with Homer-Wright pseudorosettes and CD99 (MIC2) positivity. Which chromosomal translocation is diagnostic?",
+    "options": [
+      {
+        "id": "a",
+        "text": "t(8;14)"
+      },
+      {
+        "id": "b",
+        "text": "t(15;17)"
+      },
+      {
+        "id": "c",
+        "text": "t(11;22)(q24;q12) — EWSR1::FLI1 fusion"
+      },
+      {
+        "id": "d",
+        "text": "t(9;22)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "t(11;22)(q24;q12) — EWSR1::FLI1 fusion",
+    "explanation": "Ewing sarcoma / Primitive Neuroectodermal Tumor (PNET) arises in the diaphysis/metaphysis of long bones in children/adolescents (10–20 years). Over 85–90% of cases harbor the balanced reciprocal translocation t(11;22)(q24;q12), fusing the EWSR1 gene on chromosome 22 with the FLI1 transcription factor gene on chromosome 11. Tumor cells contain abundant glycogen (PAS-positive) and show diffuse membranous positivity for CD99 (MIC2)."
+  },
+  {
+    "id": "pathology-pyq-8",
+    "subject": "Pathology PYQ",
+    "topic": "Burkitt Lymphoma Translocation & EBV",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An 8-year-old boy presents with a rapidly enlarging osteolytic mass involving the mandible. Biopsy demonstrates sheets of intermediate-sized B-cells with high mitotic index and benign tangible-body macrophages creating a 'starry-sky' appearance. Which chromosomal translocation is most commonly associated with this EBV-linked tumor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "t(15;17) — PML-RARA"
+      },
+      {
+        "id": "b",
+        "text": "t(11;22) — EWSR1-FLI1"
+      },
+      {
+        "id": "c",
+        "text": "t(8;14)(q24;q32) — c-MYC::IGH translocation"
+      },
+      {
+        "id": "d",
+        "text": "t(9;22) — BCR-ABL1"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "t(8;14)(q24;q32) — c-MYC::IGH translocation",
+    "explanation": "Burkitt lymphoma (endemic African jaw type associated in ~100% with EBV; sporadic abdominal ileocecal type; and immunodeficiency-associated type) is driven by translocation of the c-MYC proto-oncogene on chromosome 8q24. The most common translocation (~80%) is t(8;14)(q24;q32) juxtaposing c-MYC to the IgH heavy chain locus on chromosome 14 (less commonly t(2;8) kappa or t(8;22) lambda light chains). Note: FMGE Jan 2026 also asked how EBV causes Burkitt lymphoma—by inducing B-cell proliferation that predisposes to chromosomal translocation t(8;14)."
+  },
+  {
+    "id": "pathology-pyq-9",
+    "subject": "Pathology PYQ",
+    "topic": "Testicular Germ Cell Tumors (Seminoma)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 32-year-old man presents with painless, homogenous enlargement of the right testis for 3 months. Serum AFP is normal (negative), β-hCG is normal or mildly elevated, and serum LDH and PLAP are elevated. Histopathology shows sheets of uniform large polygonal cells with water-clear glycogen-rich cytoplasm, central round nuclei with prominent nucleoli, divided into lobules by delicate fibrous septa infiltrated by T-lymphocytes. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yolk sac (Endodermal sinus) tumor"
+      },
+      {
+        "id": "b",
+        "text": "Mature teratoma"
+      },
+      {
+        "id": "c",
+        "text": "Classic Seminoma"
+      },
+      {
+        "id": "d",
+        "text": "Choriocarcinoma"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Classic Seminoma",
+    "explanation": "Classic Seminoma is the most common testicular germ cell tumor (peak age 30–40 years; female counterpart: ovarian Dysgerminoma; CNS counterpart: Germinoma) and is extremely radiosensitive with the best prognosis. Grossly it forms a homogenous, lobulated, grey-white 'potato-like' mass without hemorrhage or necrosis. Microscopically it shows large polygonal cells with clear cytoplasm (glycogen), distinct cell membranes, fibrous septa with lymphocytic infiltrate, and positive IHC for OCT3/4, PLAP, SALL4, and c-KIT (CD117). Pure seminoma NEVER secretes AFP (an elevated AFP rules out pure seminoma and indicates a non-seminomatous yolk sac component)."
+  },
+  {
+    "id": "pathology-pyq-10",
+    "subject": "Pathology PYQ",
+    "topic": "Chemical Carcinogenesis (Bladder Cancer)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 65-year-old man who worked in the aniline dye and rubber industry for over 30 years presents with painless gross hematuria. Cystoscopy and biopsy confirm urothelial (transitional cell) carcinoma of the urinary bladder. Chronic occupational exposure to which chemical carcinogen is most strongly implicated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vinyl chloride monomer"
+      },
+      {
+        "id": "b",
+        "text": "Asbestos"
+      },
+      {
+        "id": "c",
+        "text": "Benzidine and β-naphthylamine (Aromatic amines / Aniline dyes)"
+      },
+      {
+        "id": "d",
+        "text": "Inorganic arsenic"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Benzidine and β-naphthylamine (Aromatic amines / Aniline dyes)",
+    "explanation": "Classic occupational chemical carcinogens tested in FMGE: (1) Aromatic amines (Benzidine, 2-naphthylamine / β-naphthylamine in aniline dye, rubber, and textile industries) → Urothelial (transitional cell) carcinoma of the urinary bladder; (2) Vinyl chloride monomer (PVC plastic industry) → Hepatic angiosarcoma; (3) Asbestos → Bronchogenic carcinoma & Malignant mesothelioma; (4) Benzene → Acute Myeloid Leukemia (AML); (5) Aflatoxin B1 → Hepatocellular carcinoma (TP53 codon 249 G→T transversion)."
+  },
+  {
+    "id": "pathology-pyq-11",
+    "subject": "Pathology PYQ",
+    "topic": "Pneumoconiosis (Asbestosis & Shipyard Exposure)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 60-year-old man employed in a shipyard and insulation demolition plant for over 30 years undergoes chest imaging showing calcified ivory-white pleural plaques on the anterior/posterolateral parietal pleura and domes of the diaphragm, along with lower-lobe interstitial fibrosis containing golden-brown beaded dumbbell-shaped ferruginous rods. Which occupational exposure is responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cotton dust (Byssinosis)"
+      },
+      {
+        "id": "b",
+        "text": "Coal dust (Anthracosis)"
+      },
+      {
+        "id": "c",
+        "text": "Asbestos fibers"
+      },
+      {
+        "id": "d",
+        "text": "Crystalline silica (Silicosis)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Asbestos fibers",
+    "explanation": "Asbestos exposure (shipyard workers, brake linings, roofing, insulation) causes benign parietal pleural plaques (the most common manifestation), diffuse lower-lobe interstitial pulmonary fibrosis (asbestosis), bronchogenic carcinoma (the most common malignancy overall, with multiplicative synergy in smokers), and malignant pleural/peritoneal mesothelioma (the most specific malignancy, displaying long thin microvilli on EM and Calretinin/WT-1 positivity). 'Asbestos bodies' are asbestos fibers coated with hemosiderin/ferritin (Prussian-blue positive beaded dumbbell rods)."
+  },
+  {
+    "id": "pathology-pyq-12",
+    "subject": "Pathology PYQ",
+    "topic": "Multiple Endocrine Neoplasia Type 1 (MEN-1 / Wermer Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 35-year-old woman presents with Whipple's triad (hypoglycemic episodes with sweating and confusion relieved by glucose) and is diagnosed with a pancreatic Insulinoma. Suspecting Multiple Endocrine Neoplasia Type 1 (MEN-1, Wermer syndrome), which other tumors must be actively screened for in this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parathyroid hyperplasia/adenoma and Anterior Pituitary adenoma (e.g., Prolactinoma)"
+      },
+      {
+        "id": "b",
+        "text": "Papillary thyroid carcinoma and renal cell carcinoma"
+      },
+      {
+        "id": "c",
+        "text": "Medullary thyroid carcinoma and Pheochromocytoma (MEN-2)"
+      },
+      {
+        "id": "d",
+        "text": "Mucosal neuromas and Marfanoid habitus (MEN-2B)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Parathyroid hyperplasia/adenoma and Anterior Pituitary adenoma (e.g., Prolactinoma)",
+    "explanation": "MEN-1 (Wermer syndrome) is an autosomal dominant disorder caused by mutation of the MEN1 tumor suppressor gene (encoding Menin on chromosome 11q13). It is remembered by the '3 Ps': (1) Parathyroid hyperplasia/adenoma (primary hyperparathyroidism — earliest and most common feature, >90%); (2) Pancreatic neuroendocrine tumors (Gastrinoma causing Zollinger-Ellison syndrome is #1 functional malignant PET; Insulinoma is #2); and (3) Pituitary adenoma (Prolactinoma is #1)."
+  },
+  {
+    "id": "pathology-pyq-13",
+    "subject": "Pathology PYQ",
+    "topic": "Lead Poisoning (Plumbism & Basophilic Stippling)",
+    "exam": "FMGE",
+    "source": "FMGE June 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A child living in an old house with peeling paint presents with abdominal colic, radial nerve palsy (wrist drop), and microcytic hypochromic anemia. Peripheral blood smear demonstrates coarse dark-blue granules (ribosomal RNA precipitates) distributed throughout the cytoplasm of erythrocytes ('coarse basophilic stippling'). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mercury poisoning (Minamata disease)"
+      },
+      {
+        "id": "b",
+        "text": "Lead poisoning (Plumbism / Saturnism)"
+      },
+      {
+        "id": "c",
+        "text": "Arsenic poisoning"
+      },
+      {
+        "id": "d",
+        "text": "Cadmium poisoning (Itai-Itai disease)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Lead poisoning (Plumbism / Saturnism)",
+    "explanation": "Lead poisoning (Saturnism) inhibits three key enzymes: (1) δ-ALA dehydratase and (2) Ferrochelatase in the heme synthesis pathway (causing microcytic sideroblastic anemia with ring sideroblasts and elevated free erythrocyte protoporphyrin/zinc protoporphyrin), and (3) Pyrimidine 5'-nucleotidase, which normally degrades ribosomal RNA in maturing reticulocytes. Failure to degrade rRNA causes coarse punctate Basophilic Stippling in RBCs, alongside Burton's lead line on gums and metaphyseal 'lead lines' on X-ray."
+  },
+  {
+    "id": "pathology-pyq-14",
+    "subject": "Pathology PYQ",
+    "topic": "CNS Tumors (Schwannoma & S-100)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 40-year-old woman presents with progressive unilateral sensorineural hearing loss, tinnitus, and a cerebellopontine (CP) angle mass arising from CN VIII. Histopathology reveals alternating hypercellular spindle-cell areas with nuclear palisading around eosinophilic fibrillary processes (Antoni A areas with Verocay bodies) and hypocellular myxoid areas (Antoni B). Which immunohistochemical marker is diffusely and strongly positive in this tumor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "S-100 protein"
+      },
+      {
+        "id": "b",
+        "text": "Glial Fibrillary Acidic Protein (GFAP)"
+      },
+      {
+        "id": "c",
+        "text": "Epithelial Membrane Antigen (EMA)"
+      },
+      {
+        "id": "d",
+        "text": "c-KIT (CD117)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "S-100 protein",
+    "explanation": "Vestibular Schwannoma (Acoustic neuroma, associated with NF2 gene / merlin loss on chromosome 22q when bilateral) arises from neural crest-derived Schwann cells at the CP angle. Histopathology is pathognomonic: cellular Antoni A zones containing palisaded nuclei around acellular eosinophilic zones (Verocay bodies) alternating with loose microcystic Antoni B zones. Because Schwann cells are of neural crest origin, Schwannomas are diffusely strongly positive for S-100 protein (whereas Meningiomas are EMA-positive and Astrocytomas/Ependymomas are GFAP-positive)."
+  },
+  {
+    "id": "pathology-pyq-15",
+    "subject": "Pathology PYQ",
+    "topic": "Acute Myeloid Leukemia (AML Immunophenotyping)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with severe anemia, thrombocytopenia, gingival hyperplasia, and >60% circulating blasts on peripheral blood smear containing needle-like eosinophilic Auer rods. Flow cytometry immunophenotyping shows positivity for MPO, CD13, CD33, and CD117, and is negative for CD19 and TdT. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chronic Myeloid Leukemia (CML)"
+      },
+      {
+        "id": "b",
+        "text": "Acute Myeloid Leukemia (AML)"
+      },
+      {
+        "id": "c",
+        "text": "Acute Lymphoblastic Leukemia (ALL)"
+      },
+      {
+        "id": "d",
+        "text": "Chronic Lymphocytic Leukemia (CLL)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Acute Myeloid Leukemia (AML)",
+    "explanation": "Lineage-defining immunophenotyping markers are a staple of FMGE Hematology: Myeloid blasts (AML) express Myeloperoxidase (MPO, forming Auer rods, maximally seen in AML M3 Acute Promyelocytic Leukemia with t(15;17) PML-RARA), CD13, CD33, and CD117 (and CD14/CD64 in monocytic AML). By contrast, Pre-B ALL expresses TdT, CD10 (CALLA), CD19, and PAX5; Pre-T ALL expresses TdT, CD2, CD3, CD5, and CD7."
+  },
+  {
+    "id": "pathology-pyq-16",
+    "subject": "Pathology PYQ",
+    "topic": "Small-Vessel Vasculitis (IgA Vasculitis / HSP)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 6-year-old boy presents 1 week after an upper respiratory tract infection with a symmetric, non-blanching palpable purpuric rash over the buttocks and extensor surfaces of the lower limbs, colicky abdominal pain, migratory arthralgia, and microscopic hematuria with normal platelet count. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immune Thrombocytopenic Purpura (ITP)"
+      },
+      {
+        "id": "b",
+        "text": "Acute Rheumatic Fever"
+      },
+      {
+        "id": "c",
+        "text": "Kawasaki disease"
+      },
+      {
+        "id": "d",
+        "text": "Henoch-Schönlein Purpura (IgA Vasculitis)"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Henoch-Schönlein Purpura (IgA Vasculitis)",
+    "explanation": "Henoch-Schönlein Purpura (IgA vasculitis) is the most common systemic small-vessel leukocytoclastic vasculitis in children (3–15 years), mediated by subendothelial and mesangial deposition of IgA1 immune complexes. Its classic clinical tetrad is: (1) Palpable purpura over buttocks/legs (with NORMAL platelet count, unlike ITP); (2) Arthralgia/arthritis; (3) Colicky abdominal pain/intussusception/melena; and (4) Glomerulonephritis (identical on renal biopsy to Berger's IgA nephropathy)."
+  },
+  {
+    "id": "pathology-pyq-17",
+    "subject": "Pathology PYQ",
+    "topic": "Immunohistochemistry (Neuroendocrine Markers)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following is a primary immunohistochemical (IHC) marker of neurosecretory granules used to confirm Neuroendocrine Tumors (such as Carcinoid tumor, Small cell carcinoma, and Pheochromocytoma)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chromogranin A (along with Synaptophysin, CD56, and Neuron-Specific Enolase)"
+      },
+      {
+        "id": "b",
+        "text": "Desmin"
+      },
+      {
+        "id": "c",
+        "text": "p63"
+      },
+      {
+        "id": "d",
+        "text": "Napsin A"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Chromogranin A (along with Synaptophysin, CD56, and Neuron-Specific Enolase)",
+    "explanation": "High-yield IHC panel for FMGE: Neuroendocrine tumors → Chromogranin A (dense-core secretory granules), Synaptophysin (synaptic vesicles), CD56 (NCAM), INSM1, and NSE; Epithelial tumors → Cytokeratin (CK); Mesenchymal tumors → Vimentin; Muscle tumors → Desmin, MyoD1, Myogenin; Squamous cell carcinoma → p63 / p40 / CK5/6; Lung Adenocarcinoma → TTF-1 and Napsin A; GIST → CD117 (c-KIT) and DOG-1."
+  },
+  {
+    "id": "pathology-pyq-18",
+    "subject": "Pathology PYQ",
+    "topic": "Mendelian Connective Tissue Disorders (Marfan Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 19-year-old tall, slender male presents with arachnodactyly, pectus excavatum, hyperextensible joints, arm span greater than height, bilateral superotemporal lens subluxation (ectopia lentis), and aortic root dilatation (cystic medial degeneration). Genetic analysis reveals an autosomal dominant mutation in which gene?",
+    "options": [
+      {
+        "id": "a",
+        "text": "FBN1 gene (chromosome 15q21 encoding Fibrillin-1)"
+      },
+      {
+        "id": "b",
+        "text": "COL5A1 / COL3A1 gene (Ehlers-Danlos syndrome)"
+      },
+      {
+        "id": "c",
+        "text": "CBS gene (Homocystinuria — inferonasal lens dislocation)"
+      },
+      {
+        "id": "d",
+        "text": "COL1A1 gene (Osteogenesis imperfecta)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "FBN1 gene (chromosome 15q21 encoding Fibrillin-1)",
+    "explanation": "Marfan syndrome is an autosomal dominant disorder of extracellular microfibrils caused by missense mutations in the FBN1 gene on chromosome 15q21 encoding Fibrillin-1. Loss of fibrillin-1 both weakens elastic fibers (especially in the tunica media of the ascending aorta, leading to cystic medial necrosis and aortic dissection—the #1 cause of death—and suspensory zonules of the lens causing upward/superotemporal ectopia lentis) and causes excessive activation of TGF-β."
+  },
+  {
+    "id": "pathology-pyq-19",
+    "subject": "Pathology PYQ",
+    "topic": "Coagulation Disorders (Von Willebrand Disease vs Hemophilia A)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 13-year-old girl presents with recurrent mucocutaneous bleeding (epistaxis, gingival bleeding, menorrhagia) and prolonged bleeding after tooth extraction, without hemarthrosis. Coagulation workup reveals a normal platelet count, normal PT, prolonged Bleeding Time (BT), mildly prolonged/normal aPTT, Factor VIII activity of ~50%, and defective ristocetin-induced platelet agglutination (RIPA). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Severe Hemophilia A"
+      },
+      {
+        "id": "b",
+        "text": "Von Willebrand Disease (vWD)"
+      },
+      {
+        "id": "c",
+        "text": "Glanzmann thrombasthenia"
+      },
+      {
+        "id": "d",
+        "text": "Immune thrombocytopenic purpura"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Von Willebrand Disease (vWD)",
+    "explanation": "Von Willebrand Disease (vWD, autosomal dominant, chromosome 12) is the most common inherited bleeding disorder. Because vWF serves two functions—(1) bridging platelets to subendothelial collagen via GpIb-IX (primary hemostasis) and (2) acting as the plasma carrier protein that stabilizes Factor VIII (secondary intrinsic pathway)—vWD uniquely causes BOTH a prolonged Bleeding Time AND a mildly prolonged/normal aPTT with mildly reduced Factor VIII (~40–50%), normal platelet count, and defective Ristocetin cofactor assay."
+  },
+  {
+    "id": "pathology-pyq-20",
+    "subject": "Pathology PYQ",
+    "topic": "Female Genital Tract (Uterine Leiomyosarcoma)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 48-year-old perimenopausal female presents with a rapidly enlarging solitary intramural uterine mass and abnormal uterine bleeding. Hysterectomy specimen shows a fleshy, hemorrhagic, necrotic myometrial mass, and histopathology reveals marked nuclear atypia, coagulative tumor cell necrosis, and >10 mitotic figures per 10 HPF in smooth muscle cells. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Benign uterine leiomyoma (fibroid)"
+      },
+      {
+        "id": "b",
+        "text": "Endometrioid endometrial carcinoma"
+      },
+      {
+        "id": "c",
+        "text": "Adenomyosis"
+      },
+      {
+        "id": "d",
+        "text": "Uterine Leiomyosarcoma"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Uterine Leiomyosarcoma",
+    "explanation": "Uterine Leiomyosarcoma is a malignant smooth muscle neoplasm arising de novo from the myometrium (rather than from pre-existing benign leiomyomas, which have MED12 mutations). Histological diagnosis relies on the Stanford criteria: (1) Coagulative tumor cell necrosis, (2) Moderate-to-severe cytological atypia, and (3) High mitotic index (≥10 mitoses per 10 HPF)."
+  },
+  {
+    "id": "pathology-pyq-21",
+    "subject": "Pathology PYQ",
+    "topic": "Paroxysmal Nocturnal Hemoglobinuria (PNH & Eculizumab)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with the triad of intravascular hemolysis (dark morning hemoglobinuria), pancytopenia, and hepatic/portal vein thrombosis (Budd-Chiari syndrome). Flow cytometry confirms absence of GPI-anchored complement-regulatory proteins CD55 (DAF) and CD59 (MIRL) due to an acquired somatic mutation in the X-linked PIGA gene. Which monoclonal antibody is the targeted treatment of choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rituximab (Anti-CD20)"
+      },
+      {
+        "id": "b",
+        "text": "Eculizumab / Ravulizumab (Anti-C5 complement inhibitor)"
+      },
+      {
+        "id": "c",
+        "text": "Imatinib (BCR-ABL tyrosine kinase inhibitor)"
+      },
+      {
+        "id": "d",
+        "text": "Daratumumab (Anti-CD38)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Eculizumab / Ravulizumab (Anti-C5 complement inhibitor)",
+    "explanation": "Paroxysmal Nocturnal Hemoglobinuria (PNH) is the ONLY hemolytic anemia caused by an ACQUIRED somatic mutation—in the X-linked PIGA gene in a hematopoietic stem cell—resulting in loss of glycosylphosphatidylinositol (GPI)-anchored proteins: CD55 (Decay Accelerating Factor) and CD59 (Membrane Inhibitor of Reactive Lysis, which blocks the C5b–9 Membrane Attack Complex). Gold standard diagnosis is Flow Cytometry for CD55, CD59, and FLAER. Eculizumab (and longer-acting Ravulizumab) is a humanized monoclonal antibody that binds complement C5, preventing cleavage into C5a and C5b and halting intravascular hemolysis."
+  },
+  {
+    "id": "pathology-pyq-22",
+    "subject": "Pathology PYQ",
+    "topic": "Chronic Myeloid Leukemia (CML & t(9;22))",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 45-year-old man presents with dragging left upper quadrant pain, massive splenomegaly reaching the umbilicus, and weight loss. CBC shows a TLC of 1,50,000/µL with a full spectrum of myeloid precursors (myelocytes > metamyelocytes), basophilia, eosinophilia, and a very low Leukocyte Alkaline Phosphatase (LAP) score. Cytogenetics reveals the Philadelphia chromosome t(9;22)(q34;q11). What is the first-line targeted drug of choice and what is the gold-standard diagnostic test?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Imatinib mesylate (BCR-ABL tyrosine kinase inhibitor) — diagnosed by FISH / RT-PCR for BCR-ABL1"
+      },
+      {
+        "id": "b",
+        "text": "Rituximab — diagnosed by Flow cytometry"
+      },
+      {
+        "id": "c",
+        "text": "All-trans retinoic acid (ATRA) — diagnosed by Sudan Black B"
+      },
+      {
+        "id": "d",
+        "text": "Hydroxyurea alone — diagnosed by LAP score"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Imatinib mesylate (BCR-ABL tyrosine kinase inhibitor) — diagnosed by FISH / RT-PCR for BCR-ABL1",
+    "explanation": "Chronic Myeloid Leukemia (CML) is driven by the balanced reciprocal translocation t(9;22)(q34;q11) creating the shortened chromosome 22 (Philadelphia chromosome) and the BCR-ABL1 fusion gene encoding a constitutively active p210 tyrosine kinase. Peripheral smear shows massive leukocytosis with a 'myelocyte bulge', absolute basophilia, and low LAP score (unlike leukemoid reaction, where LAP score is high). FISH or RT-PCR for BCR-ABL1 is the diagnostic investigation of choice (FMGE June 2024 & Jan 2024 recall), and Imatinib (or Dasatinib/Nilotinib) is the first-line targeted treatment."
+  },
+  {
+    "id": "pathology-pyq-23",
+    "subject": "Pathology PYQ",
+    "topic": "Endocrine Pathology (Hashimoto Thyroiditis)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 42-year-old woman presents with weight gain, cold intolerance, and painless symmetric diffuse goiter. Thyroid biopsy reveals extensive mononuclear lymphocytic infiltrate with germinal centers and large oxyphilic follicular epithelial cells with abundant eosinophilic granular cytoplasm (Hürthle / Askanazy cells). Which autoantibody is most sensitive and specific for this disorder?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anti-Thyroid Peroxidase (Anti-TPO) and Anti-Thyroglobulin antibodies"
+      },
+      {
+        "id": "b",
+        "text": "Anti-Mitochondrial Antibody (AMA — Primary Biliary Cholangitis)"
+      },
+      {
+        "id": "c",
+        "text": "Anti-dsDNA antibody"
+      },
+      {
+        "id": "d",
+        "text": "Thyroid-Stimulating Immunoglobulin (TSI / LATS — Graves' disease)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Anti-Thyroid Peroxidase (Anti-TPO) and Anti-Thyroglobulin antibodies",
+    "explanation": "Hashimoto thyroiditis is the most common cause of hypothyroidism in iodine-sufficient regions (associated with HLA-DR3/DR5). Pathogenesis involves CD8+ cytotoxic T-cell destruction of thyroid follicles and autoantibodies against Thyroid Peroxidase (Anti-TPO, present in >90–95% of patients) and Thyroglobulin. Histopathology shows lymphoid follicles with germinal centers and metaplastic Hürthle (Askanazy) cells packed with mitochondria; patients carry an increased risk of Primary Thyroid Marginal Zone B-cell (MALT) Lymphoma."
+  },
+  {
+    "id": "pathology-pyq-24",
+    "subject": "Pathology PYQ",
+    "topic": "Lysosomal Storage Disorders (Gaucher Disease)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A child presents with massive hepatosplenomegaly, pancytopenia, and bone crises with Erlenmeyer-flask deformity of the distal femur. Bone marrow aspirate reveals large lipid-laden macrophages with eccentric nuclei and fibrillary cytoplasm resembling 'crumpled tissue paper'. Deficiency of which lysosomal enzyme is responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hexosaminidase A (Tay-Sachs disease)"
+      },
+      {
+        "id": "b",
+        "text": "Sphingomyelinase (Niemann-Pick disease — 'soap-bubble' foam cells)"
+      },
+      {
+        "id": "c",
+        "text": "β-Glucocerebrosidase (Glucosylceramidase — Gaucher disease)"
+      },
+      {
+        "id": "d",
+        "text": "α-Galactosidase A (Fabry disease)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "β-Glucocerebrosidase (Glucosylceramidase — Gaucher disease)",
+    "explanation": "Gaucher disease is the most common lysosomal storage disorder (autosomal recessive), caused by deficiency of β-Glucocerebrosidase (GBA gene), leading to accumulation of glucocerebroside inside phagocytic macrophages ('Gaucher cells' with PAS-positive 'crumpled tissue paper' or 'wrinkled silk' cytoplasm). By contrast, Niemann-Pick disease (Sphingomyelinase deficiency) shows vacuolated 'foam cells' ('soap-bubble' appearance) and a cherry-red macular spot."
+  },
+  {
+    "id": "pathology-pyq-25",
+    "subject": "Pathology PYQ",
+    "topic": "Cellular Aging (Hutchinson-Gilford Progeria Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2026",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An infant presents with severe growth failure, alopecia, loss of subcutaneous fat, pinched nose, micrognathia, premature aged appearance, and accelerated atherosclerosis leading to early myocardial infarction or stroke (Hutchinson-Gilford Progeria Syndrome). Mutation of which gene is most commonly responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "LMNA gene (encoding nuclear envelope Lamin A — progerin accumulation)"
+      },
+      {
+        "id": "b",
+        "text": "WRN helicase gene (Werner syndrome — adult progeria)"
+      },
+      {
+        "id": "c",
+        "text": "c-KIT gene"
+      },
+      {
+        "id": "d",
+        "text": "TERT gene"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "LMNA gene (encoding nuclear envelope Lamin A — progerin accumulation)",
+    "explanation": "Hutchinson-Gilford Progeria Syndrome (classic childhood progeria) is caused by a de novo dominant point mutation in the LMNA gene (encoding nuclear intermediate filament Lamin A), producing an abnormal farnesylated protein ('progerin') that destabilizes the nuclear envelope and impairs DNA repair. By contrast, Werner syndrome (adult-onset progeria) is an autosomal recessive defect in the WRN DNA helicase gene."
+  },
+  {
+    "id": "pathology-pyq-26",
+    "subject": "Pathology PYQ",
+    "topic": "Cytogenetics (Cri-du-chat Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An infant presents with microcephaly, round moon-like facies, hypertelorism, epicanthal folds, severe intellectual disability, and a characteristic high-pitched cat-like cry (Cri-du-chat syndrome). Which chromosomal abnormality is responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deletion of the short arm of chromosome 5 (5p− / 46,XX,del(5p))"
+      },
+      {
+        "id": "b",
+        "text": "Deletion of chromosome 22q11.2 (DiGeorge syndrome)"
+      },
+      {
+        "id": "c",
+        "text": "Microdeletion of 7q11.23 (Williams syndrome)"
+      },
+      {
+        "id": "d",
+        "text": "Trisomy 13 (Patau syndrome)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Deletion of the short arm of chromosome 5 (5p− / 46,XX,del(5p))",
+    "explanation": "Cri-du-chat ('cat-cry') syndrome is caused by a terminal deletion of the short arm of chromosome 5 (5p−). Other high-yield microdeletion syndromes: 4p− → Wolf-Hirschhorn syndrome ('Greek warrior helmet' facies); 22q11.2 deletion → DiGeorge / Velocardiofacial syndrome; 15q11–q13 paternal deletion → Prader-Willi syndrome; 15q11–q13 maternal deletion → Angelman syndrome; 11p13 deletion → WAGR syndrome (Wilms tumor, Aniridia, Genitourinary anomalies, Mental retardation)."
+  },
+  {
+    "id": "pathology-pyq-27",
+    "subject": "Pathology PYQ",
+    "topic": "Vascular Tumors (Kaposi Sarcoma)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An HIV-positive patient with a CD4 count <200 cells/µL presents with violaceous, purple-red macules, plaques, and nodules over the hard palate and skin. Biopsy shows slit-like vascular spaces lined by spindle cells with extravasated RBCs and hyaline globules. Which virus drives this angioproliferative neoplasm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Human Herpesvirus 8 (HHV-8 / KSHV)"
+      },
+      {
+        "id": "b",
+        "text": "Human Papillomavirus 16 (HPV-16)"
+      },
+      {
+        "id": "c",
+        "text": "Epstein-Barr Virus (EBV)"
+      },
+      {
+        "id": "d",
+        "text": "Human T-lymphotropic virus 1 (HTLV-1)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Human Herpesvirus 8 (HHV-8 / KSHV)",
+    "explanation": "Kaposi Sarcoma (and Primary Effusion Lymphoma & Multicentric Castleman Disease, also asked in FMGE July 2023 Q74) is caused by Human Herpesvirus 8 (HHV-8 / Kaposi Sarcoma-Associated Herpesvirus). In AIDS patients (typically presenting when CD4 <200 cells/µL, FMGE July 2024 Q208), it commonly involves the oral cavity (hard palate/gingiva) as purple-red vascular plaques."
+  },
+  {
+    "id": "pathology-pyq-28",
+    "subject": "Pathology PYQ",
+    "topic": "Cytogenetics (Klinefelter Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 24-year-old tall male with eunuchoid proportions (long legs, reduced upper-to-lower segment ratio) presents with primary infertility, azoospermia, small firm atrophic testes, gynecomastia, elevated serum FSH/LH, and low testosterone. What is the classic karyotype?",
+    "options": [
+      {
+        "id": "a",
+        "text": "47,XXY"
+      },
+      {
+        "id": "b",
+        "text": "45,XO"
+      },
+      {
+        "id": "c",
+        "text": "47,XYY"
+      },
+      {
+        "id": "d",
+        "text": "46,XY"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "47,XXY",
+    "explanation": "Klinefelter syndrome (47,XXY — 1 Barr body due to Lyonization) is the most common cytogenetic cause of male hypogonadism and primary infertility. Hyalinization and fibrosis of seminiferous tubules leads to small firm testes, azoospermia, loss of Sertoli-cell inhibin (causing ELEVATED FSH — note FMGE July 2023 Q73 asked 'which is FALSE in 47,XXY?' → 'Decreased FSH' is false because FSH is markedly elevated), and Leydig cell dysfunction (low testosterone, high LH, and gynecomastia with 20x increased risk of male breast carcinoma and mediastinal germ cell tumors)."
+  },
+  {
+    "id": "pathology-pyq-29",
+    "subject": "Pathology PYQ",
+    "topic": "Platelet Disorders (Bernard-Soulier vs Glanzmann)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A child presents with mucocutaneous bleeding, giant platelets on peripheral blood smear, mild thrombocytopenia, and abnormal ristocetin-induced platelet agglutination that is NOT corrected by adding normal plasma (Bernard-Soulier syndrome). Deficiency of which platelet membrane glycoprotein complex is responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "GpIb-IX-V complex (vWF receptor — Bernard-Soulier syndrome)"
+      },
+      {
+        "id": "b",
+        "text": "GpIIb/IIIa complex (Fibrinogen receptor — Glanzmann thrombasthenia)"
+      },
+      {
+        "id": "c",
+        "text": "ADAMTS13 metalloprotease (Thrombotic Thrombocytopenic Purpura)"
+      },
+      {
+        "id": "d",
+        "text": "CD55 and CD59 (PNH)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "GpIb-IX-V complex (vWF receptor — Bernard-Soulier syndrome)",
+    "explanation": "High-yield platelet receptor defects (also tested in FMGE Jan 2025 Q175): (1) Bernard-Soulier syndrome = autosomal recessive deficiency of GpIb-IX-V (the receptor that binds von Willebrand Factor during platelet ADHESION), characterized by 'Big' giant platelets and defective Ristocetin aggregation; (2) Glanzmann thrombasthenia = autosomal recessive deficiency of GpIIb/IIIa (αIIbβ3 integrin, the receptor that binds Fibrinogen during platelet AGGREGATION), showing normal-sized platelets, normal Ristocetin response, and absent aggregation to ADP, collagen, epinephrine, and thrombin."
+  },
+  {
+    "id": "pathology-pyq-30",
+    "subject": "Pathology PYQ",
+    "topic": "GI Polyposis (Peutz-Jeghers Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 19-year-old patient presents with recurrent colicky abdominal pain due to small-bowel intussusception and hyperpigmented mucocutaneous macules over the lips, buccal mucosa, and palms. Endoscopy reveals multiple pedunculated polyps showing an arborizing ('Christmas-tree') network of smooth muscle fibers in the lamina propria. What is the diagnosis and associated gene?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Peutz-Jeghers Syndrome — Autosomal dominant STK11 / LKB1 mutation (hamartomatous polyps)"
+      },
+      {
+        "id": "b",
+        "text": "Familial Adenomatous Polyposis (FAP) — APC mutation"
+      },
+      {
+        "id": "c",
+        "text": "Juvenile Polyposis Syndrome — SMAD4 / BMPR1A mutation"
+      },
+      {
+        "id": "d",
+        "text": "Cronkhite-Canada Syndrome — non-hereditary"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Peutz-Jeghers Syndrome — Autosomal dominant STK11 / LKB1 mutation (hamartomatous polyps)",
+    "explanation": "Peutz-Jeghers Syndrome is an autosomal dominant hamartomatous polyposis syndrome caused by germline loss-of-function mutations in the STK11 (LKB1) tumor suppressor gene on chromosome 19p13.3. It is characterized by melanotic macules on the lips/buccal mucosa, arborizing smooth-muscle hamartomatous polyps (most common in the small intestine/jejunum), and markedly increased lifetime risk of GI, breast, pancreatic, Sertoli cell testicular, and ovarian sex-cord tumors with annular tubules (SCTAT)."
+  },
+  {
+    "id": "pathology-pyq-31",
+    "subject": "Pathology PYQ",
+    "topic": "Neurodegenerative Diseases (ALS & SOD1)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Familial Amyotrophic Lateral Sclerosis (ALS / Lou Gehrig's disease), characterized by progressive degeneration of both upper motor neurons (lateral corticospinal tract) and lower motor neurons (anterior horn cells with bunina bodies) with preserved sensory and extraocular function, is classically associated with gain-of-function misfolding mutations in which enzyme gene (and which hexanucleotide repeat gene)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SOD1 (Copper-Zinc Superoxide Dismutase on chr 21) and C9orf72 hexanucleotide repeat expansion"
+      },
+      {
+        "id": "b",
+        "text": "HTT gene (CAG trinucleotide repeat on chr 4 — Huntington disease)"
+      },
+      {
+        "id": "c",
+        "text": "FXN frataxin gene (GAA repeat — Friedreich ataxia)"
+      },
+      {
+        "id": "d",
+        "text": "SMN1 gene (chr 5q — Spinal Muscular Atrophy)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "SOD1 (Copper-Zinc Superoxide Dismutase on chr 21) and C9orf72 hexanucleotide repeat expansion",
+    "explanation": "Both FMGE July 2025 (Q35) and FMGE July 2024 (Q61) tested the genetics of ALS and Frontotemporal Dementia (FTD): C9orf72 hexanucleotide (GGGGCC) repeat expansion on chromosome 9p21 is the #1 genetic cause of familial ALS and Frontotemporal Dementia, while SOD1 (Cu-Zn superoxide dismutase) gene mutation on chromosome 21q22 is the #2 classic enzymatic mutation causing misfolded protein toxicity and motor neuron apoptosis."
+  },
+  {
+    "id": "pathology-pyq-32",
+    "subject": "Pathology PYQ",
+    "topic": "Vacutainer Color Coding (Coagulation Studies)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which color-coded evacuated blood collection tube (Vacutainer) containing 3.2% trisodium citrate in a 1:9 anticoagulant-to-blood ratio is used for coagulation studies (PT/INR and aPTT)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Light Blue top tube (3.2% Sodium Citrate)"
+      },
+      {
+        "id": "b",
+        "text": "Lavender / Purple top tube (K2/K3 EDTA — CBC & HbA1c)"
+      },
+      {
+        "id": "c",
+        "text": "Grey top tube (Sodium Fluoride + Potassium Oxalate — Blood glucose & alcohol)"
+      },
+      {
+        "id": "d",
+        "text": "Green top tube (Lithium/Sodium Heparin — Osmotic fragility & ABG)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Light Blue top tube (3.2% Sodium Citrate)",
+    "explanation": "Standard Vacutainer order of draw and additives: (1) Light Blue top = 3.2% Trisodium Citrate (1:9 ratio; reversibly chelates calcium for PT, aPTT, D-dimer, and fibrinogen; 1:4 ratio in Black top for ESR Westergren); (2) Red/Yellow (SST) = Clot activator for serum chemistry/serology; (3) Green = Heparin for plasma chemistry/karyotyping/osmotic fragility; (4) Lavender/Purple = EDTA for CBC, peripheral smear, HbA1c, and cross-matching; (5) Grey = Sodium fluoride (inhibits enolase) + Potassium oxalate for fasting blood glucose and forensic blood alcohol."
+  },
+  {
+    "id": "pathology-pyq-33",
+    "subject": "Pathology PYQ",
+    "topic": "Amyloidosis (Congo Red & Polarized Microscopy)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An abdominal fat pad or rectal biopsy from a patient with nephrotic syndrome and restrictive cardiomyopathy is stained with Congo red. Under ordinary light microscopy the deposits appear salmon-pink, and under polarized light microscopy they exhibit characteristic 'apple-green' (blue-green) birefringence. What is the diagnosis and what is the ultrastructural protein configuration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amyloidosis — Cross-β-pleated sheet fibrils (7.5–10 nm non-branching fibrils)"
+      },
+      {
+        "id": "b",
+        "text": "Hyaline arteriolosclerosis — Alpha-helical collagen"
+      },
+      {
+        "id": "c",
+        "text": "Hemochromatosis — Hemosiderin granules on Perls' Prussian blue"
+      },
+      {
+        "id": "d",
+        "text": "Wilson disease — Rhodanine stain for copper"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Amyloidosis — Cross-β-pleated sheet fibrils (7.5–10 nm non-branching fibrils)",
+    "explanation": "All forms of Amyloid share an identical physical ultrastructure: non-branching fibrils of 7.5–10 nm diameter arranged in a cross-β-pleated sheet configuration (95% fibril protein + 5% pentagonal Serum Amyloid P component). Congo red stain intercalates between the β-pleated sheets to produce salmon-pink staining under ordinary light and pathognomonic apple-green birefringence under polarized light."
+  },
+  {
+    "id": "pathology-pyq-34",
+    "subject": "Pathology PYQ",
+    "topic": "Cellular Adaptation (Barrett Esophagus)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 55-year-old man with chronic gastroesophageal reflux disease (GERD) undergoes upper GI endoscopy, which reveals salmon-pink, velvety tongues of mucosa extending proximally above the gastroesophageal junction. Biopsy confirms replacement of normal non-keratinized stratified squamous epithelium by intestinal-type columnar epithelium containing PAS/Alcian-blue positive Goblet cells. What is this cellular adaptation called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Squamous-to-columnar metaplasia (Barrett esophagus)"
+      },
+      {
+        "id": "b",
+        "text": "Columnar-to-squamous metaplasia (seen in smoker's bronchus and endocervix)"
+      },
+      {
+        "id": "c",
+        "text": "Physiological hyperplasia"
+      },
+      {
+        "id": "d",
+        "text": "Anaplasia"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Squamous-to-columnar metaplasia (Barrett esophagus)",
+    "explanation": "Barrett esophagus is the classic example of epithelial Metaplasia (reversible replacement of one differentiated adult cell type by another via reprogramming of tissue stem cells), where chronic acid/bile reflux induces transformation of lower esophageal stratified squamous epithelium into intestinalized columnar epithelium with Goblet cells (diagnostic hallmark). It carries a 30–40x increased risk of Esophageal Adenocarcinoma."
+  },
+  {
+    "id": "pathology-pyq-35",
+    "subject": "Pathology PYQ",
+    "topic": "Iron Deficiency Anemia & Plummer-Vinson Syndrome",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 19-year-old female with a history of pica (eating soil/clay — geophagia) presents with fatigue, koilonychia (spoon-shaped nails), atrophic glossitis, and painless post-cricoid dysphagia due to an upper esophageal web. Peripheral blood smear shows microcytic hypochromic RBCs with elongated 'pencil/cigar cells' and high RDW. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Plummer-Vinson (Paterson-Brown-Kelly) syndrome with Iron Deficiency Anemia"
+      },
+      {
+        "id": "b",
+        "text": "Megaloblastic anemia due to Vitamin B12 deficiency"
+      },
+      {
+        "id": "c",
+        "text": "Beta-thalassemia trait"
+      },
+      {
+        "id": "d",
+        "text": "Anemia of chronic disease"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Plummer-Vinson (Paterson-Brown-Kelly) syndrome with Iron Deficiency Anemia",
+    "explanation": "Plummer-Vinson (Paterson-Brown-Kelly) syndrome comprises the classic triad of: (1) Microcytic hypochromic Iron Deficiency Anemia (low serum iron, low ferritin <15 ng/mL [most specific test], elevated TIBC, elevated RDW, elevated FEP, and pencil/elliptocyte cells on smear); (2) Atrophic glossitis / angular cheilitis; and (3) Post-cricoid esophageal web causing dysphagia for solids (premalignant for post-cricoid squamous cell carcinoma)."
+  },
+  {
+    "id": "pathology-pyq-36",
+    "subject": "Pathology PYQ",
+    "topic": "Chronic Lymphocytic Leukemia (CLL Immunophenotyping)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 67-year-old asymptomatic male found to have generalized painless lymphadenopathy and splenomegaly has a WBC count of 70,000/µL with 85% small mature-appearing lymphocytes with 'soccer-ball' clumped chromatin and numerous fragile crushed 'smudge cells' (parachute/basket cells) on peripheral smear. Which flow cytometry immunophenotype confirms the diagnosis of Chronic Lymphocytic Leukemia (CLL)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Co-expression of B-cell markers (CD19, CD20, CD23) AND the T-cell marker CD5"
+      },
+      {
+        "id": "b",
+        "text": "CD15 and CD30 positive, CD45 negative"
+      },
+      {
+        "id": "c",
+        "text": "CD11c, CD25, CD103, and Annexin A1 positive (Hairy Cell Leukemia)"
+      },
+      {
+        "id": "d",
+        "text": "CD13, CD33, and MPO positive"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Co-expression of B-cell markers (CD19, CD20, CD23) AND the T-cell marker CD5",
+    "explanation": "Chronic Lymphocytic Leukemia / Small Lymphocytic Lymphoma (CLL/SLL, the most common leukemia of elderly adults in Western countries) is a neoplasm of naive B-cells that aberrantly co-express the pan-T-cell antigen CD5 alongside B-cell markers CD19, dim CD20, and CD23 (with negative Cyclin D1). Remember: BOTH CLL and Mantle Cell Lymphoma are CD5+ CD19+ CD20+ B-cell neoplasms, but CLL is CD23(+) and Cyclin D1(−), whereas Mantle Cell Lymphoma [t(11;14)] is CD23(−) and Cyclin D1(+). Transformation of CLL to diffuse large B-cell lymphoma is called Richter syndrome."
+  },
+  {
+    "id": "pathology-pyq-37",
+    "subject": "Pathology PYQ",
+    "topic": "Hepatobiliary Pathology (Ground-Glass Hepatocytes)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Liver biopsy of a patient with chronic viral hepatitis demonstrates hepatocytes with finely granular, homogeneous, pale eosinophilic cytoplasm pushed to the periphery, resembling 'ground glass' (stained positive with Shikata's Orcein stain). Accumulation of which viral antigen in the endoplasmic reticulum causes this appearance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hepatitis B surface antigen (HBsAg) in Chronic Hepatitis B"
+      },
+      {
+        "id": "b",
+        "text": "Hepatitis C core protein (lymphoid aggregates & macrovesicular steatosis)"
+      },
+      {
+        "id": "c",
+        "text": "Hepatitis A capsid antigen"
+      },
+      {
+        "id": "d",
+        "text": "Alpha-1 antitrypsin globules (PAS-positive, diastase-resistant)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Hepatitis B surface antigen (HBsAg) in Chronic Hepatitis B",
+    "explanation": "Ground-glass hepatocytes are the histopathological hallmark of Chronic Hepatitis B virus (HBV) infection, resulting from massive accumulation of Hepatitis B surface antigen (HBsAg) filaments within the smooth endoplasmic reticulum (while HBcAg produces 'sanded nuclei'). Ground-glass hepatocytes stain positively with Shikata's Orcein stain and Victoria Blue stain."
+  },
+  {
+    "id": "pathology-pyq-38",
+    "subject": "Pathology PYQ",
+    "topic": "Anaplastic Large Cell Lymphoma (ALCL Translocation)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A T-cell non-Hodgkin lymphoma characterized by large pleomorphic 'hallmark cells' with horseshoe- or kidney-shaped (embryoid) nuclei and strong CD30 positivity harbors which classic chromosomal translocation involving the ALK (Anaplastic Lymphoma Kinase) gene?",
+    "options": [
+      {
+        "id": "a",
+        "text": "t(2;5)(p23;q35) — NPM1::ALK fusion"
+      },
+      {
+        "id": "b",
+        "text": "t(14;18)(q32;q21) — IGH::BCL2 (Follicular lymphoma)"
+      },
+      {
+        "id": "c",
+        "text": "t(11;14)(q13;q32) — IGH::CCND1 / Cyclin D1 (Mantle cell lymphoma)"
+      },
+      {
+        "id": "d",
+        "text": "t(11;18) — API2::MALT1 (Extranodal MALToma)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "t(2;5)(p23;q35) — NPM1::ALK fusion",
+    "explanation": "Anaplastic Large Cell Lymphoma (ALCL) is a peripheral T-cell lymphoma characterized by 'hallmark cells' (horseshoe/wreath-like nuclei), universal CD30 positivity, and translocation t(2;5)(p23;q35), which fuses the ALK (Anaplastic Lymphoma Kinase) gene on chromosome 2 with the NPM1 (nucleophosmin) gene on chromosome 5."
+  },
+  {
+    "id": "pathology-pyq-39",
+    "subject": "Pathology PYQ",
+    "topic": "Apoptosis Regulation (BCL2 Family)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "In the intrinsic (mitochondrial) pathway of apoptosis, which of the following proteins is a PRO-APOPTOTIC effector that oligomerizes in the outer mitochondrial membrane to form pores allowing Cytochrome c leakage into the cytosol?",
+    "options": [
+      {
+        "id": "a",
+        "text": "BAX (and BAK)"
+      },
+      {
+        "id": "b",
+        "text": "BCL-2"
+      },
+      {
+        "id": "c",
+        "text": "BCL-xL"
+      },
+      {
+        "id": "d",
+        "text": "MCL-1"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "BAX (and BAK)",
+    "explanation": "The intrinsic mitochondrial apoptosis pathway is governed by the balance of BCL-2 family proteins: (1) Anti-apoptotic proteins (keep mitochondrial membrane impermeable): BCL-2, BCL-xL, and MCL-1; (2) Pro-apoptotic effector pore-formers: BAX and BAK (which insert into the mitochondrial outer membrane to release Cytochrome c, which binds APAF-1 to form the apoptosome and activate initiator Caspase-9 → executioner Caspase-3); (3) BH3-only sensors: BIM, BID, BAD, PUMA, and NOXA."
+  },
+  {
+    "id": "pathology-pyq-40",
+    "subject": "Pathology PYQ",
+    "topic": "Types of Necrosis (Brain Liquefactive Necrosis)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 68-year-old hypertensive patient suffers an acute middle cerebral artery ischemic stroke and dies several weeks later. Brain autopsy reveals a cystic cavity filled with fluid and lipid-laden microglia (gitter cells). Why does ischemic infarction in the Central Nervous System uniquely undergo Liquefactive necrosis rather than Coagulative necrosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abundant lysosomal hydrolytic enzymes, high lipid content (myelin), and paucity of extracellular structural collagen stroma in the brain"
+      },
+      {
+        "id": "b",
+        "text": "Presence of caseating epithelioid granulomas"
+      },
+      {
+        "id": "c",
+        "text": "Deposition of antigen-antibody complexes in cerebral vessel walls"
+      },
+      {
+        "id": "d",
+        "text": "Saponification of neutral triglycerides by pancreatic lipase"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Abundant lysosomal hydrolytic enzymes, high lipid content (myelin), and paucity of extracellular structural collagen stroma in the brain",
+    "explanation": "Ischemic infarction in ALL solid organs (heart, kidney, spleen, liver) causes Coagulative necrosis (preserving ghostly cell outlines for several days), EXCEPT the Brain, which always undergoes Liquefactive (colliquative) necrosis due to its rich lysosomal hydrolytic enzymes, abundant myelin lipids, and lack of supportive collagenous extracellular matrix. (FMGE Dec 2019 Q24 & July 2025 Q49)."
+  },
+  {
+    "id": "pathology-pyq-41",
+    "subject": "Pathology PYQ",
+    "topic": "Transplant Pathology (Graft-versus-Host Disease)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An immunocompromised patient receives an allogeneic bone marrow / skin graft containing immunocompetent donor T-lymphocytes. Weeks later, the recipient develops a maculopapular rash affecting palms and soles (with contractures/sclerodermoid changes), jaundice (bile duct destruction), and bloody diarrhea. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Graft-versus-Host Disease (GVHD)"
+      },
+      {
+        "id": "b",
+        "text": "Hyperacute graft rejection (preformed anti-ABO/HLA antibodies)"
+      },
+      {
+        "id": "c",
+        "text": "Arthus reaction"
+      },
+      {
+        "id": "d",
+        "text": "Serum sickness"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Graft-versus-Host Disease (GVHD)",
+    "explanation": "Graft-versus-Host Disease (GVHD) occurs when immunocompetent donor T-cells (in allogeneic hematopoietic stem cell transplantation, liver/small bowel transplantation, or unirradiated blood transfusion in an immunocompromised host) recognize the recipient's HLA antigens as foreign and attack the host's triad of target organs: Skin (maculopapular rash on palms/soles → generalized erythroderma/fibrosis), Liver (small bile duct destruction → cholestatic jaundice), and GI tract (crypt cell apoptosis → bloody diarrhea). Prevention of transfusion-associated GVHD requires Gamma-irradiation (25 Gy) of blood products."
+  },
+  {
+    "id": "pathology-pyq-42",
+    "subject": "Pathology PYQ",
+    "topic": "Granulomatous Diseases (Sarcoidosis & Hypercalcemia)",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 38-year-old female presents with bilateral hilar lymphadenopathy, uveitis, erythema nodosum, and chronic hypercalcemia for 1.5 years despite suppressed/low-normal serum PTH levels. Transbronchial lung biopsy reveals non-caseating naked epithelioid granulomas containing Schaumann bodies and Asteroid bodies. What is the mechanism of hypercalcemia in this disease?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unregulated synthesis of 1α-hydroxylase by activated epithelioid macrophages, converting 25(OH)D to active 1,25-(OH)2-Vitamin D3 (calcitriol)"
+      },
+      {
+        "id": "b",
+        "text": "Secretion of PTH-related peptide (PTHrP) by lung parenchyma"
+      },
+      {
+        "id": "c",
+        "text": "Osteolytic bone destruction by plasma cells"
+      },
+      {
+        "id": "d",
+        "text": "Primary parathyroid adenoma"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Unregulated synthesis of 1α-hydroxylase by activated epithelioid macrophages, converting 25(OH)D to active 1,25-(OH)2-Vitamin D3 (calcitriol)",
+    "explanation": "Sarcoidosis is a multisystem disorder of unknown etiology characterized by non-caseating 'naked' epithelioid granulomas (containing laminated calcium/protein Schaumann bodies and stellate eosinophilic Asteroid bodies inside giant cells) and elevated serum Angiotensin-Converting Enzyme (ACE) levels. Activated macrophages within sarcoid (and tuberculous/fungal) granulomas express PTH-independent 1α-hydroxylase, converting 25-hydroxyvitamin D into active 1,25-dihydroxyvitamin D3 (calcitriol), which increases intestinal calcium absorption and suppresses endogenous PTH."
+  },
+  {
+    "id": "pathology-pyq-43",
+    "subject": "Pathology PYQ",
+    "topic": "Von Hippel-Lindau (VHL) Syndrome & Chromosome 3p",
+    "exam": "FMGE",
+    "source": "FMGE July 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 25-year-old man presents with headache, visual disturbances, and cerebellar ataxia. MRI brain reveals a cystic cerebellar hemangioblastoma with an enhancing mural nodule, and abdominal CT shows bilateral clear-cell renal cysts/carcinoma and pheochromocytoma. His father died at age 40 of a brain tumor. Which genetic defect is responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deletion/mutation of the VHL tumor suppressor gene on chromosome 3p25"
+      },
+      {
+        "id": "b",
+        "text": "Mutation of NF1 on chromosome 17q11.2"
+      },
+      {
+        "id": "c",
+        "text": "Mutation of NF2 on chromosome 22q12"
+      },
+      {
+        "id": "d",
+        "text": "Mutation of TSC1/TSC2 (Tuberous sclerosis)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Deletion/mutation of the VHL tumor suppressor gene on chromosome 3p25",
+    "explanation": "Von Hippel-Lindau (VHL) syndrome is an autosomal dominant cancer syndrome caused by germline deletion/mutation of the VHL tumor suppressor gene on chromosome 3p25. Normal VHL protein is part of an E3 ubiquitin ligase complex that degrades Hypoxia-Inducible Factor 1α (HIF-1α); loss of VHL leads to constitutive high VEGF, EPO (causing polycythemia), and PDGF expression, driving cerebellar/retinal Hemangioblastomas, bilateral Clear-Cell Renal Cell Carcinoma (RCC), and Pheochromocytoma."
+  },
+  {
+    "id": "pathology-pyq-44",
+    "subject": "Pathology PYQ",
+    "topic": "Endocrine Pathology (Medullary Thyroid Carcinoma)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with a thyroid nodule and secretory diarrhea. Histopathology of the thyroidectomy specimen shows nests of polygonal-to-spindle parafollicular C-cells with granular eosinophilic cytoplasm embedded in an acellular pink stroma that stains positive with Congo red (amyloid deposits derived from procalcitonin). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Papillary thyroid carcinoma"
+      },
+      {
+        "id": "b",
+        "text": "Follicular thyroid carcinoma"
+      },
+      {
+        "id": "c",
+        "text": "Medullary thyroid carcinoma"
+      },
+      {
+        "id": "d",
+        "text": "Anaplastic thyroid carcinoma"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Medullary thyroid carcinoma",
+    "explanation": "Medullary Thyroid Carcinoma (MTC) is a neuroendocrine malignancy arising from neural crest-derived parafollicular C-cells that secrete Calcitonin (which serves as both the diagnostic/follow-up tumor marker and the precursor for stromal ACal amyloid deposits). About 75% are sporadic, while 25% are familial (associated with germline RET proto-oncogene mutations on chromosome 10q11 in MEN-2A and MEN-2B, warranting prophylactic thyroidectomy in RET-positive children)."
+  },
+  {
+    "id": "pathology-pyq-45",
+    "subject": "Pathology PYQ",
+    "topic": "Non-Mendelian Inheritance (Mitochondrial Pedigree)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A pedigree chart demonstrates that an affected mother transmits the disease to 100% of her children (both sons and daughters), whereas an affected father transmits the disease to NONE of his offspring. What is the mode of inheritance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mitochondrial (Maternal) inheritance"
+      },
+      {
+        "id": "b",
+        "text": "Autosomal dominant inheritance"
+      },
+      {
+        "id": "c",
+        "text": "X-linked dominant inheritance"
+      },
+      {
+        "id": "d",
+        "text": "X-linked recessive inheritance"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Mitochondrial (Maternal) inheritance",
+    "explanation": "Mitochondrial DNA (mtDNA) is inherited exclusively from the ovum's cytoplasm (maternal inheritance) because sperm mitochondria do not survive fertilization. Therefore, affected mothers transmit mitochondrial disorders (such as Leber Hereditary Optic Neuropathy, MELAS, MERRF, and Kearns-Sayre syndrome) to ALL of their children (male and female, with variable expression due to heteroplasmy), while affected males NEVER transmit the trait to any offspring."
+  },
+  {
+    "id": "pathology-pyq-46",
+    "subject": "Pathology PYQ",
+    "topic": "Cell Injury (Reversible vs Irreversible Ultrastructural Changes)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "On electron microscopy of ischemic myocardium, which of the following ultrastructural findings is the definitive hallmark of IRREVERSIBLE cell injury (point of no return)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nuclear chromatin clumping"
+      },
+      {
+        "id": "b",
+        "text": "Large amorphous flocculent densities in the mitochondrial matrix (and severe plasma membrane disruption)"
+      },
+      {
+        "id": "c",
+        "text": "Plasma membrane blebbing and loss of microvilli"
+      },
+      {
+        "id": "d",
+        "text": "Detachment of ribosomes from rough endoplasmic reticulum"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Large amorphous flocculent densities in the mitochondrial matrix (and severe plasma membrane disruption)",
+    "explanation": "Reversible cell injury features cellular hydropic swelling (first morphological sign due to Na+/K+-ATPase failure), plasma membrane blebbing, ER swelling/ribosomal detachment, myelin figures, and nuclear chromatin clumping. The two definitive electron-microscopic hallmarks of IRREVERSIBLE cell injury are: (1) Large amorphous calcium-rich flocculent densities in the mitochondrial matrix (inability to reverse mitochondrial permeability transition pore opening) and (2) Profound disruption of plasma and lysosomal membranes (leading to karyorrhexis, pyknosis, and karyolysis). (FMGE Jan 2025 Q160 & July 2023 Q75)."
+  },
+  {
+    "id": "pathology-pyq-47",
+    "subject": "Pathology PYQ",
+    "topic": "Autopsy Pathology (TTC Stain in Myocardial Infarction)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "During an autopsy of a patient who died of suspected acute myocardial infarction before gross morphological changes are visible to the naked eye (<12 hours), the heart slice is immersed in Triphenyl Tetrazolium Chloride (TTC) solution. What is the earliest post-MI time window at which TTC staining can macroscopically delineate the infarcted myocardium, and how does it stain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Within 2–3 hours post-MI — Viable myocardium stains brick-red; infarcted area remains pale/unstained due to LDH leakage"
+      },
+      {
+        "id": "b",
+        "text": "Within 5 minutes post-MI — Infarcted myocardium stains bright blue"
+      },
+      {
+        "id": "c",
+        "text": "Only after 24–48 hours post-MI"
+      },
+      {
+        "id": "d",
+        "text": "Only after 7 days when granulation tissue forms"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Within 2–3 hours post-MI — Viable myocardium stains brick-red; infarcted area remains pale/unstained due to LDH leakage",
+    "explanation": "Triphenyl Tetrazolium Chloride (TTC) is a histochemical autopsy stain used to detect early myocardial infarction (as early as 2–3 hours post-infarction, before routine H&E coagulative necrosis appears at 4–12 hours). In viable myocardium, intact Lactate Dehydrogenase (LDH) enzyme reduces colorless TTC into brick-red formazan pigment; in infarcted necrotic myocardium where LDH has leaked out through damaged cell membranes, the infarct zone remains pale/unstained. (FMGE Jan 2025 Q161 & Jan 2023 Q61)."
+  },
+  {
+    "id": "pathology-pyq-48",
+    "subject": "Pathology PYQ",
+    "topic": "Skin Tumors (Basal Cell Carcinoma)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 60-year-old farmer presents with a slow-growing, pearly papule with rolled telangiectatic borders ('rodent ulcer') near the medial canthus of the eye. Biopsy reveals nests of basaloid cells with hyperchromatic nuclei showing characteristic 'peripheral palisading' and retraction clefts separating tumor nests from the fibromyxoid stroma. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Basal Cell Carcinoma (BCC)"
+      },
+      {
+        "id": "b",
+        "text": "Squamous Cell Carcinoma (SCC)"
+      },
+      {
+        "id": "c",
+        "text": "Intradermal melanocytic nevus"
+      },
+      {
+        "id": "d",
+        "text": "Malignant melanoma"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Basal Cell Carcinoma (BCC)",
+    "explanation": "Basal Cell Carcinoma (BCC) is the most common human malignancy overall, arising on sun-exposed hair-bearing skin above the line joining the angle of the mouth to the ear lobule (driven by PTCH1 / Sonic Hedgehog pathway mutations). It is locally invasive ('rodent ulcer') but almost never metastasizes. Histopathology shows islands of basophilic basaloid cells with peripheral palisading of nuclei and peritumoral stromal retraction clefts."
+  },
+  {
+    "id": "pathology-pyq-49",
+    "subject": "Pathology PYQ",
+    "topic": "Breast Carcinoma Subtypes (Mucinous / Colloid vs Invasive Lobular)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 62-year-old postmenopausal woman undergoes lumpectomy for a circumscribed, soft, gelatinous breast mass. Histopathology demonstrates small clusters and rings of uniform tumor cells floating in abundant lakes of extracellular pale-blue mucin. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Invasive lobular carcinoma ('Indian-file' pattern due to CDH1 / E-cadherin loss)"
+      },
+      {
+        "id": "b",
+        "text": "Medullary breast carcinoma (BRCA1-associated syncytial sheets with lymphoid infiltrate)"
+      },
+      {
+        "id": "c",
+        "text": "Mucinous (Colloid) carcinoma of the breast"
+      },
+      {
+        "id": "d",
+        "text": "Paget disease of the nipple"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Mucinous (Colloid) carcinoma of the breast",
+    "explanation": "Mucinous (Colloid) carcinoma of the breast typically occurs in older postmenopausal women, grows slowly as a soft circumscribed mass (often mimicking a benign lesion on mammography), shows clusters of ER/PR-positive tumor cells floating in extracellular mucin pools, and carries a favorable prognosis. By contrast, Invasive Lobular Carcinoma (FMGE July 2023 Q68) is characterized by loss of E-cadherin (CDH1 on chr 16q22), resulting in discohesive 'Indian-file' single-cell cords and signet-ring cells."
+  },
+  {
+    "id": "pathology-pyq-50",
+    "subject": "Pathology PYQ",
+    "topic": "Tumor Markers (Alpha-Fetoprotein / AFP)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Markedly elevated serum Alpha-Fetoprotein (AFP) levels (>400 ng/mL) in an adult are diagnostically associated with which pair of malignancies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hepatocellular carcinoma (Hepatoma) and Non-seminomatous Yolk Sac (Endodermal sinus) tumor"
+      },
+      {
+        "id": "b",
+        "text": "Pure Seminoma and Choriocarcinoma"
+      },
+      {
+        "id": "c",
+        "text": "Serous cystadenocarcinoma of ovary and Endometrial carcinoma"
+      },
+      {
+        "id": "d",
+        "text": "Medullary thyroid carcinoma and Pheochromocytoma"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Hepatocellular carcinoma (Hepatoma) and Non-seminomatous Yolk Sac (Endodermal sinus) tumor",
+    "explanation": "Alpha-Fetoprotein (AFP) is an oncofetal glycoprotein normally synthesized by the fetal yolk sac and liver. In adults, pathological elevation of AFP is the classic tumor marker for Hepatocellular Carcinoma (HCC / Hepatoma) and Yolk Sac Tumor (Endodermal sinus tumor, which shows Schiller-Duval glomeruloid bodies on histology). Remember: Pure Seminoma and Pure Choriocarcinoma NEVER elevate AFP."
+  },
+  {
+    "id": "pathology-pyq-51",
+    "subject": "Pathology PYQ",
+    "topic": "Apoptosis ('Eat-Me' Signal / Phosphatidylserine)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "During apoptosis, which inner-leaflet plasma membrane phospholipid flips to the outer extracellular leaflet to serve as an 'eat-me' recognition signal for rapid phagocytosis by macrophages (without triggering inflammation), and is detected in vitro using fluorescent Annexin V?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phosphatidylserine"
+      },
+      {
+        "id": "b",
+        "text": "Phosphatidylcholine (Lecithin)"
+      },
+      {
+        "id": "c",
+        "text": "Sphingomyelin"
+      },
+      {
+        "id": "d",
+        "text": "Cardiolipin"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Phosphatidylserine",
+    "explanation": "In healthy viable cells, flippase enzymes maintain Phosphatidylserine exclusively on the inner (cytosolic) leaflet of the plasma membrane. During early apoptosis, caspase activation inactivates flippase and activates scramblase, flipping Phosphatidylserine to the outer leaflet where it acts as an 'eat-me' signal recognized by macrophage receptors (and bound by Annexin V in flow cytometry apoptosis assays)."
+  },
+  {
+    "id": "pathology-pyq-52",
+    "subject": "Pathology PYQ",
+    "topic": "Lung & Skin Neoplasia (Squamous Cell Carcinoma)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 60-year-old chronic smoker presents with hemoptysis, hypercalcemia, and a cavitary central hilar lung mass (or an ulceroproliferative skin lesion at the margin of a chronic burn scar). Histopathology reveals polygonal eosinophilic cells with intercellular desmosomal bridges ('prickle cells') and concentric eosinophilic whorls of keratin ('keratin pearls' / epithelial pearls). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Well-differentiated Squamous Cell Carcinoma (SCC)"
+      },
+      {
+        "id": "b",
+        "text": "Small cell carcinoma"
+      },
+      {
+        "id": "c",
+        "text": "Adenocarcinoma"
+      },
+      {
+        "id": "d",
+        "text": "Carcinoid tumor"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Well-differentiated Squamous Cell Carcinoma (SCC)",
+    "explanation": "Well-differentiated Squamous Cell Carcinoma (whether arising in the central bronchus of a smoker, oral cavity, esophagus, cervix, or Marjolin's ulcer in a chronic burn scar) is histologically defined by concentric laminated eosinophilic whorls of keratinization ('keratin pearls' / cell nests) and prominent intercellular desmosomal bridges (tonofilaments), staining positive for p40, p63, and CK5/6."
+  },
+  {
+    "id": "pathology-pyq-53",
+    "subject": "Pathology PYQ",
+    "topic": "Primary Immunodeficiency (Bruton X-Linked Agammaglobulinemia)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 9-month-old boy presents with recurrent pyogenic sinopulmonary and skin infections (S. pneumoniae, H. influenzae, S. aureus) starting after 6 months of age (once maternal transplacental IgG wanes). Examination shows absent tonsils and germinal centers. Flow cytometry shows absent mature CD19+/CD20+ B-cells in peripheral blood, markedly reduced serum IgG, IgA, IgM, and IgE, but normal T-cell numbers and normal delayed-type hypersensitivity skin reaction. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bruton X-linked Agammaglobulinemia (BTK tyrosine kinase mutation)"
+      },
+      {
+        "id": "b",
+        "text": "DiGeorge syndrome (22q11.2 deletion)"
+      },
+      {
+        "id": "c",
+        "text": "Hyper-IgM syndrome (CD40L defect)"
+      },
+      {
+        "id": "d",
+        "text": "Selective IgA deficiency"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Bruton X-linked Agammaglobulinemia (BTK tyrosine kinase mutation)",
+    "explanation": "Bruton X-linked Agammaglobulinemia is caused by a mutation in the BTK (Bruton Tyrosine Kinase) gene on Xq22, arresting B-cell maturation at the Pre-B cell stage in the bone marrow (pre-B cells have cytoplasmic µ heavy chains but cannot form light chains or surface IgM). Consequently, circulating mature B-cells (CD19+, CD20+), plasma cells, germinal centers, and all serum immunoglobulin classes are absent/severely reduced, while cell-mediated T-cell immunity remains intact."
+  },
+  {
+    "id": "pathology-pyq-54",
+    "subject": "Pathology PYQ",
+    "topic": "CNS Tumors (Meningioma & Psammoma Bodies)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 45-year-old female presents with progressive headache and focal seizures. Contrast MRI reveals a well-circumscribed, extra-axial dural-based mass with a 'dural tail sign'. Histopathology of the resected tumor demonstrates syncytial whorls of meningothelial cells and concentric laminated calcified spheres (Psammoma bodies). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Meningioma"
+      },
+      {
+        "id": "b",
+        "text": "Glioblastoma multiforme (pseudopalisading necrosis)"
+      },
+      {
+        "id": "c",
+        "text": "Oligodendroglioma ('fried-egg' cells & 'chicken-wire' capillaries)"
+      },
+      {
+        "id": "d",
+        "text": "Ependymoma (perivascular pseudorosettes)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Meningioma",
+    "explanation": "Meningioma (the most common benign extra-axial CNS tumor in adults, arising from arachnoid cap cells of the meninges, more common in females as it expresses progesterone receptors, associated with NF2 gene loss on chr 22q) shows syncytial whorling of meningothelial cells, intranuclear pseudoinclusions, EMA positivity, and concentric calcified Psammoma bodies. Remember the classic 'PSaMMoma' bodies mnemonic: Papillary thyroid carcinoma, Serous cystadenocarcinoma of ovary, Meningioma, and Malignant Mesothelioma. (FMGE Jan 2025 Q174 & Jan 2023 Q213)."
+  },
+  {
+    "id": "pathology-pyq-55",
+    "subject": "Pathology PYQ",
+    "topic": "Genomic Imprinting (Prader-Willi vs Angelman Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2025",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An 8-year-old child presents with severe hyperphagia, truncal obesity, muscular hypotonia in infancy, hypogonadism, small hands and feet, and mild intellectual disability. Cytogenetic analysis reveals a microdeletion of chromosome 15q11–q13 on the PATERNALLY derived chromosome (or maternal uniparental disomy). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prader-Willi Syndrome"
+      },
+      {
+        "id": "b",
+        "text": "Angelman Syndrome ('Happy puppet' — maternal 15q11–q13 deletion)"
+      },
+      {
+        "id": "c",
+        "text": "Beckwith-Wiedemann Syndrome (11p15 imprinting defect)"
+      },
+      {
+        "id": "d",
+        "text": "Bardet-Biedl Syndrome"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Prader-Willi Syndrome",
+    "explanation": "Chromosome 15q11–q13 is the classic example of Genomic Imprinting: (1) Paternal deletion (or Maternal Uniparental Disomy) of 15q11–q13 (loss of paternally expressed SNRPN gene) causes Prader-Willi Syndrome (neonatal hypotonia, hyperphagia, obesity, hypogonadism); (2) Maternal deletion (or Paternal Uniparental Disomy) of 15q11–q13 (loss of maternally expressed UBE3A gene) causes Angelman Syndrome ('Happy puppet' syndrome: ataxia, seizures, severe intellectual disability, and inappropriate paroxysms of laughter)."
+  },
+  {
+    "id": "pathology-pyq-56",
+    "subject": "Pathology PYQ",
+    "topic": "Myocardial Infarction Biomarkers",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "In the biochemical evaluation of Acute Myocardial Infarction (AMI), which of the following cardiac biomarkers is the EARLIEST to rise in serum (within 1–3 hours of chest pain onset), and which biomarker is the gold-standard most sensitive and cardiospecific marker?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Earliest: Myoglobin / Heart-type Fatty Acid Binding Protein (h-FABP) / Ischemia-Modified Albumin; Most specific: Cardiac Troponin I / T (cTnI / cTnT)"
+      },
+      {
+        "id": "b",
+        "text": "Earliest: Lactate Dehydrogenase (LDH); Most specific: AST"
+      },
+      {
+        "id": "c",
+        "text": "Earliest: Troponin T; Most specific: Myoglobin"
+      },
+      {
+        "id": "d",
+        "text": "Earliest: C-reactive protein; Most specific: BNP"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Earliest: Myoglobin / Heart-type Fatty Acid Binding Protein (h-FABP) / Ischemia-Modified Albumin; Most specific: Cardiac Troponin I / T (cTnI / cTnT)",
+    "explanation": "Both FMGE July 2024 (Q52) and FMGE Jan 2024 (Q25) tested MI biomarker kinetics: Ischemia-Modified Albumin (IMA), Myoglobin, and Heart-type Fatty Acid Binding Protein (h-FABP) are the earliest markers to rise (within 1–3 hours). However, Cardiac Troponin I (cTnI) and Cardiac Troponin T (cTnT) rise at 2–4 hours, peak at 24–48 hours, remain elevated for 7–10 days, and are the gold-standard most sensitive and specific biomarkers for myocardial necrosis. CK-MB rises at 4–6 hours, peaks at 24 hours, and normalizes by 48–72 hours (making CK-MB useful for detecting re-infarction after 3 days)."
+  },
+  {
+    "id": "pathology-pyq-57",
+    "subject": "Pathology PYQ",
+    "topic": "Lymphoid Organs (Primary vs Secondary)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following structures are classified as PRIMARY (Central) lymphoid organs where antigen-independent lymphocyte maturation and central tolerance take place?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thymus (T-cell maturation) and Bone Marrow (B-cell maturation)"
+      },
+      {
+        "id": "b",
+        "text": "Spleen and Lymph nodes"
+      },
+      {
+        "id": "c",
+        "text": "Palatine tonsils and Peyer's patches"
+      },
+      {
+        "id": "d",
+        "text": "Mucosa-Associated Lymphoid Tissue (MALT) and Appendix"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Thymus (T-cell maturation) and Bone Marrow (B-cell maturation)",
+    "explanation": "Primary (central) lymphoid organs are the Bone Marrow (where hematopoiesis and B-cell maturation occur) and the Thymus (where T-cell maturation and positive/negative selection occur, featuring Hassall's corpuscles in the medulla). Secondary (peripheral) lymphoid organs—where antigen-driven lymphocyte activation occurs—include Lymph nodes, Spleen, Tonsils, Peyer's patches, and MALT. (FMGE July 2024 Q53 & Jan 2024 Q24)."
+  },
+  {
+    "id": "pathology-pyq-58",
+    "subject": "Pathology PYQ",
+    "topic": "Pathologic Calcification (Dystrophic vs Metastatic)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 50-year-old female with normal serum calcium and normal phosphate levels undergoes biopsy of a cervical lymph node showing caseating necrotizing granulomatous inflammation (or an atherosclerotic plaque / damaged heart valve) with basophilic calcium salt deposits. What type of calcification is this, and in which tissue does Metastatic calcification NOT occur?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dystrophic calcification (normal serum Ca2+ in necrotic/damaged tissue); Metastatic calcification occurs in Lung, Kidney, and Gastric fundus, NOT in Atheroma"
+      },
+      {
+        "id": "b",
+        "text": "Metastatic calcification with elevated serum calcium"
+      },
+      {
+        "id": "c",
+        "text": "Dystrophic calcification with elevated serum calcium"
+      },
+      {
+        "id": "d",
+        "text": "Metastatic calcification with normal serum calcium"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Dystrophic calcification (normal serum Ca2+ in necrotic/damaged tissue); Metastatic calcification occurs in Lung, Kidney, and Gastric fundus, NOT in Atheroma",
+    "explanation": "Both FMGE July 2024 (Q56) and PrepLadder Last 5-Year PYQ (Q11) tested Pathologic Calcification: (1) Dystrophic calcification occurs in dead, necrotic, or degenerated tissues (caseous TB granulomas, atheromatous plaques, aging/damaged heart valves, fat necrosis, Psammoma bodies) in the presence of NORMAL serum calcium levels; (2) Metastatic calcification occurs in NORMAL living tissues due to HYPERCALCEMIA (hyperparathyroidism, multiple myeloma, sarcoidosis, vitamin D intoxication) and preferentially affects tissues that secrete acid and therefore have an internal alkaline compartment: Gastric fundus mucosa (HCl), Kidneys (nephrocalcinosis), Lungs, and Pulmonary veins."
+  },
+  {
+    "id": "pathology-pyq-59",
+    "subject": "Pathology PYQ",
+    "topic": "Acute-Phase Reactants (Negative Acute-Phase Proteins)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "During acute inflammation, IL-6 and TNF-α stimulate hepatocytes to increase synthesis of positive acute-phase reactants (CRP, Fibrinogen, Ferritin, Hepcidin, Serum Amyloid A, Ceruloplasmin). Which of the following plasma proteins DECREASES during acute inflammation (a Negative Acute-Phase Reactant)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Albumin (along with Transferrin, Transthyretin/Prealbumin, and Antithrombin)"
+      },
+      {
+        "id": "b",
+        "text": "C-Reactive Protein (CRP)"
+      },
+      {
+        "id": "c",
+        "text": "Ferritin"
+      },
+      {
+        "id": "d",
+        "text": "Fibrinogen"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Albumin (along with Transferrin, Transthyretin/Prealbumin, and Antithrombin)",
+    "explanation": "Negative acute-phase reactants are liver proteins whose synthesis is downregulated during acute inflammation to conserve amino acids for positive acute-phase proteins. The classic negative acute-phase reactants are Albumin, Transferrin, Transthyretin (prealbumin), Retinol-binding protein, and Antithrombin."
+  },
+  {
+    "id": "pathology-pyq-60",
+    "subject": "Pathology PYQ",
+    "topic": "Neuroendocrine Tumors (Carcinoid Syndrome & 5-HIAA)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with episodic cutaneous flushing, secretory watery diarrhea, bronchospasm, and right-sided endocardial fibrosis (tricuspid regurgitation and pulmonic stenosis) due to a metastatic midgut neuroendocrine tumor. Estimation of which 24-hour urinary metabolite is the diagnostic investigation of choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "24-hour urinary 5-Hydroxyindoleacetic Acid (5-HIAA)"
+      },
+      {
+        "id": "b",
+        "text": "Serum Calcitonin"
+      },
+      {
+        "id": "c",
+        "text": "24-hour urinary Vanillylmandelic Acid (VMA) and Metanephrines"
+      },
+      {
+        "id": "d",
+        "text": "Alpha-fetoprotein (AFP)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "24-hour urinary 5-Hydroxyindoleacetic Acid (5-HIAA)",
+    "explanation": "Carcinoid tumors (well-differentiated neuroendocrine tumors, most commonly arising in the appendix and terminal ileum in the GI tract) secrete Serotonin (5-hydroxytryptamine, synthesized from tryptophan). Serotonin is metabolized by hepatic monoamine oxidase (MAO) into 5-Hydroxyindoleacetic Acid (5-HIAA), excreted in the urine. Therefore, 24-hour urinary 5-HIAA estimation is the biochemical investigation of choice for Carcinoid syndrome (FMGE July 2024 Q58 & June 2026 Surgery Q33)."
+  },
+  {
+    "id": "pathology-pyq-61",
+    "subject": "Pathology PYQ",
+    "topic": "Types of Necrosis (Enzymatic Fat Necrosis in Pancreatitis)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A chronic alcoholic patient presents with severe epigastric pain radiating to the back, fever, and markedly elevated serum lipase. At laparotomy, chalky-white opaque plaques are seen in the peripancreatic omentum and mesentery. Which type of necrosis is present, and what is its biochemical mechanism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coagulative necrosis due to protein denaturation"
+      },
+      {
+        "id": "b",
+        "text": "Enzymatic Fat necrosis — Pancreatic lipase releases free fatty acids from triglycerides, which combine with calcium to form insoluble chalky-white soaps (Saponification)"
+      },
+      {
+        "id": "c",
+        "text": "Fibrinoid necrosis"
+      },
+      {
+        "id": "d",
+        "text": "Caseous necrosis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Enzymatic Fat necrosis — Pancreatic lipase releases free fatty acids from triglycerides, which combine with calcium to form insoluble chalky-white soaps (Saponification)",
+    "explanation": "Fat necrosis occurs in two classic settings: (1) Enzymatic fat necrosis in Acute Pancreatitis, where escaped pancreatic lipases hydrolyze adipocyte triglycerides into free fatty acids that bind serum Ca2+ (causing hypocalcemia) via Saponification to formgrossly visible chalky-white deposits and microscopically shadowy necrotic fat cells with basophilic calcium deposits; and (2) Traumatic fat necrosis in the female breast (which mimics breast carcinoma clinically and mammographically)."
+  },
+  {
+    "id": "pathology-pyq-62",
+    "subject": "Pathology PYQ",
+    "topic": "Neurocutaneous Syndromes (NF-1 / von Recklinghausen Disease)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient presents with >6 café-au-lait macules, axillary/inguinal freckling (Crowe sign), multiple cutaneous neurofibromas, and pigmented hamartomas of the iris on slit-lamp examination (Lisch nodules). Which disorder and associated CNS tumor are present?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neurofibromatosis Type 1 (NF-1, chr 17q11.2, neurofibromin) — associated with Optic Pathway Pilocytic Astrocytoma (Optic nerve glioma)"
+      },
+      {
+        "id": "b",
+        "text": "Neurofibromatosis Type 2 (NF-2, chr 22q12, merlin) — bilateral acoustic schwannomas"
+      },
+      {
+        "id": "c",
+        "text": "Tuberous Sclerosis (TSC1/TSC2) — cortical tubers, subependymal giant cell astrocytoma, ash-leaf spots, shagreen patch"
+      },
+      {
+        "id": "d",
+        "text": "Sturge-Weber Syndrome — facial port-wine stain and leptomeningeal angioma"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Neurofibromatosis Type 1 (NF-1, chr 17q11.2, neurofibromin) — associated with Optic Pathway Pilocytic Astrocytoma (Optic nerve glioma)",
+    "explanation": "Both FMGE July 2024 (Q64) and FMGE Jan 2024 (Q55) tested Neurofibromatosis Type 1 (von Recklinghausen disease): an autosomal dominant disorder caused by mutation of the NF1 tumor suppressor gene on chromosome 17q11.2 (encoding Neurofibromin, a GTPase-activating protein that downregulates RAS). Diagnostic hallmarks include Café-au-lait spots, axillary freckling, plexiform neurofibromas, pigmented iris hamartomas (Lisch nodules), Optic nerve glioma, and pheochromocytoma."
+  },
+  {
+    "id": "pathology-pyq-63",
+    "subject": "Pathology PYQ",
+    "topic": "Plasma Cell Dyscrasias (Multiple Myeloma)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 65-year-old man presents with chronic low back pain, normocytic normochromic anemia with rouleaux formation, hypercalcemia (Ca2+ 13 mg/dL), renal insufficiency (creatinine 2.3 mg/dL), and multiple 'punched-out' osteolytic lesions ('rain-drop skull') on skull X-ray. Serum protein electrophoresis (SPEP) shows a monoclonal M-spike in the gamma-globulin region, and bone marrow aspirate shows >40% plasma cells with eccentric 'clock-face' nuclei and Russell/Dutcher bodies. What are the Bence-Jones proteins excreted in his urine composed of, and which two serum markers determine the International Staging System (ISS) prognosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bence-Jones proteins are monoclonal Free Immunoglobulin Light Chains (κ or λ); ISS staging uses Serum β2-Microglobulin and Serum Albumin"
+      },
+      {
+        "id": "b",
+        "text": "Bence-Jones proteins are Tamm-Horsfall mucoproteins; staging uses LDH and CRP"
+      },
+      {
+        "id": "c",
+        "text": "Bence-Jones proteins are intact IgM pentamers; staging uses Calcium and Hemoglobin"
+      },
+      {
+        "id": "d",
+        "text": "Bence-Jones proteins are albumin fragments; staging uses Alkaline phosphatase"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Bence-Jones proteins are monoclonal Free Immunoglobulin Light Chains (κ or λ); ISS staging uses Serum β2-Microglobulin and Serum Albumin",
+    "explanation": "Multiple Myeloma (tested repeatedly in FMGE June 2026, July 2025 Q192, July 2024 Q65, July 2023 Q70, Jan 2023 Q209, and Dec 2021 Q92/Q211) presents with the CRAB tetrad (HyperCalcemia, Renal cast nephropathy, Anemia with rouleaux, Punched-out Bone lytic lesions with normal ALP). Neoplastic plasma cells contain intracytoplasmic eosinophilic immunoglobulin inclusions (Russell bodies; multiple vacuoles = Mott cells) and intranuclear inclusions (Dutcher bodies). Excess excreted free κ or λ light chains (Bence-Jones proteins) precipitate on heating urine to 45–60°C and redissolve at 90–100°C. The International Staging System (ISS) for Multiple Myeloma is based on Serum β2-Microglobulin (most important single prognostic factor) and Serum Albumin."
+  },
+  {
+    "id": "pathology-pyq-64",
+    "subject": "Pathology PYQ",
+    "topic": "Acute Inflammation (Oxygen-Dependent Bacterial Killing)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Within the phagolysosome of neutrophils during the respiratory (oxidative) burst, which enzyme system—consisting of H2O2 + Myeloperoxidase (MPO) + Halide (Cl⁻) to generate Hypochlorite (HOCl•)—is the MOST potent bactericidal mechanism?",
+    "options": [
+      {
+        "id": "a",
+        "text": "H2O2–Myeloperoxidase (MPO)–Halide system (initiated by NADPH oxidase)"
+      },
+      {
+        "id": "b",
+        "text": "Lysozyme alone"
+      },
+      {
+        "id": "c",
+        "text": "Lactoferrin alone"
+      },
+      {
+        "id": "d",
+        "text": "Catalase"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "H2O2–Myeloperoxidase (MPO)–Halide system (initiated by NADPH oxidase)",
+    "explanation": "Oxygen-dependent intracellular killing in neutrophils begins with phagocyte NADPH oxidase (phox) converting O2 into superoxide anion (O2•−), which dismutates into H2O2. Azurophilic granule Myeloperoxidase (MPO) then converts H2O2 + Cl⁻ into Hypochlorous acid/hypochlorite radical (HOCl•)—the single most effective bactericidal system in neutrophils. (Note: genetic deficiency of NADPH oxidase causes Chronic Granulomatous Disease, whereas MPO deficiency causes susceptibility to Candida)."
+  },
+  {
+    "id": "pathology-pyq-65",
+    "subject": "Pathology PYQ",
+    "topic": "Pure Red Cell Aplasia (PRCA)",
+    "exam": "FMGE",
+    "source": "FMGE July 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 45-year-old patient with a history of thymoma (or Parvovirus B19 infection) presents with severe normocytic normochromic anemia and a markedly decreased/absent reticulocyte count (<0.5%), while total WBC count and platelet count are completely normal. Bone marrow biopsy reveals normal myeloid and megakaryocytic series but a selective, near-complete absence of erythroid precursors. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aplastic anemia (pancytopenia with hypocellular fatty marrow)"
+      },
+      {
+        "id": "b",
+        "text": "Pure Red Cell Aplasia (PRCA)"
+      },
+      {
+        "id": "c",
+        "text": "Iron deficiency anemia"
+      },
+      {
+        "id": "d",
+        "text": "Autoimmune hemolytic anemia (high reticulocyte count)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Pure Red Cell Aplasia (PRCA)",
+    "explanation": "Pure Red Cell Aplasia (PRCA) is characterized by isolated severe normocytic anemia, profound reticulocytopenia, normal WBC and platelet counts, and selective absence of erythroblasts in an otherwise normocellular bone marrow. Secondary PRCA is classically associated with Thymoma, Parvovirus B19 infection (which infects erythroid progenitors via the P-antigen), and autoimmune disorders; congenital PRCA is Diamond-Blackfan anemia (RPS19 ribosomal protein mutation with triphalangeal thumbs)."
+  },
+  {
+    "id": "pathology-pyq-66",
+    "subject": "Pathology PYQ",
+    "topic": "Primary Immunodeficiency (Chronic Granulomatous Disease)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 7-year-old boy presents with recurrent deep bacterial and fungal abscesses and lymphadenitis caused by catalase-positive organisms (Staphylococcus aureus, Serratia, Burkholderia cepacia, Nocardia, and Aspergillus). Both the Nitroblue Tetrazolium (NBT) test (colorless-to-blue reduction absent) and the flow-cytometric Dihydrorhodamine-123 (DHR) fluorescence test are abnormal. What is the diagnosis and deficient enzyme?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chronic Granulomatous Disease (CGD) — Deficiency of phagocyte NADPH oxidase (gp91phox / CYBB)"
+      },
+      {
+        "id": "b",
+        "text": "Severe Combined Immunodeficiency (SCID) — ADA deficiency"
+      },
+      {
+        "id": "c",
+        "text": "Leukocyte Adhesion Deficiency Type 1 (LAD-1) — CD18 β2-integrin defect"
+      },
+      {
+        "id": "d",
+        "text": "Chédiak-Higashi Syndrome — LYST gene microtubule defect"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Chronic Granulomatous Disease (CGD) — Deficiency of phagocyte NADPH oxidase (gp91phox / CYBB)",
+    "explanation": "Chronic Granulomatous Disease (CGD, X-linked recessive in ~70% due to CYBB / gp91phox mutation; autosomal recessive in ~30%) results from deficiency of phagocyte NADPH oxidase, abolishing the respiratory burst (no superoxide or H2O2 production). Catalase-negative bacteria (like Streptococci) produce their own H2O2, which host MPO uses to kill them; however, Catalase-positive organisms degrade their own H2O2 and survive inside phagocytes, triggering chronic macrophage granulomas. The Dihydrorhodamine (DHR) flow cytometry assay is the gold standard diagnostic test (replacing the older NBT dye reduction test)."
+  },
+  {
+    "id": "pathology-pyq-67",
+    "subject": "Pathology PYQ",
+    "topic": "Cytogenetics (Turner Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 15-year-old short-statured girl presents with primary amenorrhea, webbed neck (pterygium colli), cystic hygroma in infancy, low posterior hairline, broad 'shield-like' chest with widely spaced nipples, cubitus valgus, streak ovaries with elevated FSH, and preductal coarctation of the aorta / bicuspid aortic valve. What is the most common karyotype?",
+    "options": [
+      {
+        "id": "a",
+        "text": "47,XXY"
+      },
+      {
+        "id": "b",
+        "text": "46,XX"
+      },
+      {
+        "id": "c",
+        "text": "45,XO (Monosomy X)"
+      },
+      {
+        "id": "d",
+        "text": "46,XY (Swyer syndrome)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "45,XO (Monosomy X)",
+    "explanation": "Turner syndrome (45,X or 45,XO — complete or partial monosomy of the X chromosome, the only viable human monosomy, 0 Barr bodies) presents with short stature (SHOX gene haploinsufficiency), streak gonads (menopause before menarche — primary amenorrhea with hypergonadotropic hypogonadism), webbed neck, lymphedema of hands/feet in neonates, horseshoe kidney, bicuspid aortic valve (#1 cardiovascular anomaly), and coarctation of the aorta."
+  },
+  {
+    "id": "pathology-pyq-68",
+    "subject": "Pathology PYQ",
+    "topic": "Apoptosis (Composition of Apoptotic Bodies)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "During the execution phase of apoptosis, the dying cell fragments into membrane-bound 'apoptotic bodies' that are rapidly phagocytosed without eliciting inflammation. What do apoptotic bodies contain?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tightly packed organelles and cytoplasm, with or without nuclear chromatin fragments, enclosed by an intact plasma membrane"
+      },
+      {
+        "id": "b",
+        "text": "Free extracellular spilled lysosomal enzymes and necrotic debris"
+      },
+      {
+        "id": "c",
+        "text": "Only naked DNA fragments without plasma membrane or organelles"
+      },
+      {
+        "id": "d",
+        "text": "Only swollen mitochondria with amorphous calcium densities"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Tightly packed organelles and cytoplasm, with or without nuclear chromatin fragments, enclosed by an intact plasma membrane",
+    "explanation": "In apoptosis, caspase-activated DNase (CAD) cleaves internucleosomal DNA into 180–200 bp multiples ('step-ladder' pattern on agarose gel electrophoresis), and the cell shrinks and buds off into membrane-bound Apoptotic Bodies composed of cytoplasm, tightly packed intact organelles, and/or nuclear fragments. Because the plasma membrane remains intact, intracellular contents never leak out and NO acute inflammation is triggered."
+  },
+  {
+    "id": "pathology-pyq-69",
+    "subject": "Pathology PYQ",
+    "topic": "Sickle Cell Disease (Vaso-Occlusive Crisis & Point Mutation)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A child presents with chronic pallor, jaundice (elevated unconjugated bilirubin, low haptoglobin), autosplenectomy (Howell-Jolly bodies on smear), and acute severe pain and swelling of the digits (dactylitis / hand-foot syndrome). What is the exact β-globin point mutation on chromosome 11p15 responsible for this hemoglobinopathy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Single nucleotide point mutation (GAG → GTG) substituting hydrophilic Glutamic acid (Glutamate) with hydrophobic Valine at the 6th position of the β-globin chain (β6 Glu→Val)"
+      },
+      {
+        "id": "b",
+        "text": "Substitution of Glutamic acid by Lysine at the 6th position of the β-globin chain (HbC disease)"
+      },
+      {
+        "id": "c",
+        "text": "Deletion of three α-globin genes (HbH disease)"
+      },
+      {
+        "id": "d",
+        "text": "Substitution of Valine by Glutamic acid at the 6th position"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Single nucleotide point mutation (GAG → GTG) substituting hydrophilic Glutamic acid (Glutamate) with hydrophobic Valine at the 6th position of the β-globin chain (β6 Glu→Val)",
+    "explanation": "Tested in FMGE Jan 2024 (Q52) and FMGE Jan 2023 (Q74/Q288): Sickle cell anemia (HbSS) is an autosomal recessive qualitative hemoglobinopathy caused by a missense point mutation (Adenine → Thymine, GAG → GTG) at codon 6 of the β-globin gene, replacing negatively charged hydrophilic Glutamic acid with neutral hydrophobic Valine (β6 Glu→Val). Upon deoxygenation, dehydration, or acidosis, HbS polymerizes into tactoids that deform RBCs into rigid sickled drepanocytes, causing vaso-occlusive crises (dactylitis, acute chest syndrome, avascular necrosis of femoral head, and splenic infarction/autosplenectomy)."
+  },
+  {
+    "id": "pathology-pyq-70",
+    "subject": "Pathology PYQ",
+    "topic": "Immunohematology (ABO vs Rh Hemolytic Disease of the Newborn)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Why does severe intrauterine erythroblastosis fetalis (hydrops fetalis) typically NOT occur due to maternal-fetal ABO blood group incompatibility in a Group A or B mother (or why are natural anti-A/anti-B antibodies in non-O mothers less pathogenic to the fetus)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Naturally occurring anti-A and anti-B isoagglutinins in Group A and B individuals are predominantly pentameric IgM antibodies, which CANNOT cross the placenta (and fetal RBCs express A/B antigens weakly)"
+      },
+      {
+        "id": "b",
+        "text": "Anti-A and anti-B antibodies are exclusively IgE class"
+      },
+      {
+        "id": "c",
+        "text": "Fetal RBCs express high levels of RhD antigen only after 5 years of age"
+      },
+      {
+        "id": "d",
+        "text": "IgG antibodies cannot cross the placenta"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Naturally occurring anti-A and anti-B isoagglutinins in Group A and B individuals are predominantly pentameric IgM antibodies, which CANNOT cross the placenta (and fetal RBCs express A/B antigens weakly)",
+    "explanation": "Natural anti-A and anti-B isohemagglutinins in Group A and Group B mothers are predominantly IgM pentamers, which cannot cross the placental barrier (FcRn only transports IgG). Furthermore, A and B antigens are poorly developed on fetal RBCs and are also expressed on non-erythroid endothelial/epithelial tissues (diluting any maternal IgG that does cross in Group O mothers, so ABO HDN is usually mild neonatal jaundice rather than severe hydrops fetalis)."
+  },
+  {
+    "id": "pathology-pyq-71",
+    "subject": "Pathology PYQ",
+    "topic": "Ciliary Dyskinesia (Kartagener Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 26-year-old male presents with primary infertility (asthenozoospermia — immotile live sperm on semen analysis), chronic pansinusitis, recurrent otitis media, bronchiectasis, and dextrocardia with situs inversus totalis. What is the underlying ultrastructural defect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kartagener Syndrome (Primary Ciliary Dyskinesia) — Congenital deficiency of outer/inner Dynein arms on the 9+2 microtubule axoneme of cilia and sperm flagella"
+      },
+      {
+        "id": "b",
+        "text": "Kallmann Syndrome — Defective GnRH neuronal migration with anosmia"
+      },
+      {
+        "id": "c",
+        "text": "Cystic Fibrosis — CFTR chloride channel mutation with congenital bilateral absence of vas deferens (azoospermia)"
+      },
+      {
+        "id": "d",
+        "text": "Young Syndrome — Inspissated epididymal secretions"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Kartagener Syndrome (Primary Ciliary Dyskinesia) — Congenital deficiency of outer/inner Dynein arms on the 9+2 microtubule axoneme of cilia and sperm flagella",
+    "explanation": "Kartagener Syndrome (a subset of autosomal recessive Primary Ciliary Dyskinesia, also asked in FMGE July 2023 Q76/Q167) is caused by mutations in DNAH5 / DNAI1 genes encoding axonemal Dynein arms (the ATPase motor protein connecting microtubule doublets in the 9+2 axoneme). Absence of dynein arms paralyzes respiratory cilia (causing chronic sinusitis and bronchiectasis), embryonic nodal cilia (causing random left-right asymmetry and Situs Inversus), and sperm flagella (causing male infertility with normal sperm count but 0% motility — asthenozoospermia; Fallopian tube ciliary paralysis causes ectopic pregnancy/subfertility in females)."
+  },
+  {
+    "id": "pathology-pyq-72",
+    "subject": "Pathology PYQ",
+    "topic": "HLA Associations (HLA-B27 & Spondyloarthropathies)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Reactive arthritis (formerly Reiter syndrome — triad of non-gonococcal urethritis, conjunctivitis/anterior uveitis, and asymmetric oligoarthritis following Chlamydia or Shigella/Campylobacter infection) and Ankylosing Spondylitis are strongly associated with which Class I MHC allele?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HLA-DQ2 / HLA-DQ8 (Celiac disease)"
+      },
+      {
+        "id": "b",
+        "text": "HLA-B27"
+      },
+      {
+        "id": "c",
+        "text": "HLA-DR3 (SLE, Type 1 DM, Graves, Hashimoto)"
+      },
+      {
+        "id": "d",
+        "text": "HLA-DR4 (Rheumatoid arthritis)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "HLA-B27",
+    "explanation": "The seronegative spondyloarthropathies ('PAIR' mnemonic: Psoriatic arthritis, Ankylosing spondylitis, Inflammatory bowel disease-associated arthritis, and Reactive arthritis / Reiter syndrome, plus Acute Anterior Uveitis) are strongly associated with HLA-B27 (tested in FMGE Jan 2024 Q59 and Dec 2020 Ophthal Q21). Other high-yield HLA associations: Behçet disease → HLA-B51; Celiac disease → HLA-DQ2/DQ8; Rheumatoid arthritis → HLA-DR4; Multiple sclerosis → HLA-DR2; Abacavir hypersensitivity → HLA-B*5701."
+  },
+  {
+    "id": "pathology-pyq-73",
+    "subject": "Pathology PYQ",
+    "topic": "Tissue Repair & Wound Healing Sequence",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "What is the correct chronological sequence of overlapping phases during cutaneous wound healing, and which leukocyte is the FIRST to arrive at the wound site within the first 24 hours?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sequence: Hemostasis (Vasoconstriction & Platelet plug) → Acute Inflammation → Proliferation (Granulation tissue & Angiogenesis) → Remodeling (Collagen Type III replaced by Type I); First cell: Neutrophil"
+      },
+      {
+        "id": "b",
+        "text": "Sequence: Proliferation → Remodeling → Inflammation → Hemostasis; First cell: Macrophage"
+      },
+      {
+        "id": "c",
+        "text": "Sequence: Remodeling → Hemostasis → Proliferation → Inflammation; First cell: Lymphocyte"
+      },
+      {
+        "id": "d",
+        "text": "Sequence: Inflammation → Fibrosis → Hemostasis; First cell: Fibroblast"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Sequence: Hemostasis (Vasoconstriction & Platelet plug) → Acute Inflammation → Proliferation (Granulation tissue & Angiogenesis) → Remodeling (Collagen Type III replaced by Type I); First cell: Neutrophil",
+    "explanation": "Tested in FMGE Jan 2024 (Q60), PrepLadder Last 5-Year PYQ (Q6), and Dec 2021 (Q59): Cutaneous wound healing proceeds in 4 sequential overlapping stages: (1) Hemostasis (immediate reflex vasoconstriction, platelet aggregation, fibrin clot formation); (2) Inflammation (Neutrophils arrive first within 6–24 hours and peak at 24–48 hours; Macrophages replace neutrophils by 48–96 hours [Day 3] and are the central orchestrators secreting TGF-β, PDGF, VEGF, and FGF); (3) Proliferation (Days 3–10: granulation tissue formation, angiogenesis, myofibroblast contraction, Type III collagen deposition); and (4) Maturation / Remodeling (Weeks to months: Matrix metalloproteinases [zinc-dependent collagenases] replace Type III collagen with high-tensile-strength Type I collagen, achieving ~70–80% of normal skin tensile strength at 3 months)."
+  },
+  {
+    "id": "pathology-pyq-74",
+    "subject": "Pathology PYQ",
+    "topic": "Neutrophil Extracellular Traps (NETs)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "All of the following statements regarding Neutrophil Extracellular Traps (NETs) are true EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "NETs are extracellular fibrillar networks of decondensed nuclear chromatin (DNA/histones) studded with antimicrobial granule proteins (MPO, elastase) that trap extracellular microbes in sepsis"
+      },
+      {
+        "id": "b",
+        "text": "NET formation (NETosis) requires the enzyme Peptidyl Arginine Deiminase 4 (PAD4) to convert histone arginine residues into citrulline"
+      },
+      {
+        "id": "c",
+        "text": "Nuclear antigens (DNA and histones) exposed on NETs can serve as a source of autoantigens in Systemic Lupus Erythematosus (SLE)"
+      },
+      {
+        "id": "d",
+        "text": "NETs function strictly by intracellular phagolysosomal engulfment (Phagocytosis)"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "NETs function strictly by intracellular phagolysosomal engulfment (Phagocytosis)",
+    "explanation": "Tested in FMGE June 2024 & Jan 2024 (Q63): Neutrophil Extracellular Traps (NETs) are EXTRACELLULAR meshes of decondensed chromatin (DNA and histones) and granule enzymes (elastase, myeloperoxidase, cathepsin G) extruded by neutrophils to trap and kill extracellular bacteria/fungi independently of phagocytosis! During NETosis, ROS activates PAD4 (peptidyl arginine deiminase 4), which citrullinates histones (converting arginine to citrulline) to decondense chromatin. Defective clearance of NETs exposes nuclear DNA/histones, contributing to anti-dsDNA autoantibodies in SLE."
+  },
+  {
+    "id": "pathology-pyq-75",
+    "subject": "Pathology PYQ",
+    "topic": "Transfusion Medicine (Acute Transfusion Reaction)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2024",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A β-thalassemia major patient receiving a packed RBC transfusion suddenly develops chills, fever, anxiety, flank pain, tachycardia, and hypotension 15 minutes after starting the transfusion. What is the IMMEDIATE first step in management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop the blood transfusion immediately, maintain IV line patency with 0.9% normal saline, and re-verify patient identity and blood bag compatibility"
+      },
+      {
+        "id": "b",
+        "text": "Slow down the transfusion rate and observe for 30 minutes"
+      },
+      {
+        "id": "c",
+        "text": "Administer IV hydrocortisone and continue the transfusion"
+      },
+      {
+        "id": "d",
+        "text": "Restart the same blood bag once fever subsides with paracetamol"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Stop the blood transfusion immediately, maintain IV line patency with 0.9% normal saline, and re-verify patient identity and blood bag compatibility",
+    "explanation": "Whenever any acute transfusion reaction (especially an acute hemolytic transfusion reaction due to clerical error / ABO incompatibility) is suspected, the universal IMMEDIATE first step is to STOP the transfusion immediately, keep the IV line open with normal saline using new tubing, check the blood bag label against the patient's wristband, and send the blood bag and patient samples to the blood bank for Direct Coombs Test (DAT), free plasma hemoglobin, and repeat cross-match."
+  },
+  {
+    "id": "pathology-pyq-76",
+    "subject": "Pathology PYQ",
+    "topic": "Hypersensitivity (Penicillin-Induced Hemolytic Anemia)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient admitted for a bacterial infection receives high-dose intravenous Penicillin and subsequently develops Coombs-positive hemolytic anemia (where penicillin acts as a hapten binding to RBC membrane proteins, inducing anti-penicillin IgG antibodies that opsonize the RBCs). Which type of hypersensitivity reaction is this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Type I (Anaphylactic) hypersensitivity"
+      },
+      {
+        "id": "b",
+        "text": "Type III (Immune complex) hypersensitivity"
+      },
+      {
+        "id": "c",
+        "text": "Type II (Antibody-mediated / Cytotoxic) hypersensitivity"
+      },
+      {
+        "id": "d",
+        "text": "Type IV (Delayed T-cell-mediated) hypersensitivity"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Type II (Antibody-mediated / Cytotoxic) hypersensitivity",
+    "explanation": "Drug-induced autoimmune hemolytic anemia (Penicillin, Cephalosporins, α-Methyldopa, Quinidine), Erythroblastosis fetalis (Rh incompatibility — FMGE Dec 2021 Q63/Q290), Goodpasture syndrome, Graves' disease, Myasthenia gravis, and Pemphigus vulgaris are all classic examples of Type II (Antibody-Mediated / Cytotoxic) Hypersensitivity."
+  },
+  {
+    "id": "pathology-pyq-77",
+    "subject": "Pathology PYQ",
+    "topic": "Mendelian Inheritance (Pedigree & Autosomal Recessive Risk)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 30-year-old pregnant woman who is a confirmed carrier of β-thalassemia trait (heterozygous) visits the clinic for genetic counseling. Her husband is also confirmed to have β-thalassemia trait. What is the probability that their next child will be born with β-thalassemia major (homozygous disease)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "100%"
+      },
+      {
+        "id": "b",
+        "text": "50%"
+      },
+      {
+        "id": "c",
+        "text": "25% (1 in 4)"
+      },
+      {
+        "id": "d",
+        "text": "75%"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "25% (1 in 4)",
+    "explanation": "Tested in FMGE July 2023 (Q65) and PrepLadder Last 5-Year PYQ (Q13): β-thalassemia is inherited in an Autosomal Recessive pattern. When both parents are heterozygous carriers (Aa × Aa), Punnett square probabilities for each pregnancy are: 25% (1/4) affected child with β-thalassemia major (aa), 50% (1/2) asymptomatic carrier with β-thalassemia trait (Aa), and 25% (1/4) phenotypically and genotypically normal child (AA)."
+  },
+  {
+    "id": "pathology-pyq-78",
+    "subject": "Pathology PYQ",
+    "topic": "Amyloidosis Subtypes (Hemodialysis-Associated Amyloidosis)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient with end-stage renal disease on long-term hemodialysis for 12 years develops bilateral carpal tunnel syndrome and scapulohumeral periarthritis. Biopsy of the transverse carpal ligament is Congo-red positive. Which biochemical fibril protein is deposited in hemodialysis-associated amyloidosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aβ (Amyloid beta peptide — Alzheimer disease)"
+      },
+      {
+        "id": "b",
+        "text": "ATTR (Transthyretin — Senile/Familial cardiac amyloidosis)"
+      },
+      {
+        "id": "c",
+        "text": "Aβ2M (β2-Microglobulin)"
+      },
+      {
+        "id": "d",
+        "text": "AA (Serum Amyloid A — Secondary reactive amyloidosis)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Aβ2M (β2-Microglobulin)",
+    "explanation": "Tested in FMGE July 2023 (Q66) and FMGE Dec 2020 (Q6): β2-Microglobulin (the invariant light chain of MHC Class I molecules) is normally filtered by the glomerulus and catabolized in renal proximal tubules. In chronic renal failure patients on conventional hemodialysis membranes that cannot clear β2-microglobulin, serum levels rise up to 60-fold and deposit as Aβ2M amyloid in synovium, joints, and tendon sheaths (causing carpal tunnel syndrome). Other high-yield amyloid types: Primary/Myeloma → AL (light chain); Chronic inflammation (RA, TB, bronchiectasis, osteomyelitis, FMF) → AA; Medullary thyroid cancer → ACal; Type 2 Diabetes islets → AIAPP (Amylin); Prion disease → APrP."
+  },
+  {
+    "id": "pathology-pyq-79",
+    "subject": "Pathology PYQ",
+    "topic": "Breast Pathology (Invasive Lobular Carcinoma & E-Cadherin)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An adult female presents with a vague, ill-defined thickening in the breast (frequently bilateral/multicentric). Histopathology shows discohesive small round tumor cells infiltrating the stroma in single-file linear cords ('Indian-file' pattern) and concentric 'targetoid' rings around normal ducts. Genetic analysis reveals loss of function of which cell-adhesion protein?",
+    "options": [
+      {
+        "id": "a",
+        "text": "E-cadherin (CDH1 gene on chromosome 16q22)"
+      },
+      {
+        "id": "b",
+        "text": "HER2/neu (ERBB2 amplification on chromosome 17q)"
+      },
+      {
+        "id": "c",
+        "text": "P-selectin"
+      },
+      {
+        "id": "d",
+        "text": "Dystrophin"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "E-cadherin (CDH1 gene on chromosome 16q22)",
+    "explanation": "Loss of E-cadherin (encoded by the CDH1 tumor suppressor gene on chromosome 16q22.1) abolishes adherens junctions between epithelial cells, resulting in discohesive 'single-file' / 'Indian-file' infiltration and signet-ring morphology in BOTH Invasive Lobular Carcinoma of the breast AND Hereditary Diffuse Gastric Carcinoma (linitis plastica / 'leather-bottle' stomach)."
+  },
+  {
+    "id": "pathology-pyq-80",
+    "subject": "Pathology PYQ",
+    "topic": "Renal Pathology (Post-Streptococcal Glomerulonephritis / PSGN)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An 8-year-old boy presents 2 weeks after a group A β-hemolytic streptococcal sore throat with periorbital puffiness, hypertension, oliguria, and 'cola/smoky-colored' urine. Urinalysis reveals dysmorphic RBCs and RBC casts, and serum C3 is low. What are the characteristic light-microscopic and electron-microscopic findings on renal biopsy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal glomeruli on light microscopy with diffuse effacement of podocyte foot processes on EM (Minimal Change Disease)"
+      },
+      {
+        "id": "b",
+        "text": "Enlarged hypercellular ('bloodless') glomeruli with neutrophil infiltration on LM; large subepithelial 'hump-like' electron-dense deposits on EM, and 'starry-sky' granular IgG/C3 on IF (PSGN)"
+      },
+      {
+        "id": "c",
+        "text": "Linear IgG immunofluorescence along the GBM (Goodpasture syndrome)"
+      },
+      {
+        "id": "d",
+        "text": "Tram-track splitting of the GBM (MPGN)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Enlarged hypercellular ('bloodless') glomeruli with neutrophil infiltration on LM; large subepithelial 'hump-like' electron-dense deposits on EM, and 'starry-sky' granular IgG/C3 on IF (PSGN)",
+    "explanation": "Tested in FMGE July 2023 (Q69), Jan 2023 (Q68), and Dec 2021 (Q119): Post-Streptococcal Glomerulonephritis (PSGN) is the prototype of Acute Nephritic Syndrome (hematuria with dysmorphic RBCs and RBC casts formed in Tamm-Horsfall mucoprotein, oliguria, azotemia, hypertension, low C3). Light microscopy shows diffuse global endocapillary hypercellularity (proliferation of endothelial and mesangial cells + infiltrating neutrophils); Immunofluorescence shows lumpy-bumpy 'starry-sky' granular IgG, IgM, and C3; Electron microscopy shows pathognomonic subepithelial electron-dense 'humps'."
+  },
+  {
+    "id": "pathology-pyq-81",
+    "subject": "Pathology PYQ",
+    "topic": "Chronic Inflammation Mediators (Fibrosis)",
+    "exam": "FMGE",
+    "source": "FMGE July 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "While IL-1, IL-6, and TNF-α are the primary pro-inflammatory cytokines of acute inflammation, which cytokine secreted by M2 (alternatively activated) macrophages is the master fibrogenic growth factor that drives fibroblast proliferation, collagen synthesis, and inhibition of matrix metalloproteinases during chronic inflammation and tissue repair?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interleukin-1 (IL-1)"
+      },
+      {
+        "id": "b",
+        "text": "Interleukin-6 (IL-6)"
+      },
+      {
+        "id": "c",
+        "text": "Tumor Necrosis Factor-alpha (TNF-α)"
+      },
+      {
+        "id": "d",
+        "text": "Transforming Growth Factor-beta (TGF-β)"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Transforming Growth Factor-beta (TGF-β)",
+    "explanation": "Macrophages polarize into two functional subsets: (1) M1 macrophages (classically activated by IFN-γ and microbial TLR ligands) produce NO, ROS, IL-1, IL-12, and TNF-α for microbicidal acute/granulomatous inflammation; (2) M2 macrophages (alternatively activated by IL-4 and IL-13) secrete Transforming Growth Factor-beta (TGF-β) and IL-10, making TGF-β the most potent anti-inflammatory and fibrogenic cytokine driving tissue fibrosis in chronic inflammation."
+  },
+  {
+    "id": "pathology-pyq-82",
+    "subject": "Pathology PYQ",
+    "topic": "Mononuclear Phagocyte System (Kupffer Cells)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which specialized resident tissue macrophage lining the hepatic sinusoids (in the space of Mall / sinusoidal lumen) is responsible for phagocytosing portal-vein bacteria, endotoxin, and senescent erythrocytes in the liver?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hepatocytes"
+      },
+      {
+        "id": "b",
+        "text": "Hepatic stellate cells (Ito cells — store Vitamin A and cause cirrhosis fibrosis)"
+      },
+      {
+        "id": "c",
+        "text": "Sinusoidal fenestrated endothelial cells"
+      },
+      {
+        "id": "d",
+        "text": "Kupffer cells"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Kupffer cells",
+    "explanation": "Resident macrophages of the mononuclear phagocyte (reticuloendothelial) system by organ: Liver sinusoids → Kupffer cells (Note: Ito / Stellate cells in the Space of Disse store Vitamin A in lipid droplets and transform into myofibroblasts depositing Type I/III collagen in cirrhosis); CNS → Microglia (mesodermal origin); Lungs → Alveolar macrophages ('dust cells' / heart failure cells); Bone → Osteoclasts; Skin epidermis → Langerhans cells (Birbeck granules); Lymph nodes/Spleen → Sinus histiocytes."
+  },
+  {
+    "id": "pathology-pyq-83",
+    "subject": "Pathology PYQ",
+    "topic": "GI Pathology (Stool Biomarkers of Intestinal Inflammation)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which neutrophil-derived stool biomarker is a highly sensitive and specific non-invasive marker of active intestinal mucosal inflammation, used clinically to differentiate Inflammatory Bowel Disease (Crohn's disease / Ulcerative colitis) from functional Irritable Bowel Syndrome (IBS)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum Procalcitonin"
+      },
+      {
+        "id": "b",
+        "text": "Fecal Lactoferrin and Fecal Calprotectin"
+      },
+      {
+        "id": "c",
+        "text": "Anti-tissue transglutaminase IgA (Anti-tTG — Celiac disease)"
+      },
+      {
+        "id": "d",
+        "text": "High-sensitivity C-reactive protein (hs-CRP)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Fecal Lactoferrin and Fecal Calprotectin",
+    "explanation": "Fecal Calprotectin (a calcium- and zinc-binding protein making up 60% of neutrophil cytosolic protein) and Fecal Lactoferrin (an iron-binding glycoprotein in neutrophil secondary granules) are released into the stool during neutrophil transepithelial migration (cryptitis/crypt abscesses). They are the most sensitive and specific non-invasive stool markers to distinguish organic Inflammatory Bowel Disease (IBD) from non-inflammatory Irritable Bowel Syndrome (IBS)."
+  },
+  {
+    "id": "pathology-pyq-84",
+    "subject": "Pathology PYQ",
+    "topic": "Neuromuscular Pathology (Duchenne Muscular Dystrophy)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An 8-year-old boy presents with progressive proximal muscle weakness, waddling gait, difficulty climbing stairs, use of his hands to 'climb up his own legs' when rising from the floor (Gowers' sign), and rubbery pseudohypertrophy of the calf muscles. Muscle biopsy western blot / immunostaining shows complete absence of which sarcolemmal cytoskeletal protein?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Type I Collagen"
+      },
+      {
+        "id": "b",
+        "text": "Dystrophin (X-linked recessive frameshift mutation in DMD gene at Xp21)"
+      },
+      {
+        "id": "c",
+        "text": "Myotonin protein kinase (CTG repeat expansion in Myotonic dystrophy)"
+      },
+      {
+        "id": "d",
+        "text": "Fibrillin-1"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Dystrophin (X-linked recessive frameshift mutation in DMD gene at Xp21)",
+    "explanation": "Tested in FMGE Jan 2026 (Medicine), July 2024 (Q173), Jan 2023 (Q66), and Dec 2021 (Q224): Duchenne Muscular Dystrophy (DMD) and Becker Muscular Dystrophy (BMD) are X-linked recessive disorders caused by mutations in the DMD gene (Xp21, the largest human gene), which encodes Dystrophin (a protein linking intracellular actin to the transmembrane dystroglycan-sarcoglycan complex to stabilize the sarcolemma during contraction). Frameshift/nonsense deletions cause COMPLETE absence of dystrophin in Duchenne MD (onset 3–5 yr, calf pseudohypertrophy due to fibrofatty replacement, dilated cardiomyopathy, death by 20–30 yr), whereas in-frame deletions produce reduced/truncated dystrophin in milder Becker MD (survival into 40s–50s)."
+  },
+  {
+    "id": "pathology-pyq-85",
+    "subject": "Pathology PYQ",
+    "topic": "Hemolytic Anemia Laboratory Profile",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following laboratory findings is a classic diagnostic hallmark of intravascular/extravascular Hemolytic Anemia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increased serum haptoglobin"
+      },
+      {
+        "id": "b",
+        "text": "Neutropenia"
+      },
+      {
+        "id": "c",
+        "text": "Reticulocytopenia"
+      },
+      {
+        "id": "d",
+        "text": "Markedly decreased (depleted) serum Haptoglobin, accompanied by reticulocytosis, elevated LDH, and unconjugated hyperbilirubinemia"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Markedly decreased (depleted) serum Haptoglobin, accompanied by reticulocytosis, elevated LDH, and unconjugated hyperbilirubinemia",
+    "explanation": "Haptoglobin is an α2-globulin synthesized by the liver that binds free hemoglobin released from lysed RBCs and is rapidly cleared by the reticuloendothelial system. Consequently, a markedly DECREASED serum Haptoglobin level—paired with compensatory reticulocytosis (>2.5%), elevated serum LDH, and elevated indirect (unconjugated) bilirubin—is a cardinal diagnostic feature of hemolytic anemia."
+  },
+  {
+    "id": "pathology-pyq-86",
+    "subject": "Pathology PYQ",
+    "topic": "Renal Pathology (Tamm-Horsfall Mucoprotein)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Tamm-Horsfall mucoprotein (Uromodulin), secreted by the epithelial cells of the thick ascending limb of the Loop of Henle and early distal convoluted tubule, forms the structural matrix of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mural cardiac thrombi (Lines of Zahn)"
+      },
+      {
+        "id": "b",
+        "text": "Curschmann spirals in bronchial asthma"
+      },
+      {
+        "id": "c",
+        "text": "Urinary casts (Hyaline, RBC, WBC, granular, and waxy casts)"
+      },
+      {
+        "id": "d",
+        "text": "Bence-Jones proteins"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Urinary casts (Hyaline, RBC, WBC, granular, and waxy casts)",
+    "explanation": "Tamm-Horsfall protein (Uromodulin) is a glycoprotein secreted exclusively by tubular cells of the Thick Ascending Limb (TAL) of the Loop of Henle. It precipitates in acidic, concentrated tubular fluid to form the hyaline protein matrix of ALL urinary casts (hyaline casts in dehydration/exercise, RBC casts in glomerulonephritis, WBC casts in pyelonephritis, muddy-brown granular casts in ATN, and broad waxy casts in chronic renal failure)."
+  },
+  {
+    "id": "pathology-pyq-87",
+    "subject": "Pathology PYQ",
+    "topic": "Pediatric Tumors (Retinoblastoma & RB1 Gene)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 2-year-old boy presents with white pupillary reflex (leukocoria / cat's-eye reflex) and strabismus. CT orbit shows an intraocular mass with calcification, and histopathology of the enucleated eye reveals small round blue cells forming true rosettes with a central lumen (Flexner-Wintersteiner rosettes). Biallelic inactivation (Knudson's two-hit hypothesis) of which tumor suppressor gene on chromosome 13q14 is responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "RB1 gene (Chromosome 13q14)"
+      },
+      {
+        "id": "b",
+        "text": "ATP7B gene (Chromosome 13q14 — Wilson disease)"
+      },
+      {
+        "id": "c",
+        "text": "WT1 gene (Chromosome 11p13 — Wilms tumor)"
+      },
+      {
+        "id": "d",
+        "text": "TP53 gene (Chromosome 17p13)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "RB1 gene (Chromosome 13q14)",
+    "explanation": "Tested in FMGE Jan 2024 (Ophthal Q166), Jan 2023 (Q78), and Dec 2021 (Q43): Retinoblastoma is the most common primary intraocular malignancy in children. It is the prototype for Knudson's 'Two-Hit' Hypothesis of tumor suppressor genes, requiring inactivation of both alleles of the RB1 gene on chromosome 13q14. Histopathology shows Flexner-Wintersteiner rosettes (true lumen, also seen in pineoblastoma) and Homer-Wright pseudorosettes (central fibrillary neuropil, also seen in neuroblastoma, medulloblastoma, and Ewing sarcoma). Patients with hereditary germline RB1 mutations carry a high risk of secondary Osteosarcoma and Pineoblastoma ('trilateral retinoblastoma')."
+  },
+  {
+    "id": "pathology-pyq-88",
+    "subject": "Pathology PYQ",
+    "topic": "Hodgkin Lymphoma (Reed-Sternberg Cells)",
+    "exam": "FMGE",
+    "source": "FMGE Jan 2023",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 28-year-old male presents with painless cervical lymphadenopathy and B-symptoms (fever, drenching night sweats, >10% weight loss). Lymph node biopsy demonstrates large binucleate (mirror-image) giant cells with prominent eosinophilic inclusion-like nucleoli surrounded by a clear halo ('Owl's-eye' appearance) in a polymorphous background of reactive lymphocytes, eosinophils, and plasma cells. Identify these diagnostic tumor cells and their classic immunophenotype:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Faggot cells (CD13+, CD33+)"
+      },
+      {
+        "id": "b",
+        "text": "Reed-Sternberg (RS) cells — Classical Hodgkin Lymphoma (CD15+, CD30+, PAX5 weak+, CD20−, CD45−)"
+      },
+      {
+        "id": "c",
+        "text": "Mott cells (CD138+)"
+      },
+      {
+        "id": "d",
+        "text": "Sézary-Lutzner cells (CD4+ T-cells with cerebriform nuclei in Mycosis fungoides)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Reed-Sternberg (RS) cells — Classical Hodgkin Lymphoma (CD15+, CD30+, PAX5 weak+, CD20−, CD45−)",
+    "explanation": "Tested in FMGE Jan 2023 (Q211 & Q212): Hodgkin Lymphoma is defined by the presence of neoplastic germinal-center B-cell-derived Reed-Sternberg (RS) cells in a reactive inflammatory background. Classical Hodgkin Lymphoma subtypes (Nodular Sclerosis [most common overall, lacunar RS variants & collagen bands], Mixed Cellularity [most common in India/HIV, 70% EBV-associated, abundant classic RS cells], Lymphocyte-Rich, and Lymphocyte-Depleted) are universally positive for CD15 and CD30, and negative for CD45 (LCA) and CD20. By contrast, Non-classical Nodular Lymphocyte-Predominant Hodgkin Lymphoma (NLPHL) features 'Popcorn' (L&H) cells that are CD20(+), CD45(+), BCL6(+), and CD15(−), CD30(−)."
+  },
+  {
+    "id": "pathology-pyq-89",
+    "subject": "Pathology PYQ",
+    "topic": "Transplant Pathology (Types of Grafts)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A tissue or organ transplanted between two genetically identical individuals (monozygotic / identical twins) is termed:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Allograft (Homograft — between genetically different members of the same species)"
+      },
+      {
+        "id": "b",
+        "text": "Autograft (within the same individual)"
+      },
+      {
+        "id": "c",
+        "text": "Isograft (Syngeneic graft — between identical twins)"
+      },
+      {
+        "id": "d",
+        "text": "Xenograft (Heterograft — across two different species)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Isograft (Syngeneic graft — between identical twins)",
+    "explanation": "Tested in PrepLadder Last 5-Year Pathology PYQ (Q2), FMGE Jan 2023 (Q195), and FMGE Dec 2018 (Q24): (1) Autograft: self-to-self (e.g., split-thickness skin graft in burns); (2) Isograft (Syngraft): between genetically identical monozygotic twins (never rejected); (3) Allograft: between genetically non-identical individuals of the same species (most common clinical kidney/liver transplant); (4) Xenograft: between different species (e.g., porcine heart valve to human)."
+  },
+  {
+    "id": "pathology-pyq-90",
+    "subject": "Pathology PYQ",
+    "topic": "Thalassemia vs Iron Deficiency (Mentzer Index)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 9-month-old boy presents with progressive pallor, hepatosplenomegaly, frontal bossing, and prominent malar eminences ('chipmunk facies' with 'crew-cut' skull X-ray). Peripheral smear shows microcytic hypochromic RBCs with numerous target cells (codocytes) and nucleated RBCs. His Mentzer Index (MCV in fL divided by RBC count in millions/µL) is <13 (with a normal RDW). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Megaloblastic anemia"
+      },
+      {
+        "id": "b",
+        "text": "Iron deficiency anemia (Mentzer index >13, high RDW)"
+      },
+      {
+        "id": "c",
+        "text": "Beta-Thalassemia (Mentzer index <13, normal RDW)"
+      },
+      {
+        "id": "d",
+        "text": "Pernicious anemia"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Beta-Thalassemia (Mentzer index <13, normal RDW)",
+    "explanation": "The Mentzer Index (MCV / RBC count) is a rapid discriminator between the two main microcytic hypochromic anemias: in β-Thalassemia, the bone marrow produces a high number of uniformly small RBCs, so RBC count is high (>5.5 million/µL), RDW is normal, and the Mentzer Index is <13. In Iron Deficiency Anemia, RBC production is reduced (low RBC count), anisopoikilocytosis is marked (elevated RDW), and the Mentzer Index is >13. HbA2 >3.5% on HPLC/Hb electrophoresis is diagnostic of β-thalassemia trait."
+  },
+  {
+    "id": "pathology-pyq-91",
+    "subject": "Pathology PYQ",
+    "topic": "Myeloproliferative Neoplasms (Primary Myelofibrosis)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 60-year-old male presents with progressive anemia and massive hepatosplenomegaly (due to extramedullary hematopoiesis). Peripheral blood smear reveals a leukoerythroblastic picture with numerous 'tear-drop' RBCs (dacrocytes), nucleated RBCs, and giant abnormal platelets. Bone marrow aspiration yields a 'dry tap', and trephine biopsy shows extensive reticulin/collagen fibrosis and clustering of atypical 'cloud-like' megakaryocytes (JAK2 V617F / CALR / MPL mutation). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Polycythemia vera"
+      },
+      {
+        "id": "b",
+        "text": "Essential thrombocythemia"
+      },
+      {
+        "id": "c",
+        "text": "Primary Myelofibrosis"
+      },
+      {
+        "id": "d",
+        "text": "Chronic myeloid leukemia"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Primary Myelofibrosis",
+    "explanation": "Primary Myelofibrosis (a BCR-ABL1-negative chronic myeloproliferative neoplasm carrying JAK2 V617F [55%], CALR [30%], or MPL [10%] mutations) is driven by neoplastic megakaryocytes with hypolobated 'cloud-like' nuclei that release PDGF and TGF-β, stimulating marrow fibroblasts to deposit dense collagen/reticulin fibers. This obliterates the marrow space ('dry tap' on aspiration), forces hematopoiesis into the spleen/liver (massive splenomegaly), and pinches RBCs exiting fibrotic sinusoids into pathognomonic 'tear-drop' cells (dacrocytes)."
+  },
+  {
+    "id": "pathology-pyq-92",
+    "subject": "Pathology PYQ",
+    "topic": "Acute Inflammation (Leukocyte Endothelial Adhesion)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "During the cellular events of acute inflammation, selectins (E-selectin, P-selectin, L-selectin) mediate initial leukocyte rolling along the vascular endothelium. Which endothelial immunoglobulin-superfamily molecule (binding to leukocyte VLA-4 / α4β1 integrin) and ICAM-1 (binding to LFA-1 / Mac-1 β2-integrins) mediate FIRM ADHESION of leukocytes to the endothelium?",
+    "options": [
+      {
+        "id": "a",
+        "text": "P-selectin (Weibel-Palade bodies — rolling)"
+      },
+      {
+        "id": "b",
+        "text": "Platelet-activating factor (PAF)"
+      },
+      {
+        "id": "c",
+        "text": "VCAM-1 (Vascular Cell Adhesion Molecule-1) and ICAM-1"
+      },
+      {
+        "id": "d",
+        "text": "PECAM-1 (CD31 — transmigration / diapedesis)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "VCAM-1 (Vascular Cell Adhesion Molecule-1) and ICAM-1",
+    "explanation": "Tested in PrepLadder Last 5-Year Pathology PYQ (Q9) and FMGE Dec 2021 (Q65): The multistep leukocyte extravasation cascade proceeds as follows: (1) Margination & Rolling: mediated by Selectins (P-selectin stored in Weibel-Palade bodies, E-selectin induced by IL-1/TNF, and L-selectin on leukocytes) binding Sialyl-Lewis X; (2) Firm Adhesion (Arrest): mediated by endothelial VCAM-1 (binding leukocyte VLA-4 integrin) and endothelial ICAM-1 (binding leukocyte LFA-1 [CD11a/CD18] and Mac-1 [CD11b/CD18] integrins); (3) Transmigration (Diapedesis): mediated by homophilic PECAM-1 (CD31) at intercellular junctions; (4) Chemotaxis: driven by IL-8, C5a, LTB4, and bacterial fMLP."
+  },
+  {
+    "id": "pathology-pyq-93",
+    "subject": "Pathology PYQ",
+    "topic": "Ovarian Germ Cell Tumors (Mature Cystic Teratoma)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 22-year-old woman presents with a right adnexal mass. Histopathology of the excised ovarian cyst demonstrates mature tissues derived from all three embryonic germ layers (ectodermal skin, hair follicles, sebaceous glands, and neural tissue; mesodermal cartilage and bone/teeth; and endodermal respiratory/GI epithelium). What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dysgerminoma"
+      },
+      {
+        "id": "b",
+        "text": "Mature Cystic Teratoma (Dermoid cyst)"
+      },
+      {
+        "id": "c",
+        "text": "Ovarian Fibroma-Thecoma"
+      },
+      {
+        "id": "d",
+        "text": "Theca lutein cyst"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Mature Cystic Teratoma (Dermoid cyst)",
+    "explanation": "Tested in FMGE July 2025 (Q33), PrepLadder Last 5-Year PYQ (Q10), and FMGE Dec 2021 (Q71): Mature Cystic Teratoma ('Dermoid cyst', 46,XX karyotype arising via parthenogenesis of a post-meiotic germ cell) is the most common ovarian germ cell tumor (and most common benign ovarian tumor in young women of reproductive age). It contains differentiated derivatives of all 3 germ layers (hair, sebaceous cheesy material, calcified tooth structures at Rokitansky protuberance). Monodermal teratoma composed exclusively of thyroid tissue is called Struma ovarii (causing hyperthyroidism)."
+  },
+  {
+    "id": "pathology-pyq-94",
+    "subject": "Pathology PYQ",
+    "topic": "Salivary Gland Tumors (Warthin Tumor)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 60-year-old male chronic smoker presents with a painless, slow-growing mass in the lower pole of the parotid gland (10% bilateral). Histopathology shows cystic spaces lined by a double layer of eosinophilic oncocytic epithelial cells resting on a dense lymphoid stroma with germinal centers (Papillary cystadenoma lymphomatosum). What is this tumor called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Warthin's tumor (Adenolymphoma / Papillary cystadenoma lymphomatosum)"
+      },
+      {
+        "id": "b",
+        "text": "Pleomorphic adenoma (Mixed tumor — chondromyxoid stroma, most common benign salivary tumor)"
+      },
+      {
+        "id": "c",
+        "text": "Mucoepidermoid carcinoma (most common malignant salivary tumor)"
+      },
+      {
+        "id": "d",
+        "text": "Adenoid cystic carcinoma ('Swiss-cheese' cribriform pattern with perineural invasion)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Warthin's tumor (Adenolymphoma / Papillary cystadenoma lymphomatosum)",
+    "explanation": "Warthin's tumor (Papillary cystadenoma lymphomatosum or Adenolymphoma) is the second most common benign salivary gland neoplasm, occurring almost exclusively in the parotid gland of elderly male smokers (8x higher risk in smokers; 10% bilateral/multifocal). Its abundant mitochondria-rich oncocytic double-layered epithelium makes it 'hot' on Tc-99m pertechnetate scans."
+  },
+  {
+    "id": "pathology-pyq-95",
+    "subject": "Pathology PYQ",
+    "topic": "Endocrine Pathology (Papillary Thyroid Carcinoma)",
+    "exam": "FMGE",
+    "source": "FMGE June 2022",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 26-year-old female presents with a solitary, firm, non-tender thyroid nodule. Neck ultrasound shows a hypoechoic nodule with microcalcifications. FNAC and histopathology reveal branching papillae lined by cells with optically clear ('Orphan Annie eye') ground-glass nuclei, longitudinal nuclear grooves, intranuclear cytoplasmic pseudoinclusions, and concentric calcified Psammoma bodies. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Papillary Thyroid Carcinoma (PTC)"
+      },
+      {
+        "id": "b",
+        "text": "Follicular Thyroid Carcinoma (hematogenous spread via capsular/vascular invasion)"
+      },
+      {
+        "id": "c",
+        "text": "Medullary Thyroid Carcinoma"
+      },
+      {
+        "id": "d",
+        "text": "Anaplastic Thyroid Carcinoma"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Papillary Thyroid Carcinoma (PTC)",
+    "explanation": "Tested in PrepLadder Last 5-Year PYQ (Q15), FMGE July 2023 (Q72), and FMGE Aug 2020 (Q23): Papillary Thyroid Carcinoma (PTC) is the most common thyroid malignancy (~85%), associated with ionizing radiation exposure and activating mutations in BRAF V600E or RET/PTC rearrangements. Crucially, the diagnosis of PTC is based entirely on its pathognomonic NUCLEAR features (even in the follicular variant): optically clear 'Orphan Annie eye' chromatin, longitudinal 'coffee-bean' nuclear grooves, intranuclear cytoplasmic pseudoinclusions, and Psammoma bodies. It spreads via lymphatics to cervical nodes and carries an excellent >95% 10-year survival."
+  },
+  {
+    "id": "pathology-pyq-96",
+    "subject": "Pathology PYQ",
+    "topic": "Wound Healing Complications (Hypertrophic Scar vs Keloid)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A patient who underwent surgical excision of a lipoma 5 weeks ago presents with a raised erythematous scar at the incision site that remains strictly CONFINED within the boundaries of the original surgical wound and consists of parallel bundles of Type III collagen. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Keloid (extends beyond original wound margins in 'claw-like' projections with thick haphazard Type I & III collagen)"
+      },
+      {
+        "id": "b",
+        "text": "Exuberant granulation (Proud flesh)"
+      },
+      {
+        "id": "c",
+        "text": "Hypertrophic scar"
+      },
+      {
+        "id": "d",
+        "text": "Desmoid tumor (Aggressive fibromatosis)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Hypertrophic scar",
+    "explanation": "Hypertrophic scars and Keloids are differentiated clinically and histologically: (1) A Hypertrophic scar remains strictly CONFINED to the original wound margins, contains parallel bundles of predominantly Type III collagen with myofibroblasts, and often regresses spontaneously over months; (2) A Keloid grows BEYOND the original wound boundaries into adjacent normal skin ('claw-like' extensions), contains thick, glassy, haphazardly arranged eosinophilic bundles of Type I and III collagen, has a strong genetic predisposition (earlobes, sternum, deltoid), and frequently recurs after excision."
+  },
+  {
+    "id": "pathology-pyq-97",
+    "subject": "Pathology PYQ",
+    "topic": "Bone Marrow Failure (Idiopathic Aplastic Anemia)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "An 18-year-old male presents with gum bleeding, fever, and severe pallor without hepatosplenomegaly or lymphadenopathy. CBC reveals pancytopenia (Hb 3 g/dL, TLC 1500/µL, Platelets 15,000/µL) and a corrected reticulocyte count of 0.5% with no immature blasts on smear. Bone marrow biopsy demonstrates a markedly hypocellular marrow (<25% cellularity) replaced by fat cells ('dry/fatty marrow') with absent megakaryocytes and erythroid/myeloid precursors. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Idiopathic Acquired Aplastic Anemia"
+      },
+      {
+        "id": "b",
+        "text": "Myelodysplastic syndrome (hypercellular marrow with dysplastic precursors)"
+      },
+      {
+        "id": "c",
+        "text": "Aleukemic leukemia (packed marrow with >20% blasts)"
+      },
+      {
+        "id": "d",
+        "text": "Hypersplenism (splenomegaly with hypercellular marrow)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Idiopathic Acquired Aplastic Anemia",
+    "explanation": "Aplastic Anemia presents with Pancytopenia (anemia, neutropenia, thrombocytopenia), reticulocytopenia, ABSENCE of splenomegaly (crucial clinical clue—if splenomegaly is present, suspect hairy cell leukemia, myelofibrosis, or kala-azar rather than aplastic anemia), and a markedly hypocellular bone marrow replaced by adipocytes (>75% fat) devoid of blasts or fibrosis."
+  },
+  {
+    "id": "pathology-pyq-98",
+    "subject": "Pathology PYQ",
+    "topic": "Systemic Lupus Erythematosus (Autoantibodies)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 24-year-old female presents with a photosensitive butterfly malar rash sparing the nasolabial folds, painless oral ulcers, non-erosive arthritis, and thrombocytopenia. Which autoantibody is the MOST SPECIFIC for Systemic Lupus Erythematosus (SLE), and which is the most sensitive screening test?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Most specific: Anti-Smith (Anti-Sm) and Anti-dsDNA; Most sensitive screening test: Antinuclear Antibody (ANA)"
+      },
+      {
+        "id": "b",
+        "text": "Most specific: Anti-Histone antibody (Drug-induced lupus)"
+      },
+      {
+        "id": "c",
+        "text": "Most specific: Anti-Ro (SS-A) and Anti-La (SS-B) (Sjögren syndrome & Neonatal lupus)"
+      },
+      {
+        "id": "d",
+        "text": "Most specific: Anti-Centromere antibody (CREST / Limited systemic sclerosis)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Most specific: Anti-Smith (Anti-Sm) and Anti-dsDNA; Most sensitive screening test: Antinuclear Antibody (ANA)",
+    "explanation": "Autoantibody specificity in Connective Tissue Diseases (FMGE Dec 2021 Q76 & Dec 2020 Med Q15): (1) SLE: ANA is the most sensitive screening test (>98%), Anti-Smith (Anti-Sm, directed against snRNP core proteins) is the MOST SPECIFIC (~99%), Anti-dsDNA correlates with disease activity and lupus nephritis, and Anti-Histone is classic for Drug-Induced Lupus (Hydralazine, Procainamide, Isoniazid, Minocycline); (2) Diffuse Systemic Sclerosis: Anti-Scl-70 (Anti-DNA Topoisomerase I) and Anti-RNA Polymerase III; (3) Limited Systemic Sclerosis (CREST): Anti-Centromere; (4) Sjögren syndrome: Anti-Ro (SS-A) & Anti-La (SS-B); (5) Polymyositis/Dermatomyositis: Anti-Jo-1 (anti-histidyl tRNA synthetase) & Anti-Mi-2."
+  },
+  {
+    "id": "pathology-pyq-99",
+    "subject": "Pathology PYQ",
+    "topic": "Pneumoconiosis (Silicosis & Tuberculosis)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 48-year-old man working in sandblasting, stone quarrying, and hard-rock mining for 20 years presents with progressive dyspnea, hemoptysis, and upper-lobe nodular fibrosis with 'eggshell calcification' of hilar lymph nodes on chest X-ray. Which occupational lung disease is present, and which opportunistic infection does it strongly predispose to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Asbestosis — predisposes to mesothelioma"
+      },
+      {
+        "id": "b",
+        "text": "Silicosis — impairs macrophage phagolysosomal killing, strongly predisposing to Pulmonary Tuberculosis (Silico-tuberculosis)"
+      },
+      {
+        "id": "c",
+        "text": "Anthracosis"
+      },
+      {
+        "id": "d",
+        "text": "Siderosis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Silicosis — impairs macrophage phagolysosomal killing, strongly predisposing to Pulmonary Tuberculosis (Silico-tuberculosis)",
+    "explanation": "Tested in FMGE July 2025 (Q114 & Q294) and FMGE Dec 2021 (Q80): Silicosis (caused by inhalation of crystalline silicon dioxide / quartz dust in sandblasters, stone cutters, and foundry workers) is the most common occupational disease worldwide. Inhaled silica particles (0.5–3 µm) are engulfed by alveolar macrophages and disrupt phagolysosomes, impairing macrophage-mediated killing of Mycobacterium tuberculosis (conferring a 3- to 30-fold increased risk of Pulmonary TB). Histopathology shows concentric hyalinized collagenous nodules in the upper lung zones (showing birefringent silica particles under polarized light) and 'eggshell' calcification of hilar lymph nodes."
+  },
+  {
+    "id": "pathology-pyq-100",
+    "subject": "Pathology PYQ",
+    "topic": "Hepatobiliary Pathology (Hereditary Hemochromatosis)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 50-year-old male presents with the classic triad of micronodular cirrhosis, diabetes mellitus, and bronze skin hyperpigmentation ('bronze diabetes'), along with restrictive cardiomyopathy and pseudogout arthropathy. Liver biopsy stained with Perls' Prussian blue reveals massive golden-brown hemosiderin iron accumulation (>10,000 µg/g dry weight). Mutation of which gene on chromosome 6p21 (closely linked to the HLA-A3 locus) is the most common cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HFE gene (C282Y or H63D mutation causing decreased Hepcidin synthesis)"
+      },
+      {
+        "id": "b",
+        "text": "PTEN gene"
+      },
+      {
+        "id": "c",
+        "text": "ATP7B gene (Chromosome 13q14 — Wilson disease copper overload)"
+      },
+      {
+        "id": "d",
+        "text": "SERPINA1 gene (Chromosome 14 — Alpha-1 antitrypsin deficiency)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "HFE gene (C282Y or H63D mutation causing decreased Hepcidin synthesis)",
+    "explanation": "Hereditary Hemochromatosis is an autosomal recessive iron-overload disorder caused by mutations (most commonly C282Y and H63D) in the HFE gene on the short arm of chromosome 6p21.3. Defective HFE protein reduces hepatic synthesis of Hepcidin (the master negative regulator of iron absorption that degrades Ferroportin), resulting in unchecked intestinal iron absorption and toxic parenchymal iron deposition in the liver, pancreas, heart, pituitary, and joints (detected by Perls' Prussian Blue stain, which turns ferric iron deep blue). Treatment is regular therapeutic phlebotomy."
+  },
+  {
+    "id": "pathology-pyq-101",
+    "subject": "Pathology PYQ",
+    "topic": "Hemodynamic Disorders (Shock Classification)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 24-year-old motorcyclist is brought to the emergency department after a high-speed collision with a BP of 80/60 mmHg, tachycardia, cold clammy extremities, and a ruptured spleen on FAST ultrasound. ABG shows high-anion-gap lactic metabolic acidosis. Which type of shock is he experiencing, and what is the common final cellular denominator of ALL forms of shock?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cardiogenic shock"
+      },
+      {
+        "id": "b",
+        "text": "Septic (Distributive) shock"
+      },
+      {
+        "id": "c",
+        "text": "Hypovolemic (Hemorrhagic) shock — all forms of shock share 'inadequate tissue perfusion and cellular hypoxia'"
+      },
+      {
+        "id": "d",
+        "text": "Neurogenic shock (hypotension with bradycardia and warm skin)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Hypovolemic (Hemorrhagic) shock — all forms of shock share 'inadequate tissue perfusion and cellular hypoxia'",
+    "explanation": "Tested in FMGE Dec 2021 (Q98) and FMGE Jan 2023 (Q187): Acute blood loss from splenic rupture causes Hypovolemic (Hemorrhagic) shock (decreased preload, decreased LVEDV, decreased cardiac output, and reflexively increased systemic vascular resistance causing cold clammy skin). Across all categories of shock (Hypovolemic, Cardiogenic, Distributive/Septic/Anaphylactic/Neurogenic, and Obstructive), the universal pathophysiological feature is reduced effective tissue perfusion leading to cellular hypoxia and switch from aerobic to anaerobic glycolysis (lactic acidosis)."
+  },
+  {
+    "id": "pathology-pyq-102",
+    "subject": "Pathology PYQ",
+    "topic": "Primary Immunodeficiency (DiGeorge Syndrome / 22q11.2 Deletion)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A neonate presents with hypocalcemic tetany, conotruncal cardiac defects (truncus arteriosus / Tetralogy of Fallot), cleft palate, dysmorphic low-set ears, and recurrent viral/fungal infections due to thymic aplasia and absent T-lymphocytes. This developmental failure of the 3rd and 4th pharyngeal pouches is caused by a microdeletion at:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chromosome 7q11.23 (Williams syndrome — supravalvular aortic stenosis & hypercalcemia)"
+      },
+      {
+        "id": "b",
+        "text": "Chromosome 15q11–q13"
+      },
+      {
+        "id": "c",
+        "text": "Chromosome 22q11.2 (DiGeorge Syndrome / CATCH-22, TBX1 gene)"
+      },
+      {
+        "id": "d",
+        "text": "Chromosome 5p (Cri-du-chat syndrome)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Chromosome 22q11.2 (DiGeorge Syndrome / CATCH-22, TBX1 gene)",
+    "explanation": "DiGeorge Syndrome (Velocardiofacial syndrome, mnemonic CATCH-22: Cardiac conotruncal anomalies, Abnormal facies, Thymic aplasia/hypoplasia with T-cell deficiency, Cleft palate, and Hypocalcemia due to absent parathyroid glands) results from a 22q11.2 microdeletion (involving the TBX1 transcription factor gene) that disrupts embryogenesis of the 3rd and 4th pharyngeal pouches."
+  },
+  {
+    "id": "pathology-pyq-103",
+    "subject": "Pathology PYQ",
+    "topic": "Ovarian Tumors (Meigs Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "All of the following are components of the classic triad of Meigs Syndrome (which completely resolves after surgical removal of the pelvic mass) EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ascites"
+      },
+      {
+        "id": "b",
+        "text": "Right-sided pleural effusion (hydrothorax)"
+      },
+      {
+        "id": "c",
+        "text": "Benign ovarian Fibroma (or Fibroma-Thecoma)"
+      },
+      {
+        "id": "d",
+        "text": "Ovarian Dysgerminoma"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Ovarian Dysgerminoma",
+    "explanation": "Meigs Syndrome is the classic clinical triad of: (1) Benign solid Ovarian Fibroma (or fibroma-like Brenner/thecoma tumor composed of spindle-shaped fibroblasts producing collagen); (2) Ascites; and (3) Right-sided Hydrothorax (pleural effusion), which completely resolves following oophorectomy/excision of the ovarian fibroma. Dysgerminoma is a malignant germ cell tumor and is NOT part of Meigs syndrome."
+  },
+  {
+    "id": "pathology-pyq-104",
+    "subject": "Pathology PYQ",
+    "topic": "Acute Myeloid Leukemia (AML with t(8;21))",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 50-year-old man presents with anemia, fever, epistaxis, and hepatosplenomegaly. CBC shows Hb 6 g/dL, platelets 12,000/µL, and circulating myeloblasts with Auer rods and salmon-pink granules. Cytogenetic analysis reveals the balanced translocation t(8;21)(q22;q22) (RUNX1::RUNX1T1 fusion). According to the WHO classification, what is the diagnosis even if the blast count is <20%?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute Lymphoblastic Leukemia (ALL)"
+      },
+      {
+        "id": "b",
+        "text": "Acute Myeloid Leukemia (AML — Core-binding factor AML with recurrent genetic abnormality, favorable prognosis)"
+      },
+      {
+        "id": "c",
+        "text": "Chronic Myeloid Leukemia"
+      },
+      {
+        "id": "d",
+        "text": "Chronic Lymphocytic Leukemia"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Acute Myeloid Leukemia (AML — Core-binding factor AML with recurrent genetic abnormality, favorable prognosis)",
+    "explanation": "Under the WHO classification of Acute Myeloid Leukemia (AML), while ≥20% myeloblasts in bone marrow/peripheral blood is the standard cutoff, the presence of any of the three classic AML-defining recurrent cytogenetic abnormalities—t(8;21)(q22;q22) [RUNX1-RUNX1T1, former FAB M2], inv(16) or t(16;16) [CBFB-MYH11, former FAB M4Eo with abnormal eosinophils], or t(15;17)(q24;q21) [PML-RARA, former FAB M3]—is diagnostic of AML regardless of whether the blast count is below 20% (such as 10% in this vignette). All three carry a favorable prognosis."
+  },
+  {
+    "id": "pathology-pyq-105",
+    "subject": "Pathology PYQ",
+    "topic": "Trinucleotide Repeat Disorders (Fragile X Syndrome)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 20-year-old male presents with moderate intellectual disability (IQ 45), an elongated face with a large mandible, large everted ears, post-pubertal macro-orchidism (enlarged testes), hyperextensible finger joints, and mitral valve prolapse. What is the diagnosis and underlying trinucleotide repeat expansion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cushing syndrome"
+      },
+      {
+        "id": "b",
+        "text": "Rett syndrome (MECP2 mutation in females)"
+      },
+      {
+        "id": "c",
+        "text": "Fragile X Syndrome — CGG trinucleotide repeat expansion (>200 repeats with hypermethylation) in the FMR1 gene at Xq27.3"
+      },
+      {
+        "id": "d",
+        "text": "Williams syndrome"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Fragile X Syndrome — CGG trinucleotide repeat expansion (>200 repeats with hypermethylation) in the FMR1 gene at Xq27.3",
+    "explanation": "Fragile X Syndrome is the most common inherited cause of intellectual disability (and the 2nd most common genetic cause overall after Down syndrome). It is an X-linked dominant disorder with anticipation caused by expansion of CGG trinucleotide repeats (>200 full mutation repeats) in the 5'-UTR of the FMR1 gene at Xq27.3, leading to CpG island hypermethylation and transcriptional silencing. Classic trinucleotide repeat mnemonic: Huntington = CAG (Caudate Atrophy / GABA loss); Fragile X = CGG (Chin Giant, Gonads Giant); Friedreich Ataxia = GAA (Frataxin, autosomal recessive); Myotonic Dystrophy = CTG (Cataracts, Toupee/balding, Gonadal atrophy)."
+  },
+  {
+    "id": "pathology-pyq-106",
+    "subject": "Pathology PYQ",
+    "topic": "GI Pathology (Ulcerative Colitis vs Crohn Disease)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2021",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 40-year-old patient presents with recurrent bloody mucoid diarrhea and tenesmus. Sigmoidoscopy shows continuous, diffuse mucosal friability, pseudopolyps, and superficial ulceration beginning at the rectum and extending proximally without skip lesions. Mucosal biopsy reveals distortion of crypt architecture and neutrophils infiltrating the crypt lumen ('crypt abscesses') limited to the mucosa and submucosa without granulomas. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ulcerative Colitis"
+      },
+      {
+        "id": "b",
+        "text": "Irritable Bowel Syndrome"
+      },
+      {
+        "id": "c",
+        "text": "Crohn Disease (skip lesions, transmural inflammation, non-caseating granulomas, cobblestone mucosa)"
+      },
+      {
+        "id": "d",
+        "text": "Pseudomembranous Colitis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Ulcerative Colitis",
+    "explanation": "Ulcerative Colitis (UC) vs Crohn Disease (CD) is a classic FMGE Pathology contrast: UC always begins in the rectum (proctitis) and extends proximally in a continuous manner without skip lesions (restricted to the colon, never affecting the small bowel except backwash ileitis), involves ONLY the mucosa and submucosa (broad-based ulcers + pseudopolyps), features neutrophil Crypt Abscesses and goblet cell depletion without granulomas, and is associated with p-ANCA and Primary Sclerosing Cholangitis (which shows 'beaded' bile ducts on MRCP — FMGE June 2026 Surgery Q34)."
+  },
+  {
+    "id": "pathology-pyq-107",
+    "subject": "Pathology PYQ",
+    "topic": "Myeloproliferative Neoplasms (Essential Thrombocythemia)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2020",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A 30-year-old woman presents with recurrent headaches, erythromelalgia (burning pain in hands/feet), easy bruising, and transient visual blurring. CBC reveals a normal hemoglobin and normal WBC count, but a markedly elevated platelet count (>8,50,000/µL). Bone marrow biopsy shows hyperplasia of large, hyperlobulated ('staghorn') mature megakaryocytes without fibrosis, and molecular testing detects a JAK2 V617F (or CALR) mutation. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Polycythemia vera"
+      },
+      {
+        "id": "b",
+        "text": "Essential Thrombocythemia (Essential Thrombocytosis)"
+      },
+      {
+        "id": "c",
+        "text": "Primary myelofibrosis"
+      },
+      {
+        "id": "d",
+        "text": "Chronic myeloid leukemia"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Essential Thrombocythemia (Essential Thrombocytosis)",
+    "explanation": "Tested in FMGE Jan 2024 (Q16) and FMGE Dec 2020 (Q16): Essential Thrombocythemia (ET) is a chronic myeloproliferative neoplasm restricted predominantly to the megakaryocytic lineage (driven by JAK2 V617F [50–60%], CALR [25%], or MPL [5%] mutations). It presents with sustained isolated thrombocytosis (>4,50,000/µL), giant platelets on smear, large hyperlobulated 'staghorn-like' megakaryocytes in the marrow without collagen fibrosis, and paradoxical thrombosis/bleeding with erythromelalgia."
+  },
+  {
+    "id": "pathology-pyq-108",
+    "subject": "Pathology PYQ",
+    "topic": "Neurodegenerative Diseases (Alzheimer Disease & Tau / Aβ)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2020",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Intracellular neurofibrillary tangles composed of hyperphosphorylated microtubule-associated Tau protein (along with extracellular senile neuritic plaques containing Aβ42 amyloid peptide and cerebral amyloid angiopathy) are the histopathological hallmarks of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alzheimer Disease"
+      },
+      {
+        "id": "b",
+        "text": "Parkinson Disease and Lewy Body Dementia (intracellular α-synuclein Lewy bodies — FMGE Jan 2024 Q248)"
+      },
+      {
+        "id": "c",
+        "text": "Huntington Disease (intranuclear huntingtin aggregates)"
+      },
+      {
+        "id": "d",
+        "text": "Prion Disease / Creutzfeldt-Jakob Disease (spongiform vacuolation & PrPSc kuru plaques)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Alzheimer Disease",
+    "explanation": "Alzheimer Disease (the most common cause of dementia in the elderly; early-onset occurs in Down syndrome [Trisomy 21 carries the APP gene] and Presenilin-1/2 mutations; late-onset is linked to ApoE ε4 allele) is defined neuropathologically by: (1) Extracellular neuritic plaques containing Aβ42 peptide (cleaved from APP by β- and γ-secretase), (2) Intracellular flame-shaped Neurofibrillary Tangles composed of hyperphosphorylated Tau protein, and (3) Hirano bodies (eosinophilic actin rods in hippocampal pyramidal neurons)."
+  },
+  {
+    "id": "pathology-pyq-109",
+    "subject": "Pathology PYQ",
+    "topic": "Hallmarks of Cancer (Telomerase & Limitless Replicative Potential)",
+    "exam": "FMGE",
+    "source": "FMGE Aug 2020",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Normal human somatic cells undergo senescence after 60–70 divisions (the Hayflick limit) due to progressive shortening of chromosome ends. Which reverse-transcriptase ribonucleoprotein enzyme is reactivated in >85–90% of malignant cancer cells to maintain telomere length (TTAGGG repeats) and confer cellular immortality?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Telomerase"
+      },
+      {
+        "id": "b",
+        "text": "DNA Topoisomerase II"
+      },
+      {
+        "id": "c",
+        "text": "DNA Helicase"
+      },
+      {
+        "id": "d",
+        "text": "RNA Polymerase II"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Telomerase",
+    "explanation": "Telomerase is a specialized RNA-dependent DNA polymerase (reverse transcriptase) that adds hexanucleotide TTAGGG repeats to the 3' ends of chromosomes. While absent or very low in differentiated somatic cells, Telomerase is upregulated in >85–90% of human cancers, preventing telomere attrition and conferring limitless replicative potential ('cellular immortality')."
+  },
+  {
+    "id": "pathology-pyq-110",
+    "subject": "Pathology PYQ",
+    "topic": "Cell Injury (Role of Intracellular Calcium)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2019",
+    "source_page": null,
+    "difficulty": null,
+    "question": "During hypoxic/ischemic and toxic cell injury, influx and release of which divalent cation into the cytosol activates destructive phospholipases (membrane damage), proteases (cytoskeletal breakdown), endonucleases (chromatin fragmentation), and ATPases (ATP depletion)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Calcium (Ca2+)"
+      },
+      {
+        "id": "b",
+        "text": "Copper (Cu2+)"
+      },
+      {
+        "id": "c",
+        "text": "Selenium"
+      },
+      {
+        "id": "d",
+        "text": "Magnesium (Mg2+)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Calcium (Ca2+)",
+    "explanation": "Resting cytosolic free Calcium (Ca2+) is maintained at an extremely low concentration (<0.1 µmol/L) compared to extracellular fluid (1.3 mmol/L) and sequestered inside the mitochondria and smooth ER. Ischemia and toxins cause massive Ca2+ influx across the plasma membrane and release from ER/mitochondria. Elevated cytosolic Ca2+ is the central executioner of cell injury, activating: (1) Phospholipases → membrane phospholipid loss; (2) Proteases (calpains) → cytoskeletal breakdown; (3) Endonucleases → nuclear chromatin fragmentation; (4) ATPases → further ATP depletion; and (5) Mitochondrial Permeability Transition Pore (MPTP) opening."
+  },
+  {
+    "id": "pathology-pyq-111",
+    "subject": "Pathology PYQ",
+    "topic": "Vascular Pathology (Saccular / Berry Aneurysm)",
+    "exam": "FMGE",
+    "source": "FMGE June 2019",
+    "source_page": null,
+    "difficulty": null,
+    "question": "A young patient with Autosomal Dominant Polycystic Kidney Disease (ADPKD) develops a sudden 'thunderclap' headache due to rupture of a saccular ('Berry') aneurysm at the junction of the anterior communicating artery in the Circle of Willis (causing subarachnoid hemorrhage). Berry aneurysms develop due to a congenital structural defect in which layer(s) of the cerebral arterial wall?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endothelial lining alone"
+      },
+      {
+        "id": "b",
+        "text": "Tunica media (smooth muscle) and Internal Elastic Lamina at arterial bifurcations"
+      },
+      {
+        "id": "c",
+        "text": "Tunica adventitia alone"
+      },
+      {
+        "id": "d",
+        "text": "Vasa vasorum obliteration (seen in syphilitic thoracic aortic aneurysm)"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Tunica media (smooth muscle) and Internal Elastic Lamina at arterial bifurcations",
+    "explanation": "Saccular ('Berry') aneurysms are the most common intracranial aneurysms (occurring at arterial branch points of the Circle of Willis, especially the junction of the Anterior Communicating and Anterior Cerebral arteries) and the #1 cause of non-traumatic subarachnoid hemorrhage. Histopathology of the aneurysm sac shows a complete absence of the muscular Tunica Media and Internal Elastic Lamina, leaving the sac wall composed only of thickened hyalinized intima and adventitia."
+  },
+  {
+    "id": "pathology-pyq-112",
+    "subject": "Pathology PYQ",
+    "topic": "Granulomatous Inflammation (Stellate Necrotizing Granuloma)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2018",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Lymph node biopsy showing 'stellate' (star-shaped) necrotizing granulomas with central suppurative necrosis surrounded by palisading histiocytes is characteristic of which pair of infections?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cat-scratch disease (Bartonella henselae) and Lymphogranuloma venereum (Chlamydia trachomatis L1–L3)"
+      },
+      {
+        "id": "b",
+        "text": "Lepromatous leprosy and Syphilis (Gummatous necrosis)"
+      },
+      {
+        "id": "c",
+        "text": "Sarcoidosis and Crohn disease (Non-caseating granulomas)"
+      },
+      {
+        "id": "d",
+        "text": "Tuberculosis and Histoplasmosis (Caseating granulomas)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Cat-scratch disease (Bartonella henselae) and Lymphogranuloma venereum (Chlamydia trachomatis L1–L3)",
+    "explanation": "Granuloma morphology on lymph node biopsy is a classic FMGE Pathology differentiator: (1) Stellate (star-shaped) suppurative necrotizing granulomas → Cat-scratch disease (Bartonella henselae) and Lymphogranuloma venereum (LGV); (2) Caseating granulomas with Langhans giant cells → Tuberculosis and dimorphic fungi (Histoplasma); (3) Non-caseating 'naked' granulomas → Sarcoidosis, Crohn disease, Berylliosis; (4) Gummatous granulomas (central coagulative necrosis preserving ghost outlines with plasma cell infiltrate) → Tertiary Syphilis; (5) Fibrin-ring ('doughnut') granulomas → Q fever (Coxiella burnetii) and Hodgkin lymphoma."
+  },
+  {
+    "id": "pathology-pyq-113",
+    "subject": "Pathology PYQ",
+    "topic": "Iron Deficiency Anemia Laboratory Profile",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2018",
+    "source_page": null,
+    "difficulty": null,
+    "question": "In a patient with Iron Deficiency Anemia, all of the following hematological and biochemical parameters are DECREASED EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Total Iron-Binding Capacity (TIBC) — which is INCREASED (along with RDW and Free Erythrocyte Protoporphyrin)"
+      },
+      {
+        "id": "b",
+        "text": "Serum Ferritin (first and most specific parameter to decrease)"
+      },
+      {
+        "id": "c",
+        "text": "Serum Iron and Transferrin saturation (<15%)"
+      },
+      {
+        "id": "d",
+        "text": "Hemoglobin, MCV, and MCH"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Total Iron-Binding Capacity (TIBC) — which is INCREASED (along with RDW and Free Erythrocyte Protoporphyrin)",
+    "explanation": "Tested in FMGE Dec 2018 (Pathology p.315), Jan 2024 (Q51), and Jan 2026: In Iron Deficiency Anemia, as hepatic iron stores deplete, Serum Ferritin falls FIRST (<15 µg/L, most specific test). In response, the liver upregulates synthesis of apotransferrin, causing Total Iron-Binding Capacity (TIBC) to INCREASE (>400 µg/dL), alongside increased Red Cell Distribution Width (RDW) and increased Free Erythrocyte Protoporphyrin (FEP). By contrast, in Anemia of Chronic Disease (driven by high IL-6 → high Hepcidin), Serum Iron is low, but Ferritin is INCREASED and TIBC is DECREASED."
+  },
+  {
+    "id": "pathology-pyq-114",
+    "subject": "Pathology PYQ",
+    "topic": "Mendelian Inheritance (X-Linked Recessive Disorders)",
+    "exam": "FMGE",
+    "source": "FMGE Dec 2018",
+    "source_page": null,
+    "difficulty": null,
+    "question": "Which of the following hematological/metabolic disorders follows an X-Linked Recessive (XLR) mode of inheritance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Glucose-6-Phosphate Dehydrogenase (G6PD) deficiency and Hunter syndrome (MPS II — iduronate-2-sulfatase deficiency)"
+      },
+      {
+        "id": "b",
+        "text": "Beta-Thalassemia (Autosomal recessive — chromosome 11)"
+      },
+      {
+        "id": "c",
+        "text": "Hereditary Spherocytosis (Autosomal dominant — Ankyrin / Spectrin / Band 3 defect)"
+      },
+      {
+        "id": "d",
+        "text": "Hurler syndrome (MPS I — Autosomal recessive α-L-iduronidase deficiency)"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Glucose-6-Phosphate Dehydrogenase (G6PD) deficiency and Hunter syndrome (MPS II — iduronate-2-sulfatase deficiency)",
+    "explanation": "High-yield X-Linked Recessive (XLR) disorders for FMGE: G6PD deficiency (bite cells & Heinz bodies on supravital methyl violet stain), Hemophilia A (Factor VIII) & Hemophilia B (Factor IX), Duchenne & Becker muscular dystrophy, Bruton agammaglobulinemia, Wiskott-Aldrich syndrome (WAS gene: microthrombocytopenia, eczema, immunodeficiency), Chronic Granulomatous Disease (gp91phox), Lesch-Nyhan syndrome (HGPRT), Fabry disease (the only XLR sphingolipidosis), and Hunter syndrome (the only XLR mucopolysaccharidosis — 'Hunters aim for the X, no corneal clouding')."
+  }
+]

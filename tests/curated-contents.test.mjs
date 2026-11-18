@@ -72,7 +72,7 @@ test('the list looks like headings, not questions or noise', () => {
 
 test('a held source has no contents, and says why', async () => {
   const held = catalog.body.notes.filter(note => note.held && !note.releasedReason)
-  assert.equal(held.length, 5)
+  assert.equal(held.length, 6)
   for (const note of held) {
     const { status, body } = await get(contentsUrl(note.subject))
     assert.equal(status, 403, `${note.subject} must not describe its headings`)

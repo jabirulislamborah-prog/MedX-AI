@@ -58,7 +58,7 @@ test('a phrase returns page-level hits that the reader can open', async () => {
 })
 
 test('a held source contributes no result, snippet or count', async () => {
-  assert.equal(held.length, 5)
+  assert.equal(held.length, 6)
   const servingText = flat((await Promise.all(
     serving.map(note => readFile(path.join(DATA, NOTES[note.subject].file), 'utf8')),
   )).join('\n'))

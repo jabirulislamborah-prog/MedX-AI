@@ -100,7 +100,7 @@ test('a source with no unreadable pages reports an empty list', async () => {
 
 test('held sources still refuse, and say why, before any provenance is served', async () => {
   const held = catalog.body.notes.filter(note => note.held && !note.releasedReason)
-  assert.equal(held.length, 5)
+  assert.equal(held.length, 6)
   for (const note of held) {
     const { status, body } = await get(pageUrl(note.subject, 1))
     assert.equal(status, 403)

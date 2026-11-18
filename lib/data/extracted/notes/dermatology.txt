@@ -73,7 +73,6 @@ Granulosum (Option B) is incorrect because it is usually present by mid-second t
 may be reduced, but the layer is not absent . Stratum Basale (Option C) is incorrect because it is the first to form ,
 appearing by 8–10 weeks of gestation , and serves as the basal proliferative layer.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 31
-@dams_new_robot
 
 ## Page 5
 Q2. A 30-year-old woman presents to the dermatology clinic complaining of persistent
@@ -97,7 +96,6 @@ strength and support to the skin. Provides elasticity to the skin. Defects Forma
 trauma or friction. Impair the formation of new tissue and delay wound healing processes. Accelerate the ageing
 process, resulting in sagging skin and increased susceptibility to wrinkling.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 39
-@dams_new_robot
 
 ## Page 6
 Q3. Which of the following structures is responsible for lipid secretion and
@@ -120,7 +118,6 @@ are found in Langerhans cells in the stratum spinosum of the epidermis. On elect
 ‘tennis racquet‘- shaped.Birbeck granules facilitate antigen processing and presentation in Langerhans cells, aiding
 in immune response.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 39
-@dams_new_robot
 
 ## Page 7
 Q4. A 35-year-old male presents to the dermatology clinic with complaints of thick,
@@ -146,7 +143,6 @@ in psoriatic lesions. Increased thickness of granular layer (Option C): In psori
 layer in the skin is typically reduced or absent. No change in the epidermal layer (Option D): In psoriasis, the
 epidermis undergoes several distinct changes that contribute to the disease's clinical manifestations.
 Reference: Fitzpatrick’s Dermatology, 9th Edition, Page 232
-@dams_new_robot
 
 ## Page 8
 Q5. Which of the following cells is exclusively present in the stratum spinosum layer of
@@ -213,7 +209,6 @@ Melanoma S100 , HMB-45 , Melan-A {{caption_text}} Keratinocytes {{caption_text}}
 Epidermis {{caption_text}} The above image is an electron microscopic image of Birbek granules of Langerhans
 cells. {{caption_text}} Layers of skin {{caption_text}} Melanocytes
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 216
-@dams_new_robot
 
 ## Page 12
 Q6. A 50-year-old female presents to the dermatology clinic with complaints of
@@ -242,7 +237,6 @@ Laminin (Option D): Laminin 332 (also known as laminin-5) is a major laminin fou
 zone (BMZ). It promotes the migration of epithelial cells during tissue repair and wound healing processes.
 Dysregulation of its expression or function is associated with Junctional epidermolysis bullosa.
 Reference: Rooks’s Textbook of Dermatology, 9th Edition, Page 2.21, 2.25
-@dams_new_robot
 
 ## Page 14
 Q7. A 6-year-old child presents with a history of frequent fractures with minimal
@@ -270,7 +264,6 @@ aortic stenosis. The hypodermis is primarily composed of subcutaneous fat, which
 helps regulate body temperature. (Option C) Elastin—Dermis (Option D): This combination is true, but in the
 clinical scenario, the defective protein is collagen.
 Reference: Rook’s Text Book of Dermatology, 9th Edition, Page 2.28, 2.33
-@dams_new_robot
 
 ## Page 15
 Q8. Which of the following conditions will not show the presence of nuclei retained in
@@ -296,7 +289,6 @@ is an in-situ squamous cell carcinoma of the epidermis. In this condition, nucle
 maturation of epidermal keratinocytes) in the stratum corneum can be seen as a pathological finding.
 Parakeratosis: {{caption_text}} {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th edition, Page 34
-@dams_new_robot
 
 ## Page 17
 Q9. A 45-year-old female presents to the dermatology clinic with a complaint of
@@ -339,7 +331,6 @@ B): Degeneration of the basal cell layer is one of the characteristic changes se
 of the stratum spinosum layer of the epidermis. It is often observed in conditions such as chronic eczemas.
 {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 119
-@dams_new_robot
 
 ## Page 20
 Q10. A 55-year-old man presents to the dermatology clinic with persistent red scaly
@@ -385,7 +376,6 @@ these layers, leading to the formation of Pautrier's microabscesses. {{caption_t
 (Option D): It is seen in conditions characterized by epidermis atrophy, such as lichen sclerosis and atrophic
 dermatitis. {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 74
-@dams_new_robot
 
 ## Page 23
 Introduction To Dermatology-Skin Lesions In
@@ -447,7 +437,6 @@ haemorrhagic spot, approximately 1–2 mm in diameter. {{caption_text}} Ecchymos
 haemorrhage more than 1cm (bruise) in diameter. {{caption_text}} Purpura: Haemorrhagic spots more than 3mm
 but less than 1cm caused by bleeding underneath the skin
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 4.11, 4.12, 4.13
-@dams_new_robot
 
 ## Page 29
 Q2. A 45-year-old male presents to the dermatology clinic with a complaint of red
@@ -501,7 +490,6 @@ into the dermis or subcutaneous tissue. They are >1 cm in size and range in dept
 (swollen), elevated areas on the skin. These areas are typically pink or red and have well-defined borders.
 {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 4.11, 4.12, 4.13
-@dams_new_robot
 
 ## Page 32
 Q3. Which of the following skin lesions is a localized collection of pus within the
@@ -540,7 +528,6 @@ are larger and deeper than papules, which are similar in appearance but smaller.
 in depth from 1 to 10 mm. Bullae (Option D): Bullae are blisters more than 1 cm on the skin that are filled with
 clear fluid
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 4.11, 4.12, 4.13
-@dams_new_robot
 
 ## Page 35
 Q4. Which of the following is a primary skin lesion?
@@ -560,7 +547,6 @@ skin (Epidermis, Dermis, Subcutaneous tissue). If the process is superficial, th
 translucency. Induration (Option B): Induration refers to the dermal thickening that clinically appears firmer than
 normal on palpation. Crust (Option C): The crust consists of dried-up discharge from the lesions. {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 4.11, 4.12, 4.13
-@dams_new_robot
 
 ## Page 37
 Q5. Identify the skin lesion and the disease associated with the image below.
@@ -602,7 +588,6 @@ paler zone of oedema, and an outer ring of erythema with a wellIdefined edge. {{
 versicolor presents with hypo- or hyperpigmented macules with fine scaling, but it is not typically associated with
 target lesions. {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 4.13
-@dams_new_robot
 
 ## Page 41
 Q6. A 45-year-old male presents with complaints of severe itching and thickened skin
@@ -630,7 +615,6 @@ often with loss of the underlying tissues. Poikiloderma (Option A) is an associa
 (Hypo or Hyper pigmentation) Atrophy Telangiectasia (Visible dilatation of small blood vessels, particularly the
 capillaries, in the dermal layer of the skin). {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 4.11, 4.12, 4.13
-@dams_new_robot
 
 ## Page 44
 Q7. Which among the following is the pathway of epidermal cell migration during
@@ -657,7 +641,6 @@ D) represent the relaxed skin tension lines of the breast and are pertinent in b
 morphea is a form of localized scleroderma characterized by linear patches of sclerosis, but it is not associated
 with Kraissl's lines.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 4.12
-@dams_new_robot
 
 ## Page 46
 Introduction To Dermatology-Previous Year
@@ -692,7 +675,6 @@ anaerobic, Gram-positive, and non-spore-framing, and they have a trademark Y-or 
 crucial role in maintaining gut health and immunity, Bifidobacterium species are regarded as beneficial or
 "friendly" bacteria.
 Reference: .
-@dams_new_robot
 
 ## Page 47
 Q2. Which cell is absent from the layer indicated as D?
@@ -716,7 +698,6 @@ primarily located in the stratum basale layer and extend their processes into th
 
 ## Page 48
 image, it is not possible to determine the presence of melanocytes in the marked layer. This option is inconclusive.
-@dams_new_robot
 
 ## Page 49
 Q3. Which one of the subsequent options represents a primary skin lesion?
@@ -739,7 +720,6 @@ primary skin lesion but a secondary feature. It refers to the palpable or firm t
 with underlying inflammation, fibrosis, or cellular infiltration. Induration can be observed in conditions such as
 cellulitis or scleroderma, but it is not the primary skin lesion itself.
 Reference: .
-@dams_new_robot
 
 ## Page 50
 Q4. What are these lines called?
@@ -762,10 +742,8 @@ directly associated with the specific horizontal lines shown in the image.
 
 ## Page 51
 Reference: .
-@dams_new_robot
 
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 52
 Cutaneous Infections-Previous Year Questions
@@ -788,7 +766,6 @@ an erythematous base.
 ## Page 53
 Reference: Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition –
 Neena Khanna Pg 298
-@dams_new_robot
 
 ## Page 54
 Q2. Among the following, which will not present with dermatological manifestations
@@ -811,10 +788,8 @@ characteristic skin manifestations.
 
 ## Page 55
 Reference: Prepladder Notes
-@dams_new_robot
 
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 56
 Q3. A 5-year-old boy had painful sores in the mouth with a rash over the hands along
@@ -832,7 +807,6 @@ Human herpesvirus 7 (HHV-7) is a virus of the herpesvirus familyit is not common
 mouth or a specific rash on the hands. Option D - Parvovirus: Parvovirus B19 typically presents with a
 characteristic rash on the face ("slapped cheek" appearance).
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 57
 Q4. Which among the following drug is not used in the treatment of acne vulgaris?
@@ -849,7 +823,6 @@ such as papules and few pustules. Topical retinoids + Topical antibiotics Grade 
 and pustules ± nodules (moderate) Topical retinoids + Oral antibiotics ± Benzoyl peroxide Grade IV Nodules +
 Cysts (Most severe form) Oral retinoids (Isotretinoin)
 Reference: Rooks’s Textbook of Dermatology 9th edition, 90.37
-@dams_new_robot
 
 ## Page 58
 Q5. What is the diagnosis for a 40-year-old woman who experienced fever and joint
@@ -883,7 +856,6 @@ violaceous coloration. While fixed drug eruptions can occur after taking certain
 associated with the use of NSAIDs alone.
 Reference: https://jcdr.net/articles/PDF/19493/70377_CE%5BRa1%5D_F%28SS%29_QC_REF_PAT%28AN_IS%
 29_PF1%28AKA_DK%29_PFA_NC%28KM%29_PN_%28KM%29.pdf
-@dams_new_robot
 
 ## Page 60
 Q6. What could be the potential cause of the following lesions in a gardener who has a
@@ -916,7 +888,6 @@ typically present with the specific lesion distribution described in the questio
 Staphylococcus aureus is not the primary causative agent for the described presentation. Sporothrix schenckii is
 more commonly associated with the development of sporotrichosis in this context.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK532255/
-@dams_new_robot
 
 ## Page 62
 Q7. Identify the type of skin lesion:
@@ -956,7 +927,6 @@ clearing. Target lesions (Option D) : Target or "bull's eye" lesions have concen
 colors. They typically have three zones—an outer ring, an intermediate ring, and a central clearing. This pattern is
 seen in conditions such as erythema multiforme and Lyme disease.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3657228/
-@dams_new_robot
 
 ## Page 64
 Q8. Which of the following options should be excluded as a possible cause for the
@@ -1000,7 +970,6 @@ common in individuals handling animal products or exposed to spores in the envir
 spider bite (Option D) is incorrect because brown recluse spider bites can cause necrotic ulcers that heal over time,
 mimicking an eschar.
 Reference: Apurba Sastry Essentials of Medical Microbiology, 3rd Edition Page 343, 825
-@dams_new_robot
 
 ## Page 67
 Q9. What is the appropriate next course of action for a child who exhibits itchy scalp
@@ -1028,7 +997,6 @@ incorrect because it is useful for diagnosing bacterial infections (e.g., impeti
 infections like Tinea Capitis . Biopsy (Option D) is incorrect because skin biopsy is rarely needed for diagnosing
 Tinea Capitis and is usually reserved for atypical or unclear cases .
 Reference: Rook’s Textbook of Dermatology. 9th ed. Blackwell; 2016. p. 89.10 -86.47.-89.24
-@dams_new_robot
 
 ## Page 69
 Q10. A female patient presented with acne that is not resolving on oral isotretinoin
@@ -1058,7 +1026,6 @@ example, corticosteroids, anticonvulsants, and some hormonal medications can cau
 patient takes any medications that may increase the risk of acne, it is important to evaluate their treatment plan and
 consider alternative medications if necessary.
 Reference: Rooks’s Textbook of Dermatology 9th edition, 90.1
-@dams_new_robot
 
 ## Page 70
 Q11. A 60-year-old male patient presents with the lesion given in the image below. He
@@ -1091,7 +1058,6 @@ prodromal neuralgia . Herpes simplex infection (Option D) is incorrect because H
 an erythematous base , but these typically appear around the mouth (HSV-1) or genital region (HSV-2) and do not
 follow a dermatomal pattern .
 Reference: Ananthanarayan and Paniker’s Textbook of Microbiology, 10th Edition, Page 478, 479.
-@dams_new_robot
 
 ## Page 72
 Q12. What could be the potential diagnosis for a 7-year-old boy with intellectual
@@ -1118,7 +1084,6 @@ scabies lesions. Presents as diffuse eczema-like plaques rather than thick crust
 usually seen in animals and is rarely transmitted to humans Nodular scabies (Option C): a less common form of
 scabies that causes firm, itchy, red bumps. It's often found in the groin and genital area.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC9223105/
-@dams_new_robot
 
 ## Page 74
 Q13. Identify the condition shown in the image below:
@@ -1156,7 +1121,6 @@ and recurrence , whereas impetigo shows crusted lesions . Molluscum Contagiosum 
 it presents as pearly, dome-shaped papules with central umbilication , not crusted erosions .
 Reference: Chapter 26: Bacterial infections. In: Rook’s Textbook of Dermatology. 9th ed. Blackwell; 2016. p.
 26.13-26.16.
-@dams_new_robot
 
 ## Page 77
 Q14. What is the probable diagnosis for a farmer who has a swollen foot and multiple
@@ -1231,7 +1195,6 @@ eumycetoma (fungal) and actinomycetoma (bacterial) , including those caused by N
 (Option D): A subcutaneous fungal infection (Sporothrix schenckii) that spreads along lymphatics (sporotrichoid
 spread) but does not present with multiple sinus tracts and granules.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC2840937/
-@dams_new_robot
 
 ## Page 81
 Q15. A 45 year old male patient from Bihar presented with normoanesthetic
@@ -1262,7 +1225,6 @@ nerves and sensation loss are typical, but they are absent in this patient . Myc
 because it presents as erythematous scaly plaques rather than hypopigmented macules . It is a form of cutaneous
 T-cell lymphoma , which is not related to prior fever or endemic infections .
 Reference: Post Kala-Azar Dermal Leishmaniasis: Clinical Features and Differential Diagnosis - PMC
-@dams_new_robot
 
 ## Page 83
 Q16. What is the probable diagnosis for a young man who has presented with painful
@@ -1292,7 +1254,6 @@ the thoracic dermatomes . Lymphangioma Circumscriptum (Option D) is incorrect be
 circumscriptum is a benign lymphatic malformation , presenting as clusters of small, translucent vesicles ("frog
 spawn" appearance) . It is not painful and does not appear in a dermatomal pattern .
 Reference: Ananthanarayan and Paniker’s Textbook of Microbiology, 10th Edition, Pages 478, 479.
-@dams_new_robot
 
 ## Page 85
 Q17. Which of the following does not present with maculopapular rash ?
@@ -1309,7 +1270,6 @@ spreads to the rest of the body. Option C - Dengue: During the febrile phase of 
 be present. Option D - Measles: Measles, also known as rubeola, presents with a characteristic maculopapular rash
 that starts on the face and spreads to the rest of the body.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 86
 Q18. What is incorrect regarding the displayed lesio n?
@@ -1331,10 +1291,7 @@ correct.The geniculate ganglion, which is part of the facial nerve, is involved 
 Reference: Prepladder Notes
 
 ## Page 87
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 88
 Q19. What will be the diagnosis of an infant exhibiting the following condition, after a
@@ -1356,7 +1313,6 @@ characterized by the development of small, fluid-filled blisters that eventually
 crusts. Option D - Pemphigus foliaceus: This is an incorrect option. Pemphigus foliaceus is an autoimmune
 blistering disorder characterized by the presence of superficial blisters on the skin and mucous membranes
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 89
 Q20. The Lesions shown below are the characteristic of :
@@ -1378,10 +1334,7 @@ dome-shaped.
 Reference: Rook's Textbook of Dermatology
 
 ## Page 90
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 91
 Q21. What is the most frequently encountered cause of the condition shown in the
@@ -1404,10 +1357,8 @@ factor.
 
 ## Page 92
 Reference: Prepladder Notes
-@dams_new_robot
 
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 93
 Q22. What is the accurate statement regarding the diagnosis made from the provided
@@ -1428,7 +1379,6 @@ order of frequency thoracic > cervical > Trigeminal > lumbosacral. Option C - An
 commonly involved: In herpes zoster, it is the posterior nerve roots or ganglia that are typically affected by the
 reactivated varicella-zoster virus.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 94
 Q23. What will be the diagnosis of the image provided below?
@@ -1447,7 +1397,6 @@ with widespread redness, blistering, and peeling of the skin. Option D - Diabeti
 non-healing ulcer that develops in individuals with diabetes, typically on the feet. It is often associated with poor
 circulation and neuropathy.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 95
 Q24. Which organism is typically responsible for causing verruca vulgaris?
@@ -1466,7 +1415,6 @@ genetic disorder characterized by multiple wart-like skin lesions. Option C - HP
 10 is not typically associated with verruca vulgaris. It is more commonly linked to flat warts (verruca plana) or
 other types of cutaneous warts.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 96
 Q25. Varicella – zoster virus remains dormant in the:
@@ -1482,7 +1430,6 @@ varicella-zoster virus remains dormant. Option C - Skin: The varicella-zoster do
 Option D - Ventral root: The ventral root of the spinal nerve contains motor fibers and is not involved in the
 latency or reactivation of the varicella-zoster virus.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 97
 Q26. Which drug, known for developing widespread resistance, is commonly used in
@@ -1500,7 +1447,6 @@ some cases of resistance have been reported, it is not as widespread as the resi
 Option D - Voriconazole: It is not commonly used for Tinea cruris. Although resistance to voriconazole can occur,
 it is not specifically associated with the treatment of Tinea cruris.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 98
 Mycobacterial Infections-Cutaneous Tuberculosis
@@ -1538,7 +1484,6 @@ along the path of a sensory nerve). Target-like lesions with central clearing (O
 of erythema multiforme , which various factors, including infections, medications, and autoimmune disorders can
 trigger.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 27.33
-@dams_new_robot
 
 ## Page 101
 Q2. A 35-year-old construction worker presents with a painless lesion on his right
@@ -1586,7 +1531,6 @@ Multibacillary Presents as painless, indurated subcutaneous nodules or abscesses
 spread, not exogenous sources. Examples include Lichen scrofulosorum (Micropapular) Papulonecrotic tuberculid
 (Papular) Erythema Induratum of Bazin (Nodular)
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page27.12
-@dams_new_robot
 
 ## Page 104
 Q3. A 45-year-old female presents with a slowly progressive, verrucous plaque on her
@@ -1613,7 +1557,6 @@ a verrucous or papillomatous surface and it grows via peripheral extension. On h
 characterized by granulomatous inflammation with epithelioid histiocytes, giant cells, and caseous
 necrosis(caseating granulomas). It can be treated with Antitubercular drugs (Option D).
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page27.19
-@dams_new_robot
 
 ## Page 106
 Q4. A 40-year-old woman presents with a slowly enlarging, painless lesion on her
@@ -1651,7 +1594,6 @@ characterized by painful ulcers with undermined borders. It is associated with v
 diseases, such as inflammatory bowel disease, rheumatoid arthritis, or hematologic malignancies. Histopathology
 typically shows a neutrophilic infiltrate without evidence of infection, vasculitis, or granuloma formation.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 27.13
-@dams_new_robot
 
 ## Page 109
 Q5. A 20-year-old woman presents with a large erythematous, scaly plaque with
@@ -1711,7 +1653,6 @@ presents as asymptomatic or minimally pruritic, erythematous to skin-coloured pa
 Granuloma Annulare
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 27.21 27.22 Jean L. Bolognia, Dermatology, 4th
 Edition, Page 1306
-@dams_new_robot
 
 ## Page 113
 Q6. A 24-year-old man presents with an erythematous plaque over the dorsum of
@@ -1738,7 +1679,6 @@ periphery shows erythematous deep-seated nodules which on diascopy may stand out
 areas, enlarging and coalescing into large, firm, elevated plaques. Complications: Secondary scarring and
 squamous cell carcinoma may develop rarely. Treatment : Anti-tubercular drugs.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 27.21, 27.22
-@dams_new_robot
 
 ## Page 115
 Q7. An 11-year-old child presented in dermatology OPD with a micro papular rash on
@@ -1764,7 +1704,6 @@ exposure to tuberculosis antigens. Biopsy reveals superficial dermal granulomas 
 granulomas contain epithelioid cells, lymphocytes, and occasional giant cells, typically without caseation.
 Treatment involves a course of antitubercular therapy: 2 months of HRZE followed by 4 months of HRE.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 27.26
-@dams_new_robot
 
 ## Page 118
 Q8. A 57-year-old female presented in dermatology OPD with bilateral nodular
@@ -1811,7 +1750,6 @@ nodosum: Erythema nodosum presents as recurrent crops of tender, erythematous, s
 extensor aspect of extremities. Ulceration and atrophic scarring as seen in Erythema induratum of Bazin are
 distinctly absent in Erythema nodosum. .
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 27.25, 99.21
-@dams_new_robot
 
 ## Page 122
 Q9. A 14-year-old girl presents with an erythematous plaque with central scarring and
@@ -1837,7 +1775,6 @@ like dermatophytosis. It would not be effective in treatment against mycobacteri
 (Option D) : It is a tetracycline antibiotic with anti-inflammatory properties often used for acne-vulgaris. It is not
 the treatment of choice for mycobacterial infections.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 27.22
-@dams_new_robot
 
 ## Page 124
 Q10. A 15-year-old boy presents to the clinic with a large painless ulcer on the lower
@@ -1867,7 +1804,6 @@ show Leishmania parasites, not acid-fast bacilli. IIIIIII Diabetic Ulcer (Option
 typically found on pressure points of the feet, are associated with neuropathy and vascular disease, and do not
 usually present with undermined edges or a necrotic base unless secondarily infected.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 27.38
-@dams_new_robot
 
 ## Page 126
 Mycobacterial Infections-Leprosy
@@ -1898,7 +1834,6 @@ appearance Absent Present CD4+ T-cells (Option A): They are found in the Tubercu
 this option is incorrect. Both CD4+ and CD8+ T-cells (Option C) : This option is incorrect as predominantly CD8+
 T-cells are found in lepromatous and predominantly CD4+ T-cells are found in tuberculoid leprosy.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page28.8
-@dams_new_robot
 
 ## Page 128
 Q2. A second-year medical student asks you to describe Lepromin Test in the
@@ -1922,7 +1857,6 @@ suggests anergy, which may be seen in lepromatous or borderline lepromatous lepr
 ## Page 129
 seen in tuberculoid forms of leprosy (strong immune response)
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 28.6,11,12,13,14
-@dams_new_robot
 
 ## Page 130
 Q3. What is the most likely diagnosis for a patient with hypoesthetic lesions as shown
@@ -2002,7 +1936,6 @@ nasal crusting, pedal oedema) Image A visual representation of the table above i
 Options A, C, and D are incorrect as they present with different number types and sensory patterns, as described in
 the table.
 Reference: Rook's Textbook of Dermatology, 9nd Edition Chapter 28 Page No 28.11
-@dams_new_robot
 
 ## Page 135
 Q4. A 6-year-old child presents with well demarcated hypopigmented lesions with fine
@@ -2037,7 +1970,6 @@ single hypopigmented atrophic patch. (Option D) Niacin Deficiency: Niacin defici
 presents with dermatitis in sun-exposed areas, diarrhoea, and dementia, not as a single hypopigmented atrophic
 patch on the face.
 Reference: Rook's textbook of dermatology 9th edition page no.- 28.5, 28.6
-@dams_new_robot
 
 ## Page 138
 Q5. A 40-years-old male presented with multiple hypopigmented macules on trunk.
@@ -2066,7 +1998,6 @@ it does not confirm the presence of the disease itself. Wood’s Lamp Examinatio
 primarily used to assess for fluorescent pigments or substances in the skin, such as in the case of fungal infections
 or certain pigmentation disorder s, but it may not be specific enough to confirm the diagnosis in this case.
 Reference: Rook’s Textbook of Dermatology- 9th Edition Chapter 28 Page No 28.1, 28.3, 28.12
-@dams_new_robot
 
 ## Page 141
 Q6. A 12-year-old child presented with skin lesions, as shown in the image. On
@@ -2100,7 +2031,6 @@ Rifampicin 300 mg, Clofazimine 150 mg, Dapsone 50 mg (Option D) : is incorrect b
 under-dosed for a 12-year-old ; this dose is intended for children under 10 years .
 Reference: Rook's Textbook of Dermatology- 9th Edition Chapter 28 Page No 28.14,15,16 Image:
 https://www.flickr.com/photos/communityeyehealth/5683310963
-@dams_new_robot
 
 ## Page 143
 Q7. You are training a pharmacist at a local PHC to supply multi-drug therapy at
@@ -2128,7 +2058,6 @@ HANSEN’S DISEASE (WHO REGIME) Drugs PB MB Rifampicin 600 mg once a month 600 m
 Dapsone 100mg daily 100mg daily Clofazimine 300mg once a month 50mg daily 300mg once a month 50mg
 daily Duration 6 months 12 months
 Reference: Rook's Textbook of Dermatology 9th Edition Chapter 28 Page No. 28.1- 28.15
-@dams_new_robot
 
 ## Page 144
 Q8. A 30-year-old patient from an endemic region presents with weakness and
@@ -2190,7 +2119,6 @@ arm and forearm. In leprosy, involvement of the radial nerve is less common comp
 nerve. It typically presents with weakness in forearm and wrist extension resulting in wrist drop , rather than foot
 drop and dorsum of foot sensory loss. most common nerve to be biopsied -Radial cutaneous > sural nerve
 Reference: Rook’s textbook of leprosy 9th edition page no.-28.13
-@dams_new_robot
 
 ## Page 147
 Q9. A 28-year-old woman presents with an erythematous, swollen patch in a skin
@@ -2245,7 +2173,6 @@ hypersensitivity reaction characterized by target-like lesions on the skin and m
 triggered by infections or medications but is not associated with the clinical presentation described in the scenario,
 which suggests a leprosy reaction.
 Reference: Rook’s textbook of dermatology, 9th edition, Pages 28.15 to 28.16
-@dams_new_robot
 
 ## Page 150
 Q10. A pregnant woman at 10 weeks of gestation, who is currently undergoing
@@ -2272,7 +2199,6 @@ acute inflammatory symptoms of a Type 2 lepra reaction. (Option C) Thalidomide: 
 treatment for Type 2 lepra reactions due to its potent anti-inflammatory properties. IIHowever, it is absolutely
 contraindicated in pregnant women due to the risk of phocomelia in the first trimester.
 Reference: Rook's Textbook of Dermatology -9th Edition Chapter 28 Page No 28.16
-@dams_new_robot
 
 ## Page 151
 Mycobacterial Infections-Previous Year Questions
@@ -2300,7 +2226,6 @@ Lepromatous type is associated with negative Lepromin test . Erythema nodosum le
 type II lepra reaction , typically in patients already diagnosed with lepromatous leprosy , presenting with tender
 nodules, fever , systemic symptoms — not primary presentation.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK559307/
-@dams_new_robot
 
 ## Page 153
 Q2. What is the preferred treatment for a pregnant woman who is 12 weeks pregnant
@@ -2332,7 +2257,6 @@ contraindicated in pregnancy. Although thalidomide is an effective treatment for
 pregnant women.
 Reference: Rook’s textbook of dermatology 9th edition page no.- 28.15 to 28.16 Robbins & Cotran Pathologic Basis
 of Disease, 10th Edition, Pages 211, 212
-@dams_new_robot
 
 ## Page 154
 Q3. A 30-year-old patient presents to the clinic with hypopigmented patches on the
@@ -2385,7 +2309,6 @@ Sensory loss is not a feature of psoriasis , and skin smears do not play a role 
 hyperpigmented macules , but there is no sensory loss . The lesions are typically scaly , and a KOH mount would
 reveal spaghetti and meatballs appearance (yeast and hyphae).
 Reference: Rook's Textbook of Dermatology- 9th Edition Chapter 28 Page No 28.14,15,16
-@dams_new_robot
 
 ## Page 156
 Q4. The image given below is characteristically seen in which of the following types of
@@ -2416,7 +2339,6 @@ borders seen in borderline cases. Histoid leprosy (Option D) is incorrect becaus
 leprosy with shiny, smooth, well-demarcated nodules or plaques , commonly on the back, extremities, and face . It
 is seen in patients with dapsone resistance or relapsed leprosy .
 Reference: Rook's Textbook of Dermatology, 9nd Edition Chapter 28 Page No 28.11
-@dams_new_robot
 
 ## Page 158
 Q5. Which of the following will be the outcome of Leprosy , if left untreated.
@@ -2444,7 +2366,6 @@ high as 50% in all populations . Spontaneous remission is more common in childre
 incorrect because although children may have a higher rate of spontaneous resolution , the likelihood of remission
 is more dependent on the type of leprosy (indeterminate vs tuberculoid) rather than age alone .
 Reference: Rook's textbook of dermatology 9th edition page no.- 28.5, 28.6
-@dams_new_robot
 
 ## Page 159
 Q6. What would be your next best course of action when a patient undergoing
@@ -2471,7 +2392,6 @@ response, not drug toxicity. Stop MDT, start thalidomide (Option C): Incorrect b
 Type 2 reaction (ENL), not Type 1 reaction . Continue MDT, start thalidomide (Option D): Incorrect because
 thalidomide is ineffective for Type 1 reactions; steroids are preferred .
 Reference: Rook’s textbook of dermatology 9th edition page no.- 28.15 to 28.16
-@dams_new_robot
 
 ## Page 161
 Q7. Please determine the medication utilized for the management of the presented
@@ -2519,7 +2439,6 @@ lupus vulgaris. Leprosy, caused by Mycobacterium leprae, is a separate disease e
 anti-leprosy drugs for treatment. It is not indicated for the management of lupus vulgaris.
 Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition – Neena Khanna
 Pg 268-271 https://www.ncbi.nlm.nih.gov/books/NBK482220/
-@dams_new_robot
 
 ## Page 166
 Q8. For the diagnosis of neuritic leprosy, which nerve is typically subjected to a
@@ -2543,7 +2462,6 @@ associated with neuritic leprosy. While leprosy can affect peripheral nerves thr
 branch of the radial nerve is the nerve commonly biopsied for the diagnosis of neuritic leprosy, not the lateral
 popliteal nerve.
 Reference: .
-@dams_new_robot
 
 ## Page 167
 Immunobullous Disorders-Immunobullous Disorders
@@ -2565,7 +2483,6 @@ under the HD and merge with the lamina densa. Whereas anchoring fibrils are UIsh
 ## Page 168
 from lamina densa to the upper reticular dermis (Option D).
 Reference: Rooks textbook of dermatology 9th ed, page no. 2.25-2.27, 2.20, 2.21.
-@dams_new_robot
 
 ## Page 169
 Q2. A patient presents with tense vesicles and bullae in sunIexposed areas like the
@@ -2592,7 +2509,6 @@ condition is BSLE which mainly has antibodies against collagen VII causing the a
 Anti-transglutaminase antibodies (Option D) are seen in dermatitis herpetiformis, which presents with pruritic
 vesicles and erosions involving the extensor surfaces. Patient will have a history of chronic diarrhoea
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.46-50.48, 56.8, 50.53
-@dams_new_robot
 
 ## Page 170
 Q3. A 14-year-old girl presents with complaints of pruritic papules and vesicles on the
@@ -2677,7 +2593,6 @@ which has multiple antibodies against skin antigen. It is associated with lympho
 {{caption_text}}
 Reference: Rooks textbook of dermatology 9th ed, page no.50.52-50.54, 50.2 Utility of immunofluorescence in
 dermatology - PMC (nih.gov)
-@dams_new_robot
 
 ## Page 175
 Q4. A biopsy is being performed to diagnose a skin lesion. The pathologist performs
@@ -2699,7 +2614,6 @@ pemphigoid Linear IgA disease Whereas immunofluorescence on the blister floor is
 acquisita.
 Reference: Rooks textbook of dermatology 9th ed, page no.50.45 Salt-Split Skin for Evaluating Autoimmune
 Blistering Diseases (jwatch.org)
-@dams_new_robot
 
 ## Page 176
 Q5. A 45-year-old patient presents with erosions, blisters, and crusts in the groin and
@@ -2723,7 +2637,6 @@ against collagen VII. Pemphigoid diseases and target antigen: Disease Target ant
 180, BP 230 Pemphigoid gestationis BP 180, BP 230 Linear IgA disease LAD1 Epidermolysis bullosa acquisita
 Collagen VII Bullous systemic lupus erythematosus Collagen VII Cicatricial pemphigoid BP 180 Mucous
 Membrane Pemphigoid BP 180, laminin 332 Dermatitis Herpetiformis Epidermal transglutaminase
-@dams_new_robot
 
 ## Page 178
 Q6. Which of the following statements regarding Linear IgA disease is incorrect?
@@ -2743,7 +2656,6 @@ Mucosal involvement may be seen. {{caption_text}} HPE will show subepidermal bli
 Immunofluorescence will reveal a linear deposit of predominant or exclusive IgA at the dermo-epidermal junction.
 Dapsone is the first line of treatment. Oral steroids are used only in some cases to suppress blister formation.
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.33-50.37
-@dams_new_robot
 
 ## Page 179
 Q7. A 32 week pregnant lady presents with itching and erythematous plaques
@@ -2768,7 +2680,6 @@ steroids. Intraepithelial IgG Deposition (Option A) is a feature of pemphigus vu
 ## Page 180
 deposit along the dermo-epidermal junction (Option D) is a feature of linear IgA disease.
 Reference: Rooks textbook of dermatology 9th ed, page no.115.13-15.14, 50.35
-@dams_new_robot
 
 ## Page 181
 Q8. A patient presented with blisters confined to the head, neck and upper trunk.
@@ -2789,7 +2700,6 @@ predominantly affects the mucous membranes like the oral cavity, conjunctivae, n
 region, larynx and oesophagus. Brunsting Perry pemphigoid (Option D) is a variant with lesions predominantly in
 head and neck with no mucosal involvement. However, Direct immunoflourescence is mostly negative here.
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.10, 50.49
-@dams_new_robot
 
 ## Page 182
 Q9. A 75-year-old male patient came with skin lesions as shown below. Biopsy of the
@@ -2830,7 +2740,6 @@ subepidermal split with inflammatory infiltrate, immunofluorescence shows a line
 {{caption_text}}
 Reference: Rooks textbook of dermatology, 9th edition, pages 50.10-50.17 Eponymous Dermatological Signs in
 Bullous Dermatoses - PMC (nih.gov)
-@dams_new_robot
 
 ## Page 185
 Q10. Which of the following correctly matches the pemphigoid disease with its
@@ -2850,7 +2759,6 @@ gestationis BP 180 > BP 230 Linear IgA disease (Option D) BP 180 and LAD 1 Epide
 Mucous Membrane Pemphigoid (Option B) BP 180, laminin 332 Dermatitis Herpetiformis Epidermal
 transglutaminase
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.9-50.10
-@dams_new_robot
 
 ## Page 186
 Q11. A 60-year-old male patient presented with ruptured vesicles and bullae on the
@@ -2891,7 +2799,6 @@ Usher Syndrome) is a variant (a/w SLE) Clinically present with flaccid blisters 
 with erosions and rarely blisters
 Reference: Pathogenesis, clinical manifestations, and diagnosis of pemphigus - UpToDate Rooks textbook of
 dermatology 9th ed, page no.50.1-50.4
-@dams_new_robot
 
 ## Page 189
 Q12. A 60 old male patient presented with blisters involving >40% of body surface
@@ -2914,7 +2821,6 @@ immune globulin (IVIG), immunoadsorption, and cyclophosphamide are options reser
 refractory disease
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.8-50.9 Initial management of pemphigus vulgaris and
 pemphigus foliaceus - UpToDate
-@dams_new_robot
 
 ## Page 190
 Q13. A 45-year-old female patient presented with blisters in the oral cavity, arms, and
@@ -2962,7 +2868,6 @@ most of the pemphigus group of disorders. (Option B) {{caption_text}} Acantholys
 be seen in pemphigus foliaceus (PF) as well. But PF does not have mucosal involvement, unlike PV which is seen
 in this patient. (Option C)
 Reference: Rooks textbook of dermatology 9th ed, page no. 3.33-3.34, 50.3 , 50.7-50.8
-@dams_new_robot
 
 ## Page 193
 Q14. A middle aged female patient presented with vesicles and blisters over the skin
@@ -3052,7 +2957,6 @@ are characteristic of Pemphigus vulgaris. {{caption_text}} Image B shows intraep
 acantholysis beneath the stratum corneum (subcorneal splitting) or within the granular layer; seen in PF.
 {{caption_text}}
 Reference: Pathogenesis, clinical manifestations, and diagnosis of pemphigus - UpToDate
-@dams_new_robot
 
 ## Page 198
 Q15. Which of the following statements about paraneoplastic pemphigus (PNP) is
@@ -3076,7 +2980,6 @@ more resistant to treatment and can be associated with significant morbidity and
 underlying malignancy. (Option D)
 Reference: Paraneoplastic pemphigus - UpToDate Paraneoplastic Pemphigus - StatPearls - NCBI Bookshelf
 (nih.gov)
-@dams_new_robot
 
 ## Page 199
 Q16. A female patient came with a history of vesicles and bullae in the flexural parts
@@ -3135,7 +3038,6 @@ filiform growths , not hypertrophic vegetating plaques. Condyloma lata , seen in
 broad-based, flat, moist lesions that typically occur in the intertriginous areas such as the groin and perianal region
 . {{caption_text}}
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.6, 50.1, 50.4, 25.56
-@dams_new_robot
 
 ## Page 203
 Q17. A 45-year-old woman presents with pruritic, grouped vesicles and small blisters
@@ -3161,7 +3063,6 @@ which are similar to DH
 ## Page 204
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.7, 50.53 Pathogenesis, clinical manifestations, and
 diagnosis of pemphigus - UpToDate Dermatitis Herpetiformis - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 205
 Q18. Which of the following statements is true regarding immunobullous disorders?
@@ -3181,7 +3082,6 @@ oral mucosa, but they can significantly affect the skin. As a result, skin blist
 seen in PF patients who only have anti-DSG 1 antibodies. As PV has both DSG 3 and DSG 1 antibodies, both skin
 and mucosal lesions are seen.
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.2-50.3
-@dams_new_robot
 
 ## Page 206
 Q19. An elderly male patient presents with superficial vesicles and bullae seen in the
@@ -3235,7 +3135,6 @@ predominantly. {{caption_text}} Stevens-Johnson syndrome (SJS) (Option D) and to
 (TEN) are severe mucocutaneous reactions commonly to drugs. They start on the face and flexures (groin, axillae,
 neck) with erythema and fissures which later lead to blistering and epithelial sloughing. {{caption_text}}
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.2, 50.5, 116.24, 119.13
-@dams_new_robot
 
 ## Page 211
 Q20. Which of the following is being demonstrated in the image given below?
@@ -3277,7 +3176,6 @@ psoriasis, lichen planus, and vitiligo. Pseudokoebner phenomenon : seen due to a
 Molluscum contagiosum {{caption_text}}
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.4, 110.48, 35.10, 83.36 Eponymous Dermatological
 Signs in Bullous Dermatoses - PMC (nih.gov) Koebner Phenomenon - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 214
 Immunobullous Disorders-Previous Year Questions
@@ -3291,7 +3189,6 @@ Correct Answer: B. Pemphigus vulgaris
 Explanation: Correct Option B - Pemphigus vulgaris: The fishnet pattern of immunofluorescence observed
 between keratinocytes in the image is diagnostic of pemphigus vulgaris, an autoimmune blistering disorder.
 Incorrect Options: Options A, C, and D do not show fishnet pattern on immunofluorescence.
-@dams_new_robot
 
 ## Page 215
 Q2. Statement 1 - A 59-year-old patient presents with flaccid bullae. Histopathology
@@ -3310,7 +3207,6 @@ choice is incorrect as there is the presence of flaccid blisters and suprabasal 
 1 and 2 Is Incorrect (Option C): both statements correctly describe pemphigus vulgaris. Statement 1 and 2 are
 correct and 2 Is the correct explanation for 1 (Option D): Statement 2 is not the correct explanation of statement 1.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5901732/
-@dams_new_robot
 
 ## Page 216
 Q3. A 60-year-old female presents with eczematous Itching lesions. Blopsy revealed a
@@ -3345,7 +3241,6 @@ the linear IgG and C3 at the basement membrane observed in this case.
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.10-50.17, 50.7, 50.53, 3.33-3.34, 50.3 , 50.7-50.8
 Eponymous Dermatological Signs in Bullous Dermatoses - PMC (nih.gov) Pathogenesis, clinical manifestations,
 and diagnosis of pemphigus - UpToDate Dermatitis Herpetiformis - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 218
 Q4. What is the probable diagnosis for a 30-year-old patient who has presented with
@@ -3370,7 +3265,6 @@ verrucous plaques rather than flaccid bullae. Erythema multiforme (Option D): In
 target lesions , not bullous formations with acantholysis.
 Reference: Rooks textbook of dermatology 9th ed, page no.50.1-50.4\ Pathogenesis, clinical manifestations, and
 diagnosis of pemphigus - UpToDate
-@dams_new_robot
 
 ## Page 219
 Q5. What is the diagnosis for a male baby, born to a non-consanguineous couple, who
@@ -3407,7 +3301,6 @@ D): Neonatal pemphigus is a rare autoimmune condition in which autoantibodies ar
 to the baby, resulting in blistering.
 Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition – Neena Khanna
 Pg 31-34
-@dams_new_robot
 
 ## Page 221
 Q6. What is the preferred treatment for the condition resulting in the formation of
@@ -3433,7 +3326,6 @@ treatment of choice Azathioprine (Option D) : Azathioprine may be beneficial in 
 blistering diseases, it is not the treatment of choice.
 Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition – Neena Khanna
 Pg 449
-@dams_new_robot
 
 ## Page 222
 Q7. A child presents to OPD with tense bullae over the torso. A biopsy of the lesion
@@ -3461,7 +3353,6 @@ choice. Azathioprine (Option D) : Azathioprine is usually reserved for cases tha
 treatments or as a steroid-sparing agent. It is not the initial drug of choice.
 Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition – Neena Khanna
 Pg 449
-@dams_new_robot
 
 ## Page 224
 Q8. A patient presents with a flaccid bullous lesion involving the oral cavity and the
@@ -3481,7 +3372,6 @@ typically presents with intensely itchy papules and vesicles, rather than large 
 image. Option D - Bullous pemphigoid: Acantholytic cells are not typically seen in bullous pemphigoid.
 Therefore, this diagnosis is less likely in the given case.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 225
 Q9. The histopathology picture below is suggestive of :
@@ -3506,11 +3396,9 @@ fungoides: Histopathologically, mycosis fungoides show atypical lymphocytes infi
 ## Page 226
 blistering like pemphigus vulgaris.
 Reference: Rook's Textbook of Dermatology
-@dams_new_robot
 
 [Additional text recognized in page images]
 blistering like pemphigus vulgaris.
-@dams_new_robot
 
 ## Page 227
 Papulosquamous Disorders-Papulosquamous
@@ -3529,7 +3417,6 @@ from the given categories CASPAR criteria Criteria Points Current Psoriasis 2 Hi
 first or secondIdegree relative. 1 Typical psoriatic nail involvement. 1 A negative test for rheumatoid factor. 1
 Current dactylitis. 1 History of dactylitis. 1 Radiological evidence of juxtaIarticular new bone formation. 1
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 45
-@dams_new_robot
 
 ## Page 228
 Q2. A 12y/o girl comes to the OPD with her parents complaining of multiple small,
@@ -3558,7 +3445,6 @@ sole treatment . Although guttate psoriasis may be self-limited, reassurance alo
 streptococcal infection is present. Doxycycline (Option D) : Incorrect because it is not the first-line agent against
 streptococcal infection in children. Penicillin or amoxicillin is preferred.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 16
-@dams_new_robot
 
 ## Page 230
 Q3. An orthopaedic surgeon shows you an X-ray of HLA B-27 positive female with
@@ -3602,7 +3488,6 @@ hyperextension of the distal interphalangeal (DIP) joint. Fraying (Option D): Ir
 of long bones, particularly at the metaphyses, resulting in a fuzzy or frayed appearance seen in vitamin C
 deficiency/ Scurvy.
 Reference: Psoriatic Arthritis, (Gladman, Rosan, and Chandran) Chapter 6
-@dams_new_robot
 
 ## Page 234
 Q4. A 10 year old boy presents to you with scaly, red follicular plaques over his body.
@@ -3647,7 +3532,6 @@ rete ridges (Option B) is a histological feature typically associated with psori
 infiltrate with Civatte bodies (Option D ) is a histopathological finding seen in lichen planus, which is a different
 dermatological disorder unrelated to PRP.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 36
-@dams_new_robot
 
 ## Page 237
 Q5. A 24 year old girl with psoriatic skin lesions comes to the dermatology OPD with
@@ -3678,7 +3562,6 @@ disorders. Due to its potential for adverse effects like hyperlipidemia and hype
 long-term for psoriasis with psoriatic arthritis. Leflunomide (Option D) may be effective for arthritis, but it does
 not adequately address the skin disease aspect.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 26
-@dams_new_robot
 
 ## Page 239
 Q6. Which of the following medications would not be used for treating a patient with
@@ -3701,7 +3584,6 @@ calcipotriol ) and dithranol are examples of vitamin D analogs commonly used to 
 various autoimmune conditions such as psoriasis, psoriatic arthritis, rheumatoid arthritis, and ankylosing
 spondylitis.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 23
-@dams_new_robot
 
 ## Page 240
 Q7. Which of the following spectrums of UV Light is most commonly used in the
@@ -3723,7 +3605,6 @@ skin and is not indicated for therapeutic purposes in psoriasis management. UVD 
 recognized term in the context of ultraviolet radiation. The standard terminology for ultraviolet radiation includes
 UVA, UVB, and UVC.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 25
-@dams_new_robot
 
 ## Page 241
 Q8. You are called by an ObGyn resident for the referral of care of a G2P1 woman
@@ -3754,7 +3635,6 @@ levels in newborns, often due to inadequate glycogen stores or impaired glucose 
 neurologic impairment, and long-term developmental issues if left untreated. It is usually caused due to gestational
 diabetes mellitus.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 35
-@dams_new_robot
 
 ## Page 243
 Q9. A patient with a fever of 103°C and pain all over his body comes to your clinic. He
@@ -3796,7 +3676,6 @@ characterized by raised, red patches of skin covered with silvery scales. Rupioi
 form of psoriasis characterized by the development of large, thick, adherent, and waxy scales resembling limpet
 shells or oyster shells.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 34
-@dams_new_robot
 
 ## Page 247
 Q10. A 20 year old male patient comes to your dermatology OPD complaining of
@@ -3820,7 +3699,6 @@ B) T helper 2 (Th2) cells Eosinophils Mast cells IL-4 IL-13 Atopic dermatitis (e
 cells (producing IgE antibodies) Mast cells IL-10 Allergic contact dermatitis Mast cell activation (Option D) Mast
 cells IL-10 Urticaria (hives)
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 6
-@dams_new_robot
 
 ## Page 249
 Q11. A 24 year old male patient presents to you with joint pain in his fingers. He is
@@ -3846,7 +3724,6 @@ arthritis (Option B) affects 5% of patients with psoriatic arthritis. Spinal col
 affects 40% of patients. Arthritis mutilans (Option D) is a severe form of PsA characterized by destructive joint
 changes, but it is relatively rare with a prevalence of 5%.
 Reference: Psoriatic Arthritis, (Gladman, Rosan, and Chandran) Chapter 2
-@dams_new_robot
 
 ## Page 251
 Q12. On examination of a specific finding in the nail, a dermatology professor
@@ -3875,7 +3752,6 @@ and onychomycosis (fungal nail infection), not just nail psoriasis. Subungual hy
 the thickening of the skin under the nail, which can also be seen in other nail disorders including eczema and
 hyperkeratosis, and is not specific to nail psoriasis.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 14
-@dams_new_robot
 
 ## Page 254
 Q13. During your infectious disease rotation, you examine a 37 year old diabetic
@@ -3906,7 +3782,6 @@ needed as the lesion is restricted to her breast region. Topical steroids can be
 ## Page 256
 the lesion.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 11
-@dams_new_robot
 
 ## Page 257
 Q14. An immigrant laborer comes to your Sunday volunteer clinic complaining of
@@ -3937,7 +3812,6 @@ rosea (Option C) presents with oval-shaped, pink, or red patches on the trunk, a
 scalp , and the lesions don't cross the hairline . It is also caused by Malassezia furfur. Tinea barbae (Option D) is a
 fungal infection of the beard area in men, characterized by erythematous plaques and pustules.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 10
-@dams_new_robot
 
 ## Page 261
 Q15. During Dermatology grand rounds, a professor asks you to demonstrate the
@@ -3959,10 +3833,7 @@ membrane .
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 9
 
 ## Page 262
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 263
 Q16. While examining a patient with bilaterally symmetrical, silver-white scaly lesions
@@ -4011,7 +3882,6 @@ its edge, as seen in bullous pemphigoid Nikolsky sign (Option D) indicates the d
 the dermis with slight rubbing pressure, seen in pemphigus vulgaris , SSSS , Toxic epidermal necrolysis or Lyell's
 disease and other blistering disorders.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Image 35.6
-@dams_new_robot
 
 ## Page 267
 Q17. While demonstrating the Koebner phenomenon as depicted in the image below to
@@ -4054,7 +3924,6 @@ multiforme (Option D) . Erythema multiforme Category 4 (Dubious association with
 conflicting reports regarding the role of trauma in lesion formation. Pemphigus vulgaris (Option B) Lupus
 erythematosus Pemphigus vulgaris
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 9
-@dams_new_robot
 
 ## Page 271
 Q18. As a pathologist in a prestigious private clinic, a physician contacts you for
@@ -4079,7 +3948,6 @@ histopathological sign . Dilated tortuous blood vessels. Inflammation Kogoj’s 
 collection of neutrophils seen in the Malphigian layer. Camel foot appearance (Option C) is seen in Rete ridges,
 which are elongated. Suprapapillary thinning (Option D) is seen in the dermis.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 6
-@dams_new_robot
 
 ## Page 273
 Papulosquamous Disorders-Previous Year Questions
@@ -4099,7 +3967,6 @@ Smear( Option D) : Used to diagnose herpes infections by detecting multinucleate
 
 ## Page 274
 Reference: Neena Khanna, Textbook of Dermatology, 7th Edition, Page no: 124
-@dams_new_robot
 
 ## Page 275
 Q2. Identify the condition shown in the image below:
@@ -4123,11 +3990,9 @@ with central umbilication . Lesions are not crusted or erosive , and there is no
 
 ## Page 276
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK430974/
-@dams_new_robot
 
 [Additional text recognized in page images]
 Reference: https://www.ncbi.nlm.nih. gov/books/NBK430974/
-@dams_new_robot
 
 ## Page 277
 Q3. Auspitz sign is seen in?
@@ -4148,7 +4013,6 @@ Berkeley’s membrane in patients with psoriasis. Another sign, "Sign of the las
 Scale," refers to the presence of small, raised, erythematous papules that become visible after the last scale is
 removed from a psoriatic plaque, i.e., before the formation of Berkeley’s membrane .
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 9
-@dams_new_robot
 
 ## Page 279
 Q4. Identify the finding associated with the condition shown in the image below:
@@ -4175,7 +4039,6 @@ induce blistering or detachment of the superficial skin layers by lateral pressu
 sign). This sign is not relevant to plaque psoriasis.
 Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition – Neena Khanna
 Pg 45
-@dams_new_robot
 
 ## Page 281
 Q5. Which of the following would you not advise for a patient who is already
@@ -4198,7 +4061,6 @@ therapy) (Option A and C) Phototherapy ( NB-UVB- Narrowband ultraviolet B) (Opti
 (vitamin D analogs, corticosteroids, calcineurin inhibitors) for localized disease
 Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition – Neena Khanna
 Pg 55-60
-@dams_new_robot
 
 ## Page 282
 Q6. What is the most probable diagnosis for a 30-year-old woman who has lacy lesions
@@ -4230,7 +4092,6 @@ include pitting, oil-drop sign, and onycholysis, but not pterygium formation. Or
 (Option C): Starts with a herald patch followed by oval, scaly lesions in a "Christmas tree" pattern. No oral/genital
 lesions or nail involvement. {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 9
-@dams_new_robot
 
 ## Page 284
 Q7. A patient presented with lesions, as shown in the image below, and later developed
@@ -4255,7 +4116,6 @@ Infliximab is preferred in moderate to severe cases of Psoriatic arthritis but i
 being more expensive.
 Reference: Apley and Solomon’s System of Orthopaedics and Trauma, 10th Edition, Pages 66, 78, 79. Psoriatic
 Arthritis - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 286
 Q8. A 45-year-old male presents to the dermatology clinic with an itchy skin rash.
@@ -4288,7 +4148,6 @@ erythematous, weeping lesions with crusting and lichenification. Typically affec
 antecubital, popliteal fossae). Tinea Corporis (Option D): Annular (ring-shaped) lesions with a central clearing and
 scaly border. Fungal infection, confirmed by KOH preparation showing hyphae.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 9
-@dams_new_robot
 
 ## Page 287
 Q9. Please match the following types of scales with their corresponding lesions. Scales
@@ -4325,7 +4184,6 @@ the trunk.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC4961504/ https://pmc.ncbi.nlm.nih.gov/articles/PMC9319552/
 https://www.ncbi.nlm.nih.gov/books/NBK459240/ https://www.ncbi.nlm.nih.gov/books/NBK448091/
 https://www.ncbi.nlm.nih.gov/books/NBK557401/
-@dams_new_robot
 
 ## Page 290
 Q10. A patient presented with itchy lesions, as shown below. What is the diagnosis?
@@ -4347,10 +4205,7 @@ because warts are hyperkeratotic papules caused by HPV, without pruritus or Wick
 Reference: Robbin’s Pathology, 10th edition, pg 1159
 
 ## Page 291
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 292
 Q11. A 26-year-old male presented with erythematous plaques covered with silvery
@@ -4377,7 +4232,6 @@ lichen planus presents with purple, pruritic, polygonal papules and Wickham stri
 weeping lesions. Pityriasis rosea (Option D): Incorrect because it presents with a herald patch followed by a
 Christmas-tree distribution of lesions, not thick silvery scales.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 9
-@dams_new_robot
 
 ## Page 294
 Q12. A 25-year-old male patient presents with an asymptomatic Collarette scale as
@@ -4402,7 +4256,6 @@ scaly plaques in areas rich in sebaceous glands, such as the scalp and face.
 
 ## Page 295
 Reference: From PYQ Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Image 35.6 Psoariasis
-@dams_new_robot
 
 ## Page 296
 Q13. A 24-year-old male presents with scaly lesions over the body, as shown in the
@@ -4437,7 +4290,6 @@ disorder which affects the skin, mucosa, hair, and nails. It is pruritic and it 
 this case, it is asymptomatic it cannot be this option. {{caption_text}} Atopic dermatitis (Option D): Atopic
 dermatitis is dry, itchy, and erythematous. It is not asymptomatic. Hence the incorrect choice. {{caption_text}}
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK448091/
-@dams_new_robot
 
 ## Page 300
 Q14. A child with a sore throat starts developing skin lesions as in the image below.
@@ -4473,7 +4325,6 @@ erythema and scales covering more than 90% of the body surface. {{caption_text}}
 Affects intertriginous areas (axilla, groin, inframammary folds) and presents with shiny, erythematous plaques
 without scaling, unlike guttate psoriasis. {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 16
-@dams_new_robot
 
 ## Page 303
 Q15. A 45-year-old patient presents with itchy, flat-topped, polygonal, violaceous
@@ -4498,7 +4349,6 @@ widespread, or refractory cases) Oral corticosteroids ( Prednisolone ) Dapsone H
 Azathioprine, Mycophenolate mofetil (MMF) Phototherapy (For generalized LP, especially in children)
 Narrow-band UVB (NBUVB) phototherapy
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 9
-@dams_new_robot
 
 ## Page 304
 Q16. A 25-year-old patient presents with rashes with an orange hue on his body and
@@ -4515,7 +4365,6 @@ Explanation: Correct Option A - Pityriasis rubra pilaris: The patient’s presen
 thickened palms and soles, and the histological findings (checkerboard pattern of hyperkeratosis and parakeratosis)
 are characteristic of Pityriasis Rubra Pilaris (PRP). Incorrect Options: Options B, C, and D show a different
 histopathological pattern.
-@dams_new_robot
 
 ## Page 306
 Q17. Diagnose the condition using the histological image provided.
@@ -4534,7 +4383,6 @@ off edges of biopsy specimen. Incorrect Options Option B - Lichen nitidus : Hist
 well-defined granuloma enclosed by rete pegs giving the appearance of "claw clutching a ball" Option C - Lichen
 planus: The histological image is consistent with lichen planus, showing a dense band-like lymphocytic infiltrate
 at the dermo-epidermal junction and saw-toothing of the rete ridges.
-@dams_new_robot
 
 ## Page 308
 Q18. Which of the following does not distinguish Psoriasis from other arthropathies?
@@ -4553,7 +4401,6 @@ Radiological evidence of juxta-articular new bone formation Enthesitis (Option C
 tendons and ligaments, though not part of CASPAR criteria for PsA, is commonly found in PsA. Note: Psoriatic
 arthritis is a seronegative polyarthritis with erosive arthritis .
 Reference: https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2018.00246/full
-@dams_new_robot
 
 ## Page 309
 Q19. Identify the type of psoriasis in the given picture.
@@ -4571,7 +4418,6 @@ pus-filled blisters on plaques, which are scaly, flaky patches of skin. Option D
 Presents with smooth, red, and inflamed patches of skin that may be itchy, painful, and susceptible to infection are
 its hallmarks.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 310
 Q20. A 50-year-old patient presents with following skin lesions characterized by red
@@ -4601,7 +4447,6 @@ develops as a response to an infection in another part of the body. It often inv
 in the lower limbs, and can be associated with skin lesions. However, the case description of red and scaly patches
 on the skin, along with finger joint DIP involvement, is more suggestive of psoriatic arthritis.
 Reference: .
-@dams_new_robot
 
 ## Page 312
 Q21. A patient was treated with steroids for psoriasis . On stopping the treatment, he
@@ -4622,7 +4467,6 @@ pustulesHowever, the clinical presentation and history of steroid use in this ca
 psoriasis. Option D - Subcorneal pustulosis: Subcorneal pustulosist typically presents with localized lesions, and
 the widespread involvement seen in the image is not characteristic of subcorneal pustulosis.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 313
 Skin Appendages And Their Disorders-Hair And Nail
@@ -4655,7 +4499,6 @@ Lines or patches move distally with nail growth and eventually disappear. Do not
 Examples: Mees’ lines, punctate lines. Examples: Terry’s nails, Muerhcke’s nails.
 Reference: 1. Rook’s Textbook of Dermatology, 9th Edition, Page 95.13-95.14 2. Rich P. 2022. Overview of nail
 disorders, UpToDate
-@dams_new_robot
 
 ## Page 317
 Q2. A 70 year old man presents with complaints of recent hair loss. He is currently
@@ -4687,7 +4530,6 @@ Onset is delayed (2–3 months) after the insult. Exogen (Option D) : is incorre
 of telogen hairs. It is a passive process and not directly disrupted by chemotherapy agents.
 Reference: 1. Rugo H S. 2023. Alopecia related to systemic cancer therapy, UpToDate 2. Rook’s Textbook of
 Dermatology, 9th Edition, Page 89.6 - 86.27.
-@dams_new_robot
 
 ## Page 319
 Q3. A 28-year-old man complains of progressive hair thinning over the temples and
@@ -4711,7 +4553,6 @@ marked by diffuse, often acute hair shedding due to metabolic stress, hormonal c
 resolves once the underlying cause is addressed.
 Reference: Rook’s Textbook of Dermatology. 9th Edition, Pages 86.47, 89.10
 https://www.ncbi.nlm.nih.gov/books/NBK430848/
-@dams_new_robot
 
 ## Page 320
 Q4. A 32 year old man presents with a 5-week history of hair loss in a well-defined
@@ -4757,7 +4598,6 @@ may break off, but it is not removed completely. There will be other symptoms li
 effluvium (Option D): During stress, hair in the anagen phase prematurely converts into the telogen phase, causing
 hair loss. Only a fraction of the hair can be removed by gentle traction and past history is significant for stress.
 Reference: Rook's Textbook of Dermatology, 9th Edition, Section 89.10
-@dams_new_robot
 
 ## Page 324
 Q5. A 28 year old female presents with concerns about hair loss and decreased hair
@@ -4784,7 +4624,6 @@ androgenic alopecia. (Option C) Treatment: Topical 2% minoxidil is the first lin
 adjuncts like spironolactone in women and finasteride in men.
 Reference: Rook’s Textbook of Dermatology. 9th Edition, Page 89.14-86.24. Female pattern hair loss (androgenetic
 alopecia in females): Management - UpToDate
-@dams_new_robot
 
 ## Page 327
 Q6. A 35 year old male presents with concern about hair loss and gradual thinning, as
@@ -4832,7 +4671,6 @@ snow appearance.
 Reference: Rook’s Textbook of Dermatology. 9th Edition, Page 89.14-86.24. Diwan, N., Gohil, S., & Nair, P. A.
 (2014). Primary Idiopathic Pseudopelade of Brocq: Five Case Reports. International Journal of Trichology , 6 (1),
 27-30. https://doi.org/10.4103/0974-7753.136759
-@dams_new_robot
 
 ## Page 330
 Q7. A 30 year old woman has been complaining of patchy scalp hair loss for the past
@@ -4883,7 +4721,6 @@ Reference: 1. Spano F, Donovan JC. Alopecia areata: Part 1: pathogenesis, diagno
 Physician. 2015 Sep;61(9):751-5. PMID: 26371097; PMCID: PMC4569104. 2. Rook’s Textbook of Dermatology.
 9th Edition, Page 89.28 - 86.34. 3. White hair in alopecia areata: Clinical forms and proposed physiopathologic
 mechanisms - PubMed (nih.gov) 4. https://www.ncbi.nlm.nih.gov/books/NBK537000/
-@dams_new_robot
 
 ## Page 334
 Q8. The image shows a 16 year old boy brought to the clinic by his father with an
@@ -4918,7 +4755,6 @@ patches of hair loss. This is not consistent with the given clinical scenario. P
 chronic and slowly progressive idiopathic condition with no inflammation, scaling, or erythema. Smooth patches
 due to scarring alopecia. Footprint in snow appearance-spreading patches of cicatricial alopecia.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 86.17- 86.19.
-@dams_new_robot
 
 ## Page 337
 Q9. A middle-aged woman presents with a history of recurrent painful, pustular
@@ -4944,7 +4780,6 @@ biopsy tissue should contain clinical signs of scarring, no follicular ostia, an
 erythema, etc.). Hence, a punch biopsy that extends into the subcutaneous fat is our preferred procedure for the
 pathologic evaluation of FD. Oral antibiotics (Tetracyclines) are the mainstay treatment.
 Reference: Goldberg J L. 2022.Folliculitis decalvans, UpToDate
-@dams_new_robot
 
 ## Page 340
 Q10. A 32 year old man complains of multiple inflamed, fluctuating nodules on his
@@ -4973,7 +4808,6 @@ oral isotretinoin. Biologic tumor necrosis factor (TNF)-alpha inhibitors and sur
 patients who don’t respond to earlier treatment.
 Reference: 1. Rook’s Textbook of Dermatology, 9th Edition, Page 107.8 - 107.9. 2.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10613185/
-@dams_new_robot
 
 ## Page 342
 Q11. Match the sign with its associated hair disorder: a. Pseudopelade of Brocq i.
@@ -5006,7 +4840,6 @@ Itching present. Scaly & itchy violaceous lesions Lupus erythematosus Scarred pa
 with scaling and follicular plugging. A positive history of lupus may be present. Patches with scales & follicular
 plugging
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 89.42, 89.38, 107.11, 51.8
-@dams_new_robot
 
 ## Page 345
 Q12. A 32 year old woman presents with complaints of abnormal hair growth, as
@@ -5032,7 +4865,6 @@ drugs Spironolactone OCPs If the patient has PCOS. Dutasteride Flutamide Cyprote
 removal lasers Diode and long pulse ND Yag laser Danazol. Tamoxifen & Phenytoin (Options A, B & C) are
 drugs responsible for causing hirsutism.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 89.64-86.68
-@dams_new_robot
 
 ## Page 347
 Q13. A 32 year old female presents with complaints of breathlessness, weakness, and
@@ -5066,7 +4898,6 @@ longitudinal and transverse curvatures of the nail plate. Clubbing is commonly a
 cardiovascular diseases such as lung cancer, congenital heart disease, pulmonary fibrosis, asbestosis, and infective
 endocarditis.
 Reference: Rich P. 2022. Overview of nail disorders, UpToDate
-@dams_new_robot
 
 ## Page 350
 Q14. A 25 year old woman presents with complaints of the following nail lesions.
@@ -5096,7 +4927,6 @@ condition, the hyponychium attaches to the nail distally. Other causes include c
 scleroderma, SLE, and Raynaud's syndrome.
 Reference: Rich P. 2022. Overview of nail disorders, UpToDate Rook’s Textbook of Dermatology, 9th Edition, Page
 95.10-95.11
-@dams_new_robot
 
 ## Page 354
 Q15. A 42 year old male patient presents with numbness and tingling sensation over
@@ -5137,7 +4967,6 @@ metal pipes, batteries, polluted water, electric cigarettes, and areas with high
 nausea, vomiting, chest pain, flu-like symptoms, and shortness of breath. It can also lead to pneumonitis,
 osteoporosis, and chronic kidney disease.
 Reference: Harrison’s Principles of Internal Medicine, 21st Edition, Page 472e-2, 472e-3.
-@dams_new_robot
 
 ## Page 357
 Skin Appendages And Their Disorders-Disorders Of
@@ -5168,7 +4997,6 @@ holocrine secretion to produce sebum, an oily substance that lubricates and wate
 Endocrine (Option C): Ductless glands secrete hormones directly into the bloodstream. They are involved in
 regulating various physiological processes and maintaining homeostasis within the the body.
 Reference: Fitzpatrick’s Dermatology, 9th Edition, Page 104
-@dams_new_robot
 
 ## Page 359
 Q2. A 55 year old male with a 10-year history of poorly controlled type 2 diabetes
@@ -5196,7 +5024,6 @@ sebaceous gland include Acne vulgaris, Rosacea, and Seborrheic dermatitis. Cerum
 Ceruminous glands are modified sweat glands located in the external auditory canal. They secrete a wax-like
 substance called cerumen, which helps moisturize and protect the ear canal from foreign particles.
 Reference: Rooks’s Textbook of Dermatology, 9th Edition, Page 94.10
-@dams_new_robot
 
 ## Page 360
 Q3. A 22 year old female presents to the dermatology clinic with complaints of
@@ -5227,11 +5054,9 @@ axillary hyperhidrosis.
 
 ## Page 362
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 94.10
-@dams_new_robot
 
 [Additional text recognized in page images]
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 94.10
-@dams_new_robot
 
 ## Page 363
 Q4. A 32 year old man presents to the clinic with a rash on his neck and upper chest
@@ -5284,7 +5109,6 @@ beneath the skin's surface. It follows repeated attacks of miliaria rubra. It is
 Staphylococcus aureus. It is characterized by pustules or pus-filled lesions in addition to the typical features of
 miliaria rubra.
 Reference: Rooks’s Textbook of Dermatology, 9th Edition, Page 116.6
-@dams_new_robot
 
 ## Page 366
 Q5. A 42 year old man presents with complaints of foul-smelling body odour,
@@ -5309,7 +5133,6 @@ blue, yellow, or green, due to the secretion of lipofuscins in the apocrine swea
 disorder of eccrine sweat glands characterized by profuse watery sweating of the axilla or palms and soles. Eccrine
 sweat glands are primarily involved in thermoregulation.
 Reference: Rooks’s Textbook of Dermatology, 9th Edition, Page 94.15
-@dams_new_robot
 
 ## Page 368
 Q6. A 32 year old obese woman presents with multiple painful nodules and
@@ -5340,7 +5163,6 @@ Hidradenitis Suppurativa is characterized by painful nodules and abscesses and i
 comedones. Comedones are non-inflammatory lesions that result from the blockage of hair follicles by sebum and
 dead skin cells seen in Acne Vulgaris.
 Reference: Rooks’s Textbook of Dermatology, 9th Edition, Page 113.21
-@dams_new_robot
 
 ## Page 371
 Q7. A 25 year old man presents with small, painless papules on the inner surface of his
@@ -5364,7 +5186,6 @@ males. 2. Meibomian glands(Option B) Along the rim of the eyelids. 3. Glands of 
 4. Montgomery tubercles(Option C) Areola of the breast. 5. Fordyce spots The vermilion border of the lips or
 within the oral mucosa.
 Reference: Rooks’s Textbook of Dermatology, 9th Edition, Page 90.25
-@dams_new_robot
 
 ## Page 373
 Q8. A 16 year old adolescent presents to the dermatology clinic with complaints of
@@ -5397,7 +5218,6 @@ Adrenal Hyperplasia (CAH). Genetic predisposition is not a contributing factor (
 influence various aspects of acne development, including sebum production, follicular hyperkeratinization, and
 inflammatory responses. Thus, Genetic predisposition is a contributing factor to the development of acne vulgaris.
 Reference: Rooks’s Textbook of Dermatology, 9th Edition, Page 90.1
-@dams_new_robot
 
 ## Page 375
 Q9. A 21 year old female presents to the dermatology clinic with complaints of
@@ -5419,10 +5239,7 @@ Grade IV Nodules + Cysts (Most severe form) Oral retinoids (Isotretinoin)
 Reference: Rooks’s Textbook of Dermatology, 9th Edition, Page 90.37
 
 ## Page 376
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 377
 Q10. A 45 year old woman presents to the dermatology clinic with complaints of
@@ -5470,7 +5287,6 @@ is different from the diffuse erythema seen in rosacea. Also, papules and pustul
 distribution, in individuals with a personal or family history of atopy. It does not typically present with persistent
 facial erythema and flushing which is characteristic of rosacea.
 Reference: Rooks’s Textbook of Dermatology, 9th Edition, Page 91.1
-@dams_new_robot
 
 ## Page 381
 Skin Appendages And Their Disorders-Previous Year
@@ -5493,7 +5309,6 @@ acne) . Intralesional steroids can be used on a per lesion basis but is not the 
 cure severe acne. Antibiotics (Option D) : Topical or oral antibiotics (e.g., doxycycline, clindamycin) are useful
 for inflammatory acne , but they are not as effective as isotretinoin for severe or resistant cases.
 Reference: Neena Khanna, Textbook of Dermatology, 7th Edition, Page no: 300
-@dams_new_robot
 
 ## Page 382
 Q2. What is the term used to describe the distinctive finding shown in the image
@@ -5518,7 +5333,6 @@ C): Nail thinning is more commonly associated with lichen planus or trauma-relat
 psoriasis. Pterygium (Option D): Pterygium (dorsal or ventral) occurs due to scarring of the nail matrix, commonly
 seen in lichen planus, not psoriasis.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 35, Section 14
-@dams_new_robot
 
 ## Page 385
 Q3. A 40-year-old female comes with complaints of pain in her fingernail. On
@@ -5551,7 +5365,6 @@ discoloration, separation of the nail from the nail bed (onycholysis), and thick
 (Option D): is an autoimmune condition characterized by hair loss, typically in patches. It does not involve the
 nails and is not related to the described symptoms.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK544307/
-@dams_new_robot
 
 ## Page 387
 Q4. Which of the morpholine drugs listed below is used as a nail lacquer?
@@ -5578,7 +5391,6 @@ choice for the drug belonging to the morpholines and used as a nail lacquer. It 
 belongs to the class of drugs called imidazoles. Tioconazole is commonly used for the treatment of vaginal yeast
 infections and is available in various formulations, including creams and ointments.
 Reference: https://pubmed.ncbi.nlm.nih.gov/1532336/
-@dams_new_robot
 
 ## Page 388
 Q5. A young woman has presented to the OPD with facial symptoms (acne or
@@ -5611,7 +5423,6 @@ comedone formation, and reduces acne lesions. It is highly effective in treating
 D) is incorrect because antibiotics like clindamycin and erythromycin reduce C. acnes growth and inflammation.
 They are commonly used in combination with benzoyl peroxide to prevent resistance .
 Reference: Rooks’s Textbook of Dermatology 9th edition, 90.1
-@dams_new_robot
 
 ## Page 390
 Q6. What is the most probable diagnosis for a 35-year-old male who is experiencing
@@ -5646,7 +5457,6 @@ Reference: Bewley A, Taylor RE. Chapter 86: Psychodermatology and Psychocutaneou
 Textbook of Dermatology. 9th ed. Blackwell; 2016. p. 86.17-86.19. Image: https://www.semanticscholar.org/paper/
 Photoletter-to-the-editor%3A-The-Friar-Tuck-sign-in-Peralta-Morais/e7e84be909cdf23d406f5aade551833e6edfa3
 65
-@dams_new_robot
 
 ## Page 393
 Q8. Which of the following factors is responsible for non-scarring alopecia in patients?
@@ -5671,7 +5481,6 @@ loss Treatment Alopecia areata: Intralesional steroids, JAK inhibitors Telogen e
 Androgenic alopecia: Minoxidil, finasteride Frontal fibrosing alopecia: Immunosuppressants, topical
 corticosteroids
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
-@dams_new_robot
 
 ## Page 394
 Q9. A lady developed a skin reaction, as shown in the image after using a hair dye.
@@ -5695,10 +5504,8 @@ itching, redness, and skin swelling. However, it is not typically found in hair 
 
 ## Page 395
 Reference: Prepladder PYQ
-@dams_new_robot
 
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 396
 Q10. Where is the apocrine gland present?
@@ -5720,7 +5527,6 @@ eccrine sweat glands, apocrine glands are absent from the face. The sebaceous gl
 secretion to release sebum, not apocrine mechanisms. Scalp (Option D) While the scalp has eccrine sweat glands
 and sebaceous glands, apocrine glands are not located on the scalp.
 Reference: Fitzpatrick’s Dermatology 9th edition, Pg. 104
-@dams_new_robot
 
 ## Page 397
 Q11. Which of the following conditions causes non-scarring alopecia? 1. Alopecia
@@ -5749,7 +5555,6 @@ red, inflamed papules or pustules atthe site of hair follicles, often accompanie
 the affected area may progress to form patches of smooth, bald skin with visible scarring.
 Reference: Chapter 89: Acquired disorders of hair. In: Rook’s Textbook of Dermatology. 9th ed. Blackwell; 2016. p.
 89.10 -86.47. Rook’s Textbook of Dermatology 89.24
-@dams_new_robot
 
 ## Page 398
 Q12. Which of the following is not associated wIth non-scarring alopecia?
@@ -5773,7 +5578,6 @@ shedding after about three months. Chronic TE can be caused by factors like iron
 crash dieting, or malnutrition. Prolonged exposure to stressors can result in long-term hair loss.
 Reference: Chapter 89: Acquired disorders of hair. In: Rook’s Textbook of Dermatology. 9th ed. Blackwell; 2016. p.
 89.10 -86.47.
-@dams_new_robot
 
 ## Page 399
 Q13. A hair shaft with arthroconidia is seen in the image below. Which fungi is most
@@ -5786,7 +5590,6 @@ Correct Answer: A. Trichophyton
 Explanation: Correct Option A - Trichophyton: The given image shows a chain of arthrospores inside the hair
 shaft, known as endothrix. They are seen in trichophyton infection. Incorrect Options: Options A, C, and D do not
 affect the hair shaft.
-@dams_new_robot
 
 ## Page 400
 Q14. What is the most effective drug to prescribe for a 25-year-old male patient with
@@ -5810,7 +5613,6 @@ image. Systemic minocycline (Option C) : is also a systemic antibiotic alternati
 ## Page 401
 major benefit over doxycycline and has more side effects (e.g., drug-induced lupus, pigmentation).
 Reference: Neena Khanna, Textbook of Dermatology, 7th Edition, Page no: 300
-@dams_new_robot
 
 ## Page 402
 Q15. A 2-year-old child presents with a focal area of hair loss accompanied by scaling
@@ -5826,7 +5628,6 @@ similar condition in a sibling, are consistent with tinea capitis, a fungal infe
 Option B - Alopecia areata: Causes smooth, well-defined patches of hair loss without scaling or itching. Option C -
 Pyoderma: A bacterial skin infection that typically presents with pustules or ulcers, not scaling. Option D -
 Pediculosis capitis: Head lice infestation, characterized by itching and nits, not focal hair loss with scaling.
-@dams_new_robot
 
 ## Page 403
 Q16. Identify the structure marked with the arrow in the diagram provided:
@@ -5838,7 +5639,6 @@ Correct Answer: B. Sebaceous gland
 Explanation: Correct Option B - Sebaceous gland: The structure marked with an arrow shows a gland opening into
 the hair follicle, which is a sebaceous gland. Incorrect Options: Options A, C, and D are not marked in the given
 image.
-@dams_new_robot
 
 ## Page 404
 Q17. An elderly female undergoing chemotherapy for breast cancer is experiencing
@@ -5859,7 +5659,6 @@ characterized by compulsive hair pulling , leading to patchy hair loss with irre
 than treatment-induced. Alopecia Areata (Option C) : An autoimmune condition that causes sudden, patchy hair
 loss due to immune system attacks on hair follicles. It is unrelated to chemotherapy.
 Reference: Neena Khanna, Textbook of Dermatology, 7th Edition, Page no: 324
-@dams_new_robot
 
 ## Page 405
 Q18. A 10 year old child presents with hair loss. The hair loss is patchy as shown in the
@@ -5880,10 +5679,7 @@ formation of yellow, cup-shaped crusts on the scalp, along with hair loss.
 Reference: Prepladder Notes
 
 ## Page 406
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 407
 Q19. 1 st line treatment for acne and comedones should be:
@@ -5902,7 +5698,6 @@ topical retinoids used in the 1st line management of acne comedones these topica
 particularly in cases involving inflammatory acne. Option D - Benzoyl peroxide: The treatment with benzoyl
 peroxide is not at all applicable for sensitive skin as it gets dried more easily and thus leads to skin irritation.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 408
 Q20. A 40-year-old female – pain in the fingernail , on examination nail fold is seen
@@ -5920,7 +5715,6 @@ yellowing, thickening, and slow growth of the nails. Option B - Psoriasis: Psori
 changes such as pitting, thickening, or separation from the nail bed, it is not typically associated with pain in the
 fingernail. Option C - Alopecia Areata: Alopecia areata does not directly affect the nails or the nail fold.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 409
 Q21. What is the common association with the condition depicted below?
@@ -5937,7 +5731,6 @@ Leukonychia striata is commonly associated with trauma, nutritional deficiencies
 but not specifically with alopecia areata. Option C - Pterygium of nails : Pterygium refers to the abnormal
 overgrowth of the proximal nail fold onto the nail plate.t it is not typically associated with alopecia areata.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 410
 Q22. A patient presents with multiple nodulocystic lesions on the face. Which among
@@ -5958,7 +5751,6 @@ but they are not the preferred long-term treatment option. Option C - Erythromyc
 of choice for nodulocystic acne. Erythromycin is more commonly used as part of combination therapy Option D -
 Tetracycline: Tetracycline is not the drug of choice for nodulocystic acne.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 411
 Sexually Transmitted Infections-Genital Ulcer Disease
@@ -6001,7 +5793,6 @@ cm in diameter. The ulcer is often surrounded by a narrow, red border 1–2 mm w
 primary ulcer. Chancroid is caused by Haemophilus ducreyi. multiple, superficial, tender, soft, ragged ulcers
 which bleed on manipulation.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 29.3-30.24
-@dams_new_robot
 
 ## Page 414
 Q2. A 28 year old female presents with vaginal discharge that is frothy, yellow-green
@@ -6046,7 +5837,6 @@ D) Protozoan parasite (Trichomonas vaginalis) Overgrowth of Candida species (Can
 Neisseria gonorrhoeae (Option C) infection can present with vaginal discharge (which may be yellow or green),
 pelvic pain, and dysuria.
 Reference: Rooks Textbook of Dermatology, 9th Edition, Chapter 113
-@dams_new_robot
 
 ## Page 417
 Q3. A 28 year old sexually active man presents with painful genital lesions as shown in
@@ -6100,10 +5890,7 @@ caused by Gardenella vaginalis.
 Reference: Rooks Textbook of Dermatology, 9th Edition, Page 25.20 - 25.22
 
 ## Page 421
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 422
 Q4. A 35 year old truck driver presents to the clinic with complaints of a painful
@@ -6150,7 +5937,6 @@ and painless. Swollen, inflamed, and fluctuant lymph nodes containing purulent m
 furrow that may be felt in the inguinal region due to the enlargement and fusion of the inguinal lymph nodes.
 (Groove of Greenlat)
 Reference: Rooks Textbook of Dermatology, 9th Edition, Chapter 113
-@dams_new_robot
 
 ## Page 426
 Q5. A 45 year old male presents to the clinic with painless, beefy-red ulcers on his
@@ -6174,7 +5960,6 @@ treatment of gonococcal infections. Oral doxycycline (Option D) can be used in t
 donovanosis .
 Reference: Rooks Textbook of Dermatology, 9th Edition, Page 30.25
 https://www.cdc.gov/std/treatment-guidelines/donovanosis.htm
-@dams_new_robot
 
 ## Page 427
 Q6. A 35 year old man presents to a clinic with complaints of painless genital ulcer. He
@@ -6235,7 +6020,6 @@ painless, exuberant granulation tissue Painless, solitary, firm, round ulcer Mul
 with undermined edges and bleeds on touch Painless herpetiform transient ulcer I mages
 Reference: Neena Khanna’s Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, 1st Edition,
 Page 300
-@dams_new_robot
 
 ## Page 431
 Q7. A 32 year old male presents to a primary care clinic with complaints of urethral
@@ -6252,7 +6036,6 @@ approach is used for urethral discharge in males, which is suggestive of possibl
 (gonorrhoea). STI Color Coded Kits under NACP- 2024:
 Reference: https://naco.gov.in/sites/default/files/National%20Technical%20Guidelines%20on%20STI%20and%20R
 TI_Final.pdf
-@dams_new_robot
 
 ## Page 432
 Q8. A 32 year old woman presents with complaints of vaginal discharge and a fishy
@@ -6284,7 +6067,6 @@ B, C and D: While all the options are part of Amsel's criteria, presence of clue
 features may be seen with other types of vaginal discharge. Presence of clue cells >20% is diagnostic.
 Reference: Rooks Textbook of Dermatology, 9th Edition, Page 112.23 Sobel J D. 2023, Bacterial vaginosis: Clinical
 manifestations and diagnosis, UpToDate
-@dams_new_robot
 
 ## Page 434
 Q9. A 30 year old woman with a medical history significant for diabetes mellitus
@@ -6315,7 +6097,6 @@ trachomatis infection typically presents with mucopurulent cervical discharge. I
 as pelvic inflammatory disease (PID) if left untreated.
 Reference: Rooks Textbook of Dermatology, 9th Edition, Chapter 113 Harrison’s Principles of Internal Medicine,
 21st Edition, Chapter 216
-@dams_new_robot
 
 ## Page 436
 Q10. A 28 year old sexually active male presents to the clinic with a painless single
@@ -6342,7 +6123,6 @@ Chlamydia and Gonorrhoea . Option D: Oral Acyclovir is used to treat herpes simp
 present with multiple painful ulcers.
 Reference: Neena Khanna’s Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, 7th Edition,
 Page 300
-@dams_new_robot
 
 ## Page 438
 Q11. A 24-year-old sexually active female presents with dysuria, increased urinary
@@ -6377,7 +6157,6 @@ ww.ncbi.nlm.nih.gov/books/NBK535411/#:~:text=The%20diagnosis%20of%20NGU%20requir
 on%20of%20gonorrheal%20infection.%20This%20can%20be%20achieved%20with%20a%20gram%20stain%20th
 at%20lacks%20gram%2Dnegative%20diplococci%20or%20by%20any%20negative%20gonorrhea%20test%20(cul
 ture%2C%20nucleic%20acid%20testing%2C%20among%20others).
-@dams_new_robot
 
 ## Page 439
 Q12. A 28 year old male presents to the STD clinic with a history of swelling in the
@@ -6411,7 +6190,6 @@ Nucelic Acid Amplification Test (NAAT). Antibody detection by real-time PCR can 
 includes: First line: Doxycycline 100mg BD x 21 days. Second line: Erythromycin 500mg 4 times a day x 21 days.
 Third line: Azithromycin 1g weekly once x 21 days.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 30.15-30.20
-@dams_new_robot
 
 ## Page 441
 Q13. A 28 year old female presents with lower abdominal pain, dyspareunia, and
@@ -6449,7 +6227,6 @@ samples. Genital herpes (Option A) presents with multiple, painful, non-indurate
 rupture to form coalescing vesicles or polycyclic erosions. Syphilis (Option C) presents as painless genital ulcers
 (chancre). Trichomoniasis (Option D) presents with frothy discharge, vulvar itching, and strawberry cervix.
 Reference: Rooks Textbook of Dermatology, 9th Edition, Chapter 113
-@dams_new_robot
 
 ## Page 444
 Q14. A 28 year old sexually active male presents with dysuria and urethral discharge
@@ -6474,7 +6251,6 @@ OR Doxycycline 100 mg orally twice daily For 7 days Oral fluconazole (Option A):
 treating fungal infections like vaginal candidiasis. Intramuscular benzathine penicillin G (Option B): Penicillin G
 is used for treating syphilis, not gonorrhoea. Oral Azithromycin (Option C): Azithromycin is an alternative
 treatment for gonorrhoea but is not the first-line treatment.
-@dams_new_robot
 
 ## Page 445
 Q15. A 22 year old sexually active woman presents to the clinic with complaints of
@@ -6523,7 +6299,6 @@ and thick, white, cottage cheese-like discharge. Trichomoniasis ( Option C) is c
 Trichomonas vaginalis and typically presents with frothy, yellow-green, malodorous discharge.
 Reference: Neena Khanna’s Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, 1st Edition,
 Page 300
-@dams_new_robot
 
 ## Page 448
 Q16. A newborn infant presents with symptoms suggestive of congenital syphilis. The
@@ -6547,7 +6322,6 @@ nose Rhagades: Fissures around the mouth Frontal bossing / Olympian bow Higoumen
 Medial Clavicle Periostitis) Cluttons Joint (Painless) Sabre Tibia (Anterior Tibia Periostitis)
 Reference: Neena Khanna’s Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, 7th Edition,
 Page 300
-@dams_new_robot
 
 ## Page 449
 Q17. A 28 year old man presents to the clinic with a diffuse, maculopapular rash on
@@ -6619,7 +6393,6 @@ Neurosyphilis-Crystalline penicillin 3-4 units ,4 hourly IV x 14d. Congenital sy
 50,000units/kg IM daily x 14d.
 Reference: Neena Khanna’s Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, 7th Edition,
 Page 300.
-@dams_new_robot
 
 ## Page 453
 Sexually Transmitted Infections-Previous Year
@@ -6644,7 +6417,6 @@ Lymphogranuloma Venereum (LGV) (Option D) : Caused by Chlamydia trachomatis (L1-
 Typically presents with small, painless ulcers followed by painful inguinal lymphadenopathy (buboes) , which can
 lead to groove sign (inguinal ligament indentation).
 Reference: Neena Khanna, Textbook of Dermatology, 7th Edition, Page no: 789
-@dams_new_robot
 
 ## Page 454
 Q2. A sexually active male presented with warts on his penis as shown below. Similar
@@ -6679,7 +6451,6 @@ appears as a red, scaly patch on the skin, typically caused by prolonged exposur
 D): Hemorrhoids are swollen blood vessels in the anal canal that can cause discomfort, itching, and pain.
 Reference: Ananthanarayan and Paniker's microbiology,10 ed page no. 557 Essentials of Medical Microbiology,
 3rd edition, 3rd edition, page no. 804
-@dams_new_robot
 
 ## Page 456
 Q3. What advice would you provide to prevent the transmission of active genital warts
@@ -6711,7 +6482,6 @@ antiviral medications can be used to treat active genital warts and reduce the d
 solely when active lesions are present is not the most effective approach to prevent transmission.
 Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition – Neena Khanna
 Pg 339-341
-@dams_new_robot
 
 ## Page 457
 Q4. Which of these options does not show symptoms of a maculopapular rash?
@@ -6732,7 +6502,6 @@ maculopapular rash that usually starts on the face and spreads downward to the r
 accompanied by other symptoms such as cough, fever, and conjunctivitis.
 Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition – Neena Khanna
 Pg 300
-@dams_new_robot
 
 ## Page 458
 Q5. A patient presents with the following lesions on the genitals. Scrapings from the
@@ -6761,7 +6530,6 @@ contagiosum . They appear as intracytoplasmic eosinophilic inclusions in affecte
 (Option D) is incorrect because HP (Hailey-Penrose) bodies are associated with Hailey-Hailey disease , a rare
 genetic blistering disorder, and are not found in genital lesions.
 Reference: Ananthanarayan and Paniker’s Textbook of Microbiology, 10th edition, Page 476, 480, 482
-@dams_new_robot
 
 ## Page 460
 Q6. What does the presence of painless sores on the vulval area indicate?
@@ -6793,7 +6561,6 @@ velvety, painless plaques rather than exophytic growths. Associated with general
 systemic symptoms.
 Reference: Ananthanarayan and Paniker's microbiology,10 ed page no. 557 Essentials of Medical Microbiology,
 3rd edition, 3rd edition, page no. 804
-@dams_new_robot
 
 ## Page 462
 Q7. A 45-year-old truck driver with a history of multiple sex partners presented to the
@@ -6820,7 +6587,6 @@ presents with burrows in interdigital spaces with severe nocturnal pruritus . Ps
 because palmoplantar psoriasis has silvery scales and well-defined plaques rather than a diffuse maculopapular
 rash.
 Reference: Apurba S Sastry’s Essentials of Medical Microbiology, 3rd Edition, Pg 756-763 Features of Rash
-@dams_new_robot
 
 ## Page 465
 Q8. What is the probable diagnosis for a young woman who presents with a painless
@@ -6849,7 +6615,6 @@ ulcers that bleed easily on touch, with no associated lymphadenopathy. The ulcer
 different appearance than the chancre of syphilis.
 Reference: Fitzpatrick Dermatology, 9th Edition, Page 3160. Rook’s textbook of Dermatology, 9th Edition, Page
 30.7
-@dams_new_robot
 
 ## Page 466
 Q9. Bubo is seen in which of the following conditions?
@@ -6887,7 +6652,6 @@ and painless. Swollen, inflamed, and fluctuant lymph nodes containing purulent m
 furrow that may be felt in the inguinal region due to the enlargement and fusion of the inguinal lymph nodes.
 (Groove of Greenlat) {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, 9th edition, Page no. 30.15-30.20
-@dams_new_robot
 
 ## Page 469
 Q10. A 40-year-old male presents to the OPD with painful genital ulcers along with
@@ -6918,7 +6682,6 @@ Swollen, inflamed, and fluctuant lymph nodes containing purulent material. Palpa
 felt in the inguinal region due to the enlargement and fusion of the inguinal lymph nodes. (Groove of Greenlat)
 {{caption_text}}
 Reference: Rooks textbook of Dermatology, 9th Edition, Chapter 113
-@dams_new_robot
 
 ## Page 471
 Q11. A truck driver reports multiple painful genital ulcers on his scrotum following
@@ -6961,7 +6724,6 @@ Swollen, inflamed, and fluctuant lymph nodes containing purulent material. Palpa
 felt in the inguinal region due to the enlargement and fusion of the inguinal lymph nodes. (Groove of Greenlat)
 {{caption_text}}
 Reference: Rooks textbook of Dermatology, 9th Edition, Chapter 113
-@dams_new_robot
 
 ## Page 474
 Q12. A 30-year-old patient presents with a history of flat lesions near the anal canal,
@@ -6975,7 +6737,6 @@ Correct Answer: C. Secondary syphilis
 Explanation: Correct Option C - Secondary syphilis: The flat lesions near the anal canal are likely condyloma lata,
 which are broad, flat; moist papules and the moth-eaten alopecia given in the image, along with rashes, are
 suggestive of secondary syphilis. Incorrect Options: Options A, B, and D are incorrect, as explained above.
-@dams_new_robot
 
 ## Page 475
 Q13. Which organism is not associated with urethritis in men?
@@ -6992,7 +6753,6 @@ presenting with mild discharge and dysuria. It is detected by wet mount microsco
 genitalium (Option C): A small, cell wall-lacking bacterium responsible for persistent or recurrent non-gonococcal
 urethritis. It is difficult to culture and is diagnosed using NAAT.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK537282/#
-@dams_new_robot
 
 ## Page 476
 Q14. The following lesion is seen in a 25 year old man who came to a primary health
@@ -7014,10 +6774,7 @@ incorrect.
 Reference: Rook's Textbook of Dermatology
 
 ## Page 477
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 478
 Q15. A 22 year old college going student has a history of sexual exposure with
@@ -7041,7 +6798,6 @@ inguinale): Donovanosis typically presents with painless, beefy red nodules or u
 ## Page 479
 chancroid, donovanosis lesions are typically painless and do not cause significant lymphadenopathy.
 Reference: Rook's Textbook of Dermatology
-@dams_new_robot
 
 ## Page 480
 Q16. A young female presented with vaginal itching and green frothy genital
@@ -7059,7 +6815,6 @@ types of bacterial vaginosis. Option B - Oral fluconazole: Oral fluconazole is a
 fungal infections, including vaginal yeast infections. Option D - Azithromycin: Azithromycin is not the
 recommended first-line treatment for the specific condition described in the scenario.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 481
 Q17. Which of the following manifestations is absent in individuals with congenital
@@ -7077,7 +6832,6 @@ are notched, peg-shaped teeth with a characteristic screwdriver-like appearance.
 Buneo's Triad, also known as Wimberger's triad, consists of interstitial keratitis (inflammation of the cornea),
 eighth nerve deafness, and Hutchinson teeth. It is a classic presentation of congenital syphilis.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 482
 Eczema-Eczema
@@ -7104,7 +6858,6 @@ inhibitor (topical). Dupilumab: IL-4 receptor alpha antagonist (systemic). Tofac
 Apremilast: PDE-4 inhibitor (also used in psoriasis) Atopic eczema treatment algorithm: TCI- topical calcineurin
 inhibitors; TCS, topical corticosteroids.
 Reference: Rook’s textbook of dermatology 9th edition page no.- 41.26, 41.27, 41.28
-@dams_new_robot
 
 ## Page 484
 Q2. A 12-year-old girl presents with multiple hypopigmented patches, as shown below.
@@ -7150,7 +6903,6 @@ leprosy lacks scales on examination. Indeterminate Hansen presents with a single
 presents with depigmented milky white patches without scaling.
 Reference: Rook’s textbook of dermatology, Pityriasis alba, Pg No, 39.25
 http://uptodate.com/contents/acquired-hypopigmentation-disorders-other-than-vitiligo
-@dams_new_robot
 
 ## Page 487
 Q3. A 55-year-old female presents with multiple red, scaly patches with greasy, yellow
@@ -7178,7 +6930,6 @@ creams to remove exposure to the offending substances. In the case of SD, organi
 worsen the condition.
 Reference: https://www.uptodate.com/contents/seborrheic-dermatitis-in-adolescents-and-adults Rook’s textbook for
 Dermatology 9th edition 107.2
-@dams_new_robot
 
 ## Page 489
 Q4. Which of the following examination findings would not be expected in acute
@@ -7222,7 +6973,6 @@ and scaling may be seen.
 Reference:
 https://www.uptodate.com/contents/atopic-dermatitis-eczema-pathogenesis-clinical-manifestations-and-diagnosis
 Rooks: 49.16-49.9
-@dams_new_robot
 
 ## Page 492
 Q5. A 35-year-old housewife presents with itchy and burning lesions over her hands.
@@ -7252,7 +7002,6 @@ by a patch test (Option C): Patch testing is used to diagnose allergic contact d
 Reference: Rook’s textbook of dermatology, Irritant Contact Dermatitis, Pg129.1
 https://www.uptodate.com/contents/irritant-contact-dermatitis-in-adults
 https://www.uptodate.com/contents/clinical-features-and-diagnosis-of-allergic-contact-dermatitis
-@dams_new_robot
 
 ## Page 494
 Q6. A 29-year-old woman presents with an intensely pruritic, red rash over her neck
@@ -7309,7 +7058,6 @@ ACD Propylene glycol Cosmetics, Medicaments Paraphenyl diamine(PPD) Hair dyes Ne
 Topical medications Latex/rubber Gloves, shoes, belts Para Tertiary Butyl Phenol (PTBP) Bindi IIIIAllergic
 contact dermatitis on forehead: Allergic contact dermatitis due to hair dye:
 Reference: https://www.uptodate.com/contents/clinical-features-and-diagnosis-of-allergic-contact-dermatitis
-@dams_new_robot
 
 ## Page 498
 Q7. Interpret the following result of the photopatch test. Reaction on the
@@ -7328,7 +7076,6 @@ where the skin is exposed to sunlight. It is mainly used for Photoallergic derma
 test in photoallergic dermatitis Reaction on non-irradiated side Reaction on the irradiated side Interpretation
 Positive Negative Allergy, no photo allergy Positive Positive Allergy, with photo exaggeration Negative Positive
 Pure photo allergy Negative Negative No allergy, no photo allergy
-@dams_new_robot
 
 ## Page 499
 Q8. What is the best time to visualize the results of the patch test?
@@ -7352,11 +7099,9 @@ application. It might also lead to thickening of the dermis.
 
 ## Page 500
 Reference: Rook’s textbook of dermatology, Pg No. 128.64
-@dams_new_robot
 
 [Additional text recognized in page images]
 Reference: Rook’s textbook of dermatology, Pg No. 128.64
-@dams_new_robot
 
 ## Page 501
 Q9. A 45 year old gardener presents to the clinic with a persistent itchy rash on his
@@ -7396,7 +7141,6 @@ Option C. Poison ivy Poison ivy can cause acute ACD. However, this would present
 itchy lesions in the area of contact with the plant leaf/ branch. Option D. PPD PPD (para-phenylenediamine) is an
 allergen found in hair dyes causing allergic contact dermatitis.
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3481864
-@dams_new_robot
 
 ## Page 504
 Q10. A 16-year-old boy presents with a rash over both his forearms as shown below.
@@ -7420,7 +7164,6 @@ Mandatory criteria: Evidence of pruritic skin, including that report by a parent
 Reference:
 https://www.uptodate.com/contents/atopic-dermatitis-eczema-pathogenesis-clinical-manifestations-and-diagnosis
 Rooks: 41.2
-@dams_new_robot
 
 ## Page 506
 Q11. A 10-year-old boy has been recently diagnosed with atopic dermatitis(AD).
@@ -7456,7 +7199,6 @@ Skin: Cheilitis & perioral dermatitis - lip inflammation surrounded by area of p
 dermatographism - white line on stroking of skin due to vasoconstriction Hyperlinear palms and soles
 Reference:
 https://www.uptodate.com/contents/atopic-dermatitis-eczema-pathogenesis-clinical-manifestations-and-diagnosis
-@dams_new_robot
 
 ## Page 511
 Q12. An elderly male who works as a security guard presents with a chronic rash over
@@ -7492,7 +7234,6 @@ plaques. It commonly involves lower extremities. Pruritus is common, and lesions
 eczema: This is seen in the elderly and occurs due to decrease of lipid coating granules in epidermis. It may be
 more prominent in dry seasons (winter). It is characterized by cracked, dry skin called cracked porcelain or crazy
 paving pattern.
-@dams_new_robot
 
 ## Page 515
 Q13. A 57-year-old male presents to you with an extensive erythematous rash that
@@ -7523,7 +7264,6 @@ thermoregulation issues, dehydration, and dyselectrolytemia, which results in ex
 Blood shunting to the skin may lead to high-output cardiac failure in patients with pre-existing cardiac issues (not
 HFrEF). Hypoproteinemia (oedema, muscle wasting) in those with extensive exfoliation
 Reference: Rook’s textbook of dermatology page 119.12
-@dams_new_robot
 
 ## Page 517
 Eczema-Previous Year Questions
@@ -7555,7 +7295,6 @@ children often affects extensor surfaces (knees, elbows) , not flexures. Lesions
 plaques with silvery scales , unlike the ill-defined, lichenified plaques seen here.
 Reference: Atopic dermatitis (eczema): Pathogenesis, clinical manifestations, and diagnosis - UpToDate Rook’s
 Textbook of Dermatology. 9th ed: 41.2
-@dams_new_robot
 
 ## Page 519
 Q2. What is the most probable diagnosis for a child who has displayed symptomless
@@ -7584,7 +7323,6 @@ papules . Scabies (Option D) is incorrect because scabies causes intensely pruri
 commonly found in finger webs, axillae, and genital areas . The absence of itching and burrows makes scabies
 unlikely .
 Reference: https://pubmed.ncbi.nlm.nih.gov/31869173/
-@dams_new_robot
 
 ## Page 521
 Q3. What is the diagnostic test used to identify allergic contact dermatitis which is a
@@ -7612,7 +7350,6 @@ diagnosing allergic contact dermatitis. Nitroblue tetrazolium (NBT) test (Option
 diagnosis of chronic granulomatous disease, an inherited disorder characterized by defective neutrophil function.
 This test is not related to the diagnosis of allergic contact dermatitis.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK537020/
-@dams_new_robot
 
 ## Page 522
 Q4. A 15-year-old girl presents with itchy lesions on her arm as shown. Her family
@@ -7640,7 +7377,6 @@ erythematous rash, usually on the face or lower extremities. It is typically ass
 symptoms. The symptoms described in the case, including itching and the positive family history of asthma, are
 not consistent with erysipelas.
 Reference: .
-@dams_new_robot
 
 ## Page 524
 Q5. When should you schedule the removal of the patch test for an 8-year-old boy who
@@ -7660,7 +7396,6 @@ limit , so better answer. Option D - 96 hours: This is beyond the recommended ti
 hours, the patch may have already been on the patient's skin for too long, increasing the risk of skin irritation or
 adverse reactions.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 525
 Q6. A 15-year-old girl presents with itchy lesions on her arm as shown. Her family
@@ -7681,10 +7416,7 @@ pyogenes and presents with well-defined borders.
 Reference: Prepladder Notes
 
 ## Page 526
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 527
 Q7. Bindi Leucoderm a is caused by which chemical?
@@ -7703,7 +7435,6 @@ industries such as textiles and not directly linked to the depigmentation seen i
 P-phenylenediamine (PPD) : PPD is a chemical found in hair dyes and is known to cause allergic reactions and
 contact dermatitis
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 528
 Q8. Topical steroids are most effective in which of the following conditions?
@@ -7723,7 +7454,6 @@ recommended for the treatment of bullous lesions caused by herpes simplex virus 
 Rosacea: While topical steroids may provide temporary relief for some symptoms of rosacea, they are not
 considered the primary treatment for this condition.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 529
 Q9. Which component of cement causes allergic dermatitis among construction
@@ -7742,7 +7472,6 @@ responsible for causing allergic dermatitis among construction workers. Option B
 component of cement and is not directly responsible for allergic dermatitis in this context. Option C - Iron: Iron is
 an essential component of cement, but it is not known to cause allergic dermatitis.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 530
 Pigmentary Disorders-Pigmentary Disorders
@@ -7778,7 +7507,6 @@ LYST gene (lysosomal trafficking regulator/CHS 1).
 Reference: Rook’s Textbook of Dermatology, 9th edition, page no. 70.8 https://www.uptodate.com/contents/hermans
 ky-pudlak-syndrome?search=hermansky%20pudlak%20syndrome&source=search_result&selectedTitle=1%7E21
 &usage_type=default&display_rank=1
-@dams_new_robot
 
 ## Page 532
 Q2. A 30-year-old woman presents with hypopigmented patches on her chest and back
@@ -7810,7 +7538,6 @@ present at birth and does not change in size or shape.
 Reference: https://www.uptodate.com/contents/acquired-hypopigmentation-disorders-other-than-vitiligo?search=po
 st%20inflammatory%20hypopigmentation&source=search_result&selectedTitle=1%7E17&usage_type=default&di
 splay_rank=1
-@dams_new_robot
 
 ## Page 533
 Q3. A 32 y/o male presents to the clinic with progressively enlarging, hypopigmented
@@ -7837,7 +7564,6 @@ pigmentation on light-exposed skin and the sclerae.
 Reference: https://www.uptodate.com/contents/acquired-hypopigmentation-disorders-other-than-vitiligo?search=ch
 emical%20leukoderma&sectionRank=1&usage_type=default&anchor=H719407036&source=machineLearning&s
 electedTitle=1%7E5&display_rank=1#H719407036
-@dams_new_robot
 
 ## Page 534
 Q4. A 32 y/o female presents with gradually progressive, well-demarcated
@@ -7871,7 +7597,6 @@ hypopigmentation.
 Reference: https://www.uptodate.com/contents/acquired-hypopigmentation-disorders-other-than-vitiligo?search=ch
 emical%20leukoderma&sectionRank=1&usage_type=default&anchor=H719407036&source=machineLearning&s
 electedTitle=1%7E5&display_rank=1#H719407036
-@dams_new_robot
 
 ## Page 536
 Q5. A 25-year-old male presents with bilateral uveitis, dysacousia, and poliosis. On
@@ -7917,7 +7642,6 @@ chemical exposure include: Germicides, insecticides, cosmetics - Eg. Monobenzyl 
 ## Page 539
 Hydroquinone Rubber products, adhesives, hair dyes- Eg. Para-tertiary butylphenol Clothing treated with azo dyes
 Reference: Fitzpatrick Dermatology 9th edition
-@dams_new_robot
 
 ## Page 540
 Q6. A 35-year-old patient presents with hypopigmented lesions shown below. There is
@@ -7946,7 +7670,6 @@ vitiligo, especially when clinical features are characteristic. Option D: KOH we
 infections, it has no role in the diagnosis of vitiligo
 Reference: https://www.uptodate.com/contents/vitiligo-pathogenesis-clinical-features-and-diagnosis?search=vitilig
 o&source=search_result&selectedTitle=2%7E150&usage_type=default&display_rank=2
-@dams_new_robot
 
 ## Page 542
 Q7. A 30-year-old woman was diagnosed with vitiligo with lesions as shown below.
@@ -7979,7 +7702,6 @@ elbow, lips, and genitalia. Associated with Leukotrichia.
 Reference: https://www.uptodate.com/contents/vitiligo-pathogenesis-clinical-features-and-diagnosis?search=vitilig
 o&source=search_result&selectedTitle=2%7E150&usage_type=default&display_rank=2 Vitiligo - Part 2 -
 classification, histopathology and treatment - PMC (nih.gov)
-@dams_new_robot
 
 ## Page 545
 Q8. A 7-year-old child presents with characteristic findings of Waardenburg
@@ -8001,11 +7723,9 @@ there's a 50% risk of the child having Waardenburg syndrome.
 
 ## Page 546
 Reference: Rooks textbook of Dermatology, 9th edition page no 70.4
-@dams_new_robot
 
 [Additional text recognized in page images]
 Reference: Rooks textbook of Dermatology, 9th edition page no 70.4
-@dams_new_robot
 
 ## Page 547
 Q9. A 16-year-old male presents with irregular hypopigmented macules on his
@@ -8039,7 +7759,6 @@ including epithelial-mesenchymal transition and embryonic development. There is 
 SNAI2 mutations and piebaldism. Autosomal recessive mutations in the NOLA3 (Option D) gene are incorrect, as
 piebaldism typically follows an autosomal dominant inheritance pattern.
 Reference: Rook's Textbook of Dermatology, 9th Edition, Page 70.3
-@dams_new_robot
 
 ## Page 549
 Q10. A 25-year-old female presents to the clinic with complaints of easy bruising,
@@ -8069,7 +7788,6 @@ HPS-associated genes can confirm the diagnosis by identifying mutations in genes
 compared to the direct observation of platelet morphology, it is not always readily available or necessary for initial
 diagnosis.
 Reference: Rook's Textbook of Dermatology - 9th Edition page no 70.8
-@dams_new_robot
 
 ## Page 551
 Q11. A 30-year-old patient complains of increased skin pigmentation following
@@ -8097,7 +7815,6 @@ hair, and eye colouration. It is caused by genetic mutations affecting enzymes i
 as tyrosinase or other proteins in the melanin pathway, not mutations in the MC1R gene, which is associated with
 the regulation of melanin synthesis and pigmentation.
 Reference: Fitzpatrick's Dermatology in General Medicine, 9th Edition, Chapter 75, Page 1205.
-@dams_new_robot
 
 ## Page 552
 Q12. A 5-year-old child is brought to the dermatologist by concerned parents due to
@@ -8125,7 +7842,6 @@ optic chiasma, which can result in strabismus and reduced stereoscopic vision. N
 X-linked recessive inheritance pattern.
 Reference: Rook's Textbook of Dermatology - 9th Edition page no 70.7 Fitzpatrick Textbook of Dermatology, 9th
 edition, page no 1310
-@dams_new_robot
 
 ## Page 554
 Q13. A 10-year-old boy presents with hypopigmented macules distributed along the
@@ -8160,7 +7876,6 @@ autosomal dominant condition that presents with depigmented patches on the skin 
 forelock of hair. However, it is usually present at birth and does not follow the lines of Blaschko.
 Reference: Fitzpatrick, Richard E., et al. "Disorders of Hyperpigmentation: Melanocytes, Melanogenesis, and
 Pigmentary Disorders.
-@dams_new_robot
 
 ## Page 557
 Q14. A 30-year-old woman develops dusky red to brown patches on her arms and legs
@@ -8194,7 +7909,6 @@ on the skin, typically on sun-exposed areas such as the face, neck, and forearms
 skin condition that causes brown or gray patches to develop on the face, typically on the cheeks, bridge of the
 nose, forehead, and upper lip. It is thought to be triggered by hormonal changes and sun exposure.
 Reference: Rook’s Textbook of Dermatology, 9th edition, Page no. 88.28
-@dams_new_robot
 
 ## Page 559
 Q15. A 28-year-old female on OCP presents with hyperpigmented macules on her
@@ -8230,7 +7944,6 @@ affects 50-70% of pregnant women. It presents similar to melasma but in pregnant
 spontaneously postpartum, and treatment may not be necessary.
 Reference: Fitzpatrick Textbook of Dermatology, 9th edition Rook’s Textbook of Dermatology, 9th edition, page no.
 88.10-88.13, 131.1
-@dams_new_robot
 
 ## Page 562
 Q16. A 5-month-old infant presents with a large, darkly pigmented lesion on their
@@ -8258,7 +7971,6 @@ ophthalmic (V1) and maxillary (V2) branches of the trigeminal nerve, face, eyes,
 Depigmentosus (Option D) presents as a single hypopigmented (lighter) macule, typically present at birth.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Page 75.9-75.10
 https://www.ncbi.nlm.nih.gov/books/NBK560574/
-@dams_new_robot
 
 ## Page 564
 Q17. A 35 y/o female with a cosmetically concerning mole on her right cheek. It is a
@@ -8286,7 +7998,6 @@ not the most appropriate approach in this case.
 Reference: https://www.uptodate.com/contents/benign-pigmented-skin-lesions-other-than-melanocytic-nevi-moles?s
 earch=nevus%20of%20ito&sectionRank=1&usage_type=default&anchor=H18&source=machineLearning&select
 edTitle=1%7E10&display_rank=1#H18
-@dams_new_robot
 
 ## Page 565
 Q18. A 7-year-old child presents with multiple hyperpigmented patches on the skin, as
@@ -8349,7 +8060,6 @@ melanocyte count. They are typically smaller and lighter in colour than café au
 asymptomatic and congenital, often appearing at birth due to defective transfer of melanosomes to the
 keratinocytes and remains stable throughout life.
 Reference: Fitzpatrick Dermatology 9th edition Cafe Au Lait Macules - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 569
 Q19. A 45-year-old fair-skinned woman presents with multiple tan to dark brown
@@ -8376,7 +8086,6 @@ controlled skin injury, leading to exfoliation and skin regeneration. TCA effect
 layers, including pigmented lesions.
 Reference: https://www.uptodate.com/contents/acquired-hyperpigmentation-disorders?search=hyperpigmentation%
 20disorder&source=search_result&selectedTitle=1%7E150&usage_type=default&display_rank=1
-@dams_new_robot
 
 ## Page 571
 Q20. Which of the following statements accurately describes the role of melanosomes
@@ -8401,7 +8110,6 @@ melanocytes. Regulation of Pigmentation : UV radiation Hormones: Estrogens - inc
 ## Page 572
 Melanocortins - melanin production.
 Reference: Rook’s Textbook of Dermatology 9th edition page no 88.1 -88.8
-@dams_new_robot
 
 ## Page 573
 Pigmentary Disorders-Previous Year Questions
@@ -8418,7 +8126,6 @@ surgical treatment is required. Incorrect Options: Option B, C, and D: These are
 They are not along the segment/dermatome but can be focal and limited to one area. These are autoimmune and
 have a tendency to progress long-term.
 Reference: .
-@dams_new_robot
 
 ## Page 574
 Q2. A 40-year-old female who had a history of chronic sun exposure presented to the
@@ -8458,7 +8165,6 @@ Reference: Fitzpatrick Textbook of Dermatology, 9th edition Rook’s Textbook of
 88.10-88.13, 131.1 https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.aocd.org%2Fpage%2FLentigo
 Maligna&psig=AOvVaw0CXAX57Oxcmfq6q_msOXOT&ust=1711954688334000&source=images&cd=vfe&opi=8
 9978449&ved=0CBIQjRxqFwoTCMjqtqz2nYUDFQAAAAAdAAAAABAD
-@dams_new_robot
 
 ## Page 577
 Q3. Match the following woods lamp findings: Column A Column B 1. Erythrasma a.
@@ -8480,7 +8186,6 @@ Yellow Tinea capitis Green Pseudomonas Green Scabies Fluorescein solution fills 
 Wood’s light Porphyria Fluorescence observed in urine, teeth and blood Tuberous sclerosis Ash-leaf macules
 {{caption_text}} The image below shows milky-white fluorescence in vitiligo. {{caption_text}}
 Reference: Rook’s Textbook of Dermatology - page 4.20
-@dams_new_robot
 
 ## Page 579
 Q4. A 13-year-old patient presents with the velvety lesion shown in the image below.
@@ -8527,7 +8232,6 @@ velvety texture characteristic of Acanthosis Nigricans. Atopic Dermatitis (Optio
 appears as dry, itchy, scaly, and inflamed patches of skin. Typically affects flexural surfaces (e.g., behind knees,
 elbows) rather than intertriginous areas. Velvety hyperpigmented patches are not a feature of atopic dermatitis.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 87.2
-@dams_new_robot
 
 ## Page 581
 Q5. A 22-year-old college student presents with small, depigmented lesions which have
@@ -8553,7 +8257,6 @@ This is a chronic, intensely pruritic vesicular disease associated with celiac d
 and papules rather than depigmented patches.
 Reference: https://www.uptodate.com/contents/vitiligo-pathogenesis-clinical-features-and-diagnosis?search=vitilig
 o&source=search_result&selectedTitle=2%7E150&usage_type=default&display_rank=2
-@dams_new_robot
 
 ## Page 583
 Q6. A young girl presents with leukotriosis and lesions as shown in the image. What is
@@ -8578,7 +8281,6 @@ hypopigmented patch present from birth . Unlike vitiligo, it does not progress o
 Reference: https://www.uptodate.com/contents/vitiligo-pathogenesis-clinical-features-and-diagnosis?search=vitilig
 o&source=search_result&selectedTitle=2%7E150&usage_type=default&display_rank=2 Vitiligo - Part 2 -
 classification, histopathology and treatment - PMC (nih.gov)
-@dams_new_robot
 
 ## Page 585
 Q7. What is the purpose of using Methylisothiazolinone (MI) in cosmetics?
@@ -8597,7 +8299,6 @@ maintain moisture balance. Methylisothiazolinone is not typically used as a hume
 Emulsifiers are commonly used in cosmetic formulations to create stable emulsions, such as creams and lotions.
 Methylisothiazolinone is not primarily used as an emulsifier.
 Reference: https://pubmed.ncbi.nlm.nih.gov/23340392/
-@dams_new_robot
 
 ## Page 586
 Q8. What is the probable diagnosis for a pregnant woman of age 30 who visits the
@@ -8623,7 +8324,6 @@ the face and causes redness, flushing, and blood vessels to show up. It can like
 thickened skin on the cheeks, and brow. Rosacea typically affects fair-skinned adults over the age of 30 who have
 a family history of the condition.
 Reference: .
-@dams_new_robot
 
 ## Page 588
 Q9. Which diagnostic tool is used to identify the condition depicted in the image
@@ -8653,7 +8353,6 @@ diagnostic test known as patch testing is used to pinpoint the substances or all
 contact dermatitis. When the skin comes into contact with a substance that the immune system perceives as foreign
 and reacts against, this type of dermatitis is a delayed hypersensitivity reaction.
 Reference: .
-@dams_new_robot
 
 ## Page 590
 Q10. Identify the condition shown in the image below
@@ -8685,7 +8384,6 @@ very short period. Option D: Nevus - Also known as moles, these are commonly pig
 adults. Generally, these pigmented skin lesions are formed due to the formation of clusters of melanocytes
 (pigment-forming cells).
 Reference: .
-@dams_new_robot
 
 ## Page 592
 Q11. Patient with a history of severe sunburn after only a few minutes exposure in the
@@ -8713,7 +8411,6 @@ mostly in people who do have a weak immune system or people with an autoimmune d
 (Option D): Generally, a non-cancerous condition is caused by melanocytes ( pigment-producing cells). These are
 also called moles.
 Reference: .
-@dams_new_robot
 
 ## Page 594
 Q12. Identify the conditio n given in the image:
@@ -8737,7 +8434,6 @@ Melasma: Melasma is a common skin condition characterized by the development of 
 on the face, particularly on areas exposed to the sun, such as the cheeks, forehead, and upper lip. It is not
 represented by the image given.
 Reference: Rook's Textbook of Dermatology
-@dams_new_robot
 
 ## Page 596
 Q13. What is your diagnosis?
@@ -8759,10 +8455,7 @@ distribution pattern.
 Reference: .https://pubmed.ncbi.nlm.nih.gov/35502558/ https://www.ncbi.nlm.nih.gov/books/NBK435999/
 
 ## Page 597
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 598
 Q14. What is the treatment used for vitiligo among the options listed below?
@@ -8781,7 +8474,6 @@ Option A: Retinoids are a class of medications derived from vitamin A and are us
 conditions but are not a primary treatment for vitiligo. Option B: Systemic steroids may be used in some cases of
 vitiligo, but they are not the mainstay of treatment. Option D: Nd-YAG laser is a type of laser used in dermatology
 for various purposes but is not the primary treatment for vitiligo.
-@dams_new_robot
 
 ## Page 599
 Connective Tissue Disorders-Connective Tissue
@@ -8823,7 +8515,6 @@ deposits in the epidermis (Option D): Characteristic fish-net pattern of immunof
 vulgaris
 Reference: Chapter 51: Lupus Erythematosus. In: Rook’s Textbook of Dermatology. 9th ed; 2016. p. 51.16-51.17
 Chapter 50: immunobullous diseases. In: Rook’s Textbook of Dermatology. 9th ed; 2016. p. 50.21-51.22.
-@dams_new_robot
 
 ## Page 603
 Q2. A 42-year-old woman presented with complaints of a circular, scaly rash on her
@@ -8869,7 +8560,6 @@ with greasy scales and erythema affecting scalp, eyebrows and nasolabial folds. 
 characterized by facial erythema, telangiectasia, but not with scaly plaques
 Reference: Chapter 51: Lupus Erythematosus. In: Rook’s Textbook of Dermatology. 9th ed. 2016. p. 51.2-51.9
 https://www.aocd.org/page/DiscoidLupusErythe
-@dams_new_robot
 
 ## Page 606
 Q3. A 3-week-old neonate is brought to the dermatology OPD with facial rashes
@@ -8901,7 +8591,6 @@ such as respiratory distress syndrome (RDS), necrotizing enterocolitis (NEC), an
 (BPD). Option C: Coarctation of the aorta can occur in the context of Turner syndrome. Option D: Aortic stenosis
 occurs in Williams Syndrome (Chromosome 7 defect)
 Reference: Chapter 51: Lupus Erythematosus. In: Rook’s Textbook of Dermatology. 9th ed; 2016. p. 51.37-51.39.
-@dams_new_robot
 
 ## Page 608
 Q4. A 32-year-old woman was recently diagnosed with cutaneous lupus
@@ -8934,7 +8623,6 @@ lupus erythematosus: overview of current knowledge. Ther Adv Musculoskelet Dis. 
 14;14:1759720X211073001. doi: 10.1177/1759720X211073001. PMID: 35186126; PMCID: PMC8848057. 3.
 Merola J F. 2022. Overview of cutaneous lupus erythematosus. UpToDate 4. Chapter 51: Lupus Erythematosus. In:
 Rook’s Textbook of Dermatology. 9th ed; 2016. p. 51.10-51.36.
-@dams_new_robot
 
 ## Page 609
 Q5. A 50-year-old man was recently diagnosed with adenocarcinoma of the lung and
@@ -9002,7 +8690,6 @@ no cutaneous manifestations , it is also associated with adenocarcinoma of the l
 tendon reflexes are lost in this syndrome. Drug reaction (Option D): Acute presentation of generalized urticaria/
 drug reaction does not present with characteristic features of Grotton’s papules and the V- Sign.
 Reference: Rook’s Textbook of Dermatology, 9th Edition, Chapter 53, Page 53.2-53.10.
-@dams_new_robot
 
 ## Page 615
 Q6. A 60-year-old women comes to your OPD with her mother due to depressed linear
@@ -9038,7 +8725,6 @@ overlap syndrome, is a rare condition characterized by features of both systemic
 erythema multiforme
 Reference: 1. Zulian F. 2023. Juvenile localized scleroderma. UpToDate 2. Chapter 57:Morphea and Allied
 Sclerosing Dermatoses. In: Rook’s Textbook of Dermatology. 9th ed. Blackwell; 2016. p. 57.11-57.20
-@dams_new_robot
 
 ## Page 618
 Q7. A 54-year-old man with interstitial lung disease presents to you with complaints of
@@ -9077,7 +8763,6 @@ autoimmune connective tissue diseases, including systemic lupus erythematosus (S
 polymyositis/dermatomyositis.
 Reference: 1. Chapter 56: Systemic Sclerosis. In: Rook’s Textbook of Dermatology. 9th ed. 2016. p. 56.2-56.18. 2.
 Varga J. 2023. Clinical manifestations and diagnosis of systemic sclerosis (scleroderma) in adults. UpToDate
-@dams_new_robot
 
 ## Page 621
 Q8. A 32-year-old woman complains that the tips of her fingers are changing from
@@ -9138,7 +8823,6 @@ is characteristic of systemic lupus erythematosus (SLE), not systemic sclerosis.
 form of scleroderma, primarily affects the skin and does not typically involve the oesophagus or cause dysphagia
 (systemic sclerosis)
 Reference: https://www.verywellhealth.com/raynauds-phenomenon-8643512
-@dams_new_robot
 
 ## Page 624
 Q9. A 40-year-old woman presents with a history of Raynaud’s phenomenon,
@@ -9169,7 +8853,6 @@ associated with various autoantibodies, including anti-Jo-1 antibodies and anti-
 is characterized by muscle weakness and skin involvement, including a characteristic skin rash.
 Reference: Chapter 54: Mixed connective tissue disease. In: Rook’s Textbook of Dermatology. 9th ed. 2016. p.
 54.1-54.3.
-@dams_new_robot
 
 ## Page 626
 Connective Tissue Disorders-Previous Year Questions
@@ -9206,7 +8889,6 @@ lack of responsiveness to immunosuppressive treatment. Discoid lupus erythematos
 Tin tack sign, also called Cat's tongue is characteristic of DLE.
 Reference: Harrison’s Principles of Internal Medicine, 21st Edition, Page 2820 Davidson’s Principles and Practice
 of Medicine, 24th Edition, Page 1039
-@dams_new_robot
 
 ## Page 629
 Q2. A 50-year-old female patient with a known case of ovarian cancer presents with
@@ -9244,7 +8926,6 @@ phenomenon, and esophageal dysmotility, not proximal muscle weakness . Cushing s
 Incorrect because Cushing’s causes proximal weakness due to steroid myopathy, but lacks the classic skin rash
 seen in dermatomyositis .
 Reference: Chapter 53: Dermatomyositis. In: Rook’s Textbook of Dermatology. 9th ed; 2016. p. 53.2-53.10.
-@dams_new_robot
 
 ## Page 634
 Q3. What is the observed condition in the image below, where a 10-year-old boy
@@ -9297,7 +8978,6 @@ in the question. {{caption_text}} Scleroderma (Option D) is incorrect because sc
 thickening, tightness, and Raynaud’s phenomenon , not inflammatory myopathy with characteristic rashes like
 Gottron’s papules. {{caption_text}}
 Reference: Rook’s Textbook of Dermatology, Chapter 53: Dermatomyositis, 9th Edition 2016, Page 53.2-53.10.
-@dams_new_robot
 
 ## Page 639
 Q4. A 10-year-old male child visits with symptoms of fever, joint pain, and a visible
@@ -9328,7 +9008,6 @@ papules or muscle weakness. Mechanic’s hand – Systemic lupus erythematosus (
 mechanic’s hands (hyperkeratotic, cracked palmar skin) are seen in antisynthetase syndrome , often associated
 with dermatomyositis and polymyositis, but not systemic lupus erythematosus (SLE).
 Reference: Chapter 53: Dermatomyositis. In: Rook’s Textbook of Dermatology. 9th ed; 2016. p. 53.2-53.10.
-@dams_new_robot
 
 ## Page 641
 Q5. In a 17-year-old patient, the most distinctive and characteristic indicator of
@@ -9359,7 +9038,6 @@ also seen in systemic sclerosis . Malar rash (Option D) is incorrect because a m
 systemic lupus erythematosus (SLE) , not JDM. Although JDM can have facial erythema , it does not spare the
 nasolabial folds , unlike the butterfly rash in lupus.
 Reference: Rook’s Textbook of Dermatology. 9th ed; 2016. p. 53.2-53.10
-@dams_new_robot
 
 ## Page 642
 Q6. A 25-year-old female presents with a history of fever and oral ulcers and has
@@ -9382,11 +9060,9 @@ flushing, and pustules; typically in older adults and not associated with system
 
 ## Page 643
 Reference: .https://pubmed.ncbi.nlm.nih.gov/36407159/ https://www.ncbi.nlm.nih.gov/books/NBK584485/
-@dams_new_robot
 
 [Additional text recognized in page images]
 Reference: .https://pubmed.ncbi.nlm.nih.gov/36407159/ https:/www.ncbi.nlm.nih. gov/books/NBK584485/
-@dams_new_robot
 
 ## Page 644
 Q7. A patient presents with multiple nodulocystic lesions on the face. Which among
@@ -9413,7 +9089,6 @@ including moderate to severe forms. However, it is not the drug of choice for no
 other oral antibiotics may be used as adjunctive therapy in combination with other treatments, but they are not
 typically relied upon as the sole treatment for nodulocystic acne.
 Reference: .
-@dams_new_robot
 
 ## Page 645
 Skin Tumors-Previous Year Questions
@@ -9436,7 +9111,6 @@ invasive histological features. Melanoma (Option D) : Usually presents with irre
 and rapid growth , rather than a rolled-margin ulcer.
 Reference: Neena Khanna, Textbook of Dermatology, 5th Edition, Page no: 388-390
 https://pubmed.ncbi.nlm.nih.gov/29494046/
-@dams_new_robot
 
 ## Page 646
 Q2. Which carcinoma is the possible diagnosis in the image given below?
@@ -9453,7 +9127,6 @@ rarely metastasizes. It is common in areas exposed to the sun. Option B - Squamo
 linked to sun exposure. It presents as a firm, red nodule or a scaly, crusted lesion. It has a higher potential to
 metastasize if left untreated. Option D - Hepatocellular carcinoma: Hepatocellular carcinoma is a type of liver
 cancer that originates from hepatocytes.
-@dams_new_robot
 
 ## Page 647
 Q3. A 60-year-old diabetic patient presents with a lesion on the nose as shown in the
@@ -9520,7 +9193,6 @@ skin condition characterized by red, scaly, and atrophic lesions, typically with
 lupus has distinct features like a well-demarcated, scaly plaque, and it usually lacks the ulcerative appearance seen
 in this case.
 Reference: Rooks textbook of dermatology, 9th edition page no.141.4-141.6
-@dams_new_robot
 
 ## Page 651
 Q4. Which of the following is associated with the clinical condition shown in the
@@ -9577,7 +9249,6 @@ presenting as a pearly or translucent papule with telangiectasias, often on sun-
 pigmentation or the asymmetry and color variation seen in malignant melanoma.
 Reference: Rook’s Textbook of Dermatology, 9th edition, page no. 143.7-143.28 Harrison’s Principles of Internal
 Medicine, 21st edition, page no. 587
-@dams_new_robot
 
 ## Page 655
 Q5. A baby presents to the OPD; the image below shows the findings. What is the
@@ -9626,7 +9297,6 @@ hemangioma (Option B): Incorrect because cavernous hemangiomas are deeper, bluis
 Naevus simplex (Option C): Incorrect because naevus simplex ("salmon patch") is a flat, pink-red blanching lesion
 commonly seen on the forehead and nape of the neck .
 Reference: Robbins Pathology 10th edition, Pg 519, 520
-@dams_new_robot
 
 ## Page 658
 Q6. Identify the given disorder.
@@ -9692,10 +9362,7 @@ Reference: Rook’s Textbook of Dermatology, 9th edition, page no. 143.7-143.28 
 Medicine, 21st edition, page no. 587
 
 ## Page 662
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 663
 Q7. Which type of skin cancer is commonly associated with the depicted cutaneous
@@ -9722,7 +9389,6 @@ ultraviolet rays and thus leading to the carcinomatous formation in the basal ce
 keratosis - Occurring in older people due to prolonged exposure to sun rays for years. In this condition, there occur
 rough and scaly types of skin. Thus due to long exposure to the sun, the skin becomes hard, rough, and scaly
 though a few of them lead to a cancerous state.
-@dams_new_robot
 
 ## Page 665
 Systemic Diseases And Skin-Systemic Diseases And
@@ -9764,7 +9430,6 @@ the neck, manifesting as a part of dermatitis in pellagra due to Vitamin B3 (Nia
 eczematous lesions include the dorsum of the hand and face.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 63.3-63.5, 87.13; Kwashiorkor - StatPearls - NCBI
 Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 668
 Q2. A 45-year-old female presented to the dermatological OPD with complaints of
@@ -9798,7 +9463,6 @@ development of angular cheilitis. Option D)Folate Folate (vitamin B9) deficiency
 anaemia. While angular stomatitis and cheilitis are also seen in folate deficiency, the smooth magenta-coloured
 tongue is commonly associated with riboflavin deficiency.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 63.13-63.18
-@dams_new_robot
 
 ## Page 670
 Q3. A 9-year-old child presents with a history of poor growth, intermittent episodes of
@@ -9834,7 +9498,6 @@ thrive, delayed developmental milestones, feeding difficulties, and the presence
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 63.16 Kwashiorkor - StatPearls - NCBI Bookshelf
 (nih.gov) Phenylketonuria - StatPearls - NCBI Bookshelf (nih.gov) Maple Syrup Urine Disease - StatPearls - NCBI
 Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 672
 Q4. A 6-month-old infant presents with irritability, diarrhoea, and a rash
@@ -9870,7 +9533,6 @@ Koilonychia (spoon-shaped nails) due to the thinning of nail plates can be seen.
 contribute to hair loss or thinning of the hair.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 41.1, 63.16, 63.25 Vitamin C Deficiency - StatPearls
 - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 675
 Q5. A 45-year-old corporate office worker presents to the clinic after noticing the
@@ -9918,7 +9580,6 @@ involved. These patients often exhibit concomitant nephropathy, neuropathy, and 
 examination indicates that the pigmentation results from the dermal deposition of haemosiderin and melanin.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 64.2 Image : Diabetic dermopathy -
 https://diabetes.co.in/media/uploads/2020/06/diabetic-dermopathy-pictures.jpg
-@dams_new_robot
 
 ## Page 678
 Q6. A 38-year-old alcoholic patient presented to the OPD with atrophic scars and
@@ -9956,7 +9617,6 @@ inherited deficiency of protoporphyrinogen oxidase. Clinical manifestations incl
 hands and face.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 60.9-60.18 Acute Intermittent Porphyria - StatPearls
 - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 680
 Q7. A 45-year-old obese woman presents to her primary care physician with
@@ -9988,7 +9648,6 @@ OCP use, and insulin resistance. Option D) Skin tags are commonly associated wit
 nigricans typically begins with asymptomatic darkening of the skin in the neck, axillae, and groin regions. Over
 time, these patches thicken and may lead to the formation of skin tags in the affected areas.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 87.2
-@dams_new_robot
 
 ## Page 682
 Q8. A 60-year-old woman presents with persistent unilateral nipple crusting and
@@ -10015,7 +9674,6 @@ Mondor’s disease Mondor's disease manifests as thrombophlebitis of the superfi
 anterior chest wall. A characteristic feature is the presence of a tender, thrombosed subcutaneous cord, often
 adherent to the skin.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 138.40 Bailey & Love 28 th edition - page 919
-@dams_new_robot
 
 ## Page 683
 Q9. A 7-year-old boy has had recurrent abdominal pain, joint pain, and
@@ -10051,7 +9709,6 @@ disease typically presents with prolonged fever, erythematous rash, conjunctivit
 strawberry tongue) rather than purpura and joint swelling. It usually does not cause abdominal pain or blood in
 stools.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 102.13, 151.3
-@dams_new_robot
 
 ## Page 685
 Q10. A 45-year-old woman presented to the clinic with painless nodular skin lesions
@@ -10098,7 +9755,6 @@ cutaneous tuberculosis. The characteristic lesion manifests as a plaque, compris
 exhibiting a diascopic appearance resembling apple jelly.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 91.1 Rosacea - StatPearls - NCBI Bookshelf
 (nih.gov)
-@dams_new_robot
 
 ## Page 688
 Q11. A 38-year-old woman presents to the dermatology clinic with sudden, painful,
@@ -10144,7 +9800,6 @@ arthritis and IBD. The patient presents with painful papules or lesions on the l
 ulcers that have a violaceous undermined margin. Pathergy test is positive and heals with atrophic cribriform
 scarring.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 49.6, 99.18, 48.3-48.7
-@dams_new_robot
 
 ## Page 691
 Q12. Pathergy test is positive in all except?
@@ -10167,7 +9822,6 @@ The prick is typically made at a 45-degree angle, 3–5 mm, intracutaneously on 
 without infiltration is considered negative. Histopathologically, a monocytic infiltrate is often observed at the
 positive site.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 48.1
-@dams_new_robot
 
 ## Page 693
 Q13. A 25-year-old woman presents to the clinic with painful, raised lesions on her
@@ -10210,7 +9864,6 @@ the most typical appearance.
 ## Page 696
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 47.1, 47.11-16, 99.1 Management (erythema
 migrans) - Evidence review for the management of erythema migrans - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 697
 Q14. A 37-year-old male presents to the clinic with complaints of redness in the eyes,
@@ -10253,7 +9906,6 @@ photosensitivity. Nonscarring alopecia may occur in individuals with SLE. Option
 Ankylosing spondylitis is a persistent inflammatory condition primarily affecting the axial spine. The predominant
 symptoms include chronic back pain and gradual restriction of spinal mobility.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 112.17, 55.1, 51.14
-@dams_new_robot
 
 ## Page 700
 Q15. A 45-year-old female presents to the OPD with nodular skin lesions on dorsum of
@@ -10282,7 +9934,6 @@ antiIcitrullinated peptide antibodies (more specific) and rheumatoid factor. Tre
 but drugs like Methotrexate can exacerbate the condition, leading to accelerated rheumatoid nodulosis
 characterized by rapidly progressive painful nodules on previously unaffected sites.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 154.6
-@dams_new_robot
 
 ## Page 702
 Systemic Diseases And Skin-Previous Year Questions
@@ -10306,7 +9957,6 @@ rather than a characteristic rash and chronic diarrhea.
 ## Page 703
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 41.1, 63.16, 63.25
 https://www.ncbi.nlm.nih.gov/books/NBK493187/#article-28798.s7
-@dams_new_robot
 
 ## Page 704
 Q2. A 7-year-old boy is brought to the pediatric clinic by his parents with complaints
@@ -10351,7 +10001,6 @@ chromosome 16 .
 Reference: Nelson Textbook of Pediatrics, Ed.21 Pg 3140- 3134, 3142-3 https://www.ncbi.nlm.nih.gov/pmc/articles/
 PMC3543877/#:~:text=Congenital%20pseudarthrosis%20of%20the%20tibia%20(CPT)%20is%20a%20rare%20p
 athology,the%20lesion%20to%20heal%20spontaneously .
-@dams_new_robot
 
 ## Page 706
 Q3. Match the Incubation periods of the following diseases: a. Syphilis 1. 16 days b.
@@ -10367,7 +10016,6 @@ Reference: https://www.ncbi.nlm.nih.gov/books/NBK534780/
 https://www.who.int/news-room/fact-sheets/detail/hepatitis-a https://www.who.int/health-topics/severe-acute-respira
 tory-syndrome#:~:text=The%20incubation%20period%20of%20SARS,headache%2C%20malaise%20and%20musc
 le%20pain . https://www.ncid.sg/Health-Professionals/Diseases-and-Conditions/Pages/Chickenpox.aspx
-@dams_new_robot
 
 ## Page 707
 Q4. Which of the following mineral deficiency is associated with poor wound healing,
@@ -10390,7 +10038,6 @@ Incorrect because calcium deficiency leads to tetany, muscle spasms, and osteoma
 wound healing. Magnesium (Option C): Incorrect because magnesium deficiency causes neuromuscular
 excitability, tremors, and cardiac arrhythmias , not dermatitis or alopecia.
 Reference: Vasudevan 7th edition , pg no 497, 522
-@dams_new_robot
 
 ## Page 708
 Q5. A 50-year-old patient presents with the following skin lesions characterized by red
@@ -10420,7 +10067,6 @@ inflammation like psoriasis. Reactive Arthritis (Option D): Incorrect because re
 and psoriasis.
 Reference: Apley and Solomon’s System of Orthopaedics and Trauma, 10th Edition, Page 78. Psoriasis: Overview
 and Diagnosis - PMC (nih.gov) Psoriatic Arthritis - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 710
 Q6. A child with a history of night-blindness presented to you with the following
@@ -10444,7 +10090,6 @@ condition without a history of vitamin A deficiency . Darier disease (Option C):
 greasy crusted papules , not vitamin A-related follicular hyperkeratosis . Follicular eczema (Option D): Incorrect
 because eczema is associated with itching, scaling , and lichenification , not night blindness.
 Reference: https://pubmed.ncbi.nlm.nih.gov/16918630/ https://pmc.ncbi.nlm.nih.gov/articles/PMC1995140/
-@dams_new_robot
 
 ## Page 712
 Q7. Which of the following mineral deficiency is associated with poor wound healing,
@@ -10462,7 +10107,6 @@ symptoms like tiredness, shortness of breath, and cold extremities. Option B - C
 result in weak bones, brittle nails, and muscle cramps. It's crucial for maintaining bone health and proper muscle
 function. Option C - Magnesium: Magnesium deficiency may lead to muscle spasms, irregular heartbeat, and
 weakness. It plays a role in nerve transmission and muscle contraction.
-@dams_new_robot
 
 ## Page 713
 Q8. Which mineral deficiency can potentially cause the condition depicted in the
@@ -10486,11 +10130,9 @@ vitamin A components, dry, scaly, and itchy skin also occurs. In females, there 
 ## Page 714
 fertility and conception.
 Reference: .
-@dams_new_robot
 
 [Additional text recognized in page images]
 fertility and conception.
-@dams_new_robot
 
 ## Page 715
 Q9. The following lesion was noticed in a patient with a history of involuntary weight
@@ -10514,7 +10156,6 @@ infection that occurs in areas of skin-on-skin contact, such as the groin, armpi
 ## Page 716
 presents as red, itchy, and moist lesions, but it is not typically associated with involuntary weight loss.
 Reference: Rook's Textbook of Dermatology
-@dams_new_robot
 
 ## Page 717
 Q10. What is the cause of cutis marmorata?
@@ -10534,7 +10175,6 @@ seen in response to cold temperatures. Option D - An adverse reaction to drugs: 
 cause skin reactions, cutis marmorata is not specifically associated with adverse drug reactions. It is primarily
 related to temperature-induced changes in blood vessel constriction.
 Reference: .
-@dams_new_robot
 
 ## Page 718
 Q11. Which of the following statements is false regarding scleredema?
@@ -10554,7 +10194,6 @@ Erythema (redness) and a peau d'orange (orange peel) appearance of the skin are 
 scleredema. Option C : "Scleredema can occur in association with diabetes." This statement is true. Scleredema
 can be associated with various underlying conditions, including diabetes mellitus.
 Reference: .
-@dams_new_robot
 
 ## Page 719
 Q12. A patient came with fever, body ache, and joint pain. He was given NSAIDS. A
@@ -10586,7 +10225,6 @@ in the scenario. However, the development of brownish pigmentation over the nose
 of dengue. Instead, dengue is known for causing other dermatological manifestations, such as a rash and red spots
 on the skin.
 Reference: .
-@dams_new_robot
 
 ## Page 720
 Q13. A mother has a pearly white papule on her forehead which her infant also
@@ -10615,7 +10253,6 @@ cause oral and genital lesions, but they typically present as grouped vesicles (
 papules. Herpes infections are characterized by recurrent episodes of painful blisters or sores, whereas Molluscum
 contagiosum appears as discrete papules.
 Reference: .
-@dams_new_robot
 
 ## Page 722
 Q14. A child patient comes to OPD with history of black central arch rashes on his
@@ -10641,7 +10278,6 @@ typhus: Scrub typhus is an infectious disease caused by the bacteria Orientia ts
 through the bite of infected mites. The characteristic rash in scrub typhus is an eschar, which is a dark, crusted
 lesion at the site of the mite bite. It does not typically present as black central arch rashes.
 Reference: .
-@dams_new_robot
 
 ## Page 724
 Miscellaneous Disorders-Adverse Drug Reactions
@@ -10668,7 +10304,6 @@ although can occur anywhere on the skin surface. Leaves residual hyperpigmentati
 out). Upon reexposure, lesions develop within 30 minutes to 8 hours (Option C ruled out). Treatment: Stop the
 causative drug. Topical steroids and antibiotics combinations
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 88.28, UpToDate.
-@dams_new_robot
 
 ## Page 726
 Q2. A 26-year-old male presents to the emergency department with a sudden onset of
@@ -10708,10 +10343,7 @@ athogenesis-clinical-features-and-diagnosis?search=erythema%20multiforme&source=
 =1%7E150&usage_type=default&display_rank=1
 
 ## Page 728
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 729
 Q3. A 50-year-old patient presented to the emergency department with widespread
@@ -10750,7 +10382,6 @@ seen in TEN.
 Reference: Rook’s Textbook of Dermatology 9 th edition. https://www.uptodate.com/contents/stevens-johnson-syndr
 ome-and-toxic-epidermal-necrolysis-pathogenesis-clinical-manifestations-and-diagnosis?search=stevens%20johns
 on%20syndrome&source=search_result&selectedTitle=1%7E150&usage_type=default&display_rank=1
-@dams_new_robot
 
 ## Page 731
 Q4. Which among the following is involved in the pathophysiology behind Toxic
@@ -10774,7 +10405,6 @@ detachment Mucosal involvement
 Reference: Rook’s Textbook of Dermatology 9 th edition. https://www.uptodate.com/contents/stevens-johnson-syndr
 ome-and-toxic-epidermal-necrolysis-pathogenesis-clinical-manifestations-and-diagnosis?search=stevens%20johns
 on%20syndrome&source=search_result&selectedTitle=1%7E150&usage_type=default&display_rank=1
-@dams_new_robot
 
 ## Page 732
 Q5. A 38-year-old woman presents with a sudden onset of widespread, non-follicular
@@ -10806,7 +10436,6 @@ occur anywhere on the skin. They heal without any scarring.
 Reference: Rook’s Textbook of Dermatology 9 th edition. https://www.uptodate.com/contents/acute-generalized-exa
 nthematous-pustulosis-agep?search=Acute%20Generalized%20Exanthematous%20Pustulosis%20%28AGEP%29
 &source=search_result&selectedTitle=1%7E150&usage_type=default&display_rank=1
-@dams_new_robot
 
 ## Page 734
 Q6. Match the following: A. 1. Hydroxychloroquine B. 2. Clofazimine C. 3. Bleomycin
@@ -10858,7 +10487,6 @@ Reference: Rook’s Textbook of Dermatology 9 th edition. https://www.uptodate.c
 drug-information?search=minocycline%20side%20effects&source=panel_search_result&selectedTitle=1%7E145
 &usage_type=panel&showDrugLabel=true&display_rank=1#F57426561
 https://pmc.ncbi.nlm.nih.gov/articles/PMC7375853/
-@dams_new_robot
 
 ## Page 739
 Q7. A 17-year-old male presents with a dark, irregularly pigmented patch on his right
@@ -10912,7 +10540,6 @@ Reference: Rook’s Textbook of Dermatology 9 th edition - page 75.19, 132.15 ht
 BK435999/#:~:text=A%20skin%20biopsy%20shows%20mild%20acanthosis%20and%20hyperkeratosis.
 (Histopathology of Becker’s nevus) Nevus of Ota and Ito - StatPearls - NCBI Bookshelf (nih.gov) Malignant
 Melanoma - StatPearls - NCBI Bookshelf (nih.gov) Seborrheic Keratosis - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 742
 Q8. A 3-year-old girl is brought to the clinic for evaluation of a prominent facial
@@ -10954,7 +10581,6 @@ isolated, congenital livedo reticularis can also coincide with other congenital 
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 75.22, 103.24 Tuberculous Meningitis - StatPearls -
 NCBI Bookshelf (nih.gov) Tram-track sign (brain) | Radiology Reference Article | Radiopaedia.org Sturge-Weber
 Syndrome - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 745
 Q9. A 30-year-old man presents to the clinic with a sudden onset of red, raised, and
@@ -10982,7 +10608,6 @@ Chronic spontaneous urticaria (autoimmune, pseudo allergic, infection, and idiop
 urticaria. Urticarial vasculitis. Salient features of physical/inducible Urticaria: Management: 2nd generation
 antihistamines (Dose can be increased up to 4 folds. The biological agent used in Urticaria is Omalizumab.
 Monteleukast and Cyclosporine can also be used.
-@dams_new_robot
 
 ## Page 747
 Q10. A 32-year-old woman presents with recurrent episodes of swelling in her face,
@@ -11019,7 +10644,6 @@ angioedema, hypotension, and bronchoconstriction.
 Reference: https://www.uptodate.com/contents/hereditary-angioedema-acute-treatment-of-angioedema-attacks?sear
 ch=hereditary%20angioedema%20treatment&source=search_result&selectedTitle=1%7E150&usage_type=defaul
 t&display_rank=1
-@dams_new_robot
 
 ## Page 749
 Miscellaneous Disorders-Genodermatoses
@@ -11054,7 +10678,6 @@ C) presents with armor-like skin, which can interfere with movement and the abil
 often lethal. Bilateral ectropion and eclabium are present and can also cause auto-amputation of digits. Death
 mostly occurs due to respiratory problems.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 65.2, 65.7, 65.9-13
-@dams_new_robot
 
 ## Page 752
 Q2. An 11-year-old boy presents to the clinic with asymptomatic light brown-colored
@@ -11091,7 +10714,6 @@ side. Endolymphatic sac tumour (Option D) is strongly associated with Von Hippel
 hereditary disorder caused by mutations in the VHL gene. It can occur bilaterally and is typically benign but can
 be locally aggressive but one of the less common manifestations of VHL syndrome.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 80.1
-@dams_new_robot
 
 ## Page 754
 Q3. A 4-year-old boy presents to the paediatrician with a history of developmental
@@ -11136,7 +10758,6 @@ cysts in different organs.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 80.9 Ataxia Telangiectasia - StatPearls - NCBI
 Bookshelf (nih.gov) Sturge-Weber Syndrome - StatPearls - NCBI Bookshelf (nih.gov) Von Hippel-Lindau Syndrome -
 StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 758
 Q4. A 28-year-old male presents to the gastroenterologist with a history of recurrent
@@ -11165,7 +10786,6 @@ lesions and macrocephaly being characteristic features. Individuals with Cowden 
 of developing malignant neoplasms, particularly thyroid, endometrial, or breast cancers.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 110.13, 80.13 Familial Adenomatous Polyposis -
 StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 760
 Q5. A 10-year-old child presents to the dermatology clinic with a history of severe
@@ -11218,7 +10838,6 @@ along with other physical anomalies such as micrognathia and cafe-au-lait spots.
 particularly leukaemia and lymphoma, at an early age.
 Reference: Rook’s Textbook of Dermatology - page 78.1, 79.3 Vitiligo - StatPearls - NCBI Bookshelf (nih.gov)
 Gorlin Syndrome - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 763
 Q6. Which of the following best describes the pathophysiology underlying dystrophic
@@ -11244,7 +10863,6 @@ cleavage EB type Defective protein Intraepidermal EB simplex Keratin 5 & 14 Intr
 Laminin 332 Sublamina densa Dystrophic EB Type VII collagen Mixed Kindler syndrome Kindlin-1
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 71.2 Epidermolysis Bullosa - StatPearls - NCBI
 Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 765
 Q7. A 3-month-old female infant presents with linear streaks of hyperpigmentation
@@ -11274,7 +10892,6 @@ formation (bulla) in response to minor trauma or friction due to mutations affec
 dermal-epidermal adhesion. Subtypes vary in severity, with symptoms ranging from localized blistering to
 widespread involvement of skin and mucous membranes.
 Reference: Rook’s Textbook of Dermatology - page 70.11
-@dams_new_robot
 
 ## Page 767
 Q8. A 38-year-old male presents with persistent, rough lesions on his face.
@@ -11307,7 +10924,6 @@ papules predominantly on the trunk of older adults, especially in hot and humid 
 erythematous and may show central clearing and histopathological examination reveals acantholysis. However,
 nail abnormalities such as longitudinal ridging and V-shaped notches are not characteristic of Grover's disease.
 Reference: Rook’s Textbook of Dermatology - pages 66.1 to 66.14
-@dams_new_robot
 
 ## Page 769
 Q9. A 35-year-old male who had recently travelled to Rajasthan presented to the clinic
@@ -11346,7 +10962,6 @@ as an ulcer that enlarges and undergoes central necrosis to finally turn into a 
 over several days into a painless ulcer. The lesion may have associated satellite vesicles and will progress into a
 necrotic and blackened centre with surrounding non-pitting edema.
 Reference: Rook’s Textbook of Dermatology - page 33.47
-@dams_new_robot
 
 ## Page 772
 Q10. Match the following Disease Colour on Wood’s light A. Milky white 1.
@@ -11365,7 +10980,6 @@ fluorescence reactions This non-invasive test is conducted in a darkened room, e
 Yellow Tinea capitis Green Pseudomonas Green Scabies Fluorescein solution fills the burrows and is viewed with
 Wood’s light Porphyria Fluorescence observed in urine, teeth and blood Tuberous sclerosis Ash-leaf macules
 Reference: Rook’s Textbook of Dermatology - page 4.20
-@dams_new_robot
 
 ## Page 773
 Miscellaneous Disorders-Previous Year Questions
@@ -11381,7 +10995,6 @@ or stroking of lesions leads to the development of urticarial lesions. However, 
 Incorrect Options: Options A, C, and D: Annular lesions are seen in Tinea corporis, Pityriasis Rosea, and
 Porokeratosis.
 Reference: Prepladder notes
-@dams_new_robot
 
 ## Page 774
 Q2. The involvement of which of the following results in the given condition below?
@@ -11406,7 +11019,6 @@ elephantiasis . DVT (Option D): Incorrect because deep vein thrombosis (DVT) pre
 ## Page 775
 swelling, pain, and erythema, not chronic massive lymphedema .
 Reference: Park’s Textbook of Preventive and Social Medicine 27th Edition Pg: 315-317
-@dams_new_robot
 
 ## Page 776
 Q3. A school-going child who had applied henna comes to dermatology OPD with the
@@ -11437,7 +11049,6 @@ light. However, the given information about henna application does not align wit
 PMLE. Vitiligo (Option D) : Vitiligo is an autoimmune disorder and does not involve the intentional or
 self-inflicted creation of skin lesions.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK430936/
-@dams_new_robot
 
 ## Page 778
 Q4. What is the probable diagnosis of the condition affecting the hair, resulting in the
@@ -11466,7 +11077,6 @@ hair shafts that resemble a necklace. It does not show the specific "tiger tail 
 Trichothiodystrophy.
 Reference: https://linkinghub.elsevier.com/retrieve/pii/S0190962204024880
 https://www.ncbi.nlm.nih.gov/books/NBK6285/
-@dams_new_robot
 
 ## Page 780
 Q5. Which of the following is the most probable diagnosis for a child born with
@@ -11505,7 +11115,6 @@ trunk and proximal limbs , sparing other areas, resembling a "bathing suit" patt
 to filaggrin gene mutations leading to impaired skin barrier function.
 Reference: Illustrated Synopsis of Dermatology and Sexually Transmitted Diseases, Fifth Edition – Neena Khanna
 Pg 27 https://www.ncbi.nlm.nih.gov/books/NBK562318/
-@dams_new_robot
 
 ## Page 782
 Q6. A 26-year-old male presented with a skin lesion as shown below. Biopsy shows the
@@ -11530,7 +11139,6 @@ particularly on the face, scalp, and chest, is a sign of this condition. An auto
 system makes antibodies that attack the proteins that hold skin cells(desmoglein-1) together is what causes
 pemphigus foliaceus.
 Reference: ref
-@dams_new_robot
 
 ## Page 783
 Q7. The shown instrument i s:
@@ -11548,7 +11156,6 @@ edges on both sides. It is not the instrument shown in the image. Option D. Fino
 option. Finochietto knife is not a commonly used surgical instrument, and it is not the instrument shown in the
 image.
 Reference: Rook's Textbook of Dermatology
-@dams_new_robot
 
 ## Page 784
 Q8. What is the most suitable approach to minimize the likelihood of keloid
@@ -11572,7 +11179,6 @@ Option D: Electrocoagulation: This is an incorrect option. Electrocoagulation in
 destroy the keloid tissue. While it can be used as a treatment for keloids, it is not considered the primary method
 for preventing keloid recurrence.
 Reference: .
-@dams_new_robot
 
 ## Page 785
 Q9. Identify the penile lesion shown in the image:
@@ -11597,11 +11203,9 @@ other areas of the body. The lesion shown in the image does not resemble the typ
 ## Page 786
 gland prominence.
 Reference: .
-@dams_new_robot
 
 [Additional text recognized in page images]
 gland prominence.
-@dams_new_robot
 
 ## Page 787
 Q10. Tzancksmear as shown in the image shows:
@@ -11619,7 +11223,6 @@ psoriasis or acanthosis nigricans. Option C: Smudge cells are abnormal lymphocyt
 leukemia. Option D: Anaplasia refers to the loss of cellular differentiation and organization, typically seen in
 malignant tumors.
 Reference: .
-@dams_new_robot
 
 ## Page 788
 Q11. A patient with fever and joint pain developed pigmentation on the nose after a
@@ -11644,7 +11247,6 @@ eruption. Option C. Lichen planus: Lichen planus is a chronic inflammatory condi
 mucous membranes, hair, and nails. It presents as itchy, flat-topped, purplish bumps that may have white streaks or
 lines on them. Pigmentation on the nose is not a characteristic feature of lichen planus.
 Reference: .
-@dams_new_robot
 
 ## Page 790
 Q12. What is the usual cause of a condition characterized by blistering and peeling of
@@ -11671,7 +11273,6 @@ not specifically associated with the extensive blistering and peeling seen in SJ
 disorders, such as pemphigus and bullous pemphigoid, may cause blistering, but they do not typically lead to the
 widespread involvement of over >30% of the body surface area.
 Reference: .
-@dams_new_robot
 
 ## Page 791
 Skin Tumours-Skin Tumors
@@ -11708,7 +11309,6 @@ shape, itching, or bleeding). Option D: CT scan is not used for diagnosis of mal
 used for follow-up of patients after surgical excision.
 Reference: Rooks textbook of dermatology, 9th edition page no. 143.8-143.20 Fitzpatrick Textbook of Dermatology,
 9th edition, page no. 1991, 1992 Robbins and Cotran, Pathologic Basis of Disease, 10th edition, page no. 1141
-@dams_new_robot
 
 ## Page 794
 Q2. Which of the following is not included in the clinical triad of sezary syndrome?
@@ -11728,7 +11328,6 @@ detected during physical examination. (Option B ruled out) Atypical Malignant (S
 T-cells are found in the skin, blood, and lymph nodes, comprising >20% of total lymphocyte count or total sezary
 count of >1000x10 9 /L. (Option C ruled out)
 Reference: Rooks textbook of dermatology 9th ed, page no. 140.18
-@dams_new_robot
 
 ## Page 795
 Q3. Which of the following is NOT a cutaneous marker of underlying internal
@@ -11770,7 +11369,6 @@ cimetidine Inherited disorders : Ichthyosiform erythroderma, pityriasis rubra pi
 foliaceus, lichen planus, crusted scabies, dermatomyositis Also linked to internal malignancies , especially
 lymphomas
 Reference: Rooks Textbook of Dermatology, 9th Edition, Page 39.31, 147.1
-@dams_new_robot
 
 ## Page 798
 Q4. A 50-year-old female presented with sudden eruption of asymptomatic lesions as
@@ -11795,7 +11393,6 @@ sometimes present with this sign, but gastric adenocarcinoma has the most common
 is no established association between cardiac malignancies and signs of Leser-Trelat. Cardiac malignancies do not
 generally present with paraneoplastic syndromes.
 Reference: Rooks textbook of dermatology 9th ed, page no. 133.2
-@dams_new_robot
 
 ## Page 800
 Q5. A 65-year-old woman presents to the dermatology clinic with a persistent,
@@ -11828,7 +11425,6 @@ erythematous plaque:
 Reference: Bowen's disease has a low potential for invasive malignancy. It is an intraepidermal squamous cell
 carcinoma that is characterized by a persistent, non-elevated, red, scaly, or crusted plaque with a small potential for
 invasive malignancy.
-@dams_new_robot
 
 ## Page 802
 Q6. A 60-year-old male presents with a slowly growing lesion on his left forearm,
@@ -11888,7 +11484,6 @@ with irregular borders. Histologically, melanoma arises from melanocytes and may
 However, the clinical and histological features described in the scenario are more consistent with SCC rather than
 melanoma.
 Reference: Rooks Textbook of Dermatology, 9th Edition, Page 142.10
-@dams_new_robot
 
 ## Page 806
 Q7. Identify the FALSE statement among the following regarding SCC?
@@ -11908,7 +11503,6 @@ Immunocompromised individuals Xeroderma pigmentosum (XP) Albinism, LP(Lichen Pla
 lupus erythematosus) Option C: SCC is most common dermatological malignancy in transplant recipients due to
 immunosuppression. Overall, BCC is the most common skin malignancy and SCC is the second most common.
 Reference: Rooks textbook of dermatology 9th ed, page no. 141.8,142.25
-@dams_new_robot
 
 ## Page 808
 Q8. A 65-year-old female came with complaints of a painless nodule on the right palm
@@ -11953,7 +11547,6 @@ of hyperkeratotic erythematous papules and patches on the sun-exposed skin. The 
 the lesion. It has some potential for malignant transformation. Papules with rough scaly surfaces. An adherent
 yellowish crust is present, when we remove the crust, it leads to pinpoint bleeding points.
 Reference: Devita-cancer principles and practice of oncology,10th edition-page no. 1325
-@dams_new_robot
 
 ## Page 811
 Q9. Which among the following is false regarding Marjolin’s Ulcer?
@@ -11968,7 +11561,6 @@ commonly develops in burn scars, venous ulcers, and osteomyelitis sinuses. SCC >
 Raised everted cauliflower-like edges are seen over the scar. Lymphatic spread is rarely seen due to scarring and
 poor blood supply. Treatment: Wide local excision.
 Reference: Rooks textbook of dermatology 9th ed, page no.124.5
-@dams_new_robot
 
 ## Page 812
 Q10. A 65-year-old female presented with a slow-growing, painless lesion on her face
@@ -12025,7 +11617,6 @@ Asymmetry: Irregular shapes. Border: Irregular. Colour: Various colours present 
 Solitary, hyperpigmented, round or oval/targetoid papule, plaque, or nodule, often located on lower legs,
 exhibiting the Central Dimple sign upon lateral pressure application.
 Reference: Rooks textbook of dermatology, 9th edition page no.141.4-141.6
-@dams_new_robot
 
 ## Page 816
 Q11. A 38-year-old female presents with an increasing size of a mole. A lesion with
@@ -12070,7 +11661,6 @@ B: Compound nevus have Nevus cells in both dermis and epidermis. They have a sli
 transformation but are not as high as in large congenital melanocytic nevus. Option D: Becker's nevus is a benign
 cutaneous hamartoma that is usually not associated with malignant transformation. Types of Nevi:
 Reference: Rooks textbook of dermatology 9th ed, page no. 143.2,143.16
-@dams_new_robot
 
 ## Page 820
 Q12. A 65-year-old woman with fair skin and a history of teenage sunburns presents
@@ -12113,10 +11703,7 @@ Reference: Rook’s Textbook of Dermatology, 9th edition, page no. 143.7-143.28 
 Medicine, 21st edition, page no. 587
 
 ## Page 822
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 823
 Q13. A 45-year-old male presents with a slow-growing lesion on the face as shown in
@@ -12142,7 +11729,6 @@ not directly determine prognosis as accurately as tumor thickness. Symmetry of t
 a diagnostic feature of melanoma but does not significantly influence prognosis compared to Breslow thickness.
 Reference: Rooks textbook of dermatology 9th ed, page no. 143.19 and 143.20 Image Source:
 https://commons.wikimedia.org/wiki/File:Melanoma_Growth_over_14_Months.jpg
-@dams_new_robot
 
 ## Page 825
 Q14. A 52-year-old male has a slow-growing, scaly, reddish patch on his lower back
@@ -12176,7 +11762,6 @@ area. It does not follow the polymorphic progression seen in Mycosis fungoides. 
 usually presents as a pearly nodular lesion with a rolled border, not a polymorphic progression from macule to
 plaque to tumor. It is also less likely to present with widespread erythroderma.
 Reference: Rooks textbook of dermatology 9th edition-chapter 140, page no. 140.1
-@dams_new_robot
 
 ## Page 827
 Q15. A 25-year-old homosexual male presents with the following lesion on his legs
@@ -12211,7 +11796,6 @@ cytomegalovirus (CMV) CMV infections are often associated with the salivary glan
 throughout the body. The mode of transmission occurs through saliva, urine, blood and tears. It is the most
 common infection seen in solid organ transplants.
 Reference: Rooks textbook of dermatology, 9th edition, chapter 139 page no.139.1
-@dams_new_robot
 
 ## Page 830
 Bacterial Infections-Bacterial Infections
@@ -12242,7 +11826,6 @@ shiny, whitish-grey colonies with coral-red fluorescence would be observed in a 
 examination can be performed in the clinic, offering a more immediate diagnosis and treatment.
 Reference: Chapter 26: Bacterial infections. In: Rook’s Textbook of Dermatology. 9th ed. Blackwell; 2016. p.
 26.39-26.41
-@dams_new_robot
 
 ## Page 833
 Q2. The image shows a 2-year-old boy brought to the clinic with complaints of rashes
@@ -12297,7 +11880,6 @@ Used in fungal infections (Candida, dermatophytes) {{caption_text}} Von Kossa st
 calcium deposits. Ex. Calcinosis cutis in Scleroderma {{caption_text}}
 Reference: Chapter 26: Bacterial infections. In: Rook’s Textbook of Dermatology. 9th ed. Blackwell; 2016. p.
 26.13-26.16
-@dams_new_robot
 
 ## Page 838
 Q3. A 43-year-old man presents with a fever (100.4°F) and a skin lesion on the right
@@ -12346,7 +11928,6 @@ a purulent irregular ulcer is seen. {{caption_text}} Impetigo (Option D) is char
 rather than the sharply demarcated, raised erythematous lesions seen in erysipelas.
 Reference: 1. Rook’s Textbook of Dermatology, 9th Edition, Chapter 26, Page 26.17-26.21. 2. Spellman D. 2023.
 Cellulitis and skin abscess: Epidemiology, microbiology, clinical manifestations, and diagnosis. UpToDate
-@dams_new_robot
 
 ## Page 842
 Q4. A 30-year-old man presents with a painful, erythematous skin rash over his leg
@@ -12375,7 +11956,6 @@ water. It is associated with cellulitis only in neutropenic patients. {{caption_
 (Option D): It causes Clostridial myonecrosis, a severe, rapidly progressing infection characterized by sudden
 onset, bullous lesions, tense skin, and severe tenderness. Signs of significant systemic toxicity are also present.
 Reference: Chapter 26: Bacterial infections. In: Rook’s Textbook of Dermatology. 9th ed. Blackwell; 2016. p. 26.19
-@dams_new_robot
 
 ## Page 845
 Q5. A 27-year-old woman presents with complaints of severely itchy rashes all over
@@ -12417,7 +11997,6 @@ wet areas of the skin. Most commonly, the axillary, inguinal, and interdigital r
 {{caption_text}}
 Reference: Jackson J D. 2023. Infectious folliculitis. UpToDate Image 1:
 https://commons.wikipedia.org/wiki/File:Folliculitis-1.jpg https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584313/
-@dams_new_robot
 
 ## Page 848
 Q6. A 40-year-old male presents to his dermatologist with complaints of foul odor and
@@ -12441,10 +12020,7 @@ Reference: Chapter 26: Bacterial infections. In: Rook’s Textbook of Dermatolog
 26.42-26.43 Barankin B. 2023. Pitted keratolysis. UpToDate
 
 ## Page 849
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 850
 Q7. A young man presents with coarse axillary hair, foul-smelling sweat, and yellow,
@@ -12499,7 +12075,6 @@ pseudonits, are encircling concretions that envelop the hair shaft and slide eas
 persistent hair root sheaths and commonly associated with scalp disorders such as seborrheic dermatitis and
 psoriasis. {{caption_text}}
 Reference: Rook’s Textbook of Dermatology. 9th ed. p. 26.41-26.42, 34.16, 32.15, 89.50
-@dams_new_robot
 
 ## Page 854
 Q8. A 35-year-old woman presents with nail discoloration, as shown in the image. She
@@ -12541,7 +12116,6 @@ silver sulfadiazine cream. Burns: Extensive debridement and application of silve
 infections: IV antibiotics (ceftazidime, gentamicin, piperacillin, azlocillin, tobramycin, amikacin) based on
 sensitivity tests.
 Reference: Rook’s Textbook of Dermatology. 9th ed. Pg. 26.50 to 26.52
-@dams_new_robot
 
 ## Page 858
 Q9. A 3-year-old child presents with a 2-day history of fever, irritability, and
@@ -12573,7 +12147,6 @@ mucosal involvement, along with a more severe, widespread erythema. Epidermolysi
 a genetic condition that presents with skin fragility and blistering from minor trauma, but it does not usually
 present acutely with fever, irritability, and widespread erythema.
 Reference: Chapter 26: Bacterial infections. In: Rook’s Textbook of Dermatology. 9th ed. Page 119.21,22
-@dams_new_robot
 
 ## Page 860
 Bacterial Infections-Previous Year Questions
@@ -12620,10 +12193,7 @@ coral red.
 Reference: Chapter 26: Bacterial infections. In: Rook’s Textbook of Dermatology. 9th ed.
 
 ## Page 863
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 864
 Q2. A 45-year-old patient presents with a facial appearance that is marked by
@@ -12656,7 +12226,6 @@ facies." Option D - Bell's Palsy: Bell's palsy is a condition characterized by s
 muscles on one side of the face due to inflammation of the facial nerve. It can lead to drooping of the affected side
 of the face and difficulty in facial expressions, but it does not cause the specific skin changes described as "leonine
 facies."
-@dams_new_robot
 
 ## Page 865
 Q3. What is the treatment of choice for a patient with paronychia, as shown in the
@@ -12680,7 +12249,6 @@ not the primary cause of paronychia. Amikacin (Option C): Incorrect because it m
 bacteria , while paronychia is mostly due to Gram-positive organisms (Staph aureus, Streptococci) . Norfloxacin
 (Option D): Incorrect because it is a fluoroquinolone with poor Staph aureus coverage , making it ineffective.
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 26.50- 26.52, 32
-@dams_new_robot
 
 ## Page 867
 Q4. Which of the following organisms is most likely to be the cause of the leg lesion
@@ -12713,7 +12281,6 @@ populations), or epiglottitis.
 Reference: Chapter 26: Bacterial infections. In: Rook’s Textbook of Dermatology. 9th ed. Blackwell; 2016. p.
 26.17-26.21. Spellman D. 2023. Cellulitis and skin abscess: Epidemiology, microbiology, clinical manifestations,
 and diagnosis. UpToDate Image: https://commons.wikimedia.org/wiki/File:Erysipel3.jpg
-@dams_new_robot
 
 ## Page 869
 Fungal Infections-Fungal Infections
@@ -12764,7 +12331,6 @@ Trichophyton rubrum Epidermophyton floccosum Parts of the body affected Hair Bod
 Diseases Tinea capitis (scalp) Tinea corporis (ringworm) Tinea pedis (athlete's foot) Tinea cruris (jock itch) Tinea
 cruris (jock itch) Tinea pedis (athlete's foot)
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
-@dams_new_robot
 
 ## Page 872
 Q2. A 67-year-old actress, diagnosed with HIV 20 years ago, presents to your OPD
@@ -12806,7 +12372,6 @@ the patient's symptoms. {{caption_text}} Confluent Reticulate Papillomatosis (CR
 Gougerot-Carteaud syndrome, is a rare dermatosis characterised by brown, reticulated papules typically affecting
 the neck and upper trunk. Malassezia spp is known to be the organism implicated in CRP. {{caption_text}}
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
-@dams_new_robot
 
 ## Page 875
 Q3. On your annual visit to the local orphanage in farmland to celebrate your
@@ -12856,10 +12421,7 @@ growth is seen in trichophyton. {{caption_text}}
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
 
 ## Page 878
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 879
 Q4. During a health check-up in a tropical coastal region, a 30-year-old patient
@@ -12918,7 +12480,6 @@ brown or tan nodules, not macules, and they typically occur on the limbs rather 
 (Option D): Lichen planus typically presents with purplish, flat-topped papules and often involves the wrists,
 shins, or mucous membranes.
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Pages 32.14, 32.15
-@dams_new_robot
 
 ## Page 883
 Q5. A 27-year-old boy comes to your OPD complaining of an itchy rash over his
@@ -12955,7 +12516,6 @@ in boggy nodules and abscess formation. {{caption_text}} Tinea corporis (Option 
 affecting the trunk, limbs, or face, characterised by annular, erythematous lesions with central clearing and an
 active border. {{caption_text}}
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
-@dams_new_robot
 
 ## Page 887
 Q6. A 62-year-old man with a history of diabetes mellitus presents to the dermatology
@@ -12997,10 +12557,7 @@ commonly caused by improper footwear, trauma, ichthyosis, psoriasis and fungal i
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
 
 ## Page 890
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 891
 Q7. A student from a hostel dormitory visits you with complaints of narrow nodules
@@ -13024,7 +12581,6 @@ piedra, characterised by hard, dark nodules on the hair shafts. Trichosporon cut
 with skin infections and other superficial infections. Trichophyton violaceum (Option D): This dermatophyte
 fungus causes tinea infections of the skin and nails and may rarely affect the hair shaft.
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
-@dams_new_robot
 
 ## Page 893
 Q8. A 67-year-old lady with diabetes comes to your OPD complaining of itching under
@@ -13077,7 +12633,6 @@ erythematous, raised lesions with a fiery red appearance. It typically affects t
 furfur (Pityriasis versicolor) (Option D): Pityriasis versicolor, caused by Malassezia furfur, presents with hypo- or
 hyperpigmented patches on the skin, typically on the trunk , neck , and upper arms. {{caption_text}}
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
-@dams_new_robot
 
 ## Page 897
 Q9. A 35-year-old uncircumcised male patient with a T-cell deficiency presents to your
@@ -13123,7 +12678,6 @@ Terbinafine is primarily used to treat dermatophyte infections, such as tinea co
 ineffective against Candida species. Oral griseofulvin (Option D) – Ineffective against Candida infections as it
 primarily targets dermatophyte fungi by inhibiting microtubule function.
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
-@dams_new_robot
 
 ## Page 900
 Q10. A 40-year-old heroin and nicotine abuser with a 20-year history of untreated
@@ -13168,7 +12722,6 @@ corticosteroid therapy (Option D): Corticosteroids are contraindicated in oral c
 fungal infections by suppressing the immune response.
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32 Harrison’s Principles of Internal Medicine, 21st
 Edition, Chapter 216
-@dams_new_robot
 
 ## Page 904
 Q11. Which pattern is most likely to be observed in the hair perforation test result of
@@ -13194,7 +12747,6 @@ indentations. Parallel perforations on either side of the hair shaft (Option D) 
 ## Page 905
 dermatophyte infections
 Reference: Ananth Narayanan and Panniker Textbook of Microbiology, 10th Edition, Page 601
-@dams_new_robot
 
 ## Page 906
 Q12. At your community medicine posting, a farmer arrives complaining of multiple
@@ -13270,7 +12822,6 @@ and sclerotic bodies (muriform cells/medlar bodies). Spherules containing endosp
 characteristic of coccidioidomycosis , a systemic fungal infection. {{caption_text}} {{caption_text}}
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32 Essentials of Medical Microbiology, Apurba
 Sastry, 3rd edition, page 580-1
-@dams_new_robot
 
 ## Page 912
 Fungal Infections-Previous Year Questions
@@ -13303,7 +12854,6 @@ topically. Griseofulvin (Option C): Oral antifungal – Primarily used for derma
 infections. Caspofungin (Option D): Echinocandin antifungal – Used for systemic fungal infections like invasive
 candidiasis, not for onychomycosis.
 Reference: https://www.healthline.com/health/onychogryphosis
-@dams_new_robot
 
 ## Page 914
 Q2. A 35-year-old patient presents to the OPD with a history of prolonged use of
@@ -13336,7 +12886,6 @@ scaling between the toes and on the soles of the feet. The patient's presentatio
 the body and the modification of symptoms due to steroid use, which makes tinea incognito a more suitable
 diagnosis.
 Reference: .
-@dams_new_robot
 
 ## Page 915
 Q3. A 10-year-old boy, presented with a mild painful swelling over the scalp since 3
@@ -13363,7 +12912,6 @@ shampoo Furuncle (Option A): Incorrect because it is a bacterial infection (S. a
 Epidermoid cyst (Option B): Incorrect because cysts are non-inflammatory , firm, and do not drain pus. Folliculitis
 (Option D): Incorrect because it presents as multiple small pustules , not a boggy mass .
 Reference: Rook’s Dermatology, 9th Edition, Volume 1, Section 32
-@dams_new_robot
 
 ## Page 917
 Q4. Which type of alopecia is commonly associated with inflammatory alopecia in a
@@ -13428,7 +12976,6 @@ and Endothrix (Option B): Incorrect because Ectothrix is non-inflammatory , and 
 Endothrix (Option D): Incorrect because Endothrix infections are typically non-inflammatory , whereas Favus is a
 classic inflammatory type .
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC6984041/ https://pmc.ncbi.nlm.nih.gov/articles/PMC7362962/
-@dams_new_robot
 
 ## Page 920
 Blistering Disorders-Previous Year Questions
@@ -13463,7 +13010,6 @@ the basement membrane observed in this case.
 Reference: Rooks textbook of dermatology 9th ed, page no. 50.10-50.17, 50.7, 50.53, 3.33-3.34, 50.3 , 50.7-50.8
 Eponymous Dermatological Signs in Bullous Dermatoses - PMC (nih.gov) Pathogenesis, clinical manifestations,
 and diagnosis of pemphigus - UpToDate Dermatitis Herpetiformis - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 922
 Q2. A 45-year-old male comes with recurrent blisters and oral ulcers for 3 years. The
@@ -13514,7 +13060,6 @@ Characterized by linear IgA deposits at the basement membrane zone. Typically ca
 not intraepidermal, and oral ulcers are less common.
 Reference: Pathogenesis, clinical manifestations, and diagnosis of pemphigus - UpToDate Rooks textbook of
 dermatology, 9th ed, page no.50.1-50.4
-@dams_new_robot
 
 ## Page 924
 Parasitic Infection-Parasitic Infestations Of Skin
@@ -13542,7 +13087,6 @@ distribution is called the circle of Hebra. The face is typically spared, due to
 skin but pre pubecent children lack sebaceous glands and hence their faces can be affected Circle of Hebra
 demonstrating the typical location of scabies lesions:
 Reference: www.uptodate.com/contents/scabies-epidemiology-clinical-features-and-diagnosis
-@dams_new_robot
 
 ## Page 926
 Q2. A 10-year-old boy is diagnosed with scabies after presenting with severe itching
@@ -13565,7 +13109,6 @@ odour can make it unpleasant to use, But can be used in infants <2 months old. I
 atypical scabies, and those who cannot comply with or tolerate topical alternatives. Briefly, other drugs include-
 Crotamiton (not safe in children), Malathion, Benzyl Benzoate, and Lindane (not safe in children, pregnancy).
 Reference: www.cdc.gov/parasites/scabies/health_professionals/
-@dams_new_robot
 
 ## Page 927
 Q3. A 30-year-old female with lymphoma on chemotherapy presents with large,
@@ -13606,7 +13149,6 @@ mites. The lesions are typically pruritic, with firm nodules/ papules over the a
 Nodules in the axilla of a patient with nodular scabies
 Reference: www.cdc.gov/parasites/scabies/health_professionals/
 www.uptodate.com/contents/scabies-epidemiology-clinical-features-and-diagnosis
-@dams_new_robot
 
 ## Page 930
 Q4. A 6-month-old girl is brought by her parents for evaluation of a rash. On
@@ -13653,7 +13195,6 @@ Staphylococcus aureus (Option D) – Can cause impetigo and bullous skin infecti
 mites, or microscopic eggs in skin scrapings.
 Reference: https://www.aafp.org/pubs/afp/issues/2013/0415/p536.html? https://www.uptodate.com/contents/4038
 https://link.springer.com/article/10.1007/s00431-024-05535-1
-@dams_new_robot
 
 ## Page 933
 Q5. A 9-year-old girl presents with complaints of an itchy scalp for the last few days.
@@ -13718,7 +13259,6 @@ Treatment 1% permethrin 1% permethrin 1% permethrin Pediculus humanus Pubic lous
 (Option C) causes scabies, which classically presents with itchy papules over the webbed spaces of the fingers.
 The face and scalp are typically spared.
 Reference: https://www.uptodate.com/contents/pediculosis-capitis
-@dams_new_robot
 
 ## Page 937
 Q6. A 20-year-old female presents with an itchy lesion as shown below. She reports
@@ -13746,7 +13286,6 @@ ascariasis with larvae migrating through the bloodstream to the lungs and intest
 gastrointestinal and respiratory symptoms. Unlike hookworms, Ascaris larvae do not migrate within the skin and
 thus do not cause cutaneous larva migrans.
 Reference: https://www.uptodate.com/contents/hookworm-related-cutaneous-larva-migrans
-@dams_new_robot
 
 ## Page 939
 Q7. As shown in the figure, a 10-year-old boy presents with a painless swelling over his
@@ -13779,7 +13318,6 @@ sleep-wake cycle disturbance prominent.
 Reference:
 www.uptodate.com/contents/human-african-trypanosomiasis-epidemiology-clinical-manifestations-and-diagnosis
 www.uptodate.com/contents/chagas-disease-acute-and-congenital-trypanosoma-cruzi-infection
-@dams_new_robot
 
 ## Page 941
 Q8. A 30-year-old male soldier who had recently been deployed to Iraq presents with a
@@ -13816,7 +13354,6 @@ destruction of the nasal septum, mouth, and throat . Features include nasal cong
 disfigurement . {{caption_text}} Visceral Leishmaniasis (Kala-azar): Caused by Leishmania donovani (Option
 D). Presents with fever, weight loss, hepatosplenomegaly, and pancytopenia . No cutaneous lesions are typical.
 Reference: www.uptodate.com/contents/cutaneous-leishmaniasis-clinical-manifestations-and-diagnosis
-@dams_new_robot
 
 ## Page 944
 Q9. A 50-year-old female who recently migrated from Bihar presents for evaluation of
@@ -13846,7 +13383,6 @@ infection that may also present with multiple hypopigmented macules. However, it
 complaints, as seen in this patient.
 Reference: https://link.springer.com/chapter/10.1007/978-981-99-6999-9_6?
 https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(03)00517-6/abstract?
-@dams_new_robot
 
 ## Page 946
 Parasitic Infection-Previous Year Questions
@@ -13880,7 +13416,6 @@ Mountain spotted fever, and babesiosis . They do not burrow into the skin or cau
 (Option D): Fleas ( Pulex irritans ) cause pruritic papules , often in a clustered pattern ("breakfast, lunch, and
 dinner" sign) , but they do not form burrows in the skin.
 Reference: https://www.uptodate.com/contents/scabies-epidemiology-clinical-features-and-diagnosis
-@dams_new_robot
 
 ## Page 948
 Q2. The involvement of which of the following results in the given condition below?
@@ -13902,7 +13437,6 @@ the lymphatic system, leading to the characteristic swelling of body parts due t
 DVT (Deep Vein Thrombosis): DVT is a condition where a blood clot forms in a deep vein, usually in the legs.
 While DVT involves veins, it is unrelated to filariasis. DVT results from the formation of blood clots within veins,
 often due to factors like prolonged immobility, certain medical conditions, or genetic predisposition.
-@dams_new_robot
 
 ## Page 949
 Q3. Identify the disease shown in the image below
@@ -13941,7 +13475,6 @@ ulcerative skin lesions, while visceral leishmaniasis causes hepatosplenomegaly 
 lymphatic obstruction and massive swelling.
 Reference: https://www.sciencedirect.com/science/article/pii/S0001706X21000978#:~:tex Park’s Textbook of
 Preventive and Social Medicine 27th Edition Pg: 315-317
-@dams_new_robot
 
 ## Page 951
 Viral Infections-Viral Infections
@@ -13970,7 +13503,6 @@ types 3 and 10 . Anogenital warts are most commonly caused by HPV 6 and HPV 11 (
 Reference: Rook's Textbook of Dermatology 9th edition page no 25.43, 25.47, 25.48, 25.52 Bolognia Textbook of
 Dermatology 4th edition Page no1214 Andrews Diseases of the Skin: Clinical Dermatology 11th Edition Chapter 19,
 Page no 401
-@dams_new_robot
 
 ## Page 953
 Q2. A 40-year-old woman presents with painful and pruritic lesions 2 days after
@@ -14000,7 +13532,6 @@ symptoms of fever and malaise. {{caption_text}} Molluscum contagiosum (Option C)
 white umbilicated papules. {{caption_text}} Whitlow (Option D) presents with painful swelling of the fingertips
 and periungual area due to herpes infection by inoculation. {{caption_text}}
 Reference: Rooks textbook of dermatology 9th ed, page no. 25.17-25.19
-@dams_new_robot
 
 ## Page 956
 Q3. A 30-year-old male visited the outpatient department with persistent vesicular
@@ -14027,7 +13558,6 @@ requiring thymidine kinase activation, and thus ineffective in acyclovir-resista
 Primarily used for cytomegalovirus (CMV) infections; requires phosphorylation for activation, making it less
 effective against acyclovir-resistant herpes.
 Reference: Rooks textbook of dermatology 9th ed, page no.25.20
-@dams_new_robot
 
 ## Page 958
 Q4. A primigravida at 38 weeks gestation presents to the emergency department in
@@ -14059,7 +13589,6 @@ Genital herpes is most often caused by HSV-2, though HSV-1 can also be responsib
 acyclovir should be considered for her neonate (Option D) – Neonates exposed to HSV should receive IV
 acyclovir promptly to reduce the risk of severe complications.
 Reference: Rooks textbook of dermatology 9th ed, page no. 25.22-25.23
-@dams_new_robot
 
 ## Page 959
 Q5. A 10-year-old child develops round, firm, and painless bumps over the face. All of
@@ -14085,7 +13614,6 @@ cantharidin, trichloroacetic acid, diluted liquefied phenol, or surgical removal
 severe cases.
 Reference: Rook's Textbook of Dermatology - 9th Edition - Volume I Chapter 25, Page no 25.12. Bolognia Textbook
 of Dermatology 4th edition Page nI. 1440
-@dams_new_robot
 
 ## Page 961
 Q6. A 4-year-old child presents with sores in the mouth and a rash on the hands and
@@ -14118,7 +13646,6 @@ foot, and mouth disease with oral sores.
 Reference: Rook's Textbook of Dermatology 9th edition Page no 117.6 Bolognia Textbook of Dermatology 4th
 edition Page no1426 Essentials of Medical Microbiology, Apurba Sastry, 3rd edition, Page no 564 Ananthanarayan
 and Paniker’s Microbiology, 10th edition, Page no 497
-@dams_new_robot
 
 ## Page 964
 Q7. Identify the incorrect statement regarding Herpes zoster (Shingles).
@@ -14147,7 +13674,6 @@ within 72 hours of the onset of infection.
 Reference: Rook's Textbook of Dermatology 9th edition page nos, 4.13, 25.27-25.28 Harrison's Principles of
 Internal Medicine 21st EditionPage no 106 Bolognia Textbook of Dermatology 4th edition Page Previous Next no.
 1412
-@dams_new_robot
 
 ## Page 966
 Q8. An immunocompromised individual presents with a corrugated white lesion on
@@ -14184,7 +13710,6 @@ associated with Kaposi's sarcoma, not corrugated white oral lesions. Kaposi's sa
 purple lesions in the oral cavity or on the skin.
 Reference: Rook's textbook of Dermatology 9th Edition page no 33.31 Bolognia Textbook of Dermatology 4th
 edition Page no 1370
-@dams_new_robot
 
 ## Page 969
 Q9. Three days ago, a mother brought her 1-year-old infant to the emergency room
@@ -14229,7 +13754,6 @@ followed by a lace-like rash on the trunk, unlike roseola, which starts on the t
 and stocking neuropathy Rheumatoid arthritis like illness in adults {{caption_text}}
 Reference: Rook's Textbook of Dermatology 9th edition page nos 25.34-25.35 Bolognia Textbook of Dermatology
 4th edition Page no 1420
-@dams_new_robot
 
 ## Page 973
 Q10. A 26-year-old primigravida is living with her nephew, who has recently
@@ -14276,7 +13800,6 @@ negative antibody test. She is immune to chickenpox (Option D): A negative varic
 the patient does not have immunity to chickenpox.
 Reference: Rooks textbook of dermatology- 9th Edition page no 25.25 Bolognia Textbook of Dermatology 4th edition
 Page no 1408 https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6228a4.htm
-@dams_new_robot
 
 ## Page 975
 Q11. What is the causative organism of the condition shown below?
@@ -14325,7 +13848,6 @@ It presents as a painful, non-indurated ulcer with undermined edges and tender i
 shows a school of fish/railroad track appearance.
 Reference: Ananthanarayan and Paniker's microbiology,10 ed page no. 557 Essentials of Medical Microbiology,
 3rd edition, 3rd edition, page no. 804
-@dams_new_robot
 
 ## Page 978
 Viral Infections-Previous Year Questions
@@ -14344,7 +13866,6 @@ does not contribute to sensory innervation . External Jugular Vein (Option C) : 
 responsible for draining superficial areas of the head, but not involved in sensation. External Carotid Artery
 (Option D) : A major arterial supply to the face and scalp, but it does not play a role in sensory innervation .
 Reference: Neena Khanna, Textbook of Dermatology, 7th Edition, Page no: 780
-@dams_new_robot
 
 ## Page 979
 Q2. A female patient presents to the OPD with complaints of recurrent lesions on lips
@@ -14373,11 +13894,9 @@ Chronic eczema.
 
 ## Page 980
 Reference: Rooks textbook of dermatology 9th ed, page no. 25.17-25.19
-@dams_new_robot
 
 [Additional text recognized in page images]
 Reference: Rooks textbook of dermatology 9th ed, page no. 25.17-25.19
-@dams_new_robot
 
 ## Page 981
 Q3. A man presents with a rash on his flank, with Itching for the past 2 weeks. The
@@ -14402,7 +13921,6 @@ edematous, itchy, and evanescent lesions). They are small and multiple as shown 
 exanthem (Option B): Exanthems usually start in the trunk and spread to other parts Tinea manuum (Option D):
 Skin lesions caused by dermatophytes in the palms. It is a circular ring-shaped scaly lesion. {{caption_text}}
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK470259/
-@dams_new_robot
 
 ## Page 984
 Q4. A 3-year-old child is brought to the clinic with a generalized vesicular rash
@@ -14432,7 +13950,6 @@ Dermatomyositis: Dermatomyositis is a rare inflammatory disease that affects the
 presents with muscle weakness and a characteristic skin rash, but the rash pattern and symptoms are distinct from
 the generalized vesicular rash described in the scenario.
 Reference: .
-@dams_new_robot
 
 ## Page 986
 Q5. Which of the following does not exhibit the Koebner's phenomenon?
@@ -14451,7 +13968,6 @@ as a rash with itchy, scaly patches on the scalp, trunk, knees, and elbows. Psor
 long-term condition that has no cure. Option c. Lichen planus: Lichen planus is a condition of the skin, hair, nails,
 mouth, and genitals. On the skin, lichen planus often appears as purple, itchy, flat bumps that develop over several
 weeks.
-@dams_new_robot
 
 ## Page 987
 Miscellaneous-Previous Year Questions
@@ -14474,7 +13990,6 @@ areas like the airway or eyes). Immediate Biopsy due to Malignancy Risk (Option 
 hemangiomas are benign and diagnosed clinically. Cryotherapy (Option D) : Not an appropriate treatment for
 hemangiomas, as they typically regress without intervention.
 Reference: Neena Khanna, Textbook of Dermatology, 7th Edition, Page no: 290
-@dams_new_robot
 
 ## Page 989
 Q2. A patient presents with a nodulo-ulcerative lesion on the lower lip, as shown in the
@@ -14487,7 +14002,6 @@ Correct Answer: D. Excisional biopsy
 Explanation: Correct Option D - Excisional biopsy: For a suspicious lesion on the lip, which may be
 pre-cancerous, an excisional biopsy is the most appropriate method, allowing for complete removal and
 histopathological examination. Incorrect Options: Options A, B, and C are insufficient.
-@dams_new_robot
 
 ## Page 990
 Q3. What nutritional deficiency is commonly associated with a chronic alcoholic
@@ -14516,7 +14030,6 @@ Deficiency (Option D): Leads to scurvy , characterized by bleeding gums, petechi
 corkscrew hairs, but not the photosensitive rash seen in pellagra.
 Reference: Harper’s Illustrated Biochemistry, 32nd Edition, Pg.542,543 Textbook of Biochemistry- Vasudevan, 7th
 Edition, Pg. 481,482
-@dams_new_robot
 
 ## Page 992
 Q4. Which of the following deficiencies causes follicular hyperkeratosis?
@@ -14548,7 +14061,6 @@ hemolytic anemia) but does not affect keratinization. Vitamin B6 Deficiency (Opt
 glossitis, irritability, and neuropathy, but not follicular hyperkeratosis.
 Reference: Harper Textbook of Biochemistry, 32nd edition, pg: 538 Lippincott’s Illustrated Reviews biochemistry,
 7th edition, pgs: 1112, 1113
-@dams_new_robot
 
 ## Page 993
 Q5. What is the most probable diagnosis of the given image?
@@ -14589,7 +14101,6 @@ Eosinophils are seen in Wright-stained smears Unknown cause. {{caption_text}} Pu
 It is an idiopathic pustular eruption that heals with brown pigmented macules. It is more common in black
 neonates.
 Reference: Nelson textbook of pediatrics, 21st Edition, Page 3453-55.
-@dams_new_robot
 
 ## Page 998
 Q6. The condition shown in the image below is seen in which vitamin deficiency?
@@ -14615,7 +14126,6 @@ neuropathy, and glossitis , but not pellagra. Riboflavin (Vitamin B2) Deficiency
 cheilitis, glossitis.
 Reference: Harper’s Illustrated Biochemistry, 32nd Edition, Pg.542,543 Textbook of Biochemistry- Vasudevan, 7th
 Edition, Pg. 481,482
-@dams_new_robot
 
 ## Page 1000
 Q7. The given condition is caused by which drug ?
@@ -14653,7 +14163,6 @@ effect commonly associated with Mitomycin C use. Doxorubicin (Option D) : Doxoru
 chemotherapy drug used to treat various types of cancer. While it can cause skin-related side effects, flagellate
 dermatitis is not a well-known or commonly reported side effect of Doxorubicin use.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC4668964/
-@dams_new_robot
 
 ## Page 1002
 Q8. A patient presents with the given rash after he had taken NSAIDs for his knee
@@ -14682,7 +14191,6 @@ to the skin, but it wouldn't consistently reappear in the same location with eac
 Drug-induced hypermelanosis (Option D): This is a general term for increased melanin production due to drugs,
 but it doesn't fit the specific pattern of a solitary lesion recurring at the same site with each drug exposure.
 Reference: Rook’s Textbook of Dermatology 9 th edition - page 88.28, UpToDate.
-@dams_new_robot
 
 ## Page 1004
 Q9. What is the name of the clinical sign shown in the picture below?
@@ -14707,11 +14215,9 @@ develop. Option D: Auspitz Sign (Option D): Seen in psoriasis, where removal of 
 ## Page 1005
 due to exposure of dermal papillary capillaries.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK531496/
-@dams_new_robot
 
 [Additional text recognized in page images]
 due to exposure of dermal papillary capillaries.
-@dams_new_robot
 
 ## Page 1006
 Q10. A farmer presented to the outpatient department with a swelling over his palm
@@ -14738,7 +14244,6 @@ Dermoid cysts result from an abnormal alteration in fetal development. They occu
 sequestration and inclusion of the surface ectoderm along the lines of skin fusion during embryologic
 development.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK560573/
-@dams_new_robot
 
 ## Page 1008
 Q11. The girl seen in the image has had a history of severe sunburns after just a few
@@ -14769,7 +14274,6 @@ sensitivity. Systemic Lupus Erythematosus (SLE) (Option D): SLE can cause photos
 a malar rash, systemic symptoms (fatigue, arthritis, renal involvement), and autoantibodies. XP causes DNA repair
 defects, not an autoimmune reaction.
 Reference: Rook’s Textbook of Dermatology - page 78.1, 79.3
-@dams_new_robot
 
 ## Page 1010
 Q12. The shown instrument is:
@@ -14792,5 +14296,4 @@ blade for controlled cutting, unlike a simple razor. Double cutting razor (Optio
 knife has a single cutting edge . Finochietto knife (Option D): Incorrect because Finochietto is a rib spreader , not a
 skin grafting knife.
 Reference: SRB’s Surgical Operations: Text and Atlas, Ed 1, Pg. 86, 115, 116
-@dams_new_robot
 

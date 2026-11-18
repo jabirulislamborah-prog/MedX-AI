@@ -28,12 +28,26 @@ const held = catalog.body.notes.filter(note => note.held && !note.releasedReason
 const released = catalog.body.notes.filter(note => note.held && note.releasedReason)
 const serving = catalog.body.notes.filter(note => !held.includes(note))
 
-test('the catalog lists 38 sources, 33 of which serve', () => {
+test('the catalog lists 38 sources, 32 of which serve', () => {
   assert.equal(catalog.status, 200)
   assert.equal(catalog.body.notes.length, 38)
-  assert.equal(held.length, 5, `held: ${held.map(note => note.subject).join(', ')}`)
+  assert.equal(held.length, 6, `held: ${held.map(note => note.subject).join(', ')}`)
   assert.equal(released.length, 1, `released: ${released.map(note => note.subject).join(', ')}`)
-  assert.equal(serving.length, 33)
+  assert.equal(serving.length, 32)
+})
+
+// The rule is the contract, not the current list: a source is held exactly
+// when more than 2% of its pages carry no readable text. Data changes move the
+// list; this test holds the rule steady.
+test('a source is held exactly when more than 2% of its pages could not be read', () => {
+  for (const note of catalog.body.notes) {
+    const expected = note.unresolved / note.pages > 0.02
+    assert.equal(
+      note.held,
+      expected,
+      `${note.subject}: ${note.unresolved} of ${note.pages} pages unreadable must ${expected ? '' : 'not '}be held`,
+    )
+  }
 })
 
 test('every source the catalog calls serving returns its first page', async () => {
@@ -48,7 +62,7 @@ test('every source the catalog calls serving returns its first page', async () =
 })
 
 test('every held source refuses with its unreadable count and the 2% threshold', async () => {
-  assert.equal(held.length, 5)
+  assert.equal(held.length, 6)
   for (const note of held) {
     const { status, body } = await get(notesUrl(note.subject))
     assert.equal(status, 403, `${note.subject} must stay held`)

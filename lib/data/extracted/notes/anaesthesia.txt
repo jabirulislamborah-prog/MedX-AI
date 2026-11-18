@@ -76,7 +76,6 @@ to the cortex. Uses : Acute pain management (e.g., procedural anesthesia, periop
 treating chronic pain. Complications : Nerve injury, infection at catheter site, bleeding, local anesthetic systemic
 toxicity (LAST).
 Reference: Spinal anesthesia . Epidural Anesthesia Local anesthesia
-@dams_new_robot
 
 ## Page 4
 Q2. A 65-year-old male patient with a history of severe aortic stenosis is scheduled for
@@ -99,7 +98,6 @@ Dizziness Urinary retention Nausea and vomiting Chills Sore throat. Mallampati c
 Mallampati class III and IV indicate a difficult airway during intubation, and thus a relative contraindication of
 general anesthesia
 Reference: Nerve block General anesthesia
-@dams_new_robot
 
 ## Page 5
 Q3. Which of the following is true regarding the history and development of
@@ -124,7 +122,6 @@ identified specific targets like chloride channels and neurotransmitter receptor
 impact on functional brain connectivity and consciousness
 Reference: https://pubmed.ncbi.nlm.nih.gov/22583009/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9312459/
 https://www.sciencedirect.com/topics/medicine-and-dentistry/history-of-anesthesia
-@dams_new_robot
 
 ## Page 6
 Q4. A 45 year old man with a history of obesity and obstructive sleep apnea presents
@@ -146,7 +143,6 @@ visible (easy laryngoscopy with difficult airway management)
 
 ## Page 7
 Reference: Miller’s Anaesthesia, 9th Edition, Page 925, 1379, 1396
-@dams_new_robot
 
 ## Page 8
 Q5. A 45 year old male presents for a preoperative evaluation before a scheduled
@@ -167,7 +163,7 @@ Class III (Option C) Only soft palate and base of uvula visible Class IV Only ha
 Reference: Miller’s Anaesthesia, 9th Edition, Page 925, 1379, 1396
 
 ## Page 9
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 10
 Q6. Which interincisor distance in centimeters is considered an indicator of potential
@@ -189,7 +185,7 @@ management, where intubation may be required.
 Reference: Interincisior distance Miller's Anesthesia, 9th Edition, Page 1379
 
 ## Page 11
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 12
 Q7. What position should the patient's head be in to measure the sternomental
@@ -216,7 +212,6 @@ This measurement helps in predicting airway management challenges, particularly 
 ## Page 13
 movement or short necks.
 Reference: Sternomental and thyromental distance Miller's Anesthesia, 9th Edition, Page 1379.
-@dams_new_robot
 
 ## Page 14
 Q8. A 2 year old child is scheduled for an elective surgery requiring general
@@ -247,7 +242,6 @@ Clinical Importance of Fasting: Aspiration Prevention: Fasting reduces the risk 
 where stomach contents may enter the lungs, leading to serious complications. Safe Induction of Anesthesia :
 Ensuring an empty stomach allows for safer airway management and anesthesia administration.
 Reference: Miller's Anesthesia, 9th Edition, Page 1381
-@dams_new_robot
 
 ## Page 15
 Q9. Which of the following conditions is least likely to be associated with an increased
@@ -274,7 +268,6 @@ Gastroparesis can lead to increased risk of reflux due to prolonged retention of
 Population Age-Related Changes: Result in decreased swallowing efficiency and increased susceptibility to
 aspiration.
 Reference: Miller’s Anesthesia, 9th Edition, Page 1381
-@dams_new_robot
 
 ## Page 16
 Q10. Which of the following medications is NOT typically discontinued prior to
@@ -297,7 +290,6 @@ combination insulin (e.g., 70/30 preparations). Hypertensive Medications: Medica
 ACE Inhibitors (Enalapril) Stop 24 hours before surgery Angiotensin II Receptor Blockers (ARBs) (Telmisartan)
 Stop 24 hours before surgery Calcium Channel Blockers (Amlodipine) Continue (Option D)
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520037/ Miller’s Anesthesia, 9th Edition, Page 929
-@dams_new_robot
 
 ## Page 17
 Q11. A 68 year old male with atrial fibrillation, on chronic warfarin therapy for stroke
@@ -323,7 +315,6 @@ C) : Longer than needed in most cases; not routinely necessary. 10 days (Option 
 unnecessarily increase thrombotic risk.
 Reference: Barash Clinical Anesthesia, 9th Edition, PDF reader, Pages 1794-1795 Miller’s Anesthesia, 9th Edition,
 Page 936 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2464262/
-@dams_new_robot
 
 ## Page 18
 Q12. Which of the following drugs can be continued perioperatively?
@@ -340,7 +331,6 @@ least 2 weeks before surgery Note: Ayurvedic medicine: Stop 2 weeks prior to sur
 continue except Lithium: Stop 48 hrs before surgery MAO Inhibitors/ TCA: Stop 3 Weeks Prior To Surgery
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th Edition, Pages 1113, 999, 1167, 1153, and 1418
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2464262/
-@dams_new_robot
 
 ## Page 19
 Q13. A 30 year old primigravida is scheduled for elective cholecystectomy. What ASA
@@ -370,7 +360,6 @@ removed for donor E If the procedure is an emergency, the physical status is fol
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th Edition, PDF Pages 547-548
 https://www.asahq.org/standards-and-practice-parameters/statement-on-asa-physical-status-classification-system
 https://www.ncbi.nlm.nih.gov/books/NBK549785/
-@dams_new_robot
 
 ## Page 20
 Q14. A 30 year old female patient is undergoing routine laparoscopic appendectomy
@@ -387,7 +376,6 @@ Grade 1 view Cormack-Lehane grading system for laryngoscopic view: Grade 1: Enti
 (best view) Grade 2: Posterior portion of laryngeal aperture visible Grade 3: Only the epiglottis visible Grade 4:
 No structures visible (the most difficult view)
 Reference: Miller’s Anesthesia, 9th Edition, Pages 1396-1397
-@dams_new_robot
 
 ## Page 21
 Pre-Anaesthetic Evaluation-Previous Year Questions
@@ -408,7 +396,6 @@ patient whose organs are being removed for donor E If the procedure is an emerge
 followed by “E” (e.g., “2E”) Other incorrect options: Moderate disease (Option C): Is not a part of the ASA
 classification.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology 7th edition, PDF pages 547-548
-@dams_new_robot
 
 ## Page 22
 Q2. Preoperative assessment of oral cavity for endotracheal intubation in an adult is
@@ -429,7 +416,6 @@ C): The American Society of Anesthesiologists (ASA) grading assesses a patient�
 perioperative risk, not specifically for airway assessment. AHA grading (option D): This grading does not exist for
 airway or oral cavity assessment and is irrelevant in this context.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC8022073/
-@dams_new_robot
 
 ## Page 23
 Q3. Which investigation yields the most precise prognostic information for predicting
@@ -457,7 +443,6 @@ D): While this is the gold standard for diagnosing coronary artery disease, it i
 solely for perioperative risk assessment unless clinically indicated, such as in symptomatic or high-risk patients.
 Reference: Miller’s Anesthesia, 9th Edition, Page 1965 Miller’s Anesthesia, 8th Edition, Page 1095 Morgan and
 Mikhail’s Clinical Anaesthesia, 5th Edition, Page 530 https://pubmed.ncbi.nlm.nih.gov/10807472/
-@dams_new_robot
 
 ## Page 24
 Q4. What is the purpose of using glycopyrrolate as a pre-anesthetic agent?
@@ -477,7 +462,6 @@ are examples of sedatives. Skeletal muscle relaxant (Option C): Glycopyrrolate i
 relaxant. Rocuronium and succinylcholine are examples of skeletal muscle relaxants. Anxiolytic (Option D):
 Glycopyrrolate is not used as an anxiolytic. Benzodiazepines are used as anxiolytics.
 Reference: Miller's Anaesthesia, 7 th Edition
-@dams_new_robot
 
 ## Page 25
 Q5. How long should elective surgery be deferred for a patient who had a cough and
@@ -509,7 +493,6 @@ diagnosis is generally associated with higher risks of postoperative complicatio
 is recommended to mitigate these risks.
 Reference: https://www.asahq.org/about-asa/newsroom/news-releases/2023/06/asa-and-apsf-release-updated-reco
 mmendations-for-elective-surgery-after-covid-19-infection ?
-@dams_new_robot
 
 ## Page 26
 Q6. Preoperative assessment of oral cavity for endotracheal intubation in an adult is
@@ -530,7 +513,6 @@ of Anesthesiologists (ASA) grading assesses a patient’s physical status to est
 specifically for airway assessment. AHA grading (option D): This grading does not exist for airway or oral cavity
 assessment and is irrelevant in this context.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC8022073/
-@dams_new_robot
 
 ## Page 27
 Q7. When assessing a patient before anesthesia, the oral cavity should be examined.
@@ -548,7 +530,6 @@ I Faucial pillars, uvula, and soft palate are visualized. (Option D ruled out) C
 visualized. Tip of uvula is not visualized. (Option B ruled out) Class III Only Soft palate and base of the uvula are
 visible. Predict difficult intubation Class IV Only hard palate is visible. (Option ruled A out) {{caption_text}}
 Reference: Miller Anaesthesia. 9th edition. Pg. 1379 Mallampati Score - StatPearls - NCBI Bookshelf
-@dams_new_robot
 
 ## Page 29
 Q8. In a 45-year-old patient undergoing a preoperative assessment for a surgical
@@ -572,7 +553,6 @@ is visualized. (Option D) Class 0: Any part of the epiglottis is visible (easy l
 ## Page 30
 management)
 Reference: Miller’s Anaesthesia 9th Edition pages: 925, 1379, 1396
-@dams_new_robot
 
 ## Page 31
 Q9. Which of the following is the drug of choice for preoperative antibiotic
@@ -600,7 +580,6 @@ commonly used in cardiac surgery prophylaxis because it's less effective than ot
 surgical infections. Azithromycin (Option C): It isn't commonly used in cardiac surgery prophylaxis because it's
 ineffective against all bacteria that can cause surgical infections.
 Reference: https://www.choc.org/userfiles/AntibioticProphylaxisForSurgeryGuideline.pdf
-@dams_new_robot
 
 ## Page 32
 Q10. Which of the following corresponds to ASA grade III?
@@ -619,7 +598,6 @@ expected to survive without the operation 6 Brain-dead patient whose organs are 
 procedure is an emergency, the physical status is followed by “E” (e.g., “2E”)
 Reference: Morgan and Mikhail’s Clinical Anesthesiology 7th edition, PDF pages 547-548
 https://www.asahq.org/standards-and-practice-parameters/statement-on-asa-physical-status-classification-system
-@dams_new_robot
 
 ## Page 33
 Q11. A patient scheduled for elective hip surgery is currently taking aspirin, enalapril,
@@ -650,7 +628,6 @@ Increasing aspirin dosage for additional analgesic benefit (Option D) has no sup
 benefit and would unnecessarily increase bleeding risk.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th Edition, Page 1113, 999, 1167, 1153, and 1418
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2464262/
-@dams_new_robot
 
 ## Page 34
 Q12. What is the appropriate preoperative fasting recommendation?
@@ -668,7 +645,6 @@ Four hours of preoperative fasting is recommended for breast milk. Option D: 4 h
 recommended 6 hours for solid foods in preoperative fasting before anesthesia. It should be kept in mind that
 cereal and baby food are solid foods.
 Reference: Morgan and Mikhail's anaesthesiology, 5th edition
-@dams_new_robot
 
 ## Page 35
 Q13. In a 45-year-old patient undergoing a preoperative assessment for a surgical
@@ -686,7 +662,6 @@ airway visualization and ease of intubation. Incorrect Options: Option B- Grade 
 and tonsil pillars are visible. The tip of the uvula is not visible. Option C- Grade III: Hard palate, soft palate, base
 of the uvula are visible. Option D- Grade IV: Only hard palate is visible.
 Reference: .
-@dams_new_robot
 
 ## Page 36
 Q14. What is the purpose of using glycopyrrolate as a pre-anesthetic agent?
@@ -707,7 +682,6 @@ Glycopyrrolate is not used as a skeletal muscle relaxant. It primarily affects t
 intended for muscle relaxation during anesthesia. Option D: Anxiolytic Glycopyrrolate is not used as an anxiolytic.
 Its main role is in reducing secretions rather than alleviating anxiety or promoting sedation
 Reference: Miller, 7 th edition
-@dams_new_robot
 
 ## Page 37
 Q15. Identify the Mallampati class of this patient
@@ -722,7 +696,6 @@ Hence, option A is the correct answer for the question given. Option B: In class
 is a complete visualization of the soft palate and uvula. Option C: In class IV The soft palate is not seen when we
 look at it. Option D: In class III There is a visualization of only the base of the uvula.
 Reference: Miller, 7 th edition
-@dams_new_robot
 
 ## Page 38
 Q16. Preoperative assessment of oral cavity for endotracheal intubation in an adult is
@@ -741,7 +714,6 @@ Option C:ASA grading The ASA grading system assesses a patient's physical status
 specifically evaluate the oral cavity for intubation. Option D:AHA grading There is no commonly known
 anesthesia grading system called AHA grading.
 Reference: Miller, 7 th edition
-@dams_new_robot
 
 ## Page 39
 Q17. What is the most effective approach for verifying the accuracy of intubation
@@ -759,7 +731,6 @@ capnography. Option C - Ultrasonography: Ultrasonography can be used to visualiz
 but it is not typically used to confirm tube placement during laryngoscopy. Option D - Chest movement: Chest
 movement alone is not a reliable indicator of correct intubation and may not provide definitive confirmation.
 Reference: Miller, 7 th edition
-@dams_new_robot
 
 ## Page 40
 Q18. In adults, at which level does the spinal cord terminate?
@@ -778,7 +749,6 @@ cord extends down to approximately the level of T12, and the conus medullaris is
 rather than the thoracic region. Option D - L2-L3: Similar to option a), this level is commonly associated with the
 termination of the dural sac, not the spinal cord itself.
 Reference: Miller, 7 th edition
-@dams_new_robot
 
 ## Page 41
 Q19. What is the recommended position for inserting a Ryle's tube?
@@ -796,7 +766,6 @@ Supine with neck extended: Neck extension can cause discomfort and hinder Ryle's
 the nasal passage, making tube passage more difficult. Option D - Sitting with neck extended: This position may
 cause discomfort and can increase the risk of the tube going into the respiratory tract instead of the stomach.
 Reference: Miller, 7 th edition
-@dams_new_robot
 
 ## Page 42
 Local Anaesthetics-Local Anaesthetics
@@ -812,7 +781,6 @@ Aminoester causes more allergies in comparison to aminoamides since they are der
 acid (allergenic) Chloroprocaine Metabolized by plasma esterases Tetracaine Metabolized by plasma esterases
 Cocaine Metabolized predominantly by hepatic carboxylesterase
 Reference: Miller’s Anesthesia, 9th Edition, Pages 865, 875, 886
-@dams_new_robot
 
 ## Page 43
 Q2. Patient who is a known case of alcoholic liver disease is being planned for a dental
@@ -834,7 +802,6 @@ liver) Enzymatic degradation in Liver Exception: Articaine (undergoes metabolism
 Metabolism rate Rapidly metabolized: Chloroprocaine Rapidly metabolized rate: Lignocaine > Mepivacaine >
 Bupivacaine Allergic potential Maximum with Prilocaine and Benzocaine -
 Reference: Miller’s Anaesthesia, 9th Edition, Pages 875, 883.
-@dams_new_robot
 
 ## Page 44
 Q3. What is the mechanism of action of the given drug?
@@ -858,7 +825,6 @@ Duration Lidocaine Prilocaine Long Duration Bupivacaine Ropivacaine Shortest act
 acting - Dibucaine Fastest onset - Chloroprocaine (low potency so high concentration used) > Lignocaine (pka is
 near physiological pH)
 Reference: Miller’s Anaesthesia, 9th Edition, Page 875,883
-@dams_new_robot
 
 ## Page 46
 Q4. All among the following are true about adding Adrenaline with Lignocaine
@@ -883,7 +849,6 @@ Chloroprocaine Action: synergistic analgesia Side effects: Respiratory depressio
 administration) Commonly used: Clonidine Steroids Effect: prolongs the duration of action Commonly used:
 Dexamethasone
 Reference: Barash Clinical Anesthesia, 9th Edition, Pages 1690-1694.
-@dams_new_robot
 
 ## Page 47
 Q5. Patient following an RTA presented with multiple lacerations over the forearm
@@ -918,7 +883,6 @@ mL/kg/min-0.5ml/kg/min for 15-20 mins Maximum initial dose: 12 ml/kg Administrat
 seizure control, benzodiazepines such as Lorazepam is preferred. Cardiopulmonary resuscitation: if necessary,
 monitor the patient at least for initial 2-6 hours following resuscitation.
 Reference: Barash Clinical Anesthesia, 9th Edition, Pages 1706-1721
-@dams_new_robot
 
 ## Page 48
 Q6. Anesthetist decides to administer Lignocaine with adrenaline for epidural
@@ -936,7 +900,6 @@ epidurally is 1-2% and the concentration ratio with Adrenaline for Lignocaine/Bu
 2.5% Aerosol/suppository: 10% Spinal 5% Concentration of adrenaline (epinephrine): Anaphylactic shock 1:1000
 IM 0.5 mg IM or SC Cardiac arrest 1:10,000 IV 1mg IV Local anesthetic 1:200,000 (Option B)
 Reference: Miller’s Anaesthesia, 9th Edition, Pages 878-882
-@dams_new_robot
 
 ## Page 49
 Q7. Cocaine exerts its local anesthetic action by blocking which ion channel?
@@ -965,7 +928,6 @@ euphoria or have any potential for addiction. Side Effects: Generally well-toler
 allergic reactions due to its ester structure. Minimal systemic effects. Contraindications : Contraindicated in
 patients allergic to ester-type local anesthetics.
 Reference: Cocaine Chloroprocaine
-@dams_new_robot
 
 ## Page 50
 Q8. What is the major concern associated with bupivacaine toxicity?
@@ -995,7 +957,6 @@ lightheadedness, especially with accidental intravascular injection. Toxicity Di
 vascular uptake of the drug is the most common reason for bupivacaine toxicity, which has an upper limit of 2.5 to
 3.5 mg/kg upper limit of dosing. Treatment for toxicity: 20% intralipid solution.
 Reference: Bupivacaine
-@dams_new_robot
 
 ## Page 51
 Q9. What is the primary function of pseudocholinesterase?
@@ -1022,7 +983,6 @@ function is carried out by acetylcholinesterase. Converts succinylcholine into i
 Pseudocholinesterase breaks down succinylcholine, rather than activating it. Metabolizes amide local anesthetics
 (Option D): Amide local anesthetics (like lidocaine) are metabolized by the liver, not by pseudocholinesterase.
 Reference: Pseudocholinesterases Dibucaine number test
-@dams_new_robot
 
 ## Page 52
 Q10. In comparison to the retrobulbar block, which statement is true regarding the
@@ -1041,7 +1001,6 @@ Onset of Action Rapid onset Slower onset than retrobulbar Risk of Complications 
 complications with increased risk of optic nerve injury. Lower risk of serious complications ( Option B & D )
 Patient Position Supine with head turned Supine or sitting position
 Reference: Ocular anesthesia
-@dams_new_robot
 
 ## Page 53
 Q11. What are the two active ingredients in EMLA cream?
@@ -1062,7 +1021,6 @@ and children over 3 months old Contraindications Should not be applied to broken
 Caution in patients with a history of hypersensitivity to local anesthetics. Side Effects Common side effects may
 include skin irritation, redness, or erythema at the application site.
 Reference: EMLA cream EMLA cream
-@dams_new_robot
 
 ## Page 54
 Q12. A 50 year old female patient is undergoing a minor surgical procedure on her left
@@ -1097,7 +1055,6 @@ to cooperate. Lipid Emulsion Therapy Used as a treatment for Local anesthesia sy
 sequestering the local anesthetic from circulation and mitigating toxic effects. Administer a 20% lipid emulsion
 intravenously if toxicity occurs.
 Reference: IVRA
-@dams_new_robot
 
 ## Page 56
 Q13. Which of the following is the correct order of susceptibility of nerve fibers to
@@ -1116,7 +1073,6 @@ Susceptibility of nerve fibres to Hypoxia : B > A > C Controversial: Nerve fibre
 Katzung Pharmacology 16th edition page no. 728- B=C>A delta>A gamma>A beta>A alpha As per Ganongs
 Physiology 26th edition page no. 93- C>B>A
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC7808030
-@dams_new_robot
 
 ## Page 57
 Local Anaesthetics-Previous Year Questions
@@ -1131,7 +1087,6 @@ composed of 2.5% lidocaine and 2.5% prilocaine. It can lead to methemoglobinemia
 - EMLA contains ropivacaine and lidocaine: EMLA contains lidocaine and prilocaine, not ropivacaine. Option C -
 EMLA contains 5% lignocaine: EMLA contains lidocaine (2.5%) and prilocaine (2.5%). Option D - EMLA acts
 within 15 mins: EMLA typically takes about 1.5 to 2 hours to achieve full effect, not just 15 minutes.
-@dams_new_robot
 
 ## Page 58
 Q2. Which of the following topical local anesthetics is commonly used in cataract
@@ -1148,7 +1103,6 @@ the brief nature of cataract procedures. Incorrect Options: Bupivacaine (Option 
 commonly used for spinal, epidural, and peripheral nerve blocks. Halothane and Nitrous (Oxide Option C and D)
 are inhalational anesthetic agents used for general anesthesia, not topical local anesthesia.
 Reference: https://pubmed.ncbi.nlm.nih.gov/31983237/
-@dams_new_robot
 
 ## Page 59
 Q3. Which of the following is the mechanism of action of Local anesthetics?
@@ -1168,7 +1122,6 @@ and maintaining membrane potential, but local anesthetics do not block chloride 
 anesthetics do not directly stimulate these channels. Their primary effect is on sodium channels to block nerve
 conduction.
 Reference: Miller’s Anaesthesia, 9th Edition, Pages 875,883.
-@dams_new_robot
 
 ## Page 60
 Q4. Which neuromuscular blocking agent undergoes Hofmann elimination?
@@ -1183,7 +1136,6 @@ primarily eliminated by the liver, and it undergoes renal excretion. It doesn't 
 Option B - Rocuronium: Similar to Pancuronium, Rocuronium is mainly metabolized by the liver and excreted
 through the kidneys. It doesn't undergo Hofmann elimination. Option C - Vecuronium: Vecuronium is also
 metabolized by the liver and excreted renally. It doesn't undergo Hofmann elimination.
-@dams_new_robot
 
 ## Page 61
 Q5. Which of the following local anesthetics causes hypertension?
@@ -1201,7 +1153,6 @@ epinephrine. Bupivacaine (Option C) : Known for its cardiotoxicity at higher dos
 hypertension. Prilocaine (Option D) : Generally safe for local use, with minimal systemic effects on blood
 pressure.
 Reference: Miller’s Anaesthesia, Edition 9, Pg 269, 271, 272, 273
-@dams_new_robot
 
 ## Page 62
 Q6. What is the nerve blocked in the following local anaesthesia technique?
@@ -1243,7 +1194,6 @@ blocks carry a higher risk of hemorrhage. Facial nerve may be unintentionally bl
 blocks.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg no. 2047
 https://www.downeastem.org/nerve-blocks-of-the-face-and-mouth
-@dams_new_robot
 
 ## Page 66
 Q7. What is the mechanism of action of local anesthetics?
@@ -1266,7 +1216,6 @@ Lidocaine Prilocaine Long Duration Bupivacaine Ropivacaine Shortest acting- Proc
 Dibucaine Fastest onset- Chloroprocaine (low potency so high concentration used) > Lignocaine (pka is near
 physiological pH)
 Reference: Miller’s Anaesthesia 9th Edition pages 875,883.
-@dams_new_robot
 
 ## Page 67
 Q8. During resuscitation, a patient received a 20% intralipid injection. What could
@@ -1301,7 +1250,6 @@ wound care, and monitoring for arrhythmias, not lipid emulsion therapy. Pulseles
 This condition involves a non-perfusing rhythm and requires immediate resuscitation efforts, including CPR and
 addressing the underlying cause.
 Reference: Barash Clinical Anesthesia 9th edition pages 1706-1721
-@dams_new_robot
 
 ## Page 68
 Q9. A young male patient was given a regional block with 0.25% bupivacaine for a
@@ -1325,7 +1273,6 @@ correct acidosis, it is not specific for treating bupivacaine toxicity. CPR with
 is an inotropic agent used for cardiogenic shock but is not effective in reversing LAST. CPR with calcium (Option
 D) : Calcium is helpful in certain cardiac arrhythmias but does not address the underlying cause of LAST.
 Reference: Miller’s Anaesthesia, Edition 8, Pg 1047, 1048
-@dams_new_robot
 
 ## Page 69
 Q10. Which is the anesthesia of choice in a daycare dental surgery?
@@ -1348,7 +1295,6 @@ surgeries. It is not commonly used for dental procedures, which are localized to
 extremity surgeries) and is not necessary for dental procedures. Like spinal anesthesia, it involves more extensive
 procedures and recovery time.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 5th Edition, Page 1093-1095
-@dams_new_robot
 
 ## Page 70
 Regional Anaesthesia-Regional Anaesthesia Spinal
@@ -1375,7 +1321,6 @@ D): Not a primary confirmation, but deep sensory/motor block can occur after suc
 could abolish reflexes like the patellar (knee-jerk) reflex depending on drug spread.
 Reference: Miller’s Anesthesia, 9th edition, Pages 1435, 1436. Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 1836, 1837.
-@dams_new_robot
 
 ## Page 72
 Q2. A 68-year-old male undergoing elective orthopaedic surgery under spinal
@@ -1399,7 +1344,6 @@ Cepahald spread of local anaesthetic. Loss of consciousness Management Oxygen su
 Intubation and mechanical ventilation, if needed Phenylephrine for Hypotension Atropine for Bradycardia
 Adrenaline in case of Cardiac arrest
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Page 1848
-@dams_new_robot
 
 ## Page 73
 Q3. A 71-year-old man with COPD, atrial fibrillation, and osteoporosis is admitted for
@@ -1445,7 +1389,6 @@ condition characterised by the formation of a cyst (syrinx) within the spinal co
 the neck, shoulders, arm, or back and is not specifically associated with CSA.
 Reference: Miller’s Anesthesia, 9th edition, Page 1431. Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Pages 494, 1616. Davidson’s Principle and Practice of Medicines, 24th edition, Page 997.
-@dams_new_robot
 
 ## Page 76
 Q4. A 43-year-old man with scoliosis is scheduled for inguinal hernia mesh repair.
@@ -1467,7 +1410,6 @@ Paramedian approach Caudal approach Used in Spinal & Epidural block (Option A) S
 L4-L5 Similar to midline block S1 - S2 Method Inserting the needle in the midline. Inserting the needle 1-2 cm
 lateral to the midline. Inserting the needle 45 degrees to the sacrum`
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Page 1833
-@dams_new_robot
 
 ## Page 78
 Q5. A 35-year-old man is set to undergo a hemorrhoidectomy, and the anaesthetist
@@ -1490,7 +1432,6 @@ after maintaining the initial sitting posture for only one minute. This has a lo
 not induce excessive sympathetic blockade compared to spinal block.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Page 1832 NIH
 www.ncbi.nlm.nih.gov/books/NBK551715/ .
-@dams_new_robot
 
 ## Page 80
 Q6. A 2-year-old child weighing 10 kg is scheduled for a procedure that requires
@@ -1509,7 +1450,6 @@ procedures. Volume = Weight (kg) × Effective dose (mL/kg) = 10 kg × 0.5 mL/kg 
 Dermatomes to be blocked Required volume of anaesthesia All sacral dermatomes 0.5 mL/Kg All sacral and
 Lumbar dermatomes II1 mL/Kg Block till mid-thoracic 1.25 mL/Kg
 Reference: Miller’s Anesthesia, 9th edition, Page 2385
-@dams_new_robot
 
 ## Page 81
 Q7. A 3-year-old boy is scheduled for circumcision and is being assessed by an
@@ -1535,7 +1475,6 @@ C) consists of infiltrating anaesthetic agents at the surgical site to achieve l
 minor procedures, it may not provide adequate pain relief in paediatric patients who can be uncooperative during
 surgery.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pages 1843, 1844
-@dams_new_robot
 
 ## Page 83
 Q8. A 37-year-old male is undergoing inguinal hernia repair with spinal anaesthesia.
@@ -1564,7 +1503,6 @@ complications, including cardiac arrest. Previous formulations of chloroprocaine
 cauda equina syndrome when inadvertently injected in large volumes intrathecally.
 Reference: Miller’s Anesthesia, 9th edition, Pages 1689, 1690 Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 1830,1831,1840,1841, 1621.
-@dams_new_robot
 
 ## Page 84
 Q9. A 48-year-old male is undergoing an open inguinal hernia repair. The
@@ -1593,7 +1531,6 @@ Comparatively difficult Simple PDPH (Post-dural Puncture Headache) Rare Common C
 (Complete block) (Option A)
 Reference: Miller’s Anesthesia, 9th edition, Pages 1435 to 1438 Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 1832 to 1842
-@dams_new_robot
 
 ## Page 86
 Q10. A 67-year-old female with a history of osteoarthritis, significantly affecting her
@@ -1615,7 +1552,6 @@ PDH) Bupivacaine toxicity: Cardiac arrhythmias Lignocaine toxicity: Seizures Not
 (due to the late onset of anaesthesia) (Option B)
 Reference: Miller’s Anesthesia, 9th edition, Pages 2628, 2629. Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 1832, 1833.
-@dams_new_robot
 
 ## Page 87
 Q11. A 75-year-old male with osteoarthritis is undergoing hip replacement surgery.
@@ -1639,7 +1575,6 @@ Addition of epinephrine prolongs the duration of the following anaesthetics: Chl
 Mepivacaine Bupivacaine Ropivacaine Etidocaine Levobupivacaine
 Reference: Miller’s Anesthesia, 9th edition, Page 1432. Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Page 1839.
-@dams_new_robot
 
 ## Page 88
 Q12. A 30-year-old primigravida presents to the hospital with progressively intense
@@ -1662,7 +1597,6 @@ volume used, the effects can last for several hours. Monitoring Continuous mater
 essential during the administration of epidural anaesthesia.
 Reference: Miller’s Anesthesia, 9th edition, Page 2382. Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Pages 1617-1619.
-@dams_new_robot
 
 ## Page 89
 Q13. A 37-year-old man is on the surgical table for inguinal hernia repair. At what
@@ -1688,7 +1622,6 @@ data-source="" data-tags="December2024"
 src="https://image.prepladder.com/notes/p52SHDpVEFhPA9lkNMzp1734923581.png" />
 Reference: Miller’s Anesthesia, 9th edition, Page 1429 Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Pages 1821, 1819.
-@dams_new_robot
 
 ## Page 90
 Q14. A 52-year-old male is scheduled for a prostatectomy under regional anaesthesia.
@@ -1724,7 +1657,6 @@ spinal anaesthesia. (Option B): It is the image of Whitacre Needle with a conica
 used mainly in spinal anaesthesia. (Option C):
 Reference: Miller’s Anesthesia, 9th edition, Page 1435. Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Page 1835.
-@dams_new_robot
 
 ## Page 95
 Q15. A 65-year-old male with a history of aortic stenosis, hypertension, and recent
@@ -1750,7 +1682,6 @@ contraindication for spinal anaesthesia due to the risk of elevated intracranial
 Vertebral osteomyelitis (Option C): Introducing a needle into an infected area carries a high risk of spreading the
 infection to the spinal canal, potentially leading to meningitis or epidural abscess.
 Reference: Miller’s Anesthesia, 9th edition, Pages 1420,1421
-@dams_new_robot
 
 ## Page 96
 Q16. A 65-year-old male scheduled for foot and ankle surgery under spinal
@@ -1774,7 +1705,6 @@ knees and feet 2: Inability to raise extended leg and move knee; able to move fe
 ## Page 97
 Cold sensation Pinprick Light touch
 Reference: Gray’s Anatomy, 42nd edition, Page 392 Miller’s Anesthesia, 9th edition, Pages 1423,1431,1432
-@dams_new_robot
 
 ## Page 98
 Q17. A 40-year-old male undergoing hernia repair under spinal anaesthesia is being
@@ -1799,7 +1729,6 @@ column, resulting in a lower level of anaesthesia. In the Trendelenburg position
 (toward the neck), leading to a higher level of anaesthesia. Epidural Injection Post-Spinal Anesthesia It increases
 the level of anaesthesia by compressing the subarachnoid space and enhancing drug spread.
 Reference: Miller’s Anesthesia, 9th edition, Pages 1421,1423-1425
-@dams_new_robot
 
 ## Page 99
 Q18. A 30-year-old female undergoes spinal anaesthesia for a caesarean section.
@@ -1831,7 +1760,6 @@ smaller gauge needle (Pencil Point needles) for spinal procedures and minimizing
 Ultrasound guidance for lumbar puncture.
 Reference: Miller’s Anesthesia, 9th edition, Page 1441,1442 Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Page 1852
-@dams_new_robot
 
 ## Page 101
 Q19. A 45-year-old woman undergoes a caesarean section under spinal anaesthesia.
@@ -1855,7 +1783,6 @@ hematoma Transient Neurologic Symptoms Postdural puncture headache Arachnoiditis
 Hypotension Bradycardia Cardiac arrest Other complications Urinary retention (Most common) Respiratory
 depression Backache Nausea & vomiting
 Reference: Miller’s Anesthesia, 9th edition, Pages 1440-1444
-@dams_new_robot
 
 ## Page 102
 Q20. A 58-year-old man undergoing urological surgery under spinal anaesthesia
@@ -1884,7 +1811,7 @@ rate, which is contraindicated in hypotensive states caused by spinal anaesthesi
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Page 1848
 
 ## Page 103
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 104
 Q21. A 63-year-old man with benign prostatic hyperplasia (BPH) is scheduled for
@@ -1910,7 +1837,6 @@ distress. Dermatome level Landmark Area T4 Nipples T6 Sternum T8 Area between Xi
 Umbilicus T12 Pubic symphysis
 Reference: Miller’s Anesthesia, 9th edition, Page 1432 Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Pages 1627, 1832
-@dams_new_robot
 
 ## Page 106
 Q22. A 32-year-old woman is on the surgical table for a lower segment caesarean
@@ -1927,7 +1853,6 @@ Explanation: Correct Answer: D) Ligamentum Flavum Explanation: Ligamentum flavum
 and is easily identifiable during a lumbar puncture for spinal anaesthesia, as it presents as a sudden loss of
 resistance or a snap. Order of structures pierced during lumbar puncture:
 Reference: Miller’s Anesthesia, 9th edition, Pages 1693-1694
-@dams_new_robot
 
 ## Page 108
 Q23. A 27-year-old male diagnosed with testicular torsion is scheduled for emergency
@@ -1957,7 +1882,6 @@ Sprotte’s needle and Whitacre's needle Quincke’s needle The pencil point tip
 ruled out) A sharp tip makes a larger puncture Reduced chances of PDPH (Option B ruled out) Highly prone to
 PDPH due to CSF leak 25, 26 or 27 G are regularly used Rarely used these days
 Reference: Miller’s Anesthesia, 9th edition, Page 1428
-@dams_new_robot
 
 ## Page 111
 Regional Anaesthesia-Previous Year Questions
@@ -1984,7 +1908,6 @@ brachial plexus and is used for upper limb anesthesia, not chest pain. Lumbar ep
 because lumbar epidurals are used for lower body surgeries and labor analgesia, not rib fractures.
 Reference: Miller’s Anesthesia, 9th Edition, Page 1033 https://pmc.ncbi.nlm.nih.gov/articles/PMC9840019/
 https://pmc.ncbi.nlm.nih.gov/articles/PMC7151756/ https://pubmed.ncbi.nlm.nih.gov/24488821/
-@dams_new_robot
 
 ## Page 112
 Q2. In epidural anesthesia, which of the following layers is least likely to be punctured
@@ -1998,7 +1921,6 @@ Explanation: Correct Option: A) Arachnoid mater Explanation: It is least likely 
 anesthesia as it is not intended to be pierced. Order in which structures are pierced: Skin Subcutaneous fat
 Supraspinous ligament (Option C) Interspinous ligament (Option D) Ligamentum flavum (Option B)
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK542219/
-@dams_new_robot
 
 ## Page 113
 Q3. Which of the following is most suitable for intravenous regional anesthesia?
@@ -2031,7 +1953,6 @@ Mepivacaine (Option B): has the same anesthetic potency as lidocaine but also ha
 leading to a longer duration of anesthesia without a vasoconstrictor. Procaine (Option C): can be used as an
 alternative if allergic to lignocaine. It can cause methemoglobinemia.
 Reference: IVRA
-@dams_new_robot
 
 ## Page 115
 Q4. Which drug is most likely responsible for the occurrence of hyperthermia and
@@ -2052,7 +1973,6 @@ non-depolarizing muscle relaxant, but it is not associated with triggering malig
 (Option C) : A non-depolarizing agent with minimal side effects and no association with MH. Rocuronium
 (Option D) : Another non-depolarizing muscle relaxant not linked to malignant hyperthermia.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, Edition 5, Pg 1185- 1188
-@dams_new_robot
 
 ## Page 116
 Q5. A patient presented with headache, vomiting, and fever. Meningitis was suspected.
@@ -2073,7 +1993,6 @@ tissue, and supraspinous and interspinous ligaments. Dura mater (Option B) : Thi
 pierced before the arachnoid membrane. Pia mater (Option D) : This innermost meningeal layer closely adheres to
 the spinal cord and is not pierced during a lumbar puncture unless there is accidental trauma.
 Reference: Miller’s Anaesthesia, Edition 9, Pg 1685, 1700, 1712
-@dams_new_robot
 
 ## Page 117
 Q6. A smoker who underwent an interscalene block for an arthroscopic
@@ -2101,7 +2020,6 @@ pneumothorax or hemothorax. Elective intubation and IPPV (Option C): Elective in
 pressure ventilation (IPPV) are not warranted in this scenario as the patient is asymptomatic and comfortably
 resting.
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478996/
-@dams_new_robot
 
 ## Page 119
 Q7. What is the needle shown in the picture?
@@ -2121,7 +2039,6 @@ longer side hole for smooth cerebrospinal fluid flow. Quincke-Babcock needle (op
 used for spinal anaesthesia. It creates a sharp puncture, which increases the risk of post-dural puncture headache
 compared to pencil-point needles.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 5th Edition, Page 955
-@dams_new_robot
 
 ## Page 120
 Q8. Duration of action of Proparacaine:
@@ -2139,7 +2056,6 @@ min: This option suggests a slightly longer duration of action compared to optio
 correct answer Option C - 40 min: This option suggests a significantly longer duration of action, which is not
 consistent with the properties of Proparacaine.
 Reference: Morgan and Mikhail's anaesthesiology
-@dams_new_robot
 
 ## Page 121
 Q9. Spinal anaesthesia in an adult is given at this level:
@@ -2157,7 +2073,6 @@ Option B - L1-L2: This level is also higher than the usual level for spinal anes
 Option D - L5-S1: This level is lower than the usual level for spinal anesthesia and is not typically used for this
 technique.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 122
 Q10. The duration of spinal anaesthesia is based directly on:
@@ -2173,7 +2088,6 @@ Height: The duration of spinal anesthesia is not directly influenced by a person
 duration of spinal anesthesia is not directly determined by a person's age. Option D - Total body fat: The duration
 of spinal anesthesia is not directly related to a person's total body fat.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 123
 Q11. The best type of anesthesia for pre eclampsia is:
@@ -2190,7 +2104,6 @@ pre-eclampsia where blood pressure control is important. Option C - General anes
 pre-eclampsia, it is not necessarily the best choice solely based on the risk of airway edema, but indicated in severe
 preeclampsia and coagulopathy. Option D - Caudal block: This option is incorrect.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 124
 Neuromuscular Blockade-Muscle Relaxants
@@ -2217,7 +2130,6 @@ action but does not explain the muscle fasciculations. Blockade of presynaptic n
 Succinylcholine acts directly on postsynaptic receptors, causing continuous depolarization and fasciculations. It
 does not act on presynaptic receptors.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 334, 351, 792
-@dams_new_robot
 
 ## Page 125
 Q2. Which muscle is the first to regain function after muscle relaxation?
@@ -2236,7 +2148,6 @@ to recover more slowly because it has lower blood flow compared to central muscl
 complete neuromuscular recovery. Quadriceps (Option C): Quadriceps exhibit a slower recovery because they are
 more distant from central circulation and have less blood flow compared to muscles like the diaphragm.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 792, 805, 809, 811 Neuromuscular block management
-@dams_new_robot
 
 ## Page 126
 Q3. What type of muscle relaxant works by blocking acetylcholine at the
@@ -2268,7 +2179,6 @@ acetylcholine at the neuromuscular junction. Cholinesterase inhibitor (Option D)
 neostigmine, increase the levels of acetylcholine at the neuromuscular junction by inhibiting the enzyme that
 breaks it down. They do not block acetylcholine; instead, they enhance its action.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 342, 343, 792 Understanding Neuromuscular Monitoring
-@dams_new_robot
 
 ## Page 128
 Q4. During surgery, a patient receives a long-acting steroidal non-depolarizing muscle
@@ -2288,7 +2198,6 @@ excretion. Gallamine (Option D): It is now rarely used in clinical practice due 
 both the acetylcholine recognition site and the ion channel of the Nicotinic acetylcholine receptors(nAChR).
 Gallamine is categorized as a benzylisoquinoline compound, distinguishing it from steroidal agents.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 801, 812, 813, 345 Gallamine
-@dams_new_robot
 
 ## Page 129
 Q5. A patient undergoing prolonged surgery is given the most effective muscle
@@ -2312,7 +2221,6 @@ such as histamine release and ganglionic blockade. Atracurium (Option C): Atracu
 Hofmann elimination but is less potent than cisatracurium. The byproduct laudanosine, which results from
 Hofmann elimination, can cause seizures in critically ill patients, limiting its use in prolonged procedures.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 799, 813, 815, 828 Alcuronium Page 23
-@dams_new_robot
 
 ## Page 130
 Q6. A 45-year-old woman with a known history of myasthenia gravis is undergoing an
@@ -2338,7 +2246,6 @@ recovery can be more complex. Pancuronium for longer paralysis duration (Option 
 non-depolarizing muscle relaxant. It is generally not used in patients with MG as it is unpredictable, due to uneven
 muscle weakness in these patients.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 972, 1042, 1138
-@dams_new_robot
 
 ## Page 131
 Q7. A 30-year-old male is brought to the emergency department after a motor vehicle
@@ -2370,7 +2277,6 @@ Neuromuscular disease Rocuronium and vecuronium & Atracurium (Option A, C & D) a
 muscle relaxants that do not cause significant potassium release (leading to cardiac arrhythmias), like how
 succinylcholine does.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 334, 343, 793, 796, 797, 798
-@dams_new_robot
 
 ## Page 132
 Q8. A 40 y/o man undergoes surgery and receives suxamethonium for rapid sequence
@@ -2409,7 +2315,6 @@ suxamethonium can cause hyperkalemia in certain conditions, the main cause of pr
 pseudocholinesterase deficiency.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 7th Edition, Page 368, 382 Miller’s Anaesthesia, 9th
 Edition, Page 795
-@dams_new_robot
 
 ## Page 133
 Q9. A 45-year-old male is undergoing surgery and is given repeated doses of
@@ -2439,7 +2344,6 @@ ruled out) Interaction with other agents : Anesthetics or other drugs can affect
 Reversal of Phase II Block: Cholinesterase inhibitors (e.g., neostigmine) : Not recommended as the response is
 unpredictable and could worsen the block. (Option C) .
 Reference: Miller’s Anaesthesia, 9th Edition, Page 345, 346
-@dams_new_robot
 
 ## Page 135
 Q10. A 30-year-old male with a history of extensive burns sustained two weeks ago
@@ -2463,7 +2367,6 @@ patients with recent burns. Risk of Phase II block (Option B) : Phase II block c
 use, but it is not the main concern in burn patients. Risk of myalgia (Option D) : Myalgia is a known side effect of
 suxamethonium, but it is not the primary contraindication in this scenario.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 796-799, 825, 826, 978, 1123
-@dams_new_robot
 
 ## Page 136
 Q11. A 28-year-old man with a history of asthma is undergoing elective surgery. He is
@@ -2490,7 +2393,6 @@ Other Features: Cyanosis, metabolic acidosis, hypertension, fever, sweating, Hyp
 Myoglobinemia, Myoglobinuria, Cardiac Arrest, DIC, etc.
 Reference: Miller’s Anaesthesia, 9th Edition, Pages 1120, 1121, 1123 Morgan and Mikhail’s Clinical Anaesthesia,
 7th Edition, Pages 2298-2300
-@dams_new_robot
 
 ## Page 137
 Q12. During a routine orthopaedic surgery, a 35-year-old female patient develops
@@ -2523,7 +2425,6 @@ important for treatment, they should not be the first actions. Stopping the anes
 come first for immediate stabilization.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 1118, 1123, 1124, 1125 Morgan and Mikhail’s Clinical
 Anaesthesia, 7th Edition, Page 2301, 2302
-@dams_new_robot
 
 ## Page 138
 Q13. Which of the following factors will not potentiate the effect of neuromuscular
@@ -2541,7 +2442,6 @@ polymyxins, clindamycin) (Option C & D ruled out) Inhaled anesthetics Lithium (O
 anaesthetics (Option D ruled out)
 Reference: Neuromuscular Blockade - StatPearls - NCBI Bookshelf . Neuromuscular Blocking - An Overview |
 ScienceDirect Topics
-@dams_new_robot
 
 ## Page 139
 Q14. A 45-year-old female presents to the emergency department with altered mental
@@ -2573,7 +2473,6 @@ provide supportive care. Consider bromocriptine or dantrolene in severe cases. H
 this condition can cause hyperthermia and altered mental status, it does not explain the muscle rigidity and the
 other symptoms observed in this patient.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 498 Malignant hyperthermia Neuroleptic Malignant Syndrome
-@dams_new_robot
 
 ## Page 140
 Q15. A 30-year-old female patient is scheduled for laparoscopic cholecystectomy
@@ -2600,7 +2499,6 @@ recovery times. It also increases the risk of postoperative pulmonary complicati
 daycare anaesthesia.
 Reference: Rocuronium and sugammadex and rapid emerge in day-care surgery Daycare Anaesthesia , Page 7
 Residual neuromuscular block Miller’s Anaesthesia, 9th Edition, Page 799, 812
-@dams_new_robot
 
 ## Page 141
 Neuromuscular Blockade-Previous Year Questions
@@ -2642,7 +2540,6 @@ bronchial secretion > eye, bronchial muscle, heart > smooth muscle of intestine,
 ## Page 142
 smooth muscle
 Reference: Essentials of Medical Pharmacology, KD Tripathi, 8th Edition, Page 124-136
-@dams_new_robot
 
 ## Page 143
 Q2. A patient who received a supraclavicular brachial plexus block with 0.5%
@@ -2678,7 +2575,6 @@ bicarbonate can help correct metabolic acidosis, but it doesn’t target bupivac
 effective in severe cases. Lipid emulsion therapy is considered the most effective treatment for life-threatening
 toxicity.
 Reference: Barash Clinical Anesthesia 9th edition pages 1706-1721
-@dams_new_robot
 
 ## Page 144
 Q3. A 45-year-old patient undergoing surgery was administered 85 mg of rocuronium
@@ -2697,7 +2593,6 @@ encapsulated by sugammadex. It increases the speed of neuromuscular blockade rev
 risk of residual neuromuscular paralysis. Incorrect Options: Options A , C, and D are less effective than
 sugammadex for reversing rocuronium.
 Reference: .
-@dams_new_robot
 
 ## Page 145
 Q4. A patient is given a nicotinic receptor antagonist as a muscle relaxant. Which drug
@@ -2723,7 +2618,6 @@ relaxants. Succinylcholine (Option D) is a depolarising neuromuscular blocker us
 short procedures. It is not used to reverse muscle relaxation and may even worsen weakness if given
 postoperatively.
 Reference: Miller’s Anesthesia, 8th Edition, Page 425 https://pmc.ncbi.nlm.nih.gov/articles/PMC5568091/
-@dams_new_robot
 
 ## Page 146
 Q5. Which method is considered the most effective for evaluating the extent of muscle
@@ -2746,7 +2640,6 @@ provides four individual stimuli, allowing for a more detailed assessment of fad
 Option D: Electromyography: EMG measures muscle electrical activity, which may be influenced by factors other
 than neuromuscular blockade, such as muscle fatigue or electrode placement.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 147
 Q6. What is the mechanism of action of the curare group of muscle relaxants?
@@ -2760,7 +2653,6 @@ competitively bind to the nicotinic acetylcholine receptors at the neuromuscular
 acetylcholine (ACh) and thereby inhibiting muscle contraction. Incorrect Options: Options A, C, and D are
 incorrect.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 148
 Q7. How do the muscle relaxants in the curare group work?
@@ -2778,7 +2670,6 @@ correct answer to the question given. Option A: It does not work by persistently
 junction, Option C: It does not work by repetitive stimulation of the acetylcholine receptors Option D: It does not
 work by inhibiting the calcium channels.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 149
 Intravenous Anaesthetic Agents-Intravenous
@@ -2816,7 +2707,6 @@ ventilatory drive Neurological Excitatory phenomena (e.g., twitching) Propofol I
 Gastrointestinal Nausea and vomiting (though antiemetic) Infection Risk Sepsis from contaminated preparations
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9671386/ Morgan and Mikhail’s Clinical
 Anesthesiology, 7th edition, Pg:338-341.
-@dams_new_robot
 
 ## Page 151
 Q2. Match the following anesthetic drug with its systemic effect Drug Effect 1.
@@ -2838,7 +2728,6 @@ CMROI: Cerebral oxygen consumption (cerebral metabolic rate of oxygen) HR: Heart
 pressure MAP: Mean arterial pressure Vent: Ventilatory drive Changes: 0 = no effect ↑ = increase ↓ = decrease ?
 = unknown effect
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition, Table 9-4
-@dams_new_robot
 
 ## Page 152
 Q3. A 24-year-old male with no significant medical history is scheduled for a minor
@@ -2883,7 +2772,6 @@ compared to midazolam.
 
 ## Page 153
 Reference: Miller's Anesthesia 9th Edition Pg no. 657, 658, 659
-@dams_new_robot
 
 ## Page 154
 Q4. A 75-year-old male with a history of chronic liver disease presents with severe
@@ -2917,7 +2805,6 @@ metabolized by Phase 1 hepatic enzymes (CYP3A4), producing active metabolites th
 patients with liver disease. Flurazepam (Option D) also undergoes Phase 1 metabolism and has long-acting active
 metabolites.
 Reference: Miller's Anesthesia, 9th Edition, Pg no. 657, 658
-@dams_new_robot
 
 ## Page 156
 Q5. A 60-year-old female with Parkinson’s disease is undergoing total knee
@@ -2953,7 +2840,6 @@ first-line antiemetic in Parkinson’s disease and should be used without cautio
 first-line antiemetic for Parkinson’s patients due to its potential to worsen motor symptoms; safer alternatives
 exist.
 Reference: Miller's Anesthesia, 9th Edition, Pg no. 675, 676
-@dams_new_robot
 
 ## Page 157
 Q6. A 40-year-old male with hypertension undergoes fiberoptic intubation. After
@@ -2991,7 +2877,6 @@ Dexmedetomidine is an α2-agonist, not α1, and initially increases blood pressu
 Bradycardia from beta-blocker-like activity (Option D) : Dexmedetomidine does not act on beta receptors but
 reduces sympathetic outflow through α2-receptor activation, leading to bradycardia.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg no. 342, 343
-@dams_new_robot
 
 ## Page 158
 Q7. During induction of anesthesia, a patient receiving etomidate shows an increase in
@@ -3017,7 +2902,6 @@ analgesic properties; should be combined with opioids to manage hemodynamic chan
 intubation. Advantages in Hemorrhagic Shock : In cases of hemorrhagic shock, etomidate's pharmacodynamics
 and pharmacokinetics remain largely unchanged, making it advantageous for induction.
 Reference: Miller's Anesthesia, 9th Edition, Pg no. 668
-@dams_new_robot
 
 ## Page 159
 Q8. A 47-year-old male patient with a history of adrenal carcinoma and
@@ -3056,7 +2940,6 @@ potency and rapid recovery post-infusion, promising in animal studies. Propofol 
 , and Thiopental (Option C) do not have specific effects on adrenal hormone synthesis and are not known to inhibit
 11β-hydroxylase. They are primarily used for their anesthetic and sedative properties.
 Reference: Miller's Anesthesia, 9th Edition, Pg no. 667-669
-@dams_new_robot
 
 ## Page 160
 Q9. A 60-year-old female patient with a history of chronic migraines and increased
@@ -3093,7 +2976,6 @@ agent of choice in increased ICP. Midazolam (Option B) : A benzodiazepine that p
 without significantly affecting ICP. Sevoflurane (Option D) : An inhalational anesthetic that is typically
 well-tolerated and does not have a direct effect on increasing ICP, making it a safer option in this scenario.
 Reference: Miller's Anesthesia, 9th Edition, Pg no. 664-666
-@dams_new_robot
 
 ## Page 161
 Q10. Which of the following statements about ketamine is not true in the context of its
@@ -3118,7 +3000,6 @@ uptake with a 10-15 minute distribution half-life. Biotransformation: Metabolize
 tolerance develops with repeated use. (Option D) Excretion: Renally excreted ; elimination half-life of about 2
 hours.
 Reference: Miller's Anesthesia, 9th Edition, Pg no. 661, 662
-@dams_new_robot
 
 ## Page 162
 Q11. A 12-year-old child is scheduled for surgery and has a history of asthma. Which
@@ -3144,7 +3025,6 @@ opioid dependency Fentanyl is preferred for rapid clearance and potency. - NSAID
 to reduce pain.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg no. 516, 555 Basic Anesthesia Review
 Edited by Alaa Abd-Elsayed pg no. 235, 236, 237
-@dams_new_robot
 
 ## Page 163
 Q12. A 40-year-old man is given propofol for anesthesia. Which of the following
@@ -3174,7 +3054,6 @@ for epileptic patients. Decreased intraocular pressure: Beneficial in ocular sur
 Phenomena: May cause muscle twitching, spontaneous movement, or hiccupping during induction. Low Addiction
 Potential: Uncommon for physical dependence or addiction, but inappropriate use has led to fatalities.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg: 340-341.
-@dams_new_robot
 
 ## Page 165
 Q13. A 4-year-old patient in the ICU requires sedation while on mechanical
@@ -3211,7 +3090,6 @@ intubated, mechanically ventilated ICU patients. Off-Label Uses Management of re
 both children and adults. Treatment of refractory postoperative nausea and vomiting.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg: 338-341.
 https://www.ncbi.nlm.nih.gov/books/NBK430884/
-@dams_new_robot
 
 ## Page 167
 Q14. A patient is sedated using methohexital for surgery. What is false about
@@ -3246,7 +3124,6 @@ requires careful dosing, particularly in older patients or those with compromise
 Reactions : sulfonamides reduce the effect of barbiturates, ethanol, opioids, antihistamines and other CNS
 depressants increase the sedative effect of barbiturates.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg: 320-326.
-@dams_new_robot
 
 ## Page 168
 Q15. A 45-year-old male is undergoing an elective surgical procedure Thiopental
@@ -3284,7 +3161,6 @@ to address the local complication before considering systemic treatment options 
 Reference: Miller’s Anesthesia, 9th edition, Pg: 653 KD Tripathi Essentials of Medical Pharmacology, 8th edition,
 Pg: 409 Goodman & Gilman’s Pharmacology, 14th edition, Pg: 476 https://pdf.sciencedirectassets.com/318044/1-s
 2.0-S0007091217X6827X/1-s2.0-S0007091217526471/main.pdf?X-Amz-Security-Token=IQ
-@dams_new_robot
 
 ## Page 169
 Q16. A 65-year-old patient undergoing neurosurgery is administered thiopental
@@ -3323,7 +3199,6 @@ intermittent porphyria or variegate porphyria in susceptible individuals.
 Reference: Miller’s Anesthesia, 9th edition, Pg: 651,652 Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Pg: 165-169
 https://journals.lww.com/ijaweb/fulltext/2007/51030/effect_of_propofol_and_thiopentone_on_intracranial.8.aspx# :
-@dams_new_robot
 
 ## Page 170
 Q17. A 65-year-old patient is scheduled for elective surgery requiring general
@@ -3351,7 +3226,6 @@ Reference: Miller’s Anesthesia, 9th edition, Pg: 648,649 Morgan and Mikhail’
 Pg: 165-169 KD Tripathi Essentials of Medical Pharmacology, 8th edition, Pg: 408
 https://www.sciencedirect.com/science/article/abs/pii/S0099542808604013
 https://www.sciencedirect.com/topics/pharmacology-toxicology-and-pharmaceutical-science/sodium-thiopental
-@dams_new_robot
 
 ## Page 171
 Q18. Which of the following statements is correct regarding intravenous anesthetic
@@ -3379,7 +3253,6 @@ activity. Ketamine primarily acts on GABA-A inhibitory receptors (Option D): Ket
 NMDA receptor antagonist, not GABA-A inhibitors.
 Reference: Miller’s Anesthesia, 9th edition, Pg: 648,649 Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Pg: 165-179
-@dams_new_robot
 
 ## Page 172
 Q19. A 38-year-old male is being taken up for emergency surgery following a trauma.
@@ -3429,7 +3302,6 @@ mg/kg) and reverse with Sugammadex. Ensure adequate relaxation using a periphera
 intubation.
 Reference: Morgan & Mikhail’s Clinical Anesthesiology, 7th Edition, Pg: 537-539. Miller’s Anesthesia, 9th Edition,
 Pg: 1381, 1382.
-@dams_new_robot
 
 ## Page 174
 Q20. A 35-year-old woman undergoes a laparoscopic hysterectomy under general
@@ -3462,7 +3334,6 @@ exchange. Preoxygenation does not affect the depth of anesthesia required (Optio
 oxygen reserves. Preoxygenation does not directly influence the respiratory rate during anesthesia (Option D).
 Reference: https://www.ucl.ac.uk/anaesthesia/sites/anaesthesia/files/IntroductionToAnaesthesia.pdf
 https://japractice.co.uk/2017/07/pre-oxygenation-why-and-how/12582
-@dams_new_robot
 
 ## Page 175
 Intravenous Anaesthetic Agents-Previous Year
@@ -3494,7 +3365,6 @@ of refractory postoperative nausea and vomiting. Incorrect Options: Options A, C
 for daycare surgeries
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg: 338-341
 https://www.ncbi.nlm.nih.gov/books/NBK430884/
-@dams_new_robot
 
 ## Page 176
 Q2. Which of the following intravenous anesthetics functions as an NMDA receptor
@@ -3518,7 +3388,6 @@ Options: Propofol and Thiopentone (Options B and C) are direct GABA-A receptor a
 effects. Midazolam (Options D) is a benzodiazepine , increases GABA's effect by modifying the receptor to make
 it more responsive to GABA.
 Reference: Miller's Anesthesia 9th Edition Pg no. 664-666
-@dams_new_robot
 
 ## Page 177
 Q3. Intravenous induction agent of choice for day care anesthesia is?
@@ -3538,7 +3407,6 @@ making it less ideal for routine day-care procedures. Thiopentone (option D) has
 recovery time due to accumulation in body fat makes it unsuitable for day-care anaesthesia. It also lacks antiemetic
 properties, which are beneficial in outpatient settings.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 7th Edition, Page 175, 213, 479
-@dams_new_robot
 
 ## Page 178
 Q4. Which of the following intravenous anesthetics does not result in myocardial
@@ -3559,7 +3427,6 @@ can lead to reduced preload and afterload on the heart. Additionally, it can dir
 by reducing the sensitivity of cardiac myofilaments to calcium, impairing excitation-contraction coupling. Option
 D - Ketamine : ↑HR, ↑BP, ↑CO, Myocardial O2 Consumption
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 179
 Q5. Which of the following agents does not elicit pain on injection?
@@ -3578,7 +3445,6 @@ administration through larger veins can reduce the pain. Option D: Thiopentone T
 injection. It is a barbiturate anesthetic and may lead to a burning or stinging sensation at the injection site.
 Techniques such as dilution or premedication with lidocaine may be employed to minimize the pain.
 Reference: Morgan and Mikhail's clinical anaesthesiology
-@dams_new_robot
 
 ## Page 180
 Q6. Which of the following is the shortest acting local anesthetic?
@@ -3593,7 +3459,6 @@ and short duration of anesthesia are desired. Longest to shortest acting local a
 Tetracaine > Bupivacaine > Lignocaine > Procaine > Chloroprocaine (Shortest) Incorrect Options: Options A, B,
 and C are incorrect. Refer to the explanation of the correct answer.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 181
 Q7. Which of the following is an absolute contraindication to the use of morphine?
@@ -3617,7 +3482,6 @@ because morphine can depress the respiratory drive and may worsen respiratory fu
 emphysema. Adjustments to the dosage or consideration of alternative analgesics may be necessary in these
 situations.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 182
 Inhalational Anaesthetic Agents-Inhalational
@@ -3641,7 +3505,6 @@ MAC is a measure of the blood concentration of anesthetic agents (Option C) : Me
 concentration of inhaled anesthetics in the alveoli of the lungs. MAC does not vary with age (Option D): MAC
 value is inversely proportional to age.
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition, Pg.294-296
-@dams_new_robot
 
 ## Page 183
 Q2. During a routine surgical procedure requiring general anesthesia, an
@@ -3666,7 +3529,6 @@ Acute alcoholic Chronic amphetamine user Hyponatremia Hypothermia Hypoxia Hyperc
 hemoglobin) Pregnancy Local anaesthetics I.V. induction Gender (Option B) Height (Option A) Thyroid status
 (Option D)
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition. Pg.297
-@dams_new_robot
 
 ## Page 184
 Q3. A 45-year-old male is undergoing general anesthesia for a routine surgery. The
@@ -3696,7 +3558,6 @@ anesthesia. The blood-gas partition coefficient has no effect on the pharmacokin
 (Option D): This is false. The blood-gas partition coefficient is critical in determining how quickly an anesthetic
 will act and how it will be eliminated from the body.
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition. Pg 282-283
-@dams_new_robot
 
 ## Page 185
 Q4. Which of the following anesthetics is ordered from lowest to highest in terms of
@@ -3712,7 +3573,6 @@ MAC and partition coefficient. Desflurane has the highest MAC, indicating it is 
 Mnemonic for most potent to least potent: MaHI S traight D rive - M ethoxyflurane, H alothane, I soflurane, S
 evoflurane, D esflurane.
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition, Pg.294-297
-@dams_new_robot
 
 ## Page 186
 Q5. All the following statements about the systemic effects of inhalational agents are
@@ -3742,7 +3602,6 @@ hepatitis: maximally metabolized produces trifluoroacetic acid as an end product
 (immunologically) causing acute fulminant hepatic necrosis. Uterus: All agents are good uterine relaxants so there
 is a high chance of PPH
 Reference: Morgan's and Mikhail's Anesthesiology, 7th Edition, Page 299,300
-@dams_new_robot
 
 ## Page 187
 Q6. A 45-year-old woman is undergoing elective cholecystectomy under general
@@ -3766,7 +3625,6 @@ appropriate precautions. Completely avoiding adrenaline may compromise surgical 
 important for patient safety. Modern practice allows for the cautious use of adrenaline with halothane under certain
 conditions.
 Reference: Barash Clinical Anaesthesiology, 9th Edition, Pg. 1425, 1426 American Society of Anaesthesiology
-@dams_new_robot
 
 ## Page 188
 Q7. A 68-year-old patient with a history of liver disease is scheduled for a prolonged
@@ -3787,7 +3645,6 @@ Induction or maintenance of anesthesia in adults Maintenance of anesthesia in pe
 with other agents Methoxyflurane 70% in tissues Most potent and slow onset Most nephrotoxic Nephrotoxic effect
 attributed to inorganic fluoride produced by it
 Reference: Miller’s Textbook of Anaesthesiology, 9th Edition, Pg. 522, 526, 528, 530, 536
-@dams_new_robot
 
 ## Page 189
 Q8. A 45-year-old woman with a history of moderate alcohol use undergoes general
@@ -3818,7 +3675,6 @@ exposure) - Cardiorespiratory instability - Arrhythmias, especially in children 
 Metabolism - 20-45% metabolized in the liver - Produces trifluoroacetyl (TFA) protein adducts which are
 immunogenic and are responsible for causing halothane hepatitis.
 Reference: Miller’s Textbook of Anaesthesiology, 9th Edition, Pg. 528, 529
-@dams_new_robot
 
 ## Page 190
 Q9. A 60-year-old man with hypertension and coronary artery disease is undergoing
@@ -3849,7 +3705,6 @@ function. It increases systemic vascular resistance (Option B): Isoflurane has a
 systemic vascular resistance. It is highly metabolized in the liver (Option C): Isoflurane undergoes minimal
 hepatic metabolism (only about 0.2%).
 Reference: Miller’s Textbook of Anaesthesiology, 9th Edition, Pg. 511, 527, 536
-@dams_new_robot
 
 ## Page 191
 Q10. A 55-year-old female is scheduled for elective surgery. The anesthesiologist is
@@ -3878,7 +3733,6 @@ flow (CBF) and intracranial pressure. High concentrations may impair CBF autoreg
 reported. Respiratory (Option D) Depresses respiration and helps reverse bronchospasm. Thus, agent of choice in
 asthmatics.
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition, Pg. 312-315
-@dams_new_robot
 
 ## Page 192
 Q11. Which of the following statements about the systemic effects of desflurane is
@@ -3910,7 +3764,6 @@ enhancing the effects of nondepolarizing neuromuscular blockers. Cerebral Increa
 intracranial pressure, and cerebral blood volume but decreases cerebral oxygen consumption. CBF can be lowered
 through hyperventilation.
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition, Pg.309-312
-@dams_new_robot
 
 ## Page 194
 Q12. A 30-year-old male with a family history of severe reactions to anesthesia is
@@ -3939,7 +3792,6 @@ and impair the body's response to infection. Chronic exposure may result in bone
 neurological deficits due to vitamin B12 enzyme inhibition .
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition, Pg.298- 303 Miller’s Textbook of Anaesthesiology,
 9th Edition, Pg. 533
-@dams_new_robot
 
 ## Page 195
 Q13. Which of the following statements best describes the second gas effect of Nitrous
@@ -3965,7 +3817,6 @@ concentration of Isoflurane in the alveoli. No effect on the concentration of ga
 second gas effect directly influences the concentration of the anaesthetic gas in the alveoli by increasing the
 concentration of Isoflurane in the alveoli.
 Reference: Miller Anaesthesia. 9th edition. Pg. 518 Barash Clinical Anaesthesia. 9th edition. Pg. 1394, 1395
-@dams_new_robot
 
 ## Page 196
 Q14. A 35-year-old patient is recovering from anesthesia after a dental procedure that
@@ -3994,7 +3845,6 @@ minutes (Option D) does not effectively prevent diffusion hypoxia, and the immed
 oxygen is necessary to counteract its effects.
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition, Pg.288 Barash Clinical Anaesthesia, 9th edition,
 Pg. 1402
-@dams_new_robot
 
 ## Page 197
 Q15. Which among the following statements explains the concept of Mayer Overton's
@@ -4012,7 +3862,6 @@ agent Potency is measured by MAC and is inversely proportional to MAC value. Whi
 some mechanisms, they can have vastly different structures and effects, which the rule does not address (Option B)
 The boiling point does not correlate with anesthetic potency in the context of the Meyer-Overton rule (Option C)
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1301419/
-@dams_new_robot
 
 ## Page 198
 Q16. During a surgical procedure, the anesthesiologist is monitoring the patient and
@@ -4039,7 +3888,6 @@ as the patient may not be breathing adequately or may be unresponsive.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK557596/#:~:text=Stages%20of%20Anesthesia%20Based%20on
 %20Guedel's%20Classification&text=This%20stage%20is%20usually%20described,to%20analgesia%20with%20c
 oncurrent%20amnesia
-@dams_new_robot
 
 ## Page 200
 Inhalational Anaesthetic Agents-Previous Year
@@ -4076,7 +3924,6 @@ Options: Other incorrect options do not have blood gas partition co-efficient si
 agent of choice in children Second fastest-acting inhalational agent Halothane (Option D): Undergoes maximum
 metabolism in liver (20%) Most hepatotoxic- can cause halothane-induced hepatitis if given repeatedly
 Reference: Morgan's and Mikhail's Anaesthesiology - 7th Edition. Pg.309-312 (PDF)
-@dams_new_robot
 
 ## Page 202
 Q2. Which among the following is the induction anesthesia of choice in pediatric age
@@ -4094,7 +3941,6 @@ and can also lead to halothane hepatitis, malignant hyperthermia, halothane shiv
 - Isoflurane: Isoflurane is effective but has a strong pungent odor and can cause airway irritation, making it less
 ideal for pediatric use.
 Reference: .
-@dams_new_robot
 
 ## Page 203
 Q3. A patient was given halothane for a surgical procedure. After a few minutes, the
@@ -4117,7 +3963,6 @@ sustained muscle contraction and heat generation. Signs/Symptoms Severe muscle r
 temperature (hyperthermia), increased heart rate, metabolic acidosis. Treatment Dantrolene (a ryanodine receptor
 antagonist that reduces calcium release from the sarcoplasmic reticulum and relaxes muscles).
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC1867813/
-@dams_new_robot
 
 ## Page 204
 Q4. Which inhalational agent is best suited for patients with compromised cardiac
@@ -4141,7 +3986,6 @@ metabolism in the body. Desflurane and Sevoflurane are often the preferred inhal
 compromised cardiac function due to their rapid onset and offset, minimal metabolism, and overall good
 cardiovascular stability, but the best inhalational agent is Desflurane.
 Reference: https://www.sciencedirect.com/topics/medicine-and-dentistry/desflurane#:~:text
-@dams_new_robot
 
 ## Page 205
 Q5. Which of the following is not used for induction of anesthesia in pediatric
@@ -4156,7 +4000,6 @@ pediatric patients. It is mainly used for the maintenance of anesthesia due to i
 irritation during induction. Incorrect Options: Options A, B, and D are used for the induction of anesthesia in
 pediatric patients.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 206
 Q6. Which of the following Anaesthesia agent is hepatotoxic:
@@ -4169,7 +4012,6 @@ Explanation: Correct Option C - Halothane: Halothane is a volatile inhalation an
 with hepatotoxicity in some patients. It can cause a rare but severe adverse reaction called halothane hepatitis,
 which can lead to liver damage or failure. Incorrect Options: Options A, B, and D are not hepatotoxic.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 207
 Q7. Which of the following drugs is used for hypotensive anesthesia?
@@ -4185,7 +4027,6 @@ administered to lower blood pressure during surgery. Incorrect Options: Option D
 muscle relaxant used for the treatment of malignant hyperthermia, a rare but life-threatening reaction to certain
 anesthetic agents, not specifically for achieving hypotensive anesthesia.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 208
 General Anaesthesia-Previous Year Questions
@@ -4199,7 +4040,6 @@ Correct Answer: A. Sugammadex
 Explanation: Correct Option A - Sugammadex Sugammadex is a selective reversal agent that binds to vecuronium
 and reverses its effects. It is particularly useful in patients with normal renal function and is known for its rapid
 action. Incorrect Options: Options B, C, and D are not preferred in a reversal of vecuronium.
-@dams_new_robot
 
 ## Page 209
 Q2. A 25-year-old patient undergoing orthopedic surgery who underwent general
@@ -4213,7 +4053,6 @@ Correct Answer: D. Halothane
 Explanation: Correct Option D – Halothane: The scenario describes malignant hyperthermia, a life-threatening
 reaction to certain anesthetic agents, including halothane. It is characterized by increased EtCO2, hyperthermia,
 and muscle rigidity. Incorrect Options: Options A, B, and C are not associated with malignant hyperthermia.
-@dams_new_robot
 
 ## Page 210
 Q3. Which of the following drugs is used for the reversal of anesthesia?
@@ -4234,7 +4073,6 @@ respiratory distress. Incorrect Options: Atropine & Glycopyrrolate (Options B an
 bradycardia and to reduce secretions and are not used for reversing neuromuscular blockade Midazolam (Option
 D): Benzodiazepine is not used as a reversal agent.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 345, 346
-@dams_new_robot
 
 ## Page 211
 Q4. Inhalational induction of choice in children is:
@@ -4260,7 +4098,6 @@ Slight increases in cerebral blood flow (CBF) and intracranial pressure. High co
 autoregulation. Seizures have not been reported. Respiratory Depresses respiration and helps reverse
 bronchospasm. Thus agent of choice in asthmatics.
 Reference: Morgan's and Mikhail's Anaesthesiology - 7th Edition. Pg. 312-315 (PDF)
-@dams_new_robot
 
 ## Page 212
 Q5. Arrange the following agents on the basis of their potency. Nitrous Oxide
@@ -4290,7 +4127,6 @@ determine the dosing of inhalational anesthetics. For surgical anesthesia, a con
 (Approximate): Nitrous Oxide : >100% (very low potency) Methoxyflurane : 0.16% (extremely high potency)
 Halothane : 0.75% Isoflurane : 1.15%
 Reference: Miller’s Anaesthesia, Edition 9, Pg 551
-@dams_new_robot
 
 ## Page 213
 Q6. What is the most likely cause of a young patient experiencing desaturation and
@@ -4317,7 +4153,6 @@ atelectasis (Options A, B, and D): are also potential causes, but the rapid onse
 NPPE due to laryngospasm make NPPE the most likely diagnosis.
 Reference: https://pdfs.semanticscholar.org/0e45/10a17eb759aee2cd3514c6cfd9717068a468.pdf
 https://pmc.ncbi.nlm.nih.gov/articles/PMC3134440/#
-@dams_new_robot
 
 ## Page 214
 Q7. The following are non depolarizing muscle relaxants except?
@@ -4339,7 +4174,6 @@ Incorrect because it is a non-depolarizing, long-acting muscle relaxant. Rocuron
 it is a non-depolarizing, intermediate-acting muscle relaxant. Vecuronium (Option D): Incorrect because it is a
 non-depolarizing, intermediate-acting muscle relaxant.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 334, 343, 793, 796, 797, 798
-@dams_new_robot
 
 ## Page 215
 Q8. Which of the following structures are not pierced during epidural anesthesia?
@@ -4363,7 +4197,6 @@ flavum and the site of action is the nerve roots. Structures pierced to reach ep
 (Options A, B, and C) {{caption_text}}
 Reference: Miller’s Anesthesia, 9th edition, Pages 1435, 1436. Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 1836, 1837.
-@dams_new_robot
 
 ## Page 217
 Q9. Which of the following can be used for induction of anesthesia, maintenance and
@@ -4400,7 +4233,6 @@ a volatile inhalation anesthetic that is commonly used for the maintenance of an
 profile and provides a smooth anesthetic depth. However, it is not the ideal choice for induction due to its slower
 onset than sevoflurane
 Reference: Morgan's and Mikhail's Anaesthesiology - 7th Edition. Pg. 312-315 (PDF)
-@dams_new_robot
 
 ## Page 218
 Q10. What is the most frequent reason for hospital admission following daycare
@@ -4425,7 +4257,6 @@ Female gender Non-smoker History of PONV/motion sickness Post-op opioid Intra-op
 (antiemetic) Use Nitrogen (N) instead of Nitrous Oxide (NIO) Use Remifentanil (least incidence of PONV) Drug
 of Choice Ondansetron (4-8 mg) Anticholinergics (e.g., Scopolamine) Steroids (e.g., Dexamethasone)
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3216269/
-@dams_new_robot
 
 ## Page 219
 Q11. Glycopyrrolate is used as a preanesthetic agent for:
@@ -4449,7 +4280,6 @@ Fentanyl (Option D) , NSAIDs (Celecoxib) Pain management, opioid dependency Fent
 clearance and potency. - NSAIDs may be given preoperatively to reduce pain.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg no. 516, 555 Basic Anesthesia Review
 Edited by Alaa Abd-Elsayed pg no. 235, 236, 237
-@dams_new_robot
 
 ## Page 220
 Q12. During recovery from anesthesia, a patient started experiencing hallucinations
@@ -4471,7 +4301,6 @@ same manner as ketamine. Etomidate (option D) is generally associated with less 
 compared to ketamine. It is favoured in patients at risk for hemodynamic instability, but it does not typically cause
 hallucinations or vivid dreams.
 Reference: Miller’s Anesthesia, 8th Edition, Page 848
-@dams_new_robot
 
 ## Page 221
 Q13. How do local anesthetics work?
@@ -4494,7 +4323,6 @@ Chloride channels are involved in maintaining the resting membrane potential and
 they are not directly blocked by local anesthetics. The primary mechanism of local anesthetics is the blockade of
 sodium channels.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 5th Edition, Page 264- 266
-@dams_new_robot
 
 ## Page 222
 Anaesthesia For Co-Existing Medical
@@ -4528,7 +4356,6 @@ non-depolarizing agents with minimal cardiovascular side effects. Anticholinergi
 over atropine for less tachycardia; use only as needed.
 Reference: Anaesthetic Considerations in Cardiac Patients Undergoing Non-Cardiac Surgery Morgan and
 Mikhail’s Clinical Anaesthesiology, 7th Edition, Page 723
-@dams_new_robot
 
 ## Page 223
 Q2. Which of the following is the IV induction agent of choice in a patient with
@@ -4548,7 +4375,6 @@ long-acting narcotics and sedatives should be avoided in Cirrhotic patients. Thi
 (Option C), and Ketamine (Option D) are not the induction agents of choice in hepatic disease.
 Reference: Morgan and Mikhail’s Clinical Anaesthesiology, 7th Edition, Pages 1375, 1388 Anaesthesia for Patients
 With Liver Disease - PMC Miller’s Anaesthesia, 9th Edition, Page 528
-@dams_new_robot
 
 ## Page 224
 Q3. Which of the following anaesthetic agents should be avoided in patients
@@ -4572,7 +4398,6 @@ frequently administered in neurosurgery to lower intracranial pressure by drawin
 it helps reduce cerebral oedema, it does not affect air-filled spaces.
 Reference: Miller’s Anaesthesia, 9th Edition, Pages 1872, 1874, 1878, 1893 Morgan and Mikhail’s Clinical
 Anaesthesiology, 7th Edition, Page 1114
-@dams_new_robot
 
 ## Page 225
 Q4. A pregnant patient with pre-eclampsia is scheduled for a cesarean section. The
@@ -4596,7 +4421,6 @@ affected by magnesium sulphate in terms of duration of action.
 Reference: Miller’s Anaesthesia, 9th edition, Pages 2018, 2201 Morgan and Mikhail’s Clinical Anaesthesiology, 7th
 Edition, Pages 1617,1634 Postoperative residual neuromuscular block in a woman with severe preeclampsia treated
 with magnesium sulfate
-@dams_new_robot
 
 ## Page 226
 Q5. A 60-year-old obese patient with a history of ischemic heart disease is scheduled
@@ -4628,7 +4452,6 @@ compared to airway management. The likelihood of respiratory depression with Pro
 respiratory depression can occur with Propofol, the more critical consideration in this scenario is airway
 management in an obese patient, which can significantly impact safety during induction.
 Reference: Morgan and Mikhail’s Clinical Anaesthesiology, 7th Edition, Page 1436
-@dams_new_robot
 
 ## Page 228
 Q6. A pediatric anesthesiologist is evaluating the best practice for inducing
@@ -4657,7 +4480,6 @@ than a sole agent for anaesthesia induction. Halothane (Option D) is associated 
 as hepatic dysfunction, bradycardia and arrhythmias , and is not preferred in pediatric patients, especially those
 with asthma.
 Reference: Morgan and Mikhail’s Clinical Anaesthesiology, 7th Edition, Pages 1686, 1699, 1700
-@dams_new_robot
 
 ## Page 230
 Q7. A 70-year-old patient with a history of hypertension is scheduled for cataract
@@ -4686,7 +4508,6 @@ Sugammadex for reversal of non-depolarizing blockers to avoid IOP increases asso
 Oculocardiac reflex: Bradycardia may occur due to a stretch of the rectus muscle during surgery Treatment :
 Atropine (due to its fast onset of action) is immediately given, and surgery is halted. (Option B)
 Reference: Miller’s Anaesthesia, 9th Edition, Page 2196, 2199
-@dams_new_robot
 
 ## Page 232
 Q8. A 35 y/o asthmatic patient is scheduled for a minor surgical procedure. Which
@@ -4709,7 +4530,6 @@ Succinylcholine may provoke bronchospasm. Ketamine and d-tubocurarine (Option B)
 histamine, which can trigger bronchospasm. Thiopental and Rocuronium (Option D) : Thiopental has slower
 recovery times and can cause respiratory depression.
 Reference: Miller’s Anaesthesia, 9th edition, Page 812
-@dams_new_robot
 
 ## Page 233
 Q9. A 50-year-old patient is scheduled for a short elective procedure in a daycare
@@ -4734,7 +4554,6 @@ provides short-term paralysis, it has significant side effects (e.g., hyperkalem
 make it less favourable for routine daycare surgeries. Pancuronium (Option D) is long-acting and is not suitable for
 short, daycare procedures due to delayed recovery time.
 Reference: Miller’s Anaesthesia, 9th edition, Pages 806, 812
-@dams_new_robot
 
 ## Page 234
 Q10. A 70 kg patient is scheduled for elective open-heart surgery that is expected to
@@ -4761,7 +4580,6 @@ Normal saline Balanced electrolyte solutions (e.g., Lactated Ringer's, PlasmaLyt
 Hypertonic 3% saline Examples: Albumin (5%, 25%) Plasma protein fraction (5%) Dextran (Dextran 70, Dextran
 40) Hetastarch (hydroxyethyl starch)
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 7th Edition, Page 2262
-@dams_new_robot
 
 ## Page 235
 Q11. A 45 y/o male undergoes abdominal surgery and requires fluid replacement. The
@@ -4794,7 +4612,6 @@ avoided in the postoperative period as it can severely dilute plasma electrolyte
 solution in the postoperative period could lead to potential GI dysfunction, when administered in excess, due to
 increased mucosal edema.
 Reference: Miller’s Anaesthesia, 9th Edition, Pages 1492, 1495, 1503, 1513, 1514, 1518
-@dams_new_robot
 
 ## Page 237
 Q12. A 6 y/o child weighs 20 kg and requires maintenance fluid based on the
@@ -4811,7 +4628,6 @@ patient: For the first 10 kg of weight: 4 mL/kg/hour → 4 mL × 10 kg = 40 mL/h
 2 mL/kg/hour → 2 mL × 10 kg = 20 mL/hour Total per hour: 40 mL + 20 mL = 60 mL/hour In 24 hours: 60
 mL/hour × 24 hours = 1440 mL (rounded to 1500 mL )
 Reference: Miller’s Anaesthesia, 9th edition, Pages 1517, 1518
-@dams_new_robot
 
 ## Page 238
 Q13. A 50 kg patient has been fasting for 6 hours before surgery. If the maintenance
@@ -4827,7 +4643,6 @@ Body Weight: 50 kg Total Maintenance Fluid = Maintenance rate (mL/kg/h) × Hours
 insensible losses and urine output during fasting before surgery. Rate : Typically 1 to 1.5 mL/kg/h, adjusted for
 surgery type and anticipated fluid shifts.
 Reference: Miller’s Anaesthesia, 9th edition, Pages 1517, 1518
-@dams_new_robot
 
 ## Page 239
 Anaesthesia For Co-Existing Medical Illness-Previous
@@ -4853,7 +4668,6 @@ ketamine does not affect adrenal function; it increases sympathetic tone and is 
 vasodilation.
 Reference: Miller’s Anesthesia, 9th edition, Pages 648, 649, 667-669 Morgan and Mikhail’s Clinical
 Anesthesiology, 7th edition, Pages 165-179
-@dams_new_robot
 
 ## Page 240
 Q2. Which of the following is incorrect regarding thiopentone?
@@ -4878,7 +4692,6 @@ rather than metabolism or excretion. Rapid decline in its effect is due to renal
 because the effect declines due to redistribution , not renal clearance.
 Reference: Miller’s Anesthesia, 9th edition, Pages 648, 649 Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 165-179 KD Tripathi Essentials of Medical Pharmacology, 8th edition, Page 408
-@dams_new_robot
 
 ## Page 241
 Q3. A 35 y/o asthmatic patient is scheduled for a minor surgical procedure. Which
@@ -4901,7 +4714,6 @@ Succinylcholine may provoke bronchospasm. Ketamine and d-tubocurarine (Option B)
 histamine, which can trigger bronchospasm. Thiopental and Rocuronium (Option D) : Thiopental has slower
 recovery times and can cause respiratory depression.
 Reference: Anasethsia asthma Miller’s Anaesthesia, 9th edition, Page 812
-@dams_new_robot
 
 ## Page 242
 Q4. Which of the following induction agents is most appropriate for a patient with
@@ -4929,7 +4741,6 @@ Newer non-depolarizing agents with minimal cardiovascular side effects. Antichol
 Preferred over atropine for less tachycardia; use only as needed.
 Reference: Anaesthetic Considerations in Cardiac Patients Undergoing Non-Cardiac Surgery Morgan and
 Mikhail’s Clinical Anaesthesia, 7th Edition, Page 723 (PDF)
-@dams_new_robot
 
 ## Page 243
 Q5. Which of the following is contraindicated in patients with acute intermittent
@@ -4951,7 +4762,6 @@ contraindicated. Ketamine (option D) can be used in patients with acute intermit
 with the porphyrin biosynthesis pathway and is often used in situations where general anesthesia is required,
 especially in cases of trauma or when other agents are contraindicated.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 6th Edition, Page 309
-@dams_new_robot
 
 ## Page 244
 Q6. Which surgery should be avoided in a patient with a fibroma and moderate to
@@ -4975,7 +4785,6 @@ abdominally or vaginally. The abdominal approach is safer than laparoscopic surg
 disease. Subtotal hysterectomy (option D): This involves removing the uterus while leaving the cervix intact and
 can also be performed abdominally, which is safer for cardiac patients.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 5th Edition, Page 379
-@dams_new_robot
 
 ## Page 245
 Perioperative Fluids-Previous Year Questions
@@ -4994,7 +4803,6 @@ secure the cannula in place and prevent dislodgement. Normal saline : Used to fl
 patency. 16G needle (Option A) : This is too large and inappropriate for neonatal veins. (Options C & D) exclude
 essential items like saline, adhesive tape, or an appropriately sized needle are incomplete for neonatal cannulation.
 Reference: AIIMS Protocols in Neonatology 2019, 2nd Edition, Page 506
-@dams_new_robot
 
 ## Page 246
 Q2. A patient has a road traffic accident and is now bleeding profusely. He is
@@ -5011,7 +4819,6 @@ Incorrect Options: 13G (Option B) cannula is not present. 16G (Option C) cannula
 commonly used in emergency replacement of fluid volume. 18G (Option D) cannula is green color coded and can
 also be used in emergency replacement of IV fluids.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC9226746/
-@dams_new_robot
 
 ## Page 247
 Monitoring In Anaesthesia-Monitoring During
@@ -5044,7 +4851,6 @@ Chest Movement : Observe symmetry and effectiveness during ventilation. End-Tida
 concentration during inspiration and expiration. Capnogram : Continuous display showing CO2 concentration over
 time at the patient’s airway. Provides a non-invasive , continuous, real-time reflection of ventilation status.
 Reference: Miller's Anesthesia, 9th Edition, Page 1302-1305 https://www.ncbi.nlm.nih.gov/books/NBK362376/
-@dams_new_robot
 
 ## Page 250
 Q2. Which combination of ECG leads is considered the best for diagnosing
@@ -5069,7 +4875,6 @@ Position: Ideal tip position at the junction of the superior vena cava (SVC) and
 Diastolic Pressure (LVEDP).
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5766655/
 https://ccforum.biomedcentral.com/articles/10.1186/s13054-020-02859-w
-@dams_new_robot
 
 ## Page 252
 Q3. Which of the following is the correct function of the shown image?
@@ -5092,7 +4897,6 @@ monitoring is essential during major surgical procedures.
 Reference: https://pubs.asahq.org/anesthesiology/article/134/1/111/108291/Perioperative-Temperature-Monitoring
 https://www.edwards.com/healthcare-professionals/products-services/hemodynamic-monitoring/swan-ganz-catheter
 s
-@dams_new_robot
 
 ## Page 254
 Q4. Postoperatively, a patient reports feeling pain and recalling specific details from
@@ -5118,7 +4922,6 @@ Spontaneous EEG Activity Monitors: Bispectral Index Entropy Narcotrend Patient S
 Evoked Brain Electrical Activity Monitors: Somatosensory Evoked Potentials (SSEP) Visual Evoked Potentials
 (VEP) (Option B) Auditory Evoked Potentials (AEP)
 Reference: https://www.ijca.in/html-article/10085
-@dams_new_robot
 
 ## Page 255
 Q5. Which of the following is an incorrect statement for the image below?
@@ -5138,7 +4941,6 @@ induction and inhalational agents) Hypoxia or Hypercarbia (e.g., COPD) (Option C
 Observations: Ketamine (Option B ruled out) Nitrous Oxide (NIO) - has a low MAC value (Option D ruled out)
 Reference: https://resources.wfsahq.org/atotw/bispectral-index-monitoring-and-intraoperative-awareness/ Miller's
 Anesthesia, 9th Edition, Page 1282-1286
-@dams_new_robot
 
 ## Page 257
 Q6. Which of the following is the most common nerve-muscle combination tested?
@@ -5165,7 +4967,6 @@ https://www.sciencedirect.com/science/article/abs/pii/S1472029917300681
 
 ## Page 258
 https://intraoperativeneuromonitoring.com/train-of-four/
-@dams_new_robot
 
 ## Page 259
 Q7. A 65-year-old male patient is undergoing major abdominal surgery under general
@@ -5192,7 +4993,6 @@ initial step. Blood transfusion (Option C) is not indicated unless there is evid
 Increasing anesthetic depth (Option D) is inappropriate here, as the patient is likely hypovolemic.
 Reference: Miller’s Anesthesia, 9th Edition, Page 1169 -1176 https://www.ncbi.nlm.nih.gov/books/NBK519493/#:~:
 text=The%20central%20venous%20pressure%20is,be%20zeroed%20to%20atmospheric%20pressure .
-@dams_new_robot
 
 ## Page 260
 Q8. A 40-year-old female patient is undergoing a thyroidectomy under general
@@ -5241,7 +5041,6 @@ TOF are equally diminished without fade. Advantages: Simple and Common Non-Invas
 Nondepolarizing Blocks Rocuronium (replacing succinylcholine for intubation), Vecuronium, and Cisatracurium
 (Options B, C and D) are all non-depolarizing agents that would typically show a fade in the TOF response.
 Reference: Miller’s Anesthesia, 9th Edition, Page 1358, 1359.
-@dams_new_robot
 
 ## Page 264
 Q9. Which stimulation pattern is specifically designed to assess deep neuromuscular
@@ -5272,7 +5071,6 @@ twitches at 1 Hz after 3 seconds. Counts discernible twitches after tetanic stim
 detectable by TOF. Used for monitoring deep neuromuscular blockade. Requires 6-minute intervals, limiting
 continuous use.
 Reference: Miller’s Anesthesia, 9th Edition, Page 1357 - 1360.
-@dams_new_robot
 
 ## Page 265
 Q10. Which of the following is incorrect about the given image?
@@ -5331,7 +5129,6 @@ drops to zero as oxygen fills the airway.
 Reference: https://www.nuemblog.com/blog/capnography
 https://sinaiem.org/foam/end-tidal-waveform-capnography/ https://www.nm.org/-/media/northwestern/resources/for
 -medical-professionals/ems-training/ems-education/capnography.pdf
-@dams_new_robot
 
 ## Page 272
 Q11. A 62-year-old male with asthma presents to the emergency department with
@@ -5394,7 +5191,6 @@ pulmonary embolism
 Reference: https://www.nuemblog.com/blog/capnography
 https://sinaiem.org/foam/end-tidal-waveform-capnography/ https://www.nm.org/-/media/northwestern/resources/for
 -medical-professionals/ems-training/ems-education/capnography.pdf
-@dams_new_robot
 
 ## Page 278
 Monitoring In Anaesthesia-Previous Year Questions
@@ -5430,7 +5226,6 @@ normal (17–20 mmHg), ruling out conditions like pneumothorax (Option A ruled o
 ruled out) , or endobronchial intubation (Option C ruled out) , which typically increase airway pressure.
 Reference: Bailey & Love Edition 28 page no:1014 SRB’s Surgery Edition 6 page no: 188,189
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3665124/
-@dams_new_robot
 
 ## Page 279
 Q2. You are in the operating room and notice the tracing in yellow colour on this
@@ -5497,7 +5292,6 @@ Normal EtCO2 is 35 35-45mmHg • Best reflection of Alveolar CO2 (Option A ) Pha
 Reference: https://www.nuemblog.com/blog/capnography
 https://sinaiem.org/foam/end-tidal-waveform-capnography/ https://www.nm.org/-/media/northwestern/resources/for
 -medical-professionals/ems-training/ems-education/capnography.pdf
-@dams_new_robot
 
 ## Page 286
 Q3. What is the frequency of tetanic stimulation used in neuromuscular monitoring?
@@ -5537,7 +5331,6 @@ stimulation; assesses deep block not detectable by TOF. Used for monitoring deep
 Requires 6-minute intervals, limiting continuous use.
 Reference: Miller’s Anesthesia, ed. 9, page 1357 - 1360.
 https://www.openanesthesia.org/keywords/monitoring-depth-of-neuromuscular-blockade
-@dams_new_robot
 
 ## Page 287
 Q4. Which of the following methods cannot be used to determine cardiac output?
@@ -5568,7 +5361,6 @@ volume estimation Non-invasive, real-time data Thoracic Electrical Bioimpedance 
 Impedance fluctuations Sensitive to external factors
 Reference: https://www.nuemblog.com/blog/capnography Ganong’s Review of Medical Physiology, 26th Edition-
 Page 532, 533
-@dams_new_robot
 
 ## Page 289
 Q5. What could be the probable reason for the observed result in the capnograph of a
@@ -5594,7 +5386,6 @@ capnograph waveform by prolonging expiration and flattening or reducing COI leve
 the curare notch, which is specific to spontaneous breathing efforts.
 Reference: Miller’s Anesthesia, 8th Edition, Page 1554 Miller’s Anesthesia, 9th Edition, Page 1311 Morgan and
 Mikhail’s Clinical Anaesthesia, 5th Edition, Page 125, 127, 128
-@dams_new_robot
 
 ## Page 291
 Q6. Which among the following is most commonly used to monitor the depth of
@@ -5614,7 +5405,6 @@ commonly used to assess anesthesia depth, although it might be relevant in certa
 Entropy monitoring analyzes brainwave activity to indicate anesthesia depth, but it's less common compared to the
 Bispectral index (BIS).
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 292
 Q7. Which of the following is measured by the device shown in the given image?
@@ -5631,7 +5421,6 @@ content in the blood. Option C - Partial pressure of oxygen: The pulse oximeter 
 the partial pressure of oxygen (PO2). Option D - Amount of inspired oxygen: The pulse oximeter only measures
 blood oxygen saturation, not the amount or concentration of inspired oxygen.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 293
 Q8. Which of the following nerves is popularly used in clinical anesthesia to monitor
@@ -5649,7 +5438,6 @@ clinical anesthesia to monitor neuromuscular blockade. Option C - Radial Nerve: 
 clinical anesthesia to monitor neuromuscular blockade. Option D - Mandibular Nerve: It is not commonly used in
 clinical anesthesia to monitor neuromuscular blockade.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 294
 Q9. Cardiac output can be determined using the following except?
@@ -5675,7 +5463,6 @@ cardiac anatomy and hemodynamics. Cardiac output can be indirectly calculated us
 measuring the left ventricular outflow tract (LVOT) diameter and velocity-time integral (VTI) of blood flow
 through the LVOT.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 295
 Q10. What is the most probable cause of the patient's hypotension and cardiac
@@ -5700,7 +5487,6 @@ associated with significant etCO2 drops or cardiac arrhythmias. Option D - Carot
 the carotid body increases sympathetic activity, raising blood pressure and heart rate. However, it's not linked to
 the sudden etCO2 drop, hypotension, and cardiac arrhythmia described.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 296
 Cardiopulmonary Cerebral Resuscitation-Cpcr
@@ -5717,7 +5503,7 @@ rescuers) are available while you continue to assess and provide care. Steps in 
 Reference: American Heart Association, Basic life support provider manual- 2020, Part 4, Page 15.
 
 ## Page 297
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 298
 Q2. A 30-year-old man is found unconscious after a motorcycle accident. There are no
@@ -5751,7 +5537,6 @@ lower jaw is lifted forward by placing fingers behind the angle of the mandible,
 clearing the airway without moving the neck. Used to open the airway in patients with suspected cervical spine
 injury. {{caption_text}}
 Reference: American Heart Association, Basic life support provider manual- 2020, Part 4, Pages 19 - 23.
-@dams_new_robot
 
 ## Page 300
 Q3. A 55-year-old man collapses at a shopping mall, and bystanders begin performing
@@ -5774,7 +5559,6 @@ a conventional defibrillator requires professional expertise for manual operatio
 {{caption_text}} Indications for AED use: AEDs are indicated in cardiac arrest due to shockable rhythms such as:
 Pulseless Ventricular Tachycardia (pVT) Ventricular Fibrillation (VF) Steps for Operating an AED
 Reference: American Heart Association, Basic life support provider manual- 2020, Part 4, Pages 33, 34
-@dams_new_robot
 
 ## Page 302
 Q4. A 60-year-old female is found unresponsive at home. Cardiopulmonary
@@ -5802,7 +5586,6 @@ rhythms. Immediate initiation of therapeutic hypothermia (Option C) is used post
 but does not address the immediate need for defibrillation. Continuous chest compressions without defibrillation
 (Option D) would delay the critical intervention for a shockable rhythm, reducing survival chances.
 Reference: https://pubmed.ncbi.nlm.nih.gov/27616581/ https://pubmed.ncbi.nlm.nih.gov/32504821/
-@dams_new_robot
 
 ## Page 303
 Q5. In pediatric Basic Life Support (BLS), which of the following is the most recent
@@ -5827,7 +5610,6 @@ retention. High-Quality CPR Focus: Minimal interruptions and proper ventilation 
 are emphasized.
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3515044/
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10685309/
-@dams_new_robot
 
 ## Page 304
 Q6. A 55-year-old male is found unresponsive and without a pulse. Emergency
@@ -5857,7 +5639,6 @@ Hyper/hypokalemia Hypothermia Tension pneumothorax Cardiac tamponade Toxins Thro
 circulation (ROSC), including monitoring and supportive therapies. 8. Continuous Quality Improvement Assess
 and enhance resuscitation efforts, focusing on minimizing interruptions in compressions and following protocols.
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5523088/
-@dams_new_robot
 
 ## Page 305
 Q7. A healthcare provider is managing a patient with cardiac arrest due to pulseless
@@ -5885,7 +5666,6 @@ compressions, airway management, and drug administration. Ongoing Monitoring and
 Incorporate ECG monitoring for continuous heart rhythm assessment. (Option D ruled out) Enable synchronized
 cardioversion for stable patients with abnormal rhythms.
 Reference: https://my.clevelandclinic.org/health/treatments/23020-defibrillator
-@dams_new_robot
 
 ## Page 306
 Q8. A 60-year-old man presents to the emergency department after being resuscitated
@@ -5915,7 +5695,6 @@ attack or pulmonary embolism). Thrombolytics for coronary thrombosis; anticoagul
 Trauma Severe injuries leading to cardiac arrest through hemorrhage or direct heart injury. Assess for injuries;
 provide appropriate interventions.
 Reference: https://acls-algorithms.com/hsandts/ https://pubmed.ncbi.nlm.nih.gov/32504821/
-@dams_new_robot
 
 ## Page 307
 Q9. A 60-year-old male patient presents to the emergency department with
@@ -5945,7 +5724,6 @@ complications after cardioversion or stabilization. Observation and reassurance 
 management for a tachycardic patient, even if stable. Immediate treatment is warranted.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK482173/
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5523088/
-@dams_new_robot
 
 ## Page 308
 Q10. A 68-year-old man presents to the emergency department with palpitations,
@@ -5999,7 +5777,6 @@ synchronized cardioversion the appropriate approach.
 Reference: Miller's Anesthesia, Edition 9, Pages 2726, 2727 https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelin
 es-Files/Algorithms/AlgorithmACLS_Tachycardia_200612.pdf?sc_lang=en https://cpr.heart.org/-/media/CPR-Files
 /CPR-Guidelines-Files/Algorithms/AlgorithmACLS_CA_200402.pdf?sc_lang=en
-@dams_new_robot
 
 ## Page 312
 Q11. A 35-year-old woman presents to the emergency department with palpitations
@@ -6040,7 +5817,6 @@ adenosine 6 mg push (Option B): It is the next step after vagal manoeuvres fail 
 stable patient.
 Reference: https://cpr.heart.org/-/media/CPR-Files/CPR-Guidelines-Files/Algorithms/AlgorithmACLS_Tachycardia
 _200612.pdf?sc_lang=en Harrison’s Principle of Internal Medicine, Edition 21, Pages 1888, 1889, 1904-07
-@dams_new_robot
 
 ## Page 315
 Q12. A 65-year-old man with a history of coronary artery disease and heart failure
@@ -6064,7 +5840,6 @@ algorithm Epinephrine IV bolus (Option A): The recommendation is IV infusion and
 of the drug. Amiodarone IV infusion (Option B) and digoxin IV bolus (Option D): They are not used in treating
 bradyarrhythmias.
 Reference: Miller's Anesthesia, Edition 9, Pages 2724, 2725, 2726, 2729, 2730
-@dams_new_robot
 
 ## Page 317
 Q13. A 58-year-old man is found unresponsive and pulseless at home. Paramedics
@@ -6087,7 +5862,6 @@ via the endotracheal route but it is not used according to the recent ACLS guide
 arrest.
 Reference: https://www.sciencedirect.com/science/article/abs/pii/B9780323341257000541
 https://pubmed.ncbi.nlm.nih.gov/12351290/
-@dams_new_robot
 
 ## Page 318
 Q14. A 70-year-old man with a history of ischemic cardiomyopathy (ejection fraction
@@ -6123,7 +5897,6 @@ and better safety profile. Intravenous magnesium sulfate 2 g (Option D): It is u
 associated with QT prolongation (torsades de pointes).
 Reference: Resuscitation Council UK Advanced Life Support, 8th edition, Page 137 Miller's Anesthesia, 9th Edition,
 - Pages 2729, 2730 Morgan’s and Mikhail’s Anaesthesiology, 7th Edition , Pages 2396, 2397
-@dams_new_robot
 
 ## Page 320
 Q15. A 54-year-old woman presents to the emergency department with palpitations,
@@ -6151,7 +5924,6 @@ push followed by a 20 mL saline flush Repeat if required as 12 mg IV push Side e
 Bronchospasm Chest discomfort
 Reference: Miller's Anesthesia, 9th Edition, Page 2729
 https://www.ahajournals.org/doi/pdf/10.1161/01.CIR.82.5.1854
-@dams_new_robot
 
 ## Page 321
 Cardiopulmonary Cerebral Resuscitation-Previous
@@ -6180,7 +5952,6 @@ of resuscitation, the AHA guidelines emphasize that it should not interfere with
 such as chest compressions and defibrillation.
 Reference: American Heart Association Guidelines for Cardiopulmonary Resuscitation, 2020 Edition, Page 42-44
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11234005/
-@dams_new_robot
 
 ## Page 323
 Q2. Which of the following can be considered effective CPR? 1. Respiratory rate:
@@ -6205,7 +5976,6 @@ obstruction in unconscious patients is the tongue falling back. Breathing (B) Re
 every 30 compressions. Method: Mouth-to-mouth or with a bag-mask device, ensuring chest rise with each breath.
 Breath Duration: Each breath should last about 1 second.
 Reference: American Heart Association, Basic life support provider manual- 2020, Part 4, page 19 - 23
-@dams_new_robot
 
 ## Page 324
 Q3. While taking your morning stroll in the park, you come across an individual who
@@ -6218,7 +5988,6 @@ D. Ignore and continue to walk
 Correct Answer: B. Call for help, check pulse, do CPR, defibrillate if no pulse
 Explanation: Correct answer: Option B) Call for help, check pulse, do CPR, defibrillate if no pulse Explanation:
 Reference: American Heart Association, Basic life support provider manual- 2020, Part 4, page 15.
-@dams_new_robot
 
 ## Page 325
 Q4. What is the specific action being demonstrated in the provided image?
@@ -6240,7 +6009,7 @@ airway directly.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, Edition 5, Pg 1232, 1235
 
 ## Page 326
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 327
 Q5. An unresponsive patient in ambulance on attachment of monitors showed
@@ -6269,7 +6038,6 @@ atrial flutter, or supraventricular tachycardia in a hemodynamically unstable pa
 delivered at a specific point in the cardiac cycle. Ventricular fibrillation requires unsynchronized defibrillation, not
 cardioversion, as there is no organized electrical activity to synchronize with.
 Reference: American Heart Association, Basic Life Support Provider Manual- 2020, Part 4, page 15.
-@dams_new_robot
 
 ## Page 329
 Q6. When should the indicated position be used during resuscitation?
@@ -6294,7 +6062,6 @@ combination physiologically, as breathing is typically absent if the heart has s
 ## Page 330
 require immediate assessment and intervention, not the recovery position.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC3161868/
-@dams_new_robot
 
 ## Page 331
 Q7. Please identify the manoeuvre being executed in the image provided.
@@ -6319,7 +6086,6 @@ airway. In-line manual stabilization (Option D): This technique is used to stabi
 with suspected spinal trauma, especially during airway management or intubation. The rescuer holds the patient’s
 head in a neutral position to prevent any cervical movement, which could worsen a spinal injury.
 Reference: American Heart Association, Basic life support provider manual- 2020, Part 4, pages 19 - 23.
-@dams_new_robot
 
 ## Page 334
 Q8. In a 60-year-old patient who has just experienced a cardiac arrest, which of the
@@ -6345,7 +6111,6 @@ known as epinephrine) is an essential medication in the ACLS protocol. It is use
 vessels, increasing heart rate and blood pressure. It is administered during cardiac arrest to improve blood flow to
 vital organs.
 Reference: .
-@dams_new_robot
 
 ## Page 335
 Q9. Which of the following statements given below is incorrect regarding CPR in
@@ -6372,7 +6137,6 @@ airway obstruction in unconscious patients is the tongue falling back. Breathing
 breaths after every 30 compressions. Method: Mouth-to-mouth or with a bag-mask device, ensuring chest rise with
 each breath. Breath Duration: Each breath should last about 1 second.
 Reference: American Heart Association, Basic life support provider manual- 2020, Part 4, page 19 - 23.
-@dams_new_robot
 
 ## Page 336
 Q10. Which of the following is not an ideal step for effective CPR in adults?
@@ -6388,7 +6152,6 @@ effective CPR. Option C - Compression to ventilation ratio is 30:2: This signifi
 when performed by a single rescuer. Option D - Allow complete recoil in between compressions: Allowing
 complete chest recoil is essential to facilitate adequate venous return during CPR.
 Reference: .
-@dams_new_robot
 
 ## Page 337
 Q11. When do you put a victim in the following position?
@@ -6408,7 +6171,6 @@ pulse but no breathing (Option C) No Requires rescue breathing or CPR , not reco
 without pulse but breathing (Option D) No This is physiologically unlikely; no pulse = no circulation.
 Reference: .https://pmc.ncbi.nlm.nih.gov/articles/PMC9065878/
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11293584/
-@dams_new_robot
 
 ## Page 338
 Q12. A patient presents with no pulse, and the ECG shows the following rhythm.
@@ -6424,7 +6186,6 @@ is to defibrillate the patient. After delivering the shock, you immediately star
 Resuscitation) to maintain blood circulation. Checking the pulse is done after completing a cycle of CPR to assess
 the effectiveness of the resuscitation efforts. Incorrect Options: Options A, B, and D are incorrect, as explained
 above.
-@dams_new_robot
 
 ## Page 339
 Q13. Which of the following must be avoided in post cardiac arrest resuscitation care?
@@ -6460,7 +6221,6 @@ resuscitation (Option C): Correct because emergency PCI should be done in post-c
 STEMI to improve survival.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC4959439/ https://pmc.ncbi.nlm.nih.gov/articles/PMC4780335/
 https://pmc.ncbi.nlm.nih.gov/articles/PMC5523091/
-@dams_new_robot
 
 ## Page 340
 Q14. What should be done after immediate defibrillation is performed on a young
@@ -6485,7 +6245,6 @@ minutes once IV or IO access is established until the completion of five compres
 cardiac arrest via intraosseous (IO)/intravenous (IV) infusion as a 300mg rapid bolus. A 150 mg IO/IV additional
 bolus is provided if VT persists.
 Reference: Harrison's 20th edition
-@dams_new_robot
 
 ## Page 341
 Q15. Identify the device shown in the image below
@@ -6504,7 +6263,6 @@ not a recognized term for a specific medical device. It may be a combination of 
 represent the device shown in the image. Option D - Automated External Decompressor: This is not a recognized
 term for a medical device. It does not relate to the purpose or function of the device shown in the image.
 Reference: Harrison's 20th edition
-@dams_new_robot
 
 ## Page 342
 Q16. Which of the following is not a risk factor for postoperative pulmonary
@@ -6525,7 +6283,6 @@ increases the risk of postoperative pulmonary complications. Option D - Age >70 
 associated with decreased respiratory reserve and decreased lung function, making older individuals more
 susceptible to postoperative pulmonary complications.
 Reference: Morgan and Mikhail's clinical anaesthesiology
-@dams_new_robot
 
 ## Page 343
 Q17. You are working as an intern in ICU. Which of the following statements is
@@ -6549,7 +6306,6 @@ syringe will prevent clotting but leaving heparin behind will cause falsely low 
 Radial artery is the preferred site: This statement is correct. The radial artery is preferred as it usually has good
 collateral circulation with the ulnar artery.
 Reference: Morgan and Mikhail's clinical anaesthisiology
-@dams_new_robot
 
 ## Page 344
 Q18. How many chest compressions per minute are performed during CPR in adults?
@@ -6566,7 +6322,6 @@ per minute: This range is also incorrect as it is below the recommended rate for
 Option D - 120-200 per minute: This range is too high and not recommended for effective CPR. An excessive
 compression rate may compromise the quality of compressions.
 Reference: Harrison's 20th edition
-@dams_new_robot
 
 ## Page 345
 Q19. If epinephrine fails to be effective, what other medication would you consider
@@ -6590,7 +6345,6 @@ compared to ventricular fibrillation or pulseless ventricular tachycardia seen i
 briefly slowing down the heart rate and interrupting the re-entry pathway responsible for SVT. It is not indicated
 for use during cardiac arrest and is not an alternative to epinephrine in that context.
 Reference: .
-@dams_new_robot
 
 ## Page 346
 Q20. Which of the following statements accurately describes the distinction between
@@ -6617,7 +6371,6 @@ Dissolved aortic oxygen concentration is more in pre-attach state: This statemen
 state" is not clear in the context of resuscitation. Additionally, dissolved aortic oxygen concentration is not
 typically discussed in the comparison of adult and child resuscitation.
 Reference: Harrison's 20th edition
-@dams_new_robot
 
 ## Page 347
 Anaesthesia Circuits-Previous Year Questions
@@ -6641,7 +6394,6 @@ Neuro anaesthesia (Option C): Incorrect because neuroanesthesia patients require
 achieved with mechanical ventilators. Obstetric anaesthesia (Option D): Incorrect because obstetric anesthesia
 mainly involves spinal, epidural, or general anesthesia with different breathing circuits.
 Reference: Daniel Aston Equipment in Anaesthesia and Critical Care, Pages 91, 92
-@dams_new_robot
 
 ## Page 349
 Q2. In the operating theater, you observe the utilization of a particular vaporizer.
@@ -6667,7 +6419,6 @@ general inhalation anesthetic. It reduces blood pressure and depresses respirati
 man-made vaporizer. d. Isoflurane is a general inhalation anesthetic for maintenance and induction. It reduces
 sensitivity of pains induced by altering tissue excitability.
 Reference: .
-@dams_new_robot
 
 ## Page 351
 Q3. Which circuit is the most efficient for administering anesthesia while allowing for
@@ -6685,7 +6436,6 @@ continuously; this is the patient's minute ventilation, and the expiratory gas w
 ideal circuit for spontaneous breathing. Hence, option A is the best choice for this question. Incorrect Options:
 Option B: The Mapleson B this option is incorrect Option C: The Mapleson C this option is incorrect Option D:
 The Mapleson D circuit is the circuit of choice for controlled ventilation in adults.
-@dams_new_robot
 
 ## Page 352
 Anaesthesia Machine-Anaesthesia Machine
@@ -6705,7 +6455,7 @@ NBK574503/#:~:text=Open%20breathing%20systems%20have%20no,insufflation%20and%20o
 nesthesia .
 
 ## Page 353
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 354
 Q2. While performing panretinal photocoagulation for diabetic retinopathy in an
@@ -6726,7 +6476,6 @@ Prophylactic measures: Use of nitrous oxide in laser surgery is contraindicated.
 Endotracheal tubes made up of stainless steel or aluminum are preferred during laser surgery. Proper training
 given to theater staff regarding the airway fire drill. Management of airway fire:
 Reference: Equipment in Anaesthesia and critical care by Daniel Aston, Pages 338-340
-@dams_new_robot
 
 ## Page 356
 Q3. All of the following are components of Baralyme except?
@@ -6750,7 +6499,6 @@ Sevoflurane.
 ## Page 357
 Reference: Miller’s Anaesthesia, 9th Edition, Pages 609-611 Equipment in Anaesthesia and critical care by Daniel
 Aston, Pages 96-98
-@dams_new_robot
 
 ## Page 358
 Q4. A 40 year male was undergoing laparoscopic cholecystectomy, in the middle of
@@ -6790,7 +6538,6 @@ Results in rebreathing of CO2 (tachypnoea, tachycardia, hypoxia) Interactions So
 Minor interaction: with Desflurane, Enflurane and Isoflurane, produces carbon monoxide (more with Baralyme)
 Reference: Miller’s Anaesthesia, 9th Edition, Pages 609-611 Equipment in Anaesthesia and critical care by Daniel
 Aston, Pages 96-98
-@dams_new_robot
 
 ## Page 361
 Q5. Which of the following is the CO2 absorption capacity of soda lime?
@@ -6811,7 +6558,6 @@ lime can degrade volatile anesthetics (e.g., desflurane, sevoflurane) and produc
 monoxide formation is greatest with desflurane.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pages 91-92 Daniel Aston Equipment in
 Anaesthesia and Critical Care, Page 97
-@dams_new_robot
 
 ## Page 362
 Q6. How is a circle system made into a fully closed system?
@@ -6836,7 +6582,6 @@ recycling anesthetic gases.
 ## Page 363
 Reference: Daniel Aston Equipment in Anaesthesia and Critical Care, Page 82, 96, 98
 https://www.ncbi.nlm.nih.gov/books/NBK574503/
-@dams_new_robot
 
 ## Page 364
 Q7. Which of the following is a standard breathing system for pediatric patients up to
@@ -6861,7 +6606,6 @@ inhalational induction than a circle system. Standard breathing system for pedia
 Disadvantages Scavenging exhaled gases is difficult. Requires high FGFs, making the system inefficient.
 Technique of partially occluding the bag tail while squeezing it requires moderate skill.
 Reference: Daniel Aston Equipment in Anaesthesia and Critical Care, Page 91-92
-@dams_new_robot
 
 ## Page 366
 Q8. Which of the following is not a feature of the Bain system?
@@ -6881,7 +6625,6 @@ Low dead space due to the APL valve at the machine end Compatible with Penlon Nu
 Disadvantages Inefficient for spontaneous ventilation If the inner tube disconnects or breaks, the entire system
 becomes dead space.
 Reference: Daniel Aston Equipment in Anaesthesia and Critical Care, Pages 90-91
-@dams_new_robot
 
 ## Page 368
 Q9. Which of the following statements is false regarding Magill breathing system
@@ -6904,7 +6647,6 @@ and an inner tube for expiration Ventilation rates in Mapleson circuits: Circuit
 A = mV 3 x mV Type B 2 x mV 2.25 x mV Type C 2 x mV 2.25 x mV Type D 2.5 x mV 1.6 x mV Type E 2.5 x
 mV 3 x mV Type F 2.5 x mV 1.5-2 x mV
 Reference: Daniel Aston Equipment in Anaesthesia and Critical Care, Page 87-88
-@dams_new_robot
 
 ## Page 370
 Q10. Which of the following safety features of Boyle's anesthesia machine reduces the
@@ -6928,7 +6670,6 @@ pressure changes. (Option A ruled out)
 ## Page 371
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3821260/
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3821264/
-@dams_new_robot
 
 ## Page 372
 Q11. You notice the following vaporizer being used in OT. What is the likely
@@ -6954,7 +6695,6 @@ Based on the vapor pressure of the inhaled anesthetic agent Color coding Desflur
 Desflurane (Option A) ( Reason: low boiling point of Desflurane)
 Reference: Equipment in Anaesthesia and critical care by Daniel Aston, Pages 144-148
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3821264/
-@dams_new_robot
 
 ## Page 375
 Q12. A 60 year old female patient posted for some surgery under general anesthesia,
@@ -6977,7 +6717,6 @@ Relief Protects flowmeters and vaporizers from downstream pressure, prevents bac
 
 ## Page 376
 Reference: Equipment in Anaesthesia and critical care by Daniel Aston, Pages 137,138.
-@dams_new_robot
 
 ## Page 377
 Q13. Choose the correct set of true statements regarding the central supply line and
@@ -7000,7 +6739,6 @@ pressures: Gasses: 45-55 psi (Statement-4) Air: 60 psi {{caption_text}}
 
 ## Page 378
 Reference: Equipment in Anaesthesia and critical care by Daniel Aston, Pages 10-12.
-@dams_new_robot
 
 ## Page 379
 Q14. Mark the correct option regarding the scale reading of circular and cylindrical
@@ -7032,7 +6770,6 @@ Cylindrical bobbin: to be read from top (upper part) Spherical bobbin: to be rea
 equator (middle part) (Option B) Disadvantages Bobbin can stick due to static or dirt, leading to inaccurate
 readings O2 position O2 (oxygen) should be kept most downstream of all gasses
 Reference: Equipment in Anaesthesia and critical care by Daniel Aston, Pages 169-171
-@dams_new_robot
 
 ## Page 382
 Q15. Match Column A with Column B appropriately: Column A (Cylinder color)
@@ -7072,7 +6809,6 @@ Composition: 50% N2O + 50% O2 PIN Index: 7 (Option D) Uses: Only provides analge
 pain relief such as labor analgesia/dental procedures Disadvantage: No anesthesia effect
 Reference: Dorsch & Dorsch Anaesthesia Equipment, 5th Edition, Page 7 Equipment in Anaesthesia and critical
 care by Daniel Aston, Pages 6,10,137
-@dams_new_robot
 
 ## Page 391
 Q16. Label the following image appropriately
@@ -7098,7 +6834,6 @@ N2O Blue 3,5 Carbon dioxide Grey 1,6 (> 7.5%) ; 2,6 (< 7.5%) Entonox Blue body w
 Cyclopropane Orange 3,6
 Reference: Miller’s Anaesthesia 9th Edition, Pages 576,577. Equipment in Anaesthesia and critical care by Daniel
 Aston, Pages 6,137 https://www.ncbi.nlm.nih.gov/books/NBK532908/
-@dams_new_robot
 
 ## Page 394
 Q17. Match the gas to its respective cylinder body and shoulder colors. Column A
@@ -7115,7 +6850,6 @@ Body Shoulder Air Grey Black & white Oxygen Black White N2O Blue Blue Nitrogen B
 dioxide Grey Grey Entonox Blue White & blue Helium Brown Brown
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3821267/ Equipment in Anaesthesia and critical care by
 Daniel Aston, Page 6
-@dams_new_robot
 
 ## Page 395
 Q18. Mark the cylinder used in MRI rooms and its corresponding wall thickness.
@@ -7135,7 +6869,6 @@ durable Can hold 30% more gas than aluminum cylinders 70% lighter than steel cyl
 4000 kPa
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3821267/ Equipment in Anaesthesia and critical care by
 Daniel Aston, Page 6
-@dams_new_robot
 
 ## Page 396
 Anaesthesia Machine-Previous Year Questions
@@ -7162,7 +6895,6 @@ monitoring features , which Ambu Aura 40 lacks. Supraglottic laryngeal airway ge
 because fourth-generation SGAs are not yet widely available , and Ambu Aura 40 does not belong to this category.
 Reference: Miller’s Anesthesia, 9th edition, Pages 615, 615. Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 99, 100.
-@dams_new_robot
 
 ## Page 397
 Q2. What is the typical pressure setting for the valve in a Mapleson circuit?
@@ -7186,7 +6918,6 @@ alarms , not the opening pressure of the APL valve in controlled ventilation. 10
 both in unit (mm Hg) and value — 10 mm Hg ≈ 13.6 cm HIO, which is lower than required for safe manual
 ventilation in controlled settings.
 Reference: Equipment in Anaesthesia and Critical Care- Page 84 Miller's Anaesthesia, 9th Edition, Page 603, 604.
-@dams_new_robot
 
 ## Page 398
 Q3. Which of the following instrument is shown in the image below?
@@ -7214,7 +6945,6 @@ also not commonly used for creating pneumoperitoneum and initial entry. Small bo
 specific tasks during laparoscopic surgery, but they are not the primary instrument for establishing the
 pneumoperitoneum and entering the abdominal cavity.
 Reference: .
-@dams_new_robot
 
 ## Page 400
 Q4. Resistance of the tube shown below is primarily because of:
@@ -7233,7 +6963,6 @@ Diameter length Term-Neonate 3 mm (uncuffed) 9 cm 1 Year Old 4 mm (uncuffed) 10 
 2-2.5 cm below the glottis. Murphy's eye is a side hole at the tip, which allows continued ventilation if the end
 abuts the tracheal wall. {{caption_text}}
 Reference: Miller’s Anesthesia, 9th edition, Page 1392,1393 Equipment in anaesthesia and critical care Page 65, 66
-@dams_new_robot
 
 ## Page 402
 Q5. Which of the following gases is delivered through the blue pipeline in the
@@ -7251,7 +6980,6 @@ color Body Shoulder Air Black Black & white Oxygen Black White N2O Blue Blue Nit
 dioxide Grey Grey Entonox Blue White & blue Helium Brown Brown
 Reference: Equipment in Anaesthesia and critical care by Daniel Aston pages - 6, 10, 11, 12
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3821267/
-@dams_new_robot
 
 ## Page 403
 Q6. Identify the equipment shown in the image below
@@ -7284,7 +7012,6 @@ airways open during sleep. A CPAP machine is different from a high-flow nasal ca
 flow rate of oxygen.
 Reference: Oxygen devices and delivery systems - PMC Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Pdf Pages 1872-73, 2519-20, 2543
-@dams_new_robot
 
 ## Page 405
 Q7. The colour of the nitrous oxide cylinder is?
@@ -7311,7 +7038,6 @@ Cylinder color: Blue body with white shoulders PIN Index: 7 Uses: Only provides 
 pain relief such as labor analgesia/dental procedures Disadvantage: No anesthesia effect
 Reference: Dorsch & Dorsch Anaesthesia Equipment 5th Edition page - 7 Equipment in Anaesthesia and critical
 care by Daniel Aston pages - 6,10,137
-@dams_new_robot
 
 ## Page 410
 Q8. The Pin Index of Entonox is
@@ -7325,7 +7051,6 @@ cuboid with four faces that is attached to the anesthesia machines is called the
 faces bears the gas outlet and the pin index safety system. The index pins for some gasses are: Oxygen - 2,5 Air -
 1,5 Cyclopropane - 3,6 Incorrect options: Option B: 1,5 is the Index pin for air. Option C: 2, 5 is the Index pin for
 oxygen Option D: 3, 5 is the index pin for nitrous oxide.
-@dams_new_robot
 
 ## Page 411
 Q9. Colour of nitrous oxide cylinder is?
@@ -7341,7 +7066,6 @@ not commonly associated with nitrous oxide cylinders. Option C : White - This op
 the typical color for nitrous oxide cylinders. Option D : Black - This option is also incorrect as black is not the
 typical color for nitrous oxide cylinders.
 Reference: .
-@dams_new_robot
 
 ## Page 412
 Oxygen Therapy Mechanical Ventilation And
@@ -7383,7 +7107,6 @@ Reference: Miller’s Anesthesia, 9th Edition, Pages - 2543,2554 Barash Clinical
 
 ## Page 414
 edition, page 202 https://www.ncbi.nlm.nih.gov/books/NBK526071/
-@dams_new_robot
 
 ## Page 415
 Q2. Where can the devices in Murphy's eye be observed?
@@ -7405,7 +7128,6 @@ made of soft silicon and has a single opening. Option B - Laryngoscope: The lary
 view the larynx or voice box. Option C - Bronchoscope: The bronchoscope is a tube-like instrument with a lens to
 check for abnormalities in the lungs and bronchioles.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 416
 Q3. The color of the nitrous oxide cylinder is
@@ -7424,7 +7146,6 @@ Blue body with shoulder: Blue body with the blue shoulder is the color code for 
 & white shoulder: Black body with a white shoulder is the color code for oxygen (gas). Option D - Grey body &
 black white sholuder: Grey body and black-white shoulder is the color code for nitrogen.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 417
 Q4. Identify the given instrument?
@@ -7464,7 +7185,6 @@ inserted into the trachea through the mouth or nose to provide ventilation. It d
 the LMA shown in the image. {{caption_text}} Nasogastric tube (option D): This is a thin, flexible tube used for
 feeding or suctioning gastric contents, inserted through the nose and extending into the stomach.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 5th Edition, Page 319
-@dams_new_robot
 
 ## Page 420
 Q5. What is this device called?
@@ -7498,7 +7218,6 @@ catheter that can be inserted through the endotracheal tube and into one of the 
 selectively block the airflow to one lung while allowing ventilation of the other lung. This technique is employed
 for lung isolation during thoracic surgeries or procedures.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 5th Edition, Page 321, 322, 764
-@dams_new_robot
 
 ## Page 423
 Q6. Which of the following is not a clear benefit of using high-pressure oxygen via
@@ -7523,7 +7242,6 @@ FiO2 in various clinical situations. Improved mortality rates in patients experi
 failure due to Sepsis and SARS-CoV-2 infection. Disadvantages: Higher cost compared to standard oxygen
 delivery devices. Limited availability outside of critical care settings
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 424
 Q7. Regarding the initial setting for a patient with blunt chest trauma who has been
@@ -7551,7 +7269,6 @@ inspired oxygen (FiO 2 ) might be necessary to ensure adequate oxygenation, but 
 soon as possible to the lowest level necessary to maintain adequate oxygen saturation, in order to minimize the risk
 of oxygen toxicity.
 Reference: Barash Clinical Anesthesiology. 9th edition. Pdf Page 4841-4846
-@dams_new_robot
 
 ## Page 425
 Q8. What is the most effective way to verify the placement of the endotracheal tube in
@@ -7573,7 +7290,6 @@ listening for bilateral breath sounds, but it is less reliable as it can miss es
 asymmetrical placement. Chest rise (Option D) : A visible chest rise may indicate ventilation but does not confirm
 tracheal placement, as it can occur with esophageal intubation or bag-mask ventilation.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, Edition 5, Pg 127, 328, 1187
-@dams_new_robot
 
 ## Page 426
 Q9. In conventional oxygen therapy, which device will deliver the highest FiO 2 ?
@@ -7615,7 +7331,6 @@ Reference: Miller’s Anesthesia, 9th edition, Page 2595 Morgan and Mikhail’s 
 Pages 2507 to 2515 Barash Clinical Anesthesiology, 9th Edition, Page - 4841 Equipment in Anaesthesia and
 Critical Care, Page - 36 Davidson’s Principles and Practice of Medicine, 24th edition, page 202
 https://www.ncbi.nlm.nih.gov/books/NBK526071/
-@dams_new_robot
 
 ## Page 430
 Q10. What is the maximum rate of oxygen flow that can be maintained using a
@@ -7640,7 +7355,6 @@ mask) NRBM Flow rate 1 to 6 L 6 to 10 L 10 to 15 L FiO 2 25 to 45% 35 to 60% 65 
 {{caption_text}} {{caption_text}}
 Reference: Miller’s Anesthesia, 9th edition, Page 2595 Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Pages 2507 to 2515
-@dams_new_robot
 
 ## Page 433
 Q11. In the given capnograph, what does the marked area denote?
@@ -7652,7 +7366,6 @@ Correct Answer: B. Alveolar Plateau
 Explanation: Correct Option B – Alveolar Plateau: In a normal capnograph, the marked area represents the
 alveolar plateau phase. This is the flat part of the capnograph, indicating constant exhalation of CO2. Incorrect
 Options: Options A, C, and D are not marked in the given capnograph.
-@dams_new_robot
 
 ## Page 434
 Q12. Which of the following post-bronchodilator pulmonary function test (PFT)
@@ -7675,7 +7388,6 @@ evaluation. FEV1 < 0.8 and FEV1/FVC < 0.75 (Option D): An FEV1 below 0.8 liters 
 limitation, warranting further evaluation. However, with an FEV1/FVC ratio of 0.75 within the normal range,
 immediate additional assessment may not be necessary
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC7898324/
-@dams_new_robot
 
 ## Page 435
 Q13. A COVID patient required oxygen therapy. Which of the following cylinders
@@ -7698,7 +7410,6 @@ Indices: Gas Cylinder color Image PIN Index system Air Black body with black & w
 {{caption_text}} 7 Cyclopropane Orange {{caption_text}} 3,6
 Reference: Dorsch & Dorsch Anaesthesia Equipment 5th Edition page - 7 Equipment in Anaesthesia and critical
 care by Daniel Aston pages - 6,10,137
-@dams_new_robot
 
 ## Page 438
 Q14. The mask given below works on which of the following principles?
@@ -7726,7 +7437,6 @@ types of Breathing circuits used during anesthesia to deliver oxygen and anesthe
 CO2.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC10661642/ Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Page 2507 to 2515
-@dams_new_robot
 
 ## Page 440
 Q15. A patient in the ICU with an endotracheal tube now needs a tracheostomy tube.
@@ -7750,7 +7460,6 @@ Endotracheal tube (Option D): It is made of polyvinyl chloride. The main indicat
 airway when there is the inability to maintain airway patency, inability to protect the air against aspiration, failure
 to ventilate, failure to oxygenate, and anticipation of a deteriorating course leading to respiratory failure.
 Reference: https://journals.sagepub.com/doi/pdf/10.1177/0310057X0002800609?utm
-@dams_new_robot
 
 ## Page 441
 Q16. What should be the next course of action in managing a patient with pneumonia
@@ -7780,7 +7489,6 @@ oxygenation improvement but no long-term benefit. Fluid Management: Conservative
 Improves oxygenation and ventilator-free days. Corticosteroids : Mixed results; may benefit ARDS from bacterial
 sepsis but not viral pneumonia (except SARS-CoV2).
 Reference: Barash Clinical Anesthesiology. 9th edition. Pdf Page 4841-4846
-@dams_new_robot
 
 ## Page 442
 Q17. A neonate is brought to the pediatric ER in acute respiratory distress. On
@@ -7808,7 +7516,6 @@ preferred. Oxygen therapy (Option C): This is safe and can help improve oxygenat
 alone for severe respiratory distress in CDH.
 Reference: Nelson Textbook of Paediatrics 21st Edition, Pg - 945 Bailey & Love’s Short Practice of Surgery, 28th
 edition, Pg - 271
-@dams_new_robot
 
 ## Page 444
 Q18. A child was being delivered oxygen by nasal cannula at 3L/min. What is the FiO2
@@ -7832,7 +7539,6 @@ pharyngeal mucosa. If the flow is given for more than 6L, the FiO2 may vary. 24%
 corresponds to 1L/min of oxygen. 44% (Option C): An FiO2 of 44% corresponds to 6L/min of oxygen. 40%
 (Option D): An FiO2 of 40% corresponds to 5L/min of oxygen.
 Reference: Oxygen devices and delivery systems - PMC
-@dams_new_robot
 
 ## Page 445
 Q19. Which of these is a second-generation Laryngeal Mask Airway (LMA)?
@@ -7845,7 +7551,6 @@ Explanation: Correct Option A - LMA Proseal: LMA Proseal is a second-generation 
 ports: Tracheal port Esophageal port Incorrect Options: Options B, C, and D are not considered second-generation
 LMAs as they have only one port.
 Reference: .
-@dams_new_robot
 
 ## Page 446
 Q20. Which of the following conditions is a contraindication for the use of bi-level
@@ -7862,7 +7567,6 @@ of oxygen (Option D) Contraindications: Absolute contraindication Relative contr
 Altered mental staus/ unconscious (Option B) Fixed upper airway obstruction Inability to protect the airway
 Active vomiting Life threatening hypoxemia Respiratory or cardiac arrest
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK578188/
-@dams_new_robot
 
 ## Page 447
 Q21. In which of the following is the given position used?
@@ -7874,7 +7578,6 @@ Correct Answer: B. Intubation
 Explanation: Correct Option B – Intubation: The given image shows the sniffing position. It is used during
 intubation to align the oral, pharyngeal, and laryngeal axes, making it easier to visualize the vocal cords and insert
 the endotracheal tube. Incorrect Options: Options A, C, and D: The sniffing position is not typically used for these.
-@dams_new_robot
 
 ## Page 448
 Q22. A known case of asthmatic bronchitis was reported to the hospital with
@@ -7900,7 +7603,6 @@ wheezing, chest tightness caused by asthma, emphysema, chronic bronchitis and ot
 passages are opened and relaxed to make breathing easier. Option D - Leukotriene antagonist: Chronic
 asthma/bronchial asthma is treated with Leukotriene-receptor antagonists such as Montelukast and Zafirlukast.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 449
 Q23. Which of the following is not a clear benefit of using high-pressure oxygen via
@@ -7926,7 +7628,6 @@ end-expiratory pressure, which helps keep the airways open, improve lung recruit
 This is especially useful in patients with atelectasis or other conditions where maintaining lung volume is
 important.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 450
 Q24. What is the cylinder associated with a black body and white shoulder?
@@ -7942,7 +7643,6 @@ high pressure in cylinders and they cannot be directly administered to a patient
 Nitric oxide: Nitric oxide cylinders have a blue color code. Option C - Helium: Helium cylinders have a brown
 color code. Option D - Entonox: Entonox cylinders have a blue body with a white shoulder color code.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 451
 Q25. Which is the best way to recognize the cylinder?
@@ -7960,7 +7660,6 @@ aware of the color coding given for a cylinder. Option C - Pin index: A pin inde
 recognize a cylinder, as the person must understand the arrangement of the pins. Option D - All of the above: All
 of the above are methods used to identify a cylinder but only the label is the best method.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 452
 Mechanical Ventilation And Modes Of
@@ -7990,7 +7689,6 @@ sleep apnoea History of snoring Obesity Facial and neck deformities from previou
 neck radiation Head and neck trauma Congenital abnormalities of the head and neck Rheumatoid arthritis Down
 syndrome Scleroderma Cervical spine disease
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition, Pg no: 628-629
-@dams_new_robot
 
 ## Page 454
 Q2. A 54-year-old woman is scheduled for an elective hysterectomy. During the
@@ -8016,7 +7714,6 @@ the person is not obese so, it's not a risk factor. Range of neck movement is go
 movement suggests the absence of limited neck mobility.
 Reference:
 https://www.jwatch.org/em200502160000001/2005/02/16/airway-assessment-using-lemon-score-predicts
-@dams_new_robot
 
 ## Page 455
 Q3. According to DAS guidelines, how will you manage a patient who is undergoing an
@@ -8034,7 +7731,6 @@ technique is performed if SAD fails to ventilate Continue the surgery with LMA p
 failed with a laryngoscope (Option B) Invasive airway management is performed when the Bag and mask
 ventilation is unsuccessful (Option C)
 Reference: Morgan's and Mikhail's Anaesthesiology, 7th Edition, Pg.no: 610-611
-@dams_new_robot
 
 ## Page 457
 Q4. Which of the following is NOT an indication for invasive mechanical ventilation?
@@ -8053,7 +7749,6 @@ Copious secretions - Mild to moderate COPD exacerbations - Cardiogenic pulmonary
 Immunocompromised patients with acute respiratory failure - Postoperative respiratory failure - Weaning from
 invasive ventilation - Mild to moderate hypoxemic respiratory failure - Palliative care in DNI patients
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7108446/
-@dams_new_robot
 
 ## Page 458
 Q5. A 65-year-old male patient is undergoing general anesthesia for an open
@@ -8076,7 +7771,6 @@ Midazolam, Fentanyl - May require neuromuscular blockade (e.g., Rocuronium) Uses
 muscle atrophy (Option D) - Increased risk of barotrauma - Patient-ventilator asynchrony - Increased sedation
 requirements
 Reference: Principles And Practice of Mechanical Ventilation, Martin Tobin, 3rd Edition, Pg. 51
-@dams_new_robot
 
 ## Page 459
 Q6. A 60-year-old patient with acute respiratory distress syndrome (ARDS) is being
@@ -8108,7 +7802,6 @@ peak pressure ( Option B) The risk of barotrauma is not necessarily higher with 
 ## Page 460
 barotrauma if not properly managed ( Option D)
 Reference: Principles And Practice of Mechanical Ventilation- Martin Tobin 3rd Edition Pg. 159-174
-@dams_new_robot
 
 ## Page 461
 Q7. A 55-year-old patient with acute respiratory failure is being weaned from
@@ -8133,7 +7826,6 @@ Option B) SIMV is not considered the most efficient technique for ventilator wea
 less efficient than pressure support ventilation or T-piece trials ( Option C)
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK549846/#:~:text=Synchronized%20intermittent%20mandatory
 %20ventilation%20(SIMV,same%20time%20allowing%20spontaneous%20breaths.
-@dams_new_robot
 
 ## Page 462
 Q8. A 68-year-old patient with ARD is being mechanically ventilated. The medical
@@ -8162,7 +7854,6 @@ perfusion. Bronchopleural Fistula: May hinder healing due to increased airway pr
 (Asthma): Can lead to hyperinflation and increased gas trapping. (Option C)
 Reference: Positive End-Expiratory Pressure - StatPearls - NCBI Bookshelf (nih.gov) Positive end-expiratory
 pressure (PEEP) (medilib.ir) PEEP indications precautions and contraindications.pdf (derangedphysiology.com)
-@dams_new_robot
 
 ## Page 463
 Q9. A 50-year-old patient with a history of emphysema presents with a large
@@ -8189,7 +7880,6 @@ percussive ventilation ( HFPV ): Combination of HFV and conventional ventilation
 100 breaths/min (Option A) and 180 to 300 breaths/min (Option D) are incorrect as they are too low for HFOV
 and do not meet the requirements for effective HFOV.
 Reference: High Frequency Ventilation - StatPearls - NCBI Bookshelf
-@dams_new_robot
 
 ## Page 464
 Q10. A 62-year-old patient with severe COVID-19 pneumonia presents with acute
@@ -8226,7 +7916,6 @@ positioning is generally prioritized for improving oxygenation in severe cases. 
 exacerbate pulmonary edema and impair oxygenation. Aggressive fluid resuscitation may lead to increased
 extravascular lung water and worsen respiratory function.
 Reference: Barash Clinical Anesthesiology, 9th Edition, Page 4841-4846
-@dams_new_robot
 
 ## Page 465
 Q11. A 68-year-old patient is recovering from pneumonia and has been on mechanical
@@ -8254,7 +7943,6 @@ reduce pressure support to maintain a VT of 4–6 mL/kg and respiratory rate < 3
 spontaneous breathing; use sequential trials if needed. CPAP (5 cm HIO) may prevent atelectasis during
 prolonged T-piece trials by maintaining functional residual capacity (FRC).
 Reference: Morgan's and Mikhail's Anaesthesiology - 7th Edition. Pg. 2539-2543
-@dams_new_robot
 
 ## Page 466
 Q12. A 60-year-old patient on a ventilator for respiratory distress develops pneumonia
@@ -8283,7 +7971,6 @@ flora and viruses and fungi Infection Marker Procalcitonin (Option C)
 Reference: Barash Clinical Anesthesiology. 9th edition. Pg. 4861-4866 (PDF) Hospital-acquired and
 ventilator-associated pneumonia Hospital-Acquired Pneumonia and Ventilator-Associated Pneumonia Clinical
 practice guidelines for hospital-acquired pneumonia and ventilator-associated pneumonia in adults
-@dams_new_robot
 
 ## Page 467
 Q13. A 45-year-old patient is scheduled for surgery under general anesthesia. During
@@ -8304,7 +7991,6 @@ visualized. (Option B) Class II Uvula and soft palate are visualized. Tip of uvu
 Class III Only Soft palate and base of the uvula are visible. Predict difficult intubation Class IV Only hard palate is
 visible. (Option A)
 Reference: Miller Anaesthesia. 9th edition. Pg. 1379 Mallampati Score - StatPearls - NCBI Bookshelf
-@dams_new_robot
 
 ## Page 469
 Mechanical Ventilation And Modes Of
@@ -8330,7 +8016,6 @@ hypotension, tracheal deviation toward the right, and hyperresonance to percussi
 (Option D) typically presents with bilateral wheezing, prolonged expiration, and increased airway pressures. It
 would not cause a complete absence of breath sounds on one side with normal findings on the other.
 Reference: Morgan & Mikhail's Clinical Anesthesiology, 6th Edition, Page 317-319
-@dams_new_robot
 
 ## Page 470
 Q2. What is the primary purpose of PEEP (Positive End-Expiratory Pressure) in
@@ -8344,7 +8029,6 @@ Explanation: Correct Option D – To open alveoli and prevent atelectasis PEEP i
 keep alveoli open at the end of exhalation, preventing them from collapsing (atelectasis). This helps improve
 oxygenation and maintain lung function, especially in patients with acute respiratory distress syndrome (ARDS) or
 other conditions leading to alveolar collapse. Incorrect Options: Options A, B, and C are not the purpose of PEEP.
-@dams_new_robot
 
 ## Page 471
 Q3. Which of the following is the use of the Mallampatti classification?
@@ -8366,7 +8050,7 @@ Reference: Miller’s Anesthesia, 9th edition, Page 925. Morgan and Mikhail’s 
 Page 571.
 
 ## Page 472
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 473
 Q4. You are a junior resident in the ICU. A senior doctor asks you to manage a
@@ -8396,7 +8080,6 @@ End-Expiratory Pressure) can improve oxygenation but doesn't directly help with 
 pressure (Option D): reflects the pressure in the lungs during a breath hold. While important to monitor to prevent
 lung injury, simply increasing it doesn't directly improve CO2 removal and can also be harmful.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK441904/ https://www.ncbi.nlm.nih.gov/books/NBK448186/
-@dams_new_robot
 
 ## Page 474
 Q5. Which of the following is associated with respiratory alkalosis ?
@@ -8420,7 +8103,6 @@ SIMV is a mode of ventilation that combines mandatory breaths delivered by the v
 spontaneous breaths. It allows the patient to breathe spontaneously between the mandatory breaths. SIMV does not
 directly cause respiratory alkalosis.
 Reference: Morgan & Mikhail's Clinical Anesthesiology
-@dams_new_robot
 
 ## Page 475
 Pain Management-Pain Management
@@ -8462,7 +8144,6 @@ Introduced by Canadian hospitals to assess pain. Observational measure of postop
 C ruled out) McGill Pain Questionnaire Questionnaires are given to patients to assess the severity of pain. (Option
 D ruled out)
 Reference: https://pami.emergency.med.jax.ufl.edu/resources/provider-resources/pain-assessment-scales/
-@dams_new_robot
 
 ## Page 478
 Q2. A 45-year-old female presents to the clinic with a 6-month history of persistent
@@ -8493,7 +8174,6 @@ Reference: https://www.irishhealthpro.com/content/articles/print/name/chronic-ba
 management https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7038776/
 https://www.medcentral.com/pain/chronic/who-pain-ladder-do-we-need-another-step
 https://www.researchgate.net/publication/258112804_Is_the_WHO_analgesic_ladder_still_valid
-@dams_new_robot
 
 ## Page 480
 Q3. You are caring for a 20-year-old woman with metastatic breast carcinoma and
@@ -8521,7 +8201,6 @@ to opioids. IV Pethidine (Option D) is contraindicated in renal failure
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7038776/
 https://www.medcentral.com/pain/chronic/who-pain-ladder-do-we-need-another-step
 https://www.researchgate.net/publication/258112804_Is_the_WHO_analgesic_ladder_still_valid
-@dams_new_robot
 
 ## Page 482
 Q4. A 65-year-old woman is recovering in the postoperative unit after hip replacement
@@ -8553,7 +8232,6 @@ arrhythmias Tramadol Inhibits neuronal reuptake of norepinephrine. Potentiates r
 descending inhibition of nociception
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK459161/ KD Tripathi Essentials of Medical pharmacology, Ed.
 8., Page 497-514 Miller’s Anesthesia, Ed.9., Page 680-737
-@dams_new_robot
 
 ## Page 483
 Q5. A 45-year-old man is in the postanesthesia care unit following a routine elective
@@ -8587,7 +8265,6 @@ tachycardia, agitation, hyperreflexia, and diaphoresis (Options A, B, and D) are
 overdose.
 Reference: KD Tripathi Essentials of Medical pharmacology, Ed. 8., Page 493 - 501 Miller’s Anesthesia, Ed.9.,
 Page 309
-@dams_new_robot
 
 ## Page 484
 Q6. A 45-year-old male in the post-anesthesia care unit (PACU) following surgery is
@@ -8615,7 +8292,6 @@ acute poisoning. Also used in neonatal abstinence syndrome. Administer Buprenorp
 maintenance programs for opiate use disorder, not during acute poisoning.
 Reference: KD Tripathi Essentials of Medical pharmacology, Ed. 8., Page 501 Miller’s Anesthesia, Ed.9., Page 701,
 731
-@dams_new_robot
 
 ## Page 485
 Q7. Which of the following statements accurately describes a key difference between
@@ -8640,7 +8316,6 @@ hypotension Special Considerations Requires careful monitoring due to prolonged 
 due to short duration
 Reference: KD Tripathi Essentials of Medical pharmacology, Ed. 8., Page 503, 504 Miller’s Anesthesia, Ed.9., Page
 309, 310
-@dams_new_robot
 
 ## Page 486
 Q8. A 50-year-old patient is taking phenelzine, a monoamine oxidase inhibitor
@@ -8668,7 +8343,6 @@ drugs: MAO Inhibitors SSRIs SNRIs TCAs Vilazodone Vortioxetine Buspirone 2. Nonp
 Tramadol, Ondansetron Triptans, Linezolid, MDMA, Dextromethorphan, Meperidine, St. John’s wort
 Reference: KD Tripathi Essentials of Medical pharmacology, Ed. 8., Page 503 Miller’s Anesthesia, Ed.9., Page 726,
 727
-@dams_new_robot
 
 ## Page 487
 Brain Death-Brain Death
@@ -8694,7 +8368,6 @@ persistent vegetative state which is not the same as brain death. Cerebral corti
 remains functional, allowing for basic reflexes and the ability to breathe spontaneously. Thus, this is true but
 describes a different condition from brain death. Hence, this option is incorrect for this question.
 Reference: Harrison’s principle of internal medicine, Edition 21st- Pg No. 188
-@dams_new_robot
 
 ## Page 488
 Q2. A 58-year-old woman is admitted with a traumatic brain injury and is being
@@ -8726,7 +8399,6 @@ neurologic examination suggests widespread cortical destruction that is reflecte
 unresponsiveness to all forms of simulations and should include testing for brainstem reflexes.
 Reference: Harrison’s principle of internal medicine, 21st Edition, Page 188 Brain Death - StatPearls - NCBI
 Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 489
 Q3. A 30-year-old patient is unconscious following a massive intracerebral
@@ -8762,7 +8434,6 @@ incorrect. Cold caloric testing is unreliable in this setting: Cold caloric test
 brainstem function. In this case, the absence of response to cold caloric testing suggests brainstem dysfunction.
 However, since the cough reflex is present, brain death cannot be confirmed. Hence, this option is incorrect.
 Reference: Brain Death - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 490
 Q4. A 40-year-old male is unconscious following a traumatic brain injury and is being
@@ -8791,7 +8462,6 @@ Note: If PaCO 2 rise is <20 mmHg after 10 mins of providing apnea: Redo the apne
 chest excursions or brief gasp). SBP decreases to <90 mm Hg. Oxygen saturation is less than 85% for more than
 30 seconds. (Option B ruled out)
 Reference: Brain Death - StatPearls - NCBI Bookshelf (nih.gov)
-@dams_new_robot
 
 ## Page 492
 Q5. A 45-year-old patient is suspected of having brain death after a severe head
@@ -8818,7 +8488,6 @@ blood vessels but is not the gold standard. MRA (Option C) uses magnetic fields 
 the gold standard. EEG (Option D) measures brain electrical activity and is used to evaluate brain function, but it is
 not a test for blood flow and not the gold standard for determining brain death.
 Reference: https://pubmed.ncbi.nlm.nih.gov/32648194/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3828391/
-@dams_new_robot
 
 ## Page 493
 Q6. A 30-year-old patient requires conscious sedation for a dental procedure. The
@@ -8844,7 +8513,6 @@ Hypotension Bradycardia (Option C ruled out) Methohexital Suppression of respira
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5672508/
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5005095/ https://pubmed.ncbi.nlm.nih.gov/30124543/
 https://www.medicinenet.com/what_drugs_are_used_for_conscious_sedation/drug-class.htm
-@dams_new_robot
 
 ## Page 494
 Q7. Which of the following statements about non-operating room anesthesia (NORA)
@@ -8869,7 +8537,6 @@ managed by trained personnel Ongoing evaluation of complication rates and mortal
 complex Future Trends Continued expansion of NORA practices Development of standards to improve safety and
 efficacy
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6761785/ https://pubmed.ncbi.nlm.nih.gov/34074883/
-@dams_new_robot
 
 ## Page 495
 Miscellaneous-Nerve Blocks
@@ -8910,7 +8577,7 @@ Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg no. 2
 https://www.downeastem.org/nerve-blocks-of-the-face-and-mouth
 
 ## Page 498
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 499
 Q2. In preparing for a superficial cervical plexus block, where should the
@@ -8943,7 +8610,6 @@ inferior and does not align with the cervical plexus branches, making it ineffec
 Lateral to the Trapezius Muscle (Option D) : This location is irrelevant for the cervical plexus block and may lead
 to inadequate anesthesia.
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Pg no. 1054, 1055
-@dams_new_robot
 
 ## Page 501
 Q3. During the procedure as given in the image, the anesthesiologist uses a 25-gauge
@@ -8978,7 +8644,6 @@ This is not a direct result of an auriculotemporal nerve block, as it primarily 
 function to the muscles of mastication.
 Reference: https://resources.wfsahq.org/atotw/scalp-block-technique-and-applications/ Morgan and Mikhail’s
 Clinical Anesthesiology, 7th edition, pg no. 2050, 2051
-@dams_new_robot
 
 ## Page 504
 Q4. A 35-year-old male presents with a laceration to his pinna after a sports injury. He
@@ -9022,7 +8687,7 @@ https://www.researchgate.net/publication/322260342_Trigeminal_Nerve_Blocks_and_N
 rchgate.net/publication/376469522_Nerve_Blocks_Utilized_in_The_Face_A_Comprehensive_Review
 
 ## Page 505
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 506
 Q5. A 40-year-old female is scheduled for endoscopic surgery involving the middle
@@ -9068,7 +8733,6 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4606598/ https://www.ncbi.nlm.nih.g
 ## Page 507
 https://www.ncbi.nlm.nih.gov/books/NBK499881/
 https://www.sciencedirect.com/topics/medicine-and-dentistry/sphenopalatine-ganglion-block
-@dams_new_robot
 
 ## Page 508
 Q6. Match the following: 1. Supraclavicular block A. Blocks the superior and middle
@@ -9094,7 +8758,6 @@ the phrenic nerve, nor have the potential to cause pneumothorax.
 Reference: Morgan & Mikhail’s Clinical Anesthesiology, 7th Edition, Pg: 1018,1019 Miller’s Anesthesia, 9th
 Edition, Pg: 1458,1459,1461 https://www.ncbi.nlm.nih.gov/books/NBK519491/#
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3119420/
-@dams_new_robot
 
 ## Page 510
 Q7. A 60-year-old patient is scheduled for forearm surgery. The anesthesiologist seeks
@@ -9134,7 +8797,6 @@ Reference: Morgan & Mikhail’s Clinical Anesthesiology, 7th Edition, Pg: 1018,1
 Edition, Pg: 1459,1461,1462,1463 Barash, Cullen, And Stoelting’s Clinical Anesthesia, 9th Edition, Chapter:
 Peripheral Nerve Blockade https://www.ncbi.nlm.nih.gov/books/NBK470213/
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6813469/#
-@dams_new_robot
 
 ## Page 515
 Q8. A 45-year-old woman suffers from severe chronic pain in the upper extremities
@@ -9166,7 +8828,6 @@ with posterior approach) (Option A) Epidural anesthesia Brachial plexus block Ho
 laryngeal nerve blockade
 Reference: Morgan & Mikhail’s Clinical Anesthesiology, 7th Edition, Pg:2063, 2064, 2065.
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5018589/
-@dams_new_robot
 
 ## Page 517
 Q9. Which of the following statements is true regarding nerve blocks done at the
@@ -9196,7 +8857,6 @@ data-source="https://journals.sagepub.com/doi/10.1177/8756479319870467?icid=int.
 data-tags="December2024" height="353"
 src="https://image.prepladder.com/notes/x6zC4IAgXz1WFg3gpqWJ1734957085.png" width="440" />
 Reference: Miller’s Anesthesia, 9th Edition, Pg: 2396, 2397
-@dams_new_robot
 
 ## Page 519
 Q10. A patient is being evaluated and prepared to undergo a mastectomy. Which
@@ -9232,7 +8892,6 @@ Techniques vary: lateral (QL1), posterior (QL2), or transmuscular. Local anesthe
 Potential lumbar plexus involvement Varies by technique; potential for visceral injury, bleeding, infection
 Reference: Miller’s Anesthesia, 9th edition, pg: 1463-1467, 2397, 2405 Morgan & Mikhail’s Clinical
 Anesthesiology, 7th Edition, Pg:1946-1963
-@dams_new_robot
 
 ## Page 521
 Q11. A 34-year-old male patient presents with dyspnea and pleuritic chest pain. A
@@ -9272,7 +8931,6 @@ relief and is more suited for neuropathic pain management rather than procedural
 Reference: Miller’s Anesthesia, 9th Edition, Pg: 1033 https://www.ncbi.nlm.nih.gov/books/NBK482273/#
 https://www.ncbi.nlm.nih.gov/books/NBK580556/ https://www.ncbi.nlm.nih.gov/books/NBK519491/
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904596/#
-@dams_new_robot
 
 ## Page 524
 Q12. A 45-year-old male is scheduled for an elective inguinal hernia repair. The
@@ -9315,7 +8973,7 @@ Reference: Morgan & Mikhail’s Clinical Anesthesiology, 7th Edition, Pg: 1465 M
 1063,1064 https://www.ncbi.nlm.nih.gov/books/NBK430733/#
 
 ## Page 525
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 526
 Q13. A 60-year-old patient with pancreatic cancer is in severe pain and hence is
@@ -9341,7 +8999,6 @@ Rarely, paraplegia (due to lumbar artery of Adamkiewicz injury) Increased gastro
 (due to unopposed parasympathetic activity) Back pain (Option B)
 Reference: Morgan & Mikhail’s Clinical Anesthesiology, 7th Edition, Pg: 2066, 2067 Miller’s Anesthesia, 9th
 edition, pg: 414
-@dams_new_robot
 
 ## Page 528
 Q14. A 65-year-old patient is scheduled for a knee arthroscopy. The anesthesiologist
@@ -9378,7 +9035,7 @@ Reference: Morgan & Mikhail’s Clinical Anesthesiology, 7th Edition, Pg: 1034-1
 Stoelting’s Clinical Anesthesia, 9th Edition, Chapter: Peripheral Nerve Blockade
 
 ## Page 530
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 531
 Q15. A 70-year-old patient is scheduled for hip replacement surgery. Which nerve
@@ -9411,7 +9068,6 @@ lower abdominal procedures, making it unsuitable for hip surgery, which requires
 coverage.
 Reference: Morgan & Mikhail’s Clinical Anesthesiology, 7th Edition, Pg: 1043 Miller’s Anesthesia, 9th Edition, Pg:
 1466,2397,2402 https://www.ncbi.nlm.nih.gov/books/NBK545137/
-@dams_new_robot
 
 ## Page 533
 Q16. A 50-year-old woman is scheduled for foot surgery to remove a neuroma. The
@@ -9449,7 +9105,6 @@ usually self-limited. Presence of edema or induration may complicate landmark id
 ## Page 535
 Reference: Morgan & Mikhail’s Clinical Anesthesiology, 7th Edition, Pg: 1049-1053 Miller’s Anesthesia, 9th
 Edition, Pg: 1472
-@dams_new_robot
 
 ## Page 536
 Miscellaneous-Oxygen Delivering Systems
@@ -9473,7 +9128,6 @@ data-tags="December2024" height="500"
 src="https://image.prepladder.com/notes/LnrLwO4vFvWGEz4EKVjt1734971884.png" width="500" />
 Reference: Miller’s Anesthesia, 9th edition, Pages 1397,1398 Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Page 604
-@dams_new_robot
 
 ## Page 537
 Q2. A 70-year-old COPD patient with a history of COPD presents with type 2
@@ -9498,7 +9152,6 @@ Delivery System:
 Reference: Morgan and Mikhail’s Clinical Anesthesiology, 7th edition, Page 2507 to 2515
 https://www.ncbi.nlm.nih.gov/books/NBK551617/ Davidson’s Principles and Practice of Medicine, 24th edition,
 page 565, 566.
-@dams_new_robot
 
 ## Page 539
 Q3. A 4-year-old patient with respiratory distress is initiated on High-flow Nasal
@@ -9527,7 +9180,6 @@ care settings
 Reference: Miller’s Anesthesia, 9th Edition, Pages - 2543,2554 Barash Clinical Anesthesiology, 9th Edition, Page -
 4841 Equipment in Anaesthesia and Critical Care, Page - 36 Davidson’s Principles and Practice of Medicine, 24th
 edition, page 202 https://www.ncbi.nlm.nih.gov/books/NBK526071/
-@dams_new_robot
 
 ## Page 540
 Q4. A 72-year-old female presents to the emergency department in severe respiratory
@@ -9560,7 +9212,6 @@ Devices: High-Flow Nasal Cannula (HFNC), Venturi mask Low-Flow Devices: Nasal Pr
 Non-Rebreather Mask (NRBM)
 Reference: Miller’s Anesthesia, 9th edition, Page 2595 Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Pages 2507 to 2515
-@dams_new_robot
 
 ## Page 543
 Q5. A 52-year-old male patient is brought to the emergency department after a motor
@@ -9586,7 +9237,6 @@ Prevents back falling of tongue Size is calculated by distance between tip of th
 by distance between angle of mouth and tragus Contraindicated in skull fracture and bleeding disorders
 Contraindicated in presence of gag reflex
 Reference: Miller’s Anesthesia, 9th edition, Pages 1645
-@dams_new_robot
 
 ## Page 547
 Q6. An intern in the ICU witnesses a patient suddenly become breathless and collapse,
@@ -9630,7 +9280,6 @@ gases) Can cause barotrauma or gastric insufflation (high inspiratory pressures)
 during spontaneous ventilation (generate resistance).
 Reference: Miller’s Anesthesia, 9th edition, Pages 614, 615. Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 99, 100.
-@dams_new_robot
 
 ## Page 550
 Q7. A 70-year-old patient with a history of COPD and chronic smoking arrived at the
@@ -9655,7 +9304,6 @@ out) Inlet valve Allows ambient air to enter the ventilation bag Outlet valve Ve
 excessive
 Reference: Miller’s Anesthesia, 9th edition, Pages 615, 615. Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 99, 100.
-@dams_new_robot
 
 ## Page 552
 Q8. A 30-year-old female scheduled for laparoscopic cholecystectomy under general
@@ -9689,7 +9337,6 @@ spontaneous breathing. (Next step: Muscle relaxation) Flat capnograph: ETCO2 ran
 Esophageal intubation Cardiac arrest Tube displacement Disconnected circuit
 Reference: Miller’s Anesthesia, 9th edition, Page 1311 Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Page 228
-@dams_new_robot
 
 ## Page 556
 Q9. A 65-year-old woman with a history of chronic obstructive pulmonary disease
@@ -9721,7 +9368,6 @@ data-hash="484" data-license="NA" data-source="NA" data-tags="December2024" heig
 src="https://image.prepladder.com/notes/NcydcPIS0j45dWyXr3xV1734972344.png" width="370" />
 Reference: Miller’s Anesthesia, 9th edition, Pages 1308, 1309 Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 226, 228
-@dams_new_robot
 
 ## Page 558
 Q10. A 45-year-old patient is undergoing general anaesthesia for a laparoscopic
@@ -9746,7 +9392,6 @@ Phase III to Phase 0 End of exhalation and beginning of inspiration. Exhalation 
 Exhalation of air from bronchi (Option C) and Exhalation of air from dead space (Option D) occur during Phase I
 of capnography.
 Reference: Miller’s Anesthesia, 9th edition, Page 1309
-@dams_new_robot
 
 ## Page 560
 Q11. Match the following Laryngeal mask airways (LMA) with their corresponding
@@ -9809,7 +9454,6 @@ its proximal end. The longer tube has an occluded distal tip (forces the gas to 
 shorter tube has an open tip and no side perforations. Used in emergency procedures.
 Reference: Miller’s Anesthesia, 9th edition, Pages 1389-1392. Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 586, 587.
-@dams_new_robot
 
 ## Page 567
 Q12. What is the primary advantage of using the endotracheal tube shown in the
@@ -9833,7 +9477,6 @@ airway option with limited access. Types: North Ring-Adair-Elwyn South Ring-Adai
 maxillofacial or dental surgery and as an alternative to tracheostomy for weaning from respiratory support . Used
 in Head and neck surgery, ophthalmic surgery.
 Reference: Equipment in anaesthesia and critical care Pages 56,57.
-@dams_new_robot
 
 ## Page 570
 Q13. A 36-year-old with a suspected cervical spine injury is brought to the emergency
@@ -9871,7 +9514,6 @@ endotracheal tubes (Option D) are often used in pediatric patients because of co
 pressure at the level of the cricoid cartilage.
 Reference: Equipment in anaesthesia and critical care Pages 66,67,70,72 Miller’s Anesthesia, 9th edition, Pages
 1392,1393
-@dams_new_robot
 
 ## Page 572
 Q14. A 4-year-old child is brought to the emergency department in Respiratory
@@ -9889,7 +9531,6 @@ Year) Age/4 + 4 mm (uncuffed) Age/2 + 12 cm Adult > 7 mm 18-22 cm The cuff is po
 carina and 2-2.5 cm below the glottis. Murphy's eye is a side hole at the tip, which allows continued ventilation if
 the end abuts the tracheal wall.
 Reference: Miller’s Anesthesia, 9th edition, Page 1392,1393 Equipment in anaesthesia and critical care Page 65, 66
-@dams_new_robot
 
 ## Page 573
 Q15. A 55-year-old male is undergoing elective surgery under general anaesthesia.
@@ -9909,7 +9550,6 @@ number of glottic openings being visualised. Higher the grade more challenging i
 Description Grade I The entire laryngeal aperture is visible Grade II Only the posterior portion of the laryngeal
 aperture is visible Grade III Only the epiglottis is visible Grade IV Neither the epiglottis nor the larynx is visible
 Reference: Miller’s Anesthesia, 9th edition, Page 1397
-@dams_new_robot
 
 ## Page 575
 Q16. A 50-year-old male presents with gallstones and is scheduled for a
@@ -9931,7 +9571,6 @@ The soft palate, faucial pillars (upper part) and portion of uvula is visible. C
 uvula is visible. Class IV Only the hard palate is visible.
 Reference: Miller’s Anesthesia, 9th edition, Page 925 Morgan and Mikhail’s Clinical Anesthesiology, 7th edition,
 Page 571
-@dams_new_robot
 
 ## Page 577
 Q17. A 45-year-old obese female has been experiencing excessive vaginal bleeding for
@@ -9966,7 +9605,6 @@ position with the buttocks at the lower break of the table. The legs are flexed 
 with the knees bent at 70° to 90° and the lower legs supported by padded shells.
 Reference: Miller’s Anesthesia, 9th edition, Pages 1393, 1394. Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 577.
-@dams_new_robot
 
 ## Page 580
 Q18. A 6-year-old child was brought in for an elective tonsillectomy in the operating
@@ -10002,7 +9640,6 @@ Laryngoscopes (C-MAC laryngoscope, McGrath laryngoscope, GlideScope) Airtraq Amb
 laryngoscope (Option D) : It is a video laryngoscope used in cases of difficult intubation.
 Reference: Miller’s Anesthesia, 9th edition, Pages 1394-1398 Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 594
-@dams_new_robot
 
 ## Page 585
 Q19. A 56-year-old male, weighing 62 kg and with a known case of COPD, was
@@ -10020,7 +9657,6 @@ Explanation: Correct Answer: C) 4 Explanation: For an adult weighing 62 kg, a si
 Most commonly used sizes in infants: 1 and 1.5 Most commonly used sizes for adults: 4 and 5.
 Reference: Miller’s Anesthesia, 9th edition, Pages 1389, 1390. Morgan and Mikhail’s Clinical Anesthesiology, 7th
 edition, Pages 585.
-@dams_new_robot
 
 ## Page 586
 Miscellaneous-Previous Year Questions
@@ -10062,7 +9698,6 @@ malignant hyperthermia.
 ## Page 587
 Reference: Miller’s Anaesthesia, 9th Edition, Page 1118, 1123, 1124, 1125 Morgan and Mikhail’s Clinical
 Anaesthesia, 7th Edition, Page 2301, 2302
-@dams_new_robot
 
 ## Page 588
 Q2. While doing a subclavian venous catheterization, the patient suddenly desaturated
@@ -10091,7 +9726,6 @@ hyperresonance. Chylothorax(Option D): This is the presence of lymphatic fluid i
 to damage to the thoracic duct. It's less likely to occur acutely during subclavian line placement and wouldn't
 typically cause hyperresonance.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC2691520/
-@dams_new_robot
 
 ## Page 589
 Q3. What should be the next course of action in managing a 50-year-old patient who
@@ -10117,7 +9751,6 @@ appropriate in emergencies requiring immediate restoration of rhythm. It also ca
 torsades de pointes.
 Reference: Morgan and Mikhail’s Clinical Anaesthesia, 5th Edition, Page 483 Miller’s Anesthesia, 8th Edition,
 Page 1440
-@dams_new_robot
 
 ## Page 590
 Q4. Anaesthesia given to dog:
@@ -10131,7 +9764,6 @@ and midazolam are all commonly used anesthetic agents in veterinary medicine, in
 drugs has specific properties and uses in anesthesia for different purposes and stages of anesthesia. Incorrect
 options: None of the choices are incorrect since all of them can be used as anesthesia agents in dogs.
 Reference: .
-@dams_new_robot
 
 ## Page 591
 Emergency Medicine-Previous Year Questions
@@ -10151,7 +9783,6 @@ High–volume, low-pressure cuff is used (Option B) : This is correct. Such cuff
 trauma and provide an effective seal. The induction agent and muscle relaxant are given simultaneously (Option
 D) : This is correct. Administering these agents together minimizes the time to achieve intubation readiness.
 Reference: Miller’s Anaesthesia, 9th Edition, Page 1382
-@dams_new_robot
 
 ## Page 592
 Q2. An 18-year-old boy is rushed to the ER after having choked on a bone while
@@ -10176,7 +9807,7 @@ an infant and not an adult.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK531467/
 
 ## Page 593
-@dams_new_robot
+[No readable text detected; this page may contain figures or images requiring visual review.]
 
 ## Page 594
 Q3. These instruments are utilized for:
@@ -10222,7 +9853,6 @@ used for umbilical catheter insertion.
 ## Page 599
 Reference: Miller’s Anesthesia, 9th edition, Pages 1394-1398, 1645 Morgan and Mikhail’s Clinical Anesthesiology,
 7th edition, Pdf Pages 167, 175-76, 594, 1664
-@dams_new_robot
 
 ## Page 600
 Central Neuraxial Blockade-Previous Year Questions
@@ -10247,7 +9877,6 @@ is close to the correct answer but not exactly accurate. While Tuffier's line in
 level, some sources might mention L3-L4 as an approximate reference point. However, the more precise and
 commonly accepted landmark is L4-L5.
 Reference: .
-@dams_new_robot
 
 ## Page 601
 Demonstration-Previous Year Questions
@@ -10266,5 +9895,4 @@ and start entering from the right side of patient’s mouth till you see the epi
 push the epiglottis anteriorly in adults then vocal cords will be visible After this place the endotracheal tube, then
 inflate it. Cuff pressure should not exceed 25
 Reference: Morgan & Mikhail’s Clinical Anesthesiology 7th Edition, Pdf Page 603-07
-@dams_new_robot
 

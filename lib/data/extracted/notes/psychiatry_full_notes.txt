@@ -66,7 +66,6 @@ rather than relying on concrete examples. There is no such presentation in the g
 disturbances (Option D) are the disturbances in perception, such as illusions, hallucinations , etc. Feeling
 low/anxious (in the given scenario) does not fall into this term.
 Reference: Kaplan & Saddock’s synopsis of Psychiatry 12th Edition pages- 49,50,52,55.
-@dams_new_robot
 
 ## Page 4
 Q2. Choose the correct options regarding the statements given below Statement-1:
@@ -84,7 +83,6 @@ Personality Preserved Affected Reality testing Present Absent Delusions/hallucin
 Depression Obsessive compulsive disorder (OCD) Anxiety disorders. Delusional disorders Schizophrenia
 Depression with psychosis Mania
 Reference: Fish’s Clinical Psychopathology, 4th Edition, page 3,4.
-@dams_new_robot
 
 ## Page 5
 Q3. Which method is often used in clinical settings to evaluate recent memory?
@@ -111,7 +109,6 @@ cognitive impairments but does not focus specifically on recent memory. Digit Sp
 assesses short-term and working memory by requiring individuals to repeat back sequences of numbers but does
 not evaluate recent memory related to past events.
 Reference: Kaplan & Saddock’s synopsis of Psychiatry, 12th Edition, page 11-13.
-@dams_new_robot
 
 ## Page 6
 Q4. Which test is commonly done to assess concentration in a person?
@@ -139,7 +136,6 @@ Digit Span Test (Option A): This test evaluates short-term memory by requiring i
 sequences of numbers, but it does not specifically focus on concentration. 24-Hour Recall Method (Option D):
 This method assesses memory by asking individuals to recall everything they ate and did over the past 24 hours.
 Reference: Kaplan & Saddock’s synopsis of Psychiatry 12th Edition, page -63&64. Concentration
-@dams_new_robot
 
 ## Page 7
 Q5. Which of the following is an example of a delusion, not a hallucination?
@@ -160,7 +156,6 @@ Associated Conditions Commonly seen in schizophrenia, delusional disorder. Commo
 psychotic disorders, neurological conditions. Hallucinations involve false sensory perceptions, such as hearing
 voices ( Option A ), seeing people ( Option C ), or smelling smoke ( Option D ) without any external stimuli.
 Reference: Fish Psychopathology, Edition 4, Page- 35, 36, 48 &49.
-@dams_new_robot
 
 ## Page 8
 Q6. Which of the following statements on obsession is false?
@@ -176,7 +171,6 @@ continues to dominate their mind (Option D) Often cause great anxiety or guilt d
 content is usually repugnant to the individual, such as sexual thoughts tormenting a prudish person or blasphemous
 thoughts disturbing a religious person (Option C)
 Reference: Fish’s Clinical Psychopathology, 4th edition, page 46, 56 https://pubmed.ncbi.nlm.nih.gov/33735053/
-@dams_new_robot
 
 ## Page 9
 Q7. A 40-year-old female has come to a psychiatrist for low mood. This is her first
@@ -202,7 +196,6 @@ commonly evaluated by Mini Mental Status Examination (MMSE) Orientation Registra
 calculation Memory (immediate, recent & long term) Abstract reasoning (Statement-5) Insight & Judgement
 (Statement-4)
 Reference: Kaplan & Saddock’s synopsis of Psychiatry, 12th Edition, Page 48-56
-@dams_new_robot
 
 ## Page 10
 Q8. A 45-year-old man is admitted to the hospital after experiencing disorientation
@@ -231,7 +224,6 @@ occur in any sensory modality and are caused by an identifiable physical conditi
 substance abuse, brain lesions. Charles Bonnet syndrome: consists of visual hallucinations (no other psychiatric
 symptom) and reduced vision due to eye disease.
 Reference: Fish Psychopathology, Edition 4, Page- 35,36,37&38.
-@dams_new_robot
 
 ## Page 11
 Q9. A 10-year boy was brought by his mother to a psychiatric clinic. She says that the
@@ -258,7 +250,6 @@ required) History of head injury may be present in cases of hematoma, etc. Funct
 symptoms are present without any demonstrable apparent cause. More commonly seen. Further classified into two
 categories: Neurosis: intact insight and judgment. Psychosis: impaired insight and judgment.
 Reference: Fish’s Clinical Psychopathology, 4th Edition, page 2-4.
-@dams_new_robot
 
 ## Page 13
 Q10. Choose the appropriate match regarding the multiaxial system of DSM 1)
@@ -278,7 +269,6 @@ through a divorce V Global assessment of patient functioning Score from 0 to 100
 and 100 is the highest functioning) Recent update: DSM-V removed the multiaxial system (described in DSM-IV)
 and is no longer used. Instead of Axis-V, WHO Disability Assessment is used.
 Reference: DSM-5 Guidebook 5th Edition pages - 2,17.
-@dams_new_robot
 
 ## Page 14
 Q11. Match the following clinical scenarios with their appropriate grade of insight 1)
@@ -312,7 +302,6 @@ this knowledge to change his/her behavior. Also known as intellectual insight. G
 due to his/her own irrational feelings or emotions and the patient agrees to apply this knowledge to change his/her
 behavior.
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, page 26.
-@dams_new_robot
 
 ## Page 15
 Q12. The clinician asked a patient ‘You see a person bleeding profusely on the
@@ -337,7 +326,6 @@ scenario is asked by the clinician and the reply is assessed. The clinician aske
 bleeding profusely on the roadside, what would you do?’, the patient replied ‘I would make another cut with a
 knife on him’ indicates impaired test judgment, seen in Schizophrenia. (Option C)
 Reference: Kaplan & Saddock’s synopsis of Psychiatry 12th Edition pages- 57,107,108.
-@dams_new_robot
 
 ## Page 16
 Q13. Which of the following tasks is most commonly used to assess abstract thinking
@@ -365,7 +353,6 @@ assesses concentration and attention by having participants subtract 7 from 100,
 Recall Method (Option D): This method evaluates recent memory by asking patients to recall events or activities
 from the past 24 hours, not abstract thinking.
 Reference: Abstract thinking Intelligence
-@dams_new_robot
 
 ## Page 17
 Q14. On psychiatric evaluation, a 30-year-old female when asked about what she did
@@ -396,7 +383,6 @@ associations are not connected . Speech is discoherent and completely non-unders
 Seen in Schizophrenia . Eg. ‘Next day when I would be going out you know, I took control like I put bleach on my
 hair in Kolkata…’
 Reference: Kaplan & Saddock’s synopsis of Psychiatry 12th Edition pages- 51,53,1174.
-@dams_new_robot
 
 ## Page 18
 Q15. Correctly match the following statements with True(T)/ False(F) 1) Continuity is
@@ -422,7 +408,6 @@ relevance. Pathological repetition of the same response to different stimuli. Se
 (Statement-3) and schizophrenia. Thought blocking: Sudden arrest of thought and then the person resumes with an
 entirely new thought. Seen in schizophrenia. (Statement-5)
 Reference: Kaplan & Saddock’s synopsis of Psychiatry 12th Edition pages- 51,53,3580.
-@dams_new_robot
 
 ## Page 19
 Q16. A 30-year-old female was referred to a psychiatry clinic with complaints of not
@@ -472,7 +457,6 @@ for the destruction of the world. E.g., depressed patients who believe that they
 Reference: Kaplan & Saddock’s synopsis of Psychiatry 12th Edition pages- 3565,3569,3577. Fish’s Clinical
 Psychopathology 4th Edition pages - 48-53,124-126. 57-62,133-135.
 https://www.psychiatrist.com/pcc/cotard-syndrome/ .
-@dams_new_robot
 
 ## Page 21
 Q17. A 35 y/o man insists that his wife has been replaced by an identical imposter,
@@ -493,7 +477,6 @@ Delusion that people have swapped identities but kept their physical appearance.
 (Option D ruled out) Belief that the patient has a double or doppelganger. Reduplicative Paramnesia (Option C
 ruled out) Delusional belief that identical places or events exist.
 Reference: Fish’s Clinical Psychopathology, 4th edition, page 124,127
-@dams_new_robot
 
 ## Page 22
 Q18. Which of the following statements best describes formication?
@@ -513,7 +496,6 @@ sinking in bed. Often seen in delirium, alcohol intoxication, or benzodiazepine 
 experienced after long periods of physical activity like sailing. Visceral hallucination: false perceptions of inner
 organs such as pain, heaviness, stretching, palpitation
 Reference: Fish’s Clinical Psychopathology, 4th edition, pages 33-34
-@dams_new_robot
 
 ## Page 23
 Q19. A man hears a voice commanding him to lock all the doors in his house
@@ -535,7 +517,6 @@ such as delirium or dementia. First-Person Auditory Hallucination: Hearing one�
 instructions or commands (Option B) Third-Person Auditory Hallucination: Voices that speak about the patient in
 the third person, often providing a running commentary on their actions or behaviors. (Option C ruled out)
 Reference: Fish’s Clinical Psychopathology, 4th edition, pages 30-32
-@dams_new_robot
 
 ## Page 24
 Q20. Match the following: 1. Illusion a. Hearing voices that are perceived as coming
@@ -558,7 +539,6 @@ mental illness Example Mistaking a shadow for an attacker on a dark road Hearing
 coming from other people when no one is speaking Hearing voices inside one’s head but recognizing them as not
 being from external sources
 Reference: Fish’s Clinical Psychopathology, 4th edition, pages 26-28
-@dams_new_robot
 
 ## Page 25
 Q21. Which of the following best describes the concept of thought alienation?
@@ -579,7 +559,6 @@ external force is withdrawing them Thought broadcasting - patient believes their
 heard by others, sometimes imagining that everyone else is thinking in unison with them Part of the diagnostic
 criteria for schizophrenia . Also referred to as Passivity of thought/ Delusions of control of thinking.
 Reference: Fish’s Clinical Psychopathology, 4th edition, pages 47 and 84
-@dams_new_robot
 
 ## Page 26
 Q22. A 42 y/o woman is convinced she has cancer despite normal test results and
@@ -610,7 +589,6 @@ psychological or psychopharmacological treatment. Actionable Delusions: Delusion
 (hypochondriacal) More likely to lead to actions, potentially causing harm to oneself or others
 Reference: Fish’s Clinical Psychopathology, 4th edition, page 50-53 Kaplan & Saddock’s synopsis of Psychiatry
 12th Edition pages- 1483, 1486,1487, 2537, 2538, 3565
-@dams_new_robot
 
 ## Page 27
 Q23. A 45-year-old patient is asked, "What is the color of grass?" and responds,
@@ -635,7 +613,6 @@ mixture of words and phrases, often seen in advanced schizophrenia. (Option C ru
 Distinguished from a neologism, which is a newly created word with an unclear or unknown origin.
 Reference: Fish’s Clinical Psychopathology, 4th edition, page 57 Kaplan & Saddock’s synopsis of Psychiatry 12th
 Edition, Page 3566, 3573, 3587
-@dams_new_robot
 
 ## Page 28
 Q24. A 30 y/o man with schizophrenia is noted to use the word "skycar" to describe an
@@ -658,7 +635,6 @@ linked to stereotyped movements or mannerisms , distorting word pronunciation. S
 repeatedly in different contexts (e.g., "air car" for airplane, "sea car" for boat). (Option B)
 Reference: Fish’s Clinical Psychopathology, 4th edition, Page 57, 58 Kaplan & Saddock’s synopsis of Psychiatry,
 12th Edition, Page 3587
-@dams_new_robot
 
 ## Page 29
 Q25. A psychiatrist asks a patient, "Have you been feeling anxious lately?" The
@@ -683,7 +659,6 @@ where ideas shift randomly, resulting in disorganized, unconnected thoughts that
 message. Often associated with schizophrenia. Example: "I like working as an accountant. The clouds today are so
 nice. Did you see that movie about space?"
 Reference: Kaplan & Saddock’s synopsis of Psychiatry 12th Edition, Page 53, 3562, 3576, 3578, 3585
-@dams_new_robot
 
 ## Page 30
 Basics Of Psychiatry-Previous Year Questions
@@ -716,7 +691,6 @@ Orientation (Option C) refers to people’s awareness of their surroundings and 
 can be assessed in the MSE by asking the patient to state their name, the date, location, and the reason for their
 hospitalisation.
 Reference: Kaplan & Saddock’s synopsis of Psychiatry, 12th Edition, Page 48-56
-@dams_new_robot
 
 ## Page 31
 Q2. A teacher demonstrates the proper handwashing technique to her students, who
@@ -740,7 +714,6 @@ involves perception, memory, attention, language, and reasoning processes. E.g.,
 exam MCQs
 Reference: Domains of cognition and their assessment - PMC Development of a short and universal learning
 self-efficacy scale for clinical skills - PMC
-@dams_new_robot
 
 ## Page 32
 Q3. Which of the following is a formal thought disorder?
@@ -768,7 +741,6 @@ insertion (Option D) is the belief that one's thoughts are being controlled or i
 force or entity. It is a disorder of the possession of thoughts.
 Reference: Fish’s Clinical Psychopathology, 4th Edition, Page 57 Kaplan & Saddock’s synopsis of Psychiatry, 12th
 Edition, Pages 3566, 3573, 3587
-@dams_new_robot
 
 ## Page 33
 Q4. In the physiology viva, the examiner inquires about the individual who initially
@@ -796,7 +768,6 @@ specifically. Associative learning (Option C) involves learning through associat
 classical or operant conditioning and doesn’t exactly fit this context as you're recalling a specific fact rather than
 learning through associations.
 Reference: Ganong’s Review of Medical Physiology, 26th Edition, Page 280
-@dams_new_robot
 
 ## Page 34
 Q5. Which one of the options below is not classified as a form of subcortical dementia?
@@ -823,7 +794,6 @@ Wilson’s disease (Option D) is a metabolic disorder that results in abnormal c
 brain, and other organs. It can lead to subcortical dementia due to its effects on the basal ganglia , and it may also
 cause neurological and psychiatric symptoms.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 757-794
-@dams_new_robot
 
 ## Page 35
 Q6. Which of the following is a disorder associated with delusion?
@@ -839,7 +809,6 @@ refers to emotions and mood. It is a short-term or cross-sectional emotional sta
 depression and bipolar disorder . Option C. Perception refers to the interpretation of sensory information. It may
 include disorders like illusion and hallucination. Option D. Memory involves the encoding, storage, and retrieval
 of information. It may include disorders like Alzheimer’s disease and dementia .
-@dams_new_robot
 
 ## Page 36
 Q7. What would be the score on the insight scale for a patient who attributes their
@@ -860,7 +829,6 @@ an appropriate score as the patient's insight is consistent, albeit influenced b
 suggests "Good insight." This would not be an appropriate score as the patient's insight is influenced by
 overvalued ideas, indicating a less than optimal level of insight.
 Reference: .
-@dams_new_robot
 
 ## Page 37
 Schizophrenia Spectrum And Other Psychotic
@@ -882,7 +850,6 @@ schizophrenia , but it carries risks such as agranulocytosis (approximately 0.3%
 with doses exceeding 600 mg), and rare side effects like myocarditis.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pg - 1141, 1945. Chapter - 5, Hospitalisation,
 Clozapine
-@dams_new_robot
 
 ## Page 38
 Q2. A 28-year-old woman with a history of mood swings, manic episodes, and
@@ -909,7 +876,6 @@ features Psychosis only during mood episodes Psychosis disappears outside mood e
 prominent mood episodes. Mood disorder with psychotic features (Option D): Incorrect because psychosis is
 limited to mood episodes, not independent of mood.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 1110, 1111, 1101, 1102.
-@dams_new_robot
 
 ## Page 39
 Q3. A 38-year-old man, a software engineer in a stable five-year relationship, has
@@ -934,7 +900,6 @@ or that certain body parts do not exist. De Clerambault syndrome (Option C), or 
 false belief that another person (often of higher status) is in love with them (more common in women).
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1120, 2221. Fish's Clinical
 Psychopathology, 4th Edition, Page 136.
-@dams_new_robot
 
 ## Page 40
 Q4. A 45-year-old man who has lived a normal life and works as an accountant begins
@@ -957,10 +922,7 @@ Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 3579. Fi
 fourth edition, pg 124-127.
 
 ## Page 41
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 42
 Q5. A 32-year-old woman who has performed well in her personal and professional
@@ -990,7 +952,6 @@ and that destitution threatens them and their family. Mixed and unspecified type
 Delusions that are a combination of types or not described by one of the categories: Capgras syndrome Fregoli
 syndrome Syndrome of metamorphosis Syndrome of subjective doubles
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page 1117, 1120
-@dams_new_robot
 
 ## Page 43
 Q6. A 28-year-old male with schizophrenia, who has been stable on antipsychotics for
@@ -1015,7 +976,6 @@ Leukocytosis (raised WBC) Raised liver enzymes Raised plasma myoglobin Managemen
 symptoms) Supportive care (maintain hydration and other vitals) Skeletal muscle relaxants: Dantrolene sodium
 (drug of choice) Dopamine agonists: Bromocriptine, Amantadine Second-generation antipsychotics (for restarting
 the treatment for Schizophrenia).
-@dams_new_robot
 
 ## Page 44
 Q7. A 45-year-old woman with a diagnosis of schizophrenia has been on antipsychotic
@@ -1044,7 +1004,6 @@ Valbenazine (Option C ruled out) Propranolol (Option A) is a non-selective beta-
 hypertension, anxiety, and certain types of tremors. While it can help alleviate symptoms of akathisia and anxiety,
 it is ineffective for treating tardive dyskinesia . Clonazepam (Option B) is a benzodiazepine used to treat anxiety
 disorders, panic disorders, and certain types of seizures but is not effective in managing tardive dyskinesia.
-@dams_new_robot
 
 ## Page 45
 Q8. A 30-year-old male diagnosed with schizophrenia was prescribed a new
@@ -1074,7 +1033,6 @@ the symptoms of Parkinson's disease, including tremors, stiffness, bradykinesia 
 postural instability. It is treated with anticholinergics, levodopa-carbidopa, dopamine agonists and MAO-B
 inhibitors based on symptom severity.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1892
-@dams_new_robot
 
 ## Page 46
 Q9. A 25-year-old woman with a history of schizophrenia has been on antipsychotic
@@ -1114,7 +1072,6 @@ deficits Apathy (lack of concern). Tuberoinfundibular pathway (Option D) A decre
 hyperprolactinemia, which manifests as: Decreased libido (sex drive) Decreased sexual dysfunction Galactorrhea
 and amenorrhea (females) {{caption_text}}
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 1889, 1891, 1892.
-@dams_new_robot
 
 ## Page 50
 Q10. An 8-year-old boy has been exhibiting significant behavioural changes over the
@@ -1137,7 +1094,6 @@ Married Unmarried or divorced Social support Good Poor Premorbid personality dis
 Employed Unemployed Precipitating factors or Stressors Present (Option C) Absent Substance abuse Absent
 Present Compliance to medication Compliant Non-compliant
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 1135.
-@dams_new_robot
 
 ## Page 51
 Q11. A 32-year-old male with schizophrenia has been non-adherent to oral
@@ -1166,7 +1122,6 @@ cause anticholinergic side effects like dry mouth, blurred vision, and constipat
 atypical antipsychotic that blocks dopamine D2 and serotonin 5-HT2 receptors, available only in oral forms and
 not as a long-acting injectable.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 1142, 1143.
-@dams_new_robot
 
 ## Page 52
 Q12. A 23-year-old woman has been having thoughts that her friends are prison
@@ -1194,7 +1149,6 @@ self-experience . Additional symptoms include negative symptoms, disorganised be
 disturbances.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1110, 1111, 1101, 1102 ICD website ICD
 11 Indian journal of social psychiatry Link .
-@dams_new_robot
 
 ## Page 53
 Q13. A 28-year-old man with treatment-resistant schizophrenia has been on multiple
@@ -1215,7 +1169,6 @@ symptoms in treatment-resistant cases. Side Effects: Severe risks: Agranulocytos
 of users, necessitating regular monitoring of white blood cell counts. Seizures: Affects up to 5% of patients on
 doses exceeding 600 mg. Common side effects: Hypersalivation Sedation Tachycardia Weight gain Postural
 hypotension Rare side effects include myocarditis.
-@dams_new_robot
 
 ## Page 54
 Q14. A 52-year-old obese male with type 2 diabetes presents with schizophrenia,
@@ -1243,7 +1196,6 @@ effects. Chlorpromazine (1st generation anti-psychotic) (Option D) is not effect
 symptoms, and it can cause sedation and weight gain, posing additional risks for the patient.
 Reference: KDT Essentials of Medical Pharmacology, 8th Edition, Pg - 473, 471 Harrison’s Principles of Internal
 Medicine,21st Edition, Pg - 3555
-@dams_new_robot
 
 ## Page 55
 Q15. A 34-year-old female with a diagnosis of schizophrenia has been treated with a
@@ -1278,7 +1230,6 @@ D) : CBT can be beneficial as an adjunctive treatment for schizophrenia, especia
 symptoms and improving coping mechanisms. However, it is not a substitute for pharmacological treatment.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pg - 1143,1144 Chapter - 5, Treatment
 Approach, Selecting Second Treatment Options.
-@dams_new_robot
 
 ## Page 56
 Q16. A 25-year-old male presents with a 6-month history of auditory hallucinations,
@@ -1315,7 +1266,6 @@ sexual function and potentially leading to osteoporosis. Lithium (mood stabilise
 bipolar disorder and is not effective for treating schizophrenia symptoms.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pg - 1136,1140,1142 Chapter - 5,
 Pharmacotherapy, table 5.10 - Second-Generation Antipsychotics and Selected First-Generation Antipsychotics
-@dams_new_robot
 
 ## Page 57
 Q17. A 22-year-old male is evaluated for his first episode of psychosis. As part of the
@@ -1342,7 +1292,6 @@ disorder Married Insidious onset Childhood or adolescent onset Poor premorbid fu
 Absence of mood symptoms Negative symptoms Family History of schizophrenia Single/ separated/ divorced
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pg - 1135,1150,1152 Chapter - 5,
 Epidemiology of Diseases
-@dams_new_robot
 
 ## Page 58
 Q18. A 25-year-old female with schizophrenia presents with symptoms such as lack of
@@ -1361,7 +1310,6 @@ and bizarre behaviour (Option A) Presents with negative symptoms like Alogia, av
 dopamine levels (Option C) Low dopamine levels Normal ventricles (Option B) Enlarged ventricles Good
 response to medication Poor response to medication
 Reference: NIH website Link
-@dams_new_robot
 
 ## Page 59
 Q19. A 34-year-old woman is experiencing significant delusions of persecution and
@@ -1396,7 +1344,6 @@ with self-mutilation behaviours in individuals with schizophrenia. PfRopf Schizo
 individuals with learning disabilities and mental retardation.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 1106(Chapter 5, Schizophrenia Spectrum
 and Other Psychotic Disorders, Subtypes from Previous Versions of DSM) NIH website Link 1 , Link 2 , Link 3
-@dams_new_robot
 
 ## Page 61
 Q20. A 32-year-old woman diagnosed with schizophrenia has been increasingly
@@ -1427,7 +1374,6 @@ information. Executive dysfunction: Difficulty with planning, organising, and pr
 speed: Slower response to information and tasks.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 1099, 1100. (Chapter 5 Schizophrenia
 Spectrum and Other Psychotic Disorders, Symptoms of Schizophrenia)
-@dams_new_robot
 
 ## Page 62
 Q21. A 30-year-old woman presents with symptoms indicating that her thoughts are
@@ -1457,7 +1403,6 @@ their arm and believes it is caused by invisible rays from a satellite. Delusion
 perception is interpreted with a delusional belief Example : A patient sees a red car parked outside and believes it
 indicates the police are monitoring them for criminal activity.
 Reference: NIH website Link
-@dams_new_robot
 
 ## Page 63
 Q22. According to Eugen Bleuler, which of the following symptoms are diagnostic
@@ -1477,7 +1422,6 @@ reality, evident in patients who may appear silent around others and frequently 
 conversation. Ambivalence (mixed feelings) : Patients experience conflicting emotions or attitudes, which can lead
 to indecisiveness and difficulty making choices.
 Reference: NIH website Link
-@dams_new_robot
 
 ## Page 64
 Schizophrenia Spectrum And Other Psychotic
@@ -1508,7 +1452,6 @@ disorders. Prevention strategies include using the lowest effective doses and sw
 Clozapine. Sedation & Postural hypotension Especially with low-potency antipsychotics. Long-term antipsychotic
 use can elevate prolactin levels, affecting sexual function and potentially leading to osteoporosis.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 1142, 1143, 1239
-@dams_new_robot
 
 ## Page 65
 Q2. Which lobes may be impacted in a 40-year-old woman who has a history of
@@ -1535,7 +1478,6 @@ disturbances. Option D. Temporal lobe: The temporal lobe is involved in various 
 language processing, auditory perception, and emotional regulation. While mild memory deficits can be associated
 with temporal lobe dysfunction, the other symptoms described in the scenario, such as urinating in public without
 remorse and difficulty in motivation, are not commonly associated with isolated temporal lobe dysfunction
-@dams_new_robot
 
 ## Page 66
 Q3. What is the most frequently encountered acute organic mental disorder?
@@ -1560,7 +1502,6 @@ disorder: Anxiety disorder is a broad term that encompasses various mental healt
 excessive worry, fear, and anxiety. While anxiety disorders can occur acutely, they are not classified as acute
 organic mental disorders. Acute organic mental disorders typically refer to conditions with an acute onset and
 organic (physiological) etiology, such as delirium caused by medical factors.
-@dams_new_robot
 
 ## Page 67
 Q4. Which of the following is not considered a negative symptom of schizophrenia?
@@ -1580,7 +1521,6 @@ impoverished speech content. Individuals with alogia may have difficulty express
 detailed responses in conversations. Option D. Apathy: Apathy is a negative symptom of schizophrenia. It refers to
 a lack of interest, motivation, or enthusiasm in activities or goals. Individuals with apathy may have reduced drive
 or find it difficult to initiate and sustain activities.
-@dams_new_robot
 
 ## Page 68
 Q5. Which one of the options does not contribute as a risk factor for delusional
@@ -1601,7 +1541,6 @@ considered a risk factor for delusional disorder. It can lead to feelings of lon
 and contribute to the persistence of abnormal beliefs. Option C. Family history: Family history of psychiatric
 disorders, including delusional disorder, is considered a risk factor. There may be a genetic predisposition or
 shared environmental factors within families that contribute to the development of delusions.
-@dams_new_robot
 
 ## Page 69
 Q6. Which of the following is not considered a core symptom of schizophrenia?
@@ -1627,7 +1566,6 @@ the coexistence of conflicting feelings or attitudes, can be present in schizoph
 fundamental symptom. Ambivalence can manifest as mixed emotions, contradictory thoughts, or indecisiveness. It
 is more commonly associated with other psychiatric conditions, such as borderline personality disorder, rather than
 being specific to schizophrenia.
-@dams_new_robot
 
 ## Page 70
 Q7. What is the term used to describe a person experiencing a reduced sense of
@@ -1656,7 +1594,6 @@ thought disorder where the person responds to questions with irrelevant details 
 Alexithymia is difficulty in identifying and expressing emotions. Option D. Asociality includes a lack of interest
 or motivation to engage in social interactions.
 Reference: .
-@dams_new_robot
 
 ## Page 71
 Q8. What is the probable diagnosis for a 37-year-old man who experienced symptoms
@@ -1686,7 +1623,6 @@ than one month but less than 6 months.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1110, 1111, 1101, 1102. (Chapter 5,
 Schizophrenia Spectrum and Other Psychotic Disorders, table 5-4) ICD website ICD 11 Indian journal of social
 psychiatry Link .
-@dams_new_robot
 
 ## Page 72
 Q9. A 21-year-old girl suspects that the college principal is making a conspiracy
@@ -1735,7 +1671,6 @@ not in control of their own behaviour and are being compelled to act against the
 in schizophrenia.
 Reference: Kaplan & Saddock’s synopsis of Psychiatry, 12th Edition, Pages 3565, 3569, 3577. Fish’s Clinical
 Psychopathology, 4th Edition, Pages 48-53,124-126, 57-62,133-135.
-@dams_new_robot
 
 ## Page 74
 Q10. What is the recommended treatment for a 35-year-old female patient presenting
@@ -1767,7 +1702,6 @@ is more commonly used for long-term management and prevention rather than for ra
 mania, making it a less suitable option in this case.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1136,1140,1142 (Chapter - 5,
 Pharmacotherapy, table 5.10 - Second-Generation Antipsychotics and Selected First-Generation Antipsychotics)
-@dams_new_robot
 
 ## Page 75
 Q11. Which of the following factors does not indicate a favourable prognosis for
@@ -1790,7 +1724,6 @@ with a better prognosis compared to negative symptoms, which usually contribute 
 onset (Option B) of schizophrenia occurs after age 45 years of age, and it usually correlates with a better prognosis
 , as it often involves less severe cognitive decline and better treatment responses.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1135,1150,1152
-@dams_new_robot
 
 ## Page 76
 Q12. Match the following A. Twilight state 1. Subnormal intelligence B. Oneiroid state
@@ -1812,7 +1745,6 @@ ideation Refers to thinking that is dominated by persecutory, suspicious, or gra
 less than that for delusions. Paranoid delusions refer to persecutory delusions and delusions of grandeur, control,
 and reference.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 11th Edition, Page 309, 1415, 1418
-@dams_new_robot
 
 ## Page 77
 Q13. What is the probable diagnosis for a 43-year-old individual who arrives at the
@@ -1850,7 +1782,6 @@ them, experiencing a distorted perception of reality. Hallucination (Option D) i
 external stimulus. The individual perceives things that are not present, such as hearing voices or seeing images that
 don't exist. This is distinct from illusions, which involve real external objects.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1117, 1120.
-@dams_new_robot
 
 ## Page 78
 Q14. A patient is diagnosed with schizophrenia and started on risperidone. After
@@ -1877,7 +1808,6 @@ considered in recurrent cases of acute dystonia or if the treatment is unsuccess
 management with anticholinergics or antihistamines ). However, immediately stopping the antipsychotic is not the
 first step in acute management.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1889, 1891, 1892.
-@dams_new_robot
 
 ## Page 79
 Q15. What is the probable diagnosis for a middle-aged man who visits the psychiatry
@@ -1913,7 +1843,6 @@ exclude this diagnosis. Brief Psychotic Disorder (Option D) involves psychotic s
 month, ruling it out in this case where symptoms have persisted for seven months.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1106 (Chapter 5, Schizophrenia Spectrum
 and Other Psychotic Disorders, Subtypes from Previous Versions of DSM) NIH website Link 1 , Link 2 , Link 3
-@dams_new_robot
 
 ## Page 80
 Q16. Which of the following does not suggest a medical cause of mental illness?
@@ -1932,7 +1861,6 @@ such as epilepsy, head trauma, or other medical conditions causing altered menta
 Rapid onset of psychiatric symptoms strongly suggests a medical cause , such as delirium, stroke, or infection.
 Reference: DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th Edition), by the American
 Psychiatric Association), Pages 25–30.
-@dams_new_robot
 
 ## Page 81
 Q17. A schizophrenic patient was prescribed drug A after he did not respond to
@@ -1963,7 +1891,6 @@ that is less likely to cause the mentioned side effects. Risperidone (Option B) 
 while it can cause some metabolic side effects, it is not typically associated with hypersalivation. Aripiprazole
 (Option D) is also an atypical antipsychotic, but hypersalivation is not a typical side effect of this medication
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1141
-@dams_new_robot
 
 ## Page 82
 Q18. All of the following are features of pseudohallucinations, except?
@@ -1986,7 +1913,6 @@ hallucinations. Option D- They are done voluntarily: Pseudohallucinations, like 
 control of the individual experiencing them. They occur voluntarily and are often distressing to the person. The
 lack of control distinguishes hallucinations from imagination or deliberate thought processes.
 Reference: .
-@dams_new_robot
 
 ## Page 83
 Q19. A boy is experiencing low mood, decreased energy and decreased interest in his
@@ -2020,7 +1946,6 @@ Hypochondriacal delusion (Option D) involves the belief of having a severe illne
 the contrary. The patient's statement does not directly reflect a preoccupation with physical illness or disease, so
 this option is not applicable.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1117, 1120.
-@dams_new_robot
 
 ## Page 84
 Q20. Due to the requirement of regular blood monitoring, what rare side effects must
@@ -2050,7 +1975,6 @@ month till the patient continues Cerebral bleeding (Option D) , or intracerebral
 common side effect of clozapine. While antipsychotic medications can have cardiovascular and cerebrovascular
 effects, including an increased risk of stroke, cerebral bleeding specifically is not associated with clozapine.
 Reference: Goodman and Gilman’s Pharmacological Basis of Therapeutics, 14th Edition, Page 360-365.
-@dams_new_robot
 
 ## Page 85
 Q21. Patient, who is on antipsychotic medication for his schizophrenia, started to have
@@ -2076,7 +2000,6 @@ dystonia, akathisia, and tardive dyskinesia. Clozapine (Option D) is a second-ge
 indicated for treatment-resistant schizophrenia and is known for its efficacy in patients who do not respond to
 other antipsychotic medications. It can lead to a rare adverse effect, such as granulocytosis.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Page 1889-1891
-@dams_new_robot
 
 ## Page 86
 Q22. Atypical antipsychotic with the least metabolic side effects?
@@ -2101,7 +2024,6 @@ schizophrenia, unipolar depression, acute mania, and bipolar disorder. Its adver
 headache, dizziness, constipation, weight gain, and elevated plasma triglycerides and cholesterol.
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page, 1938-1939 Goodman and Gilman’s
 Pharmacological Basis of Therapeutics, 14th Edition, Page 360
-@dams_new_robot
 
 ## Page 87
 Q23. What is the diagnosis for a patient who believes their bodily sensations or
@@ -2137,7 +2059,6 @@ someone is talking about him or spying on him. Othello syndrome (Option C) or De
 refers to a condition in which the patient believes that the partner or spouse is having an affair even though that is
 not true. Prolonged alcohol use is linked to this condition.
 Reference: First rank symptoms for schizophrenia - PMC
-@dams_new_robot
 
 ## Page 88
 Q24. A patient shows flat affect. What does it indicate?
@@ -2166,7 +2087,6 @@ speed: Slower response to information and tasks. Other Options: Affect symptom (
 related to emotional expression , "affect symptom" is not a standard classification in psychiatric terminology.
 Instead, it falls under negative symptoms .
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 876
-@dams_new_robot
 
 ## Page 89
 Q25. A doctor asked the patient what her age is and she told him that she is married to
@@ -2188,7 +2108,6 @@ does not exhibit this disorganized, racing thought pattern. Tangentiality (Optio
 never returns to the original question and goes off on unrelated tangents. However, in circumstantial speech , the
 person eventually answers the question, which is seen in this case.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Page no 1110
-@dams_new_robot
 
 ## Page 90
 Q26. A young male who is shy and prefers social isolation appears to be emotionally
@@ -2216,7 +2135,6 @@ instability in mood, self-image, and interpersonal relationships. Individuals wi
 intense and rapidly shifting emotions, engage in impulsive behavior, and have difficulties maintaining stable
 relationships.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 91
 Mood Disorders-Mood Disorders
@@ -2258,7 +2176,6 @@ than bupropion in this case.
 Reference: Goodman and Gilman Pharmacological Basis of Therapeutics, 14th Edition, Pages 352,354.
 KDT-Essentials of Medical Pharmacology, 8th Edition, Pages 490-492 Kaplan and Sadock’s Synopsis of Psychiatry,
 12th Edition, Pages 1246-1249
-@dams_new_robot
 
 ## Page 93
 Q2. A 45-year-old male suffering from depression, being treated with lithium
@@ -2290,7 +2207,6 @@ Weekly monitoring for dose adjustments, signs of toxicity, and noncompliance. Sa
 post-dose at steady-state (usually after 5 days of consistent dosing).
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 2059-61, 2066-67.
 https://www.ncbi.nlm.nih.gov/books/NBK519062/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9886805/#
-@dams_new_robot
 
 ## Page 94
 Q3. Which of the following statements is true regarding lithium-induced tremors?
@@ -2315,7 +2231,6 @@ patients, but moderate or socially embarrassing tremors may require treatment. T
 propranolol) are the most common treatment for lithium-induced tremor (Option D). Other options include:
 Primidone Benzodiazepines Vitamin B6
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5164879/
-@dams_new_robot
 
 ## Page 95
 Q4. A patient with mood disorder is on treatment with lithium. She is suffering from
@@ -2352,7 +2267,6 @@ Ziprasidone (Geodon): May modestly increase the incidence of tremors. Calcium Ch
 coadministration due to the risk of fatal neurotoxicity. Electroconvulsive Therapy (ECT): Discontinue lithium 2
 days before ECT to reduce delirium risk.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 2054-55, 2063
-@dams_new_robot
 
 ## Page 96
 Q5. A patient with major depressive disorder is advised with lithium therapy. Which
@@ -2382,7 +2296,6 @@ Cardiovascular Antiarrhythmic agent Dermatologic Genital herpes Eczematoid & seb
 Gastrointestinal Cyclic vomiting Gastric ulcers Pancreatic cholera Ulcerative colitis Respiratory Asthma Cystic
 fibrosis Other Bovine spastic paresis *(Do not have FDA approved labeling)
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 2047-48, 2051-54
-@dams_new_robot
 
 ## Page 97
 Q6. A 15-year-old child is brought to the psychiatric department for attempting
@@ -2430,7 +2343,6 @@ Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 575-7
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1124622/ https://www.kgmu.org/digital_lectures/medical/psychiatry
 /dr_manu_agarwal_suicide_and_other_psychiatric_emergencies.pdf
 https://www.researchgate.net/figure/The-Modified-SAD-PERSONS-Score_tbl1_232065060
-@dams_new_robot
 
 ## Page 99
 Q7. A 25-year-old woman visits her doctor 3 weeks postpartum. She reports feeling
@@ -2469,7 +2381,6 @@ Reference: DC Dutta’s Textbook of Obstetrics, 9th Edition, Page 415 William’
 https://www.ncbi.nlm.nih.gov/books/NBK519070/
 https://www.sciencedirect.com/science/article/abs/pii/S0163638317302357
 https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-treatment-postpartum-depression
-@dams_new_robot
 
 ## Page 100
 Q8. A 28-year-old woman presents with significant mood swings, irritability, and a
@@ -2514,11 +2425,9 @@ https://www.sciencedirect.com/science/article/abs/pii/S0165032797000608
 
 ## Page 101
 https://www.ncbi.nlm.nih.gov/books/NBK557877/ https://www.ncbi.nlm.nih.gov/books/NBK532307/#
-@dams_new_robot
 
 [Additional text recognized in page images]
 hitps:/www.ncbi.nim.nih. gov/books/NBK557877/ https:/Avww.ncbi.nlm.nih. gov/books/NBK532307/#
-@dams_new_robot
 
 ## Page 102
 Q9. A 32-year-old woman with a history of bipolar disorder (BD) is planning to
@@ -2553,7 +2462,6 @@ Other Drugs for Bipolar Disorder Safe in Pregnancy First Generation Antipsychoti
 Trifluoperazine Second Generation Antipsychotics (SGA): Olanzapine, quetiapine, aripiprazole Selective
 Serotonin Reuptake Inhibitors (SSRI): Fluoxetine, escitalopram, sertraline, fluvoxamine
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10043818/ https://pubmed.ncbi.nlm.nih.gov/22594849/
-@dams_new_robot
 
 ## Page 103
 Q10. A 31-year-old male with bipolar disorder often engages in impulsive behaviors
@@ -2593,7 +2501,6 @@ management, or impulsive behaviors. ACT (Option D) promotes psychological flexib
 thoughts and feelings. However, it lacks a direct focus on mood stabilization or recognizing patterns specific to
 bipolar disorder.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1202-1205
-@dams_new_robot
 
 ## Page 104
 Q11. A 40-year-old woman with a history of bipolar disorder is brought to the hospital
@@ -2627,7 +2534,6 @@ not switching, making the addition of Divalproex a more appropriate choice. Admi
 D) : Chlorpromazine is a third-line treatment for acute mania and is not preferred due to its sedative effects and
 risk of tardive dyskinesia.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1198-1200
-@dams_new_robot
 
 ## Page 105
 Q12. A 32-year-old female presents with a history of frequent mood swings over the
@@ -2662,7 +2568,6 @@ Although adding a mood stabilizer is appropriate, increasing the antidepressant 
 rapid cycling.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1180-85
 https://www.medicalnewstoday.com/articles/314093#causes
-@dams_new_robot
 
 ## Page 107
 Q13. A 28-year-old male presents with excessive talkativeness, distractibility, and
@@ -2694,7 +2599,6 @@ including periods of hypomanic and depressive symptoms. The patient’s symptoms
 not include depressive episodes.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1180, 1182
 https://www.verywellhealth.com/mood-congruent-examples-and-behavior-in-bipolar-disorder-5205363
-@dams_new_robot
 
 ## Page 108
 Q14. A 28-year-old woman has had multiple episodes of feeling euphoric, highly
@@ -2732,7 +2636,6 @@ episodes without any history of hypomanic or manic episodes.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1206-1211
 https://www.currentnursing.com/pn/Psychopathology3.html
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5401767/
-@dams_new_robot
 
 ## Page 110
 Q15. A 16-year-old female patient recently separated from her boyfriend presents
@@ -2782,7 +2685,6 @@ weeks to show effectiveness, which is not suitable for someone in acute danger o
 immediate safety concerns or the severity of the patient's current condition.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1255-1262
 https://www.ncbi.nlm.nih.gov/books/NBK538266/#
-@dams_new_robot
 
 ## Page 112
 Q16. A 45-year-old male with a history of severe depression was involved in a
@@ -2816,7 +2718,6 @@ usually reserved for cases where other treatments fail or in acute emergencies. 
 option that can be considered earlier in treatment.
 Reference: Goodman and Gilman Pharmacological Basis of Therapeutics, 14th Edition, Pages 352, 354 Kaplan and
 Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1255
-@dams_new_robot
 
 ## Page 113
 Q17. A 35-year-old man lost his spouse a year ago and has been experiencing
@@ -2863,13 +2764,11 @@ https://www.sciencedirect.com/science/article/abs/pii/S0165032723010066#
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5069819/#
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7282966/#
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311508/#
-@dams_new_robot
 
 [Additional text recognized in page images]
 https://www.ncbi.nlm.nih. gov/pmc/articles/PMC50698 1 9/#
 https://www.ncbi.nlm.nih. gov/pmc/articles/PMC7282966/#
 https://www.ncbi.nlm.nih. gov/pmc/articles/PMC83 1 1508/4
-@dams_new_robot
 
 ## Page 115
 Q18. A 36-year-old divorced man with a history of depression is being treated with
@@ -2922,7 +2821,6 @@ hypertension directly. Beta-blockers alone may lead to unopposed alpha-receptor 
 vasoconstriction.
 Reference: Goodman and Gilman Pharmacological Basis of Therapeutics, 14th Edition, Pages 347-352
 KDT-Essentials of Medical Pharmacology, 8th Edition, Pages 482, 611
-@dams_new_robot
 
 ## Page 117
 Q19. A 16-year-old male presents to the clinic with concerns about persistent
@@ -2961,7 +2859,6 @@ for treating nocturnal enuresis or depression in this context.
 Reference: Goodman and Gilman Pharmacological Basis of Therapeutics, 14th Edition, Pages 347, 349-352
 KDT-Essentials of Medical Pharmacology (8th Edition), Pages 482-487
 https://www.ncbi.nlm.nih.gov/books/NBK482214/#
-@dams_new_robot
 
 ## Page 118
 Q20. A 32-year-old male patient visits a psychiatrist complaining of recurrent panic
@@ -2988,7 +2885,6 @@ Headache Nervousness Nausea Insomnia Dry mouth
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 389, 626 Goodman & Gilman’s The
 Pharmacological Basis of Therapeutics, 14th Edition, Pages 345, 350
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008300/
-@dams_new_robot
 
 ## Page 119
 Q21. A 27-year-old nulliparous woman presents to the clinic with a history of
@@ -3022,7 +2918,6 @@ relatively safe, with no pronounced risks highlighted for first-trimester use. C
 similar safety profile to sertraline and fluoxetine, with no specific risks compared to paroxetine.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1979, 1980
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10590209/
-@dams_new_robot
 
 ## Page 120
 Q22. A 32-year-old male presents with altered mental status, hyperreflexia,diarrhea
@@ -3074,7 +2969,6 @@ symptoms (Lethargy, weakness, headache) Insomnia Nausea Imbalance Sensory distur
 Hyperarousal (rebound anxiety, irritability)
 Reference: Goodman and Gilman Pharmacological Basis of Therapeutics (14th Edition), Page. 294, 352.
 KDT-Essentials of Medical Pharmacology (8th Edition), Page. 488.
-@dams_new_robot
 
 ## Page 122
 Q23. A 28-year-old, recently married male presents with low self-esteem and concerns
@@ -3118,10 +3012,7 @@ Pharmacological Basis of Therapeutics, 14th Edition, Pages 344,345 KDT-Essential
 Edition, Pages 487-489
 
 ## Page 123
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 124
 Q24. A 35-year-old woman visits the clinic after experiencing persistent sadness,
@@ -3151,7 +3042,6 @@ Features (Option D) requires the presence of psychotic symptoms (such as delusio
 major depressive symptoms. The patient's symptoms do not indicate psychosis, making this option inappropriate.
 Reference: Reference: https://www.nimh.nih.gov/health/topics/depression Kaplan and Sadock’s Synopsis of
 Psychiatry, 12th Edition, Page 175
-@dams_new_robot
 
 ## Page 125
 Q25. A 32-year-old female patient has been complaining of persistent sadness, fatigue,
@@ -3197,7 +3087,6 @@ These are associated with allergic conditions, particularly atopic dermatitis, a
 skin beneath the eyes. They are not indicative of depressive disorders.
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6532371/
 https://www.nimh.nih.gov/health/topics/depression
-@dams_new_robot
 
 ## Page 129
 Q26. A 32-year-old female presents to the clinic with persistent low mood, increased
@@ -3236,7 +3125,6 @@ rejection sensitivity and mood instability in atypical depression.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1225, 1226.
 https://www.nimh.nih.gov/health/topics/depression https://journals.lww.com/psychopharmacology/citation/2014/100
 00/revisiting_the__cheese_reaction___more_than_just_a.33.aspx
-@dams_new_robot
 
 ## Page 130
 Q27. A 50-year-old woman presents with severe depression, marked by sadness, loss of
@@ -3285,7 +3173,6 @@ this patient. Major depressive disorder with psychotic features (Option D) invol
 hallucinations, which are absent in this patient's presentation.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1220.
 https://www.nimh.nih.gov/health/topics/depression
-@dams_new_robot
 
 ## Page 132
 Q28. A 50-year-old woman presents with a 2-year history of sadness and loss of
@@ -3319,7 +3206,6 @@ first line treatment in case of severe psychotic symptoms and high suicide risk.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1954. Diagnostic and Statistical Manual
 of Mental Disorders, 5th Edition, Page 186. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3572511/
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3181862/# https://www.ncbi.nlm.nih.gov/books/NBK541012/
-@dams_new_robot
 
 ## Page 133
 Q29. A 22-year-old patient is experiencing sadness, hopelessness, anhedonia, fatigue,
@@ -3348,7 +3234,6 @@ Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 121
 https://www.who.int/news-room/fact-sheets/detail/depression
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6386825/#
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2990566/#
-@dams_new_robot
 
 ## Page 134
 Q30. Which of the following is not a component of the “Beck’s cognitive triad”?
@@ -3375,7 +3260,6 @@ sense of control and mastery over one’s environment. Evolutionary Theory Depre
 response to perceived environmental threats. Withdrawal from social situations and decreased activity may serve
 as protective mechanisms.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1278-1282
-@dams_new_robot
 
 ## Page 135
 Q31. Match the following genes involved in the development of depression with their
@@ -3396,7 +3280,6 @@ individuals with the short allele of 5-HTTLPR (serotonin transporter gene) exhib
 emotional threats
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1274
 https://www.ncbi.nlm.nih.gov/books/NBK215119/
-@dams_new_robot
 
 ## Page 136
 Mood Disorders-Previous Year Questions
@@ -3427,7 +3310,6 @@ job. Moderate depression (Option D) would typically involve more persistent and 
 anhedonia or severe functional impairment, not just reactions to a stressor with temporary relief. Hence, it is not
 the correct answer.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Pages 1371, 1372
-@dams_new_robot
 
 ## Page 137
 Q2. A pregnant mother was on SSRIs. Which of the following risks is increased in the
@@ -3453,7 +3335,6 @@ that elevate the risk of pre-eclampsia . SSRIs may worsen insulin resistance, in
 pregnancy. Minimal amounts of SSRIs are present in breast milk, with no reported harmful effects in breastfed
 babies. Safer SSRIs in Pregnancy Citalopram, Sertraline, Escitalopram, Fluoxetine.
 Reference: Kaplan and Saddock’s synopsis of psychiatry, 12th Edition, Pages 1979, 1980 NIH Link
-@dams_new_robot
 
 ## Page 138
 Q3. Which statement is incorrect regarding bipolar disorder?
@@ -3484,7 +3365,6 @@ imaging shows abnormal brain activation, with hyperactivity in frontal areas and
 basal ganglia .
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Pages 1206 - 1211,
 https://pmc.ncbi.nlm.nih.gov/articles/PMC3266753/
-@dams_new_robot
 
 ## Page 139
 Q4. Double depression is:
@@ -3507,7 +3387,6 @@ refers to the combination of major depressive disorder and dysthymia, not OCD. D
 (Option D) . While anxiety symptoms can often co-occur with depressive symptoms, the term "double depression"
 is not used to describe this combination.
 Reference: Fish’s Clinical Psychopathology, 4th Edition, by Patricia Casey, Page 210–213
-@dams_new_robot
 
 ## Page 140
 Q5. What is the recommended treatment for a recently diagnosed female patient with
@@ -3534,7 +3413,6 @@ nerve using electrodes connected to a pulse generator implanted in the chest. Th
 treatment-resistant depression.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatrist,12th Edition, Chapter 7, Page 1255-1262.
 https://www.ncbi.nlm.nih.gov/books/NBK538266/#
-@dams_new_robot
 
 ## Page 141
 Q6. Abrupt stoppage of which of the following drugs causes irritability, rebound
@@ -3553,7 +3431,6 @@ Tremors, agitation. Sexual dysfunction : Decreased libido, delayed ejaculation. 
 Irritability, rebound anxiety, insomnia Valproate (Option A) , Fluoxetine (Option B), and Olanzapine (Option D)
 have long half-life, making discontinuation effects less severe or delayed.
 Reference: Goodman and Gilman Pharmacological Basis of Therapeutics, 14th Edition, Page 354
-@dams_new_robot
 
 ## Page 142
 Q7. Which of the following adverse effects is the least probable in a patient prescribed
@@ -3578,7 +3455,6 @@ Hyperprolactinemia (leading to galactorrhea or menstrual irregularities)
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry,12th Edition, Chapter 7, Page 1245-1247. Goodman and
 Gilman Pharmacological Basis of Therapeutics, 14th Edition, Page 344,345. KD Tripathi Essentials of Medical
 Pharmacology, 8th Edition, Page. 487-489.
-@dams_new_robot
 
 ## Page 143
 Q8. Which of the following adverse effects is the least probable in a patient prescribed
@@ -3599,7 +3475,6 @@ orgasm - Anorgasmia (Option C) Hematological Impaired platelet aggregation Incre
 galactorrhea or menstrual irregularities)
 Reference: Kaplan and Sadock’s Synopsis of Psychiatrist,12th Edition, Chapter 7, Page 1245-1247. Goodman and
 Gilman Pharmacological Basis of Therapeutics, 14th Edition, Page 344,345.
-@dams_new_robot
 
 ## Page 144
 Q9. What is the recommended medical approach for a psychotic patient who
@@ -3629,7 +3504,6 @@ that is used for managing hypertension and ADHD. It has no role in managing cata
 a beta-blocker that is used for managing hypertension , anxiety , and essential tremors . It does not treat catatonia
 and has no effect on the underlying motor symptoms or psychotic features associated with this condition.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1220.
-@dams_new_robot
 
 ## Page 145
 Q10. A young man with a psychiatric disorder has become very aggressive. He speaks
@@ -3665,7 +3539,6 @@ the patient’s symptoms also favors bipolar disorder over schizophrenia. Substa
 (Option D): While certain drugs (e.g., stimulants) can cause hyperactivity and aggression , there is no mention of
 substance use, withdrawal, or intoxication in the case history, making this diagnosis less likely.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 900
-@dams_new_robot
 
 ## Page 146
 Q11. Which of the following side effects would most likely be caused by a drug that
@@ -3685,7 +3558,6 @@ ejaculation. Anorgasmia (inability to achieve orgasm) Other Side effects of SSRI
 dysfunction Increased risk of suicide soon after starting drug Bleeding (thrombocytopenia) Loss of weight (Option
 D ruled out) Sialorrhea (Option C) is defined as excessive salivation, and it is not generally associated with SSRIs.
 Reference: NIH Link , Link , Link
-@dams_new_robot
 
 ## Page 147
 Q12. What is the likely diagnosis for a 10-year-old child experiencing selective
@@ -3710,7 +3582,6 @@ which lead to difficulty maintaining focus and control over behaviour, particula
 with ADHD generally do not refuse to speak in specific settings. Instead, their struggles are related to attention and
 activity regulation .
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry,12th Edition, Pages 639 - 645, 429.
-@dams_new_robot
 
 ## Page 148
 Q13. What diagnosis, according to DSM-,V would be appropriate for a middle-aged
@@ -3745,7 +3616,6 @@ diagnosis of schizoaffective disorder, the psychotic symptoms must persist for t
 of mood symptoms . Delusional disorder (Option D) is characterised by delusions (fixed, false beliefs) lasting for
 at least a month, with no other psychotic symptoms.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1954
-@dams_new_robot
 
 ## Page 149
 Q14. What is the most probable diagnosis for a 60-year-old man who is grieving the
@@ -3779,7 +3649,6 @@ characterised by delusions , hallucinations , disorganised thinking , and negati
 are present, the patient's symptoms are more in line with depression than with schizophrenia , which is a more
 pervasive and chronic disorder not typically linked to a recent loss .
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1954.
-@dams_new_robot
 
 ## Page 150
 Q15. What is the preferred treatment option for postpartum blues?
@@ -3810,7 +3679,6 @@ carbonate (Option C) is a mood stabiliser that is used for bipolar disorder; it 
 postpartum blues as they are generally mild and self-limiting, it may be used in severe postpartum depression with
 psychotic features.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 391
-@dams_new_robot
 
 ## Page 151
 Q16. What is the diagnosis of a 40-year-old man who has been experiencing excessive
@@ -3841,7 +3709,6 @@ which people suffer from physical symptoms brought on by psychological factors l
 effects can be genuine and incapacitating, yet an actual disease does not bring them about. The man in the scenario
 doesn't mention any signs of somatoform disorder, like physical signs that are caused by mental factors.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Chapter 8.
-@dams_new_robot
 
 ## Page 152
 Q17. Which neurotransmitters are implicated in depression?
@@ -3869,7 +3736,6 @@ norepinephrine plays a role in mood regulation and stress response, GABA dysregu
 associated with anxiety disorders and epilepsy rather than depression.
 Reference: Diagnostic and Statistical Manual of Mental Disorders (DSM-5) by American Psychiatric Association,
 5th Edition, Pages 162–165
-@dams_new_robot
 
 ## Page 153
 Q18. A 38-year-old female presented to a psychiatrist with symptoms of low mood,
@@ -3886,7 +3752,6 @@ are recommended as a first-line treatment for major depressive disorder due to t
 depressive symptoms. It works by increasing the availability of serotonin in the brain, which can help improve
 mood, appetite, and sleep patterns. Incorrect options: Option A, B and D are not used in treatment for major
 depressive disorder.
-@dams_new_robot
 
 ## Page 154
 Q19. Which of the following is not a component of Beck's cognitive theory of
@@ -3913,7 +3778,6 @@ Improvement in depression involves learning a sense of control and mastery over 
 Theory Depression is viewed as an adaptive response to perceived environmental threats. Withdrawal from social
 situations and decreased activity may serve as protective mechanisms.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12nd Edition, Pages 1278-1282.
-@dams_new_robot
 
 ## Page 155
 Q20. Which of the following is not true about rapid cyclers in bipolar disorder?
@@ -3930,7 +3794,6 @@ the occurrence of four or more mood episodes in a year. Option D - Antidepressan
 Antidepressant use can indeed trigger or increase the likelihood of rapid cycling in individuals with bipolar
 disorder.
 Reference: .
-@dams_new_robot
 
 ## Page 156
 Q21. Which of the following is not a component of beck's cognitive theory of
@@ -3952,7 +3815,6 @@ role in sustaining depressive symptoms. They are a key component of Beck's cogni
 Dysfunctional belief: Rigid, unhealthy beliefs about oneself, others, and the world. Often negative and unrealistic,
 contributing to depression. Beck's theory emphasizes identifying and modifying these beliefs to treat depression
 Reference: .
-@dams_new_robot
 
 ## Page 157
 Q22. A patient with low mood, no mood to eat, always sleeping, and low energy
@@ -3977,7 +3839,6 @@ periods exceeding 2 months. Cyclothymia (Option D) , according to DSM-5, is char
 hypomanic symptoms lasting at least 2 years (or 1 year for children), with symptoms present for at least 50% of
 the time during this period.
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page, 1222-1223.
-@dams_new_robot
 
 ## Page 158
 Q23. Which of the following statements accurately describes lithium?
@@ -4005,7 +3866,6 @@ statement is incorrect. Lithium is not commonly used for the treatment of absent
 seizures). It is primarily indicated for bipolar disorder and certain other psychiatric conditions. Drugs used for
 absence seizures include valproate, lamotrigine, and ethosuximide (especially in < 2 years of age).
 Reference: Goodman and Gilman’s Pharmacological Basis of Therapeutics, 14th Edition, Page 378-380.
-@dams_new_robot
 
 ## Page 159
 Q24. A 35-years-old patient presents with complaints of sudden and irresistible urges
@@ -4021,7 +3881,6 @@ consequences. Incorrect options: Option B - Hallucination: Hallucination refers 
 actually present in the external environment. Option C - Delusion: Delusion is a fixed, false belief that is resistant
 to reason or contrary evidence. Option D - Pseudohallucination: Pseudohallucination is similar to hallucinations
 but are recognized by the person as being generated by their own mind.
-@dams_new_robot
 
 ## Page 160
 Q25. A 30-year-old patient presents with persistent feelings of sadness, fatigue, loss of
@@ -4046,7 +3905,6 @@ symptoms like low mood and fatigue. Option D- Loss of Appetite: Changes in appet
 and loss of appetite, are common in depression. However, like option C, this is a symptom often seen in
 conjunction with other symptoms rather than being the key defining symptom.
 Reference: .
-@dams_new_robot
 
 ## Page 161
 Q26. A 36-year-old male patient on psychiatric medication developed a sudden
@@ -4063,7 +3921,6 @@ down neurotransmitters like serotonin, dopamine and norepinephrine. These medica
 foods and beverages, including wine, that contain tyramine. Consuming tyramine-rich foods and beverages while
 on MAO inhibitors can lead to a sudden and severe increase in blood pressure, known as a hypertensive crisis.
 Incorrect options : Option B, C and D do not cause hypertensive crisis when combined with wine.
-@dams_new_robot
 
 ## Page 162
 Q27. A patient on amitriptyline was discovered unconscious at home and potentially
@@ -4091,7 +3948,6 @@ treating cardiac arrhythmias, for which propranolol/ lidocaine may be used. The 
 and digoxin depress cardiac conduction; therefore, they are contraindicated.
 Reference: Goodman & Gillman’s Pharmacological Basis of Therapeutics, 14th Edition, Page 351. KD Tripathi
 Essentials of Medical Pharmacology, 8th Edition, Page 487. https://www.ncbi.nlm.nih.gov/books/NBK557791/
-@dams_new_robot
 
 ## Page 163
 Q28. A pregnant female with bipolar disorder came to the outpatient department in
@@ -4135,10 +3991,7 @@ Reference: Pharmacological treatment of bipolar disorder in pregnancy: An update
 Lamotrigine use in pregnancy - PubMed
 
 ## Page 164
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 165
 Q29. A patient on a mood stabilizer has developed hyperammonemia and hepatitis
@@ -4178,7 +4031,6 @@ difficulties, poor memory, weight loss, paresthesias, and renal stones. It does 
 hyperammonemia.
 Reference: K D Tripathi, Essentials of Medical Pharmacology, 8th Edition, Page 444 Goodman & Gillman’s
 Pharmacological Basis of Therapeutics, 14th Edition, Page 391, 400.
-@dams_new_robot
 
 ## Page 166
 Q30. What is the most probable diagnosis for a woman who is experiencing
@@ -4210,7 +4062,6 @@ development.
 ## Page 167
 Reference: William’s Textbook of Obstetrics, 26th Edition, Page 1144,1145,1146,1148. Kaplan & Sadock’s Synopsis
 of Psychiatry, 12th Edition, Page 391.
-@dams_new_robot
 
 ## Page 168
 Q31. What is the probable diagnosis for a 25-year-old woman who presents with
@@ -4253,10 +4104,7 @@ case here.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th Edition, Page 1288-1290
 
 ## Page 169
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 170
 Q32. A 38-year-old female presented to a psychiatrist with symptoms of low mood,
@@ -4279,7 +4127,6 @@ effective as a primary treatment for MDD.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatrist,12th Edition, Chapter 7, Page 1245-1247. Goodman and
 Gilman Pharmacological Basis of Therapeutics, 14th Edition, Page 344, 345. KD Tripathi Essentials of Medical
 Pharmacology, 8th Edition, Page 487-489.
-@dams_new_robot
 
 ## Page 171
 Q33. Which antidepressant would you recommend for a 38-year-old professor
@@ -4305,7 +4152,6 @@ it is less likely than SSRIs like paroxetine or sertraline. Its long half-life m
 making it less suitable for patients concerned about this side effect.
 Reference: DSM-5 (Diagnostic and Statistical Manual of Mental Disorders), 5th Edition, by the American
 Psychiatric Association, Pages 155–160.
-@dams_new_robot
 
 ## Page 172
 Q34. Which of the following adverse effects is the least probable in a patient
@@ -4324,7 +4170,6 @@ cause changes in dream patterns, including vivid dreams. This is a relatively co
 Anorgasmia: Anorgasmia refers to the difficulty or inability to achieve orgasm. It is a known side effect of
 selective serotonin reuptake inhibitors (SSRIs) such as escitalopram.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 173
 Q35. Which of the following disorders may present with symptoms similar to
@@ -4354,7 +4199,6 @@ between Addison's disease and panic disorder, the core features and causes of th
 Addison's disease primarily results from adrenal gland dysfunction, whereas panic disorder is characterized by
 recurrent panic attacks and associated anxiety symptoms.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 174
 Q36. Double depression is:-
@@ -4379,7 +4223,6 @@ major depressive disorder and dysthymia. Option D - Depression with anxiety atta
 often co-occur with depressive symptoms, the term "double depression" is not used to describe this combination.
 Double depression specifically refers to the combination of major depressive disorder and dysthymia.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 175
 Q37. Which of the following adverse effects is the least probable in a patient
@@ -4404,7 +4247,6 @@ women and is thought to be related to the medication's impact on serotonin level
 note that not all individuals will experience this side effect, and for those who do, it may resolve over time or with
 dosage adjustments.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 176
 Q38. Abrupt stoppage of which of the following drugs causes irritability, rebound
@@ -4420,7 +4262,6 @@ fluoxetine. Symptoms include flu-like symptoms (lethargy, weakness, headache), i
 sensory disturbances like paraesthesia, and hyperarousal (rebound anxiety, irritability). Incorrect Options: Option
 A,B and C are examples of long acting drugs
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 177
 Q39. Which one of the following characteristics is not typically associated with
@@ -4444,7 +4285,6 @@ physical heaviness or leaden paralysis is a common feature of atypical depressio
 sensation of their limbs feeling heavy or feeling physically weighed down. This symptom is typically more
 pronounced in the morning and may improve as the day progresses.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 178
 Q40. Lithium usage in pregnancy can lead to which of the following teratogenic
@@ -4467,7 +4307,6 @@ defects. Option D - Urogenital defects: Urogenital defects involving the urinary
 typically associated with lithium usage during pregnancy. Lithium's teratogenic effects primarily revolve around
 cardiac abnormalities rather than urogenital defects.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 179
 Q41. In OCD , which of the options below is associated with an unfavorable outcome
@@ -4491,7 +4330,6 @@ intense fear of contamination or germs and often result in excessive cleaning or
 Contamination obsessions tend to respond well to ERP treatment, and individuals with this symptom subtype
 generally have a better prognosis compared to hoarding.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 180
 Q42. True for lithium:-
@@ -4514,7 +4352,6 @@ may be decreased, leading to higher blood levels and an increased risk of toxici
 dysfunction requires careful monitoring and dosage adjustments to avoid excessive accumulation and potential
 toxicity.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 181
 Q43. A Clinician asks a patient “how is your mood”. Patient replies by saying “ It is
@@ -4536,7 +4373,6 @@ shift—it remains vaguely on topic but is non-specific. Clang association (Opti
 evidence of rhyming or sound-based connections driving the speech. Neologism (Option D): Incorrect because no
 new or made-up words were used in the sentence.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 182
 Q44. What is the diagnosis for a 21-year-old female who avoids using elevators due to
@@ -4554,7 +4390,6 @@ Option B - Agoraphobia: Individuals with Agoraphobia have the fear of places whi
 example, fear of open spaces, traveling alone, crowded places, or public transport. Option D - Panic disorder:
 Involves recurring panic attacks, but the fear here is specifically related to elevators rather than panic attacks.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 183
 Q45. What could be the probable diagnosis for a woman who has been brought to the
@@ -4574,7 +4409,6 @@ sleeplessness, and even delusions and hallucinations (the baby is dead, she didn
 postpartum psychosis . Option D - Panic disorder: Panic disorder is a different condition characterised by
 continuous episodes of panic attacks.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 184
 Q46. Which of the options below does not characterize melancholia ?
@@ -4592,7 +4426,6 @@ leads to significant weight loss due to reduced appetite and decreased interest 
 feelings of guilt over trivial events: Melancholia is often accompanied by excessive guilt and self-blame, even for
 minor or trivial events.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 185
 Q47. In your OPD, a young male patient with a paternal family history of bipolar
@@ -4614,7 +4447,6 @@ less effective at preventing manic episodes than lithium. Option C - Olanzapine:
 antipsychotic medication that can be used to treat bipolar disorder. It is effective in treating manic episodes but is
 not typically used as a first-line treatment for bipolar disorder.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 186
 Neurotic Stress Related Obsessive Compulsive Related
@@ -4657,7 +4489,6 @@ Benzodiazepines: Short-term use as an adjunct to SSRIs. Acute phase – Benzodia
 Clonazepam . (Option C) Psychosocial therapies: Cognitive-behavioral therapy (CBT) Interpersonal therapy.
 Note: Treatment of choice - SSRIs + Psychotherapy (CBT)
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th edition Chapter 8
-@dams_new_robot
 
 ## Page 188
 Q2. A 42-year-old woman reports that for the past year, she has been experiencing
@@ -4699,7 +4530,6 @@ fear of being judged or embarrassed in social or performance situations. The avo
 driven by fear of social scrutiny but by fear of being in places where escape might be difficult in case of a
 panic-like situation. This option is incorrect.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th edition Chapter 8
-@dams_new_robot
 
 ## Page 190
 Q3. A 19-year-old college student reports a persistent, irrational fear of blood. She
@@ -4743,7 +4573,6 @@ specific phobias such as hemophobia. This option is incorrect.
 ## Page 191
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th edition Chapter 8 Specific Phobia - StatPearls - NCBI
 Bookshelf (nih.gov) List of phobias - Wikipedia
-@dams_new_robot
 
 ## Page 192
 Q4. In Psychiatry rotations you are asked by the consultant to take a history of a
@@ -4777,7 +4606,6 @@ Marked psychosocial distress and/or impairment in functioning (Option D): It can
 disorders, including social anxiety disorder, this option is not specific enough to distinguish it from other anxiety
 disorders.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Chapter 8
-@dams_new_robot
 
 ## Page 193
 Q5. A 45-year-old man has been experiencing chronic anxiety about various aspects of
@@ -4802,7 +4630,6 @@ antidepressants (TCAs) Other Psychotropics —Agomelatine, Buspirone, Mirtazapin
 Quetiapine Benzodiazepines Anticonvulsant— Pregabalin Psychosocial therapies: Cognitive-behavioral therapy
 (CBT) Supported psychotherapy Insight-oriented therapy
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Chapter 8
-@dams_new_robot
 
 ## Page 194
 Q6. During Psychiatry rotations, the consultant presents a case study of a 20-year-old
@@ -4850,7 +4677,6 @@ symptoms or comorbid depression, pharmacotherapy is preferred first. Combination
 is particularly useful. Somatic Therapies: Anterior cingulotomy and capsulotomy. Deep brain stimulation with
 implantation of electrodes.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th edition Chapter 8 and 9.
-@dams_new_robot
 
 ## Page 196
 Q7. A 24-year-old woman presents with concerns about her facial appearance. She
@@ -4876,7 +4702,6 @@ flaws. Generalized Anxiety Disorder (GAD) (Option D): GAD involves excessive wor
 life, but it is not focused on physical appearance or perceived flaws.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Chapter 9
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4948290/
-@dams_new_robot
 
 ## Page 197
 Q8. A 55-year-old man presents with complaints from his family that his home is
@@ -4901,7 +4726,6 @@ situations (like discarding items), but it is not a standalone treatment for hoa
 focuses on uncovering unconscious conflicts and is generally not effective for treating hoarding disorder.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Chapter 9
 https://onlinelibrary.wiley.com/doi/10.1111/pcn.12853
-@dams_new_robot
 
 ## Page 198
 Q9. A 30-year-old woman expresses distress about her habit of pulling her hair. She
@@ -4938,7 +4762,6 @@ anxiety-related conditions, is not the primary treatment for Trichotillomania, w
 hair-pulling rather than a specific fear.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK493186/ Kaplan and Saddock’s Synopsis of Psychiatry 12th
 edition Chapter 9
-@dams_new_robot
 
 ## Page 200
 Q10. A 29-year-old woman has persistent worry that she has an unpleasant body odor
@@ -4970,7 +4793,6 @@ odor that others do not detect, but this is different from the fixed belief in O
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th edition Chapter 9
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10476584/
 https://www.sciencedirect.com/science/article/pii/S2773021224000026#sec0003
-@dams_new_robot
 
 ## Page 201
 Q11. Which of the following is not a symptom of Post-Traumatic Stress Disorder
@@ -4996,7 +4818,6 @@ objects that relate to the traumatic event Social withdrawal Hyperarousal (Optio
 Exaggerated startle response Poor concentration Intrusive symptoms Flashbacks (Option A ruled out) Dreams and
 memories Distressing re-experiencing of the traumatic event
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th edition Chapter 10
-@dams_new_robot
 
 ## Page 202
 Q12. A 32-year-old man visits you following a traumatic experience during military
@@ -5025,7 +4846,6 @@ their experiences with others who have similar trauma backgrounds, but it is not
 for PTSD compared to CBT or EMDR.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th edition Chapter 10
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8672952/
-@dams_new_robot
 
 ## Page 203
 Q13. A 45-year-old man presents with symptoms following a series of traumatic
@@ -5058,7 +4878,6 @@ shortly after a traumatic event and last for at least three days but less than a
 (Option D) : This involves excessive worry about various aspects of life that are not directly related to a traumatic
 event.
 Reference: https://icd.who.int/browse/2024-01/mms/en#585833559
-@dams_new_robot
 
 ## Page 204
 Q14. A 27-year-old woman recently experienced a significant life change after moving
@@ -5089,7 +4908,6 @@ B): This involves excessive worry about various aspects of life that is not nece
 and lasts for at least six months. Acute Stress Disorder (Option D): This is diagnosed when symptoms arise within
 three days to one month after a traumatic event, which does not apply to this scenario.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th edition Chapter 10
-@dams_new_robot
 
 ## Page 205
 Neurotic Stress Related Obsessive Compulsive Related
@@ -5116,7 +4934,6 @@ response. Somatic symptom disorder (Option D): This condition involves excessive
 physical symptoms , often leading to frequent medical visits. However, the patient in this case shows no concern
 about her condition , which is characteristic of La belle indifférence .
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 234
-@dams_new_robot
 
 ## Page 206
 Q2. What is the likely diagnosis for a 35-year-old woman who experiences heightened
@@ -5148,7 +4965,6 @@ irrational fear with acute anxiety and panic-like symptoms. Forced thinking (Opt
 stage and is relieved after a seizure. Generalized anxiety disorder (Option D) involves continuous, free-floating
 anxiety and is not situation-dependent.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry,12th Edition, Chapters 8 and 9.
-@dams_new_robot
 
 ## Page 207
 Q3. What should be the next course of action for a 31-year-old woman who recently
@@ -5175,7 +4991,6 @@ counselling sessions (Option B) : Counselling sessions are started only once the
 beta-blockers (Option C) : They are more so used in social anxiety and do not play a significant role in panic
 attacks.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Chapter 8.
-@dams_new_robot
 
 ## Page 208
 Q4. What is the most probable diagnosis for a first-year MBBS student who presents
@@ -5212,7 +5027,6 @@ anxiety without the fear of social evaluation typical of social anxiety disorder
 for at least six months. Although anxiety before exams might be present in GAD, It typically lacks the discrete
 episodes of intense physical symptoms (like sweating and rapid onset of fear) that characterise panic disorder.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 136
-@dams_new_robot
 
 ## Page 209
 Q5. According to ICD 11, which of the options below is not categorised as
@@ -5238,7 +5052,6 @@ classified as an obsessive-compulsive disorder as per ICD-11. Hypochondriac diso
 preoccupation with fear of a serious physical illness despite investigations and medical reassurance. It is classified
 as OCD as per ICD-11.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 11th Edition, Page 286, 437 ICD-11
-@dams_new_robot
 
 ## Page 210
 Q6. Match the following A. Depression 1. The feeling goes away as soon as you leave
@@ -5263,7 +5076,6 @@ depletion. Negative attitudes or cynicism related to the job or increased mental
 professional efficacy. Overworking can go away as soon as the doctor leaves the hospital and takes rest.
 Reference: Prevalence of Depression and Depressive Symptoms Among Resident Physicians A Systematic Review
 and Meta-analysis - PMC Prevalence of Burnout Among Physicians: A Systematic Review - PMC
-@dams_new_robot
 
 ## Page 211
 Q7. Which of the following symptoms is least likely to be associated with a panic
@@ -5290,7 +5102,6 @@ and unpredictable. The patient is free from anxiety symptoms in between attacks.
 further attacks. Recurrent attacks of severe anxiety or panic. Unpredictable Physiologic symptoms. Avoidance
 behaviours: Avoiding real or imagined triggers to prevent another attack.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Chapter 8.
-@dams_new_robot
 
 ## Page 212
 Q8. What is the probable diagnosis for a 20-year-old female who exhibits abrupt
@@ -5333,10 +5144,7 @@ the hallmark of a manic episode. The depressive episodes are similar to those of
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Chapter 8
 
 ## Page 213
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 214
 Q9. A 14-year-old girl presented with sudden onset blindness for the past 4 hours.
@@ -5366,7 +5174,6 @@ Anesthesia Deafness Blindness Hemianesthesia Abnormal movement Paralysis, paresi
 Astasia-abasia gait Pseudo seizures
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry,12th Edition, Pages 1453 - 1458
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6424587/
-@dams_new_robot
 
 ## Page 215
 Q10. What is the medical term for a person who fears seeing tall buildings and looking
@@ -5387,7 +5194,6 @@ experience anxiety, panic, and discomfort when in places like elevators, tunnels
 (Option D) is a fear or anxiety of being without a mobile phone or losing access to it. People often experience
 distress when they cannot use their phone due to factors like low battery, lack of signal, or being without it.
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page 3556.
-@dams_new_robot
 
 ## Page 216
 Q11. A patient arrived at the hospital, claiming to be experiencing a cardiac arrest.
@@ -5425,7 +5231,6 @@ Delirium (Option D) is the most common organic mental disorder. It involves impa
 (depicted by clouding of consciousness, confused state, altered sensorium and reduced orientation) and attention
 (depicted by reduced ability to focus, sustaining/ shifting attention).
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th Edition, Page 547
-@dams_new_robot
 
 ## Page 217
 Q12. A young girl presents with multiple episodes of loss of consciousness, each lasting
@@ -5443,7 +5248,6 @@ patient is experiencing pseudoseizures, which are often a manifestation of a con
 psychotherapy is the treatment of choice for conversion disorder. Incorrect Options: Options A, C, and D are not
 preferred in the management of conversion disorder.
 Reference: .
-@dams_new_robot
 
 ## Page 218
 Q13. A 40-year-old woman has consulted several plastic surgeons, seeking correction
@@ -5460,7 +5264,6 @@ Correct Answer: A. SSRI
 Explanation: Correct Option A – SSRI: The woman in the scenario is likely suffering from Body Dysmorphic
 Disorder (BDD). Selective Serotonin Reuptake Inhibitors are the first-line pharmacological treatment for BDD.
 Incorrect Options: Options B, C, and D are not the first-line management of body dysmorphic disorder.
-@dams_new_robot
 
 ## Page 219
 Q14. A 45-year-old woman presents with a long-standing history of “feeling tensed”
@@ -5486,7 +5289,6 @@ Incorrect because neologisms are made-up words seen in schizophrenia, not anxiet
 (Option C): Incorrect because hallucinations are not features of anxiety disorders. Idea of reference (Option D):
 Incorrect because this is a psychotic symptom not typical in anxiety or somatic symptom disorders.
 Reference: https://pubmed.ncbi.nlm.nih.gov/2004255/
-@dams_new_robot
 
 ## Page 220
 Q15. What is the appropriate treatment for a patient who frequently experiences a
@@ -5529,10 +5331,7 @@ capsulotomy. Deep brain stimulation with implantation of electrodes.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry 12th Edition, Chapters 8 and 9.
 
 ## Page 221
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 222
 Q16. What is the likely diagnosis for a 39-year-old man who frequently washes his
@@ -5558,7 +5357,6 @@ symptoms described by the patient. Option D - Mania: Mania is a symptom of bipol
 by elevated or irritable mood, increased energy, decreased need for sleep, and other symptoms. It is not typically
 associated with the specific symptoms described by the patient.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 223
 Q17. What is the probable medical condition for a 25-year-old male who experienced a
@@ -5583,7 +5381,6 @@ characteristics of panic disorder. Option D - Major Depressive Disorder: Involve
 sadness, loss of interest, and changes in appetite or sleep patterns. In the given case, the primary focus is on the
 trauma-related symptoms (flashbacks, avoidance, etc.) rather than the main symptoms of MDD.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 224
 Q18. What is the probable diagnosis for a 24-year-old woman who experienced sudden
@@ -5607,7 +5404,6 @@ symptoms and the absence of a clear traumatic event make it less likely in this 
 symptom of bipolar disorder and is characterized by an elevated mood, increased energy, and impulsive behavior.
 The symptoms described in the scenario are not consistent with mania.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 225
 Q19. All are stages of grief or loss , except:
@@ -5622,7 +5418,6 @@ accept the reality of the situation. Option B - Anger: The stage where individua
 and frustration. Option C - Bargaining: The stage where individuals may attempt to negotiate or make deals to
 change the outcome.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 226
 Q20. What is the fear of heights known as?
@@ -5642,7 +5437,6 @@ be difficult or embarrassing, or where help may not be available in the event of
 symptoms. Agoraphobia is typically associated with fears of being in open spaces, crowded areas, using public
 transportation, or being outside the home alone.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 227
 Q21. Which of the following conditions does the 40-year-old woman, who was involved
@@ -5669,7 +5463,6 @@ with bipolar disorder and is characterized by an elevated or irritable mood, inc
 impulsive behavior. The symptoms described in the scenario, such as nightmares and distress related to the car
 accident, are not consistent with mania.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 228
 Q22. How can we describe the emotional release and discharge that occurs when a
@@ -5693,7 +5486,6 @@ used to induce a state of deep relaxation and reduce stress or anxiety. It typic
 instructions or audio recordings that guide individuals through relaxation exercises. While it can be beneficial for
 emotional well-being, it does not specifically involve the conscious reliving of a repressed painful experience.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 229
 Q23. Which of the subsequent options is not classified as an obsessive-compulsive
@@ -5720,7 +5512,6 @@ OCD-related disorder because it involves repetitive behaviors similar to those s
 excoriation disorder may engage in skin picking to relieve tension, experience a sense of gratification, or attempt
 to improve the appearance of their skin.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 230
 Q24. Among the following, what is the most common symptom of adult
@@ -5749,7 +5540,6 @@ repetitive behaviors or mental rituals to neutralize or suppress these thoughts.
 the most common symptoms of adult OCD typically involve doubt, intrusive thoughts, and repetitive behaviors
 rather than primarily focusing on sexual content.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 231
 Substance-Related And Addictive
@@ -5780,7 +5570,6 @@ may be followed by a period of Sedation, known as Nodding Off . First time users
 or vomiting.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 943
 https://taylorandfrancis.com/knowledge/Medicine_and_healthcare/Miscellaneous/Skin_popping
-@dams_new_robot
 
 ## Page 234
 Q2. A 22-year-old male is brought to the emergency department after collapsing at a
@@ -5809,7 +5598,6 @@ Inhaled into a bag filled with solvent. Dusting: Spraying it directly over the n
 Long-term use of these inhalers can cause irreversible liver disease or renal damage, muscle damage, peripheral
 neuropathy, and brain damage.
 Reference: Kaplan and Saddock Psychiatry, 12th Edition, Page 978
-@dams_new_robot
 
 ## Page 235
 Q3. A 45-year-old male with a 20-year history of smoking presents to the outpatient
@@ -5842,7 +5630,6 @@ changes (within the last 6 months) Actively working to maintain those changes. S
 steps to quit, he is not in the action stage. (Option D) Maintenance The individual has sustained their behavior
 change for more than 6 months Working to prevent relapse.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK556005/ https://pubmed.ncbi.nlm.nih.gov/1329589/
-@dams_new_robot
 
 ## Page 237
 Q4. A 35-year-old man reports increasing financial troubles due to frequent horse
@@ -5887,7 +5674,6 @@ described, without mention of mood episodes, is more indicative of gambling diso
 ## Page 238
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, 4.12 Gambling Disorder, 4.13 Other Disorders
 Related to the Addictive Disorders, Page 1060-1071
-@dams_new_robot
 
 ## Page 239
 Q5. A 45-year-old man presents with mood changes, increased anxiety, and difficulty
@@ -5946,7 +5732,6 @@ a first-line treatment due to its side effect profile, which includes weight gai
 It is not as well-tolerated or effective as bupropion for treating both nicotine cravings and withdrawal-related mood
 disturbances.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, 4.7 Tobacco-Related Disorders, Page 994-1001
-@dams_new_robot
 
 ## Page 241
 Q6. A 32-year-old male, with a history of frequent cocaine use for the past 6 years,
@@ -5992,7 +5777,6 @@ seizures (Option D): Seizures are not a typical feature of cocaine withdrawal, u
 withdrawal syndromes. Benzodiazepines are used for managing agitation or anxiety during cocaine intoxication,
 but they are not indicated in uncomplicated cocaine withdrawal.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 984, 986, 987
-@dams_new_robot
 
 ## Page 243
 Q7. A 25-year-old man is brought by his friends after collapsing at a party. He had
@@ -6037,7 +5821,6 @@ and likely cause depressive symptoms rather than the euphoria seen here. Stimula
 D): This describes the mechanism of opioid drugs like heroin or morphine, which produce sedation and pain relief,
 not the stimulant effects seen with cocaine.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 975, 976, 981, 992
-@dams_new_robot
 
 ## Page 245
 Q8. A 22-year-old college student is brought to the emergency department by his
@@ -6082,7 +5865,6 @@ Option D)
 
 ## Page 246
 Reference: Kaplan and Saddock Psychiatry 12th edition, Page 1024, 1025, 1026, 1027
-@dams_new_robot
 
 ## Page 247
 Q9. A 28-year-old man is brought to the emergency department by police after
@@ -6125,10 +5907,7 @@ Option D)
 Reference: Kaplan and Saddock Psychiatry, 12th Edition, Page 1027, 1028, 1029, 1030
 
 ## Page 248
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 249
 Q10. A 23-year-old college student presents to the university health center with
@@ -6158,7 +5937,6 @@ may become apathetic and anergic Flashbacks • Recurrence of sensations related
 occur after short-term effects of the substance have disappeared • Not known whether flashbacks are related to
 cannabis use alone or concomitant use of other substances
 Reference: Kaplan and Saddock Psychiatry 12th edition, Page 933, 934, 935
-@dams_new_robot
 
 ## Page 250
 Q11. A 28-year-old man presents to his primary care physician with complaints of
@@ -6190,7 +5968,6 @@ depression and smoking cessation. Initiate medically assisted withdrawal with ca
 While cannabinoid agonists have been studied for managing withdrawal symptoms, they are not approved
 specifically for this purpose and are not considered first-line treatment.
 Reference: Kaplan and Saddock Psychiatry 12th edition, Page 932, 933 https://pubmed.ncbi.nlm.nih.gov/34791767/
-@dams_new_robot
 
 ## Page 251
 Q12. A 20-year-old college student is brought to the emergency department by his
@@ -6222,7 +5999,6 @@ is the primary psychoactive component responsible for the "high" associated with
 non-psychoactive and is being studied for its potential therapeutic effects.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 930, 931, 940, 941
 https://www.ncbi.nlm.nih.gov/books/NBK430801/
-@dams_new_robot
 
 ## Page 252
 Q13. A 35-year-old male with opioid use disorder presents with severe muscle aches,
@@ -6268,7 +6044,6 @@ programs, where available, help reduce unsafe needle sharing and associated infe
 ## Page 253
 antagonist used for reversing opioid overdose, not for treating withdrawal.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 945, 947- 956
-@dams_new_robot
 
 ## Page 254
 Q14. A 30-year-old male is found unresponsive on the floor of his apartment by a
@@ -6302,7 +6077,6 @@ management and ventilation. Perform a CT scan to rule out intracranial hemorrhag
 appropriate in the acute management of suspected opioid overdose. The priority is to stabilize the patient’s airway
 and breathing rather than imaging, which can be deferred until the patient is stable.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 957, 948
-@dams_new_robot
 
 ## Page 256
 Q15. A 28-year-old woman is brought by her family. They report that over the past
@@ -6350,7 +6124,6 @@ presentation goes beyond abuse and meets the criteria for dependence. (Option D)
 of use (medically sanctioned) doesn't prevent a diagnosis of dependence. The pattern of use, loss of control, and
 continued use despite significant problems all point to dependence rather than mere misuse.
 Reference: Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5), Page. 483, 484.
-@dams_new_robot
 
 ## Page 258
 Q16. A 45-year-old male patient with a history of alcohol use disorder presents for
@@ -6394,7 +6167,6 @@ craving agent but is not FDA approved still. Thus it is not used as a first line
 
 ## Page 259
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 910-919
-@dams_new_robot
 
 ## Page 260
 Q17. A 45-year-old man with a history of alcohol use disorder presents after abrupt
@@ -6433,7 +6205,6 @@ Carbamazepine (Option B) is also effective in managing withdrawals, but benzodia
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 907-910, 915, 919, 920 https://pubmed.nc
 bi.nlm.nih.gov/36340306/#:~:text=Lorazepam%20and%20oxazepam%20are%20preferred,sedation%20or%20prec
 ipitating%20hepatic%20encephalopathy
-@dams_new_robot
 
 ## Page 261
 Q18. A 50-year-old man comes to the clinic for a routine evaluation after his friends
@@ -6468,7 +6239,6 @@ MAST - Michigan Alcoholism Screening Test SADQ: Severity of Alcohol Dependence Q
 assess severity of dependence).
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 902, 903
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6601655/ https://americanaddictioncenters.org/alcohol/assessment
-@dams_new_robot
 
 ## Page 262
 Q19. A 45-year-old man visits a sleep specialist due to persistent insomnia. He
@@ -6493,7 +6263,6 @@ may experience rebound insomnia, which can be more severe than the original slee
 drinking improves sleep is a myth. While it may facilitate initial sleep onset, it ultimately disrupts overall sleep
 quality.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 924, 1566
-@dams_new_robot
 
 ## Page 263
 Q20. A 55-year-old man with a history of chronic alcohol use presents to the
@@ -6562,7 +6331,6 @@ developmental delays and seizures, which do not align with this patient's presen
 Reference: Kaplan and Saddock Psychiatry. 12th edition. Page 894, 895
 https://www.ncbi.nlm.nih.gov/books/NBK526007/ https://www.eurorad.org/case/4664
 https://radiopaedia.org/articles/marchiafava-bignami-disease-1 https://www.ncbi.nlm.nih.gov/books/NBK562242/
-@dams_new_robot
 
 ## Page 267
 Q21. A 45-year-old man with a history of chronic alcohol use is referred to a
@@ -6592,7 +6360,6 @@ standard practice and may not offer additional benefits compared to established 
 rehabilitation therapy (Option D): While cognitive rehabilitation therapy can be beneficial, it should be introduced
 after ensuring consistent thiamine supplementation, which is essential for the patient's recovery.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 895, 919
-@dams_new_robot
 
 ## Page 268
 Q22. A 45-year-old man with a history of chronic alcoholism is brought to the
@@ -6625,7 +6392,6 @@ who appears to have Wernicke–Korsakoff syndrome but who does not respond to th
 consider the diagnosis of alcoholic pellagra encephalopathy due to niacin (nicotinic acid) deficiency . Treatment:
 50 mg of niacin by mouth four times daily or 25 mg parenterally two to three times daily.
 Reference: Kaplan and Saddock Psychiatry. 12th edition, Pages 895, 896
-@dams_new_robot
 
 ## Page 269
 Q23. A 50-year-old man with a 20-year history of daily alcohol use is admitted to the
@@ -6653,7 +6419,6 @@ of alcohol withdrawal and while it can cause confusion, it typically also presen
 which are not mentioned in this case. Option D: Alcohol withdrawal seizures are a serious complication of alcohol
 withdrawal, they typically occur earlier and do not account for the other symptoms described.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 890, 891, 892, 893
-@dams_new_robot
 
 ## Page 270
 Q24. A 25-year-old man is brought to the emergency department after being found
@@ -6677,7 +6442,6 @@ performance and decreased thinking ability 30-80 (Option B) Increase in motor an
 (Option C) Increase in incoordination and judgment errors, mood lability, deterioration in cognition 200-300
 Nystagmus, marked slurring of speech, and alcoholic blackouts >300 Impaired vital signs and possible death
 Reference: Kaplan and Saddock Psychiatry. 12th edition, Page 889, 890
-@dams_new_robot
 
 ## Page 271
 Q25. Which of the following statements about alcohol absorption and metabolism is
@@ -6702,7 +6466,6 @@ during distribution phase Faster decline during elimination phase Mellanby effec
 BAC is increasing than for the same BAC when decreasing
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 921, 922, 923
 https://pubmed.ncbi.nlm.nih.gov/28277803/ https://www.ncbi.nlm.nih.gov/books/NBK20360/
-@dams_new_robot
 
 ## Page 272
 Q26. A 35-year-old man is brought to the emergency department after heavy alcohol
@@ -6729,7 +6492,6 @@ chronic alcohol consumption. It is characterized by confusion, agitation, halluc
 hyperactivity. This patient's presentation of varying intoxication during rising vs. falling BAC is unrelated to
 alcohol withdrawal.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Effects of Alcohol - Absorption Page 923
-@dams_new_robot
 
 ## Page 273
 Q27. A 28-year-old male presents with a long-standing history of cocaine abuse.
@@ -6777,7 +6539,6 @@ Modulation of the GABA system resulting in tolerance (Option D) : While neurotra
 in substance use disorders, this explanation is too specific (more relevant to alcohol use) and doesn't encompass
 the broader psychological and environmental factors.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 883-887 (PDF)
-@dams_new_robot
 
 ## Page 275
 Q28. A 25-year-old man presents to the emergency room after consuming a large
@@ -6809,7 +6570,6 @@ characterized by confusion, agitation, and hallucinations. It occurs in individu
 dependence who abruptly stop drinking.
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9881115/#:~:text=Episode%20of%20Harmful%20Psyc
 hoactive%20Substance%20Use%20Inclusion,of%20use%20(World%20Health%20Organization%2C%202019)
-@dams_new_robot
 
 ## Page 276
 Substance-Related And Addictive Disorders-Previous
@@ -6826,7 +6586,6 @@ the treatment of alcohol dependence. Option C – Butorphanol: It is not used du
 opioid withdrawal. Option D - Clonidine: It is used in the detoxification phase in an opioid-addicted patient who is
 unwilling to be treated with opioids
 Reference: .
-@dams_new_robot
 
 ## Page 277
 Q2. What is the probable diagnosis for a 40-year-old male patient who was admitted
@@ -6861,7 +6620,6 @@ memory loss, and ataxia. Wernicke's encephalopathy represents the acute phase, w
 chronic stage. The disorder's main features are problems in acquiring new information or establishing new
 memories and in retrieving previous memories.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 890, 891, 892, 893
-@dams_new_robot
 
 ## Page 278
 Q3. What is the probable diagnosis for a 37-year-old male who is a chronic alcoholic
@@ -6891,7 +6649,6 @@ surrounding white matter, leading to severe neurological deficits. Symptoms incl
 spasticity, and progressive cognitive impairment. Acute symptoms like disorientation, tremors, hallucinations, and
 hypertension are not typical, as the disease primarily presents with chronic, progressive neurological symptoms.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 890, 891, 892, 893
-@dams_new_robot
 
 ## Page 279
 Q4. Jet black pigmentation of the tongue with tactile hallucinations is a feature of:
@@ -6913,7 +6670,6 @@ black pigmentation of the tongue. Alcohol (Option C) consumption does not typica
 the tongue. Excessive alcohol intake can have various effects on the body, including impaired judgment, motor
 coordination, and liver damage.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 975, 976, 981, 984, 986, 987, 992
-@dams_new_robot
 
 ## Page 280
 Q5. What is the probable diagnosis for a 30-year-old male who underwent
@@ -6944,7 +6700,6 @@ clearly or remember anything, are lost, and are confused. There are many things 
 infection, taking medication, or going through a medical procedure. It usually appears out of nowhere. It is
 frequently brief and treatable.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 890, 891, 892, 893
-@dams_new_robot
 
 ## Page 281
 Q6. Which of the following drug abuses can lead to the symptoms described by a
@@ -6983,7 +6738,6 @@ delirium tremens, which include visual hallucinations and delirium . However, fo
 associated with this.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 984, 986, 987. Essentials of forensic
 medicine and toxicology, KS Narayan Reddy, 35th Edition, Page 441, 443, 458, 459
-@dams_new_robot
 
 ## Page 283
 Q7. What is the most appropriate treatment approach for a known alcoholic patient
@@ -7011,7 +6765,6 @@ agitation but can lower the seizure threshold. (Option A and D ruled out) Protra
 last 2 to 6 months. Acamprosate may help diminish some symptoms. Cognitive and behavioural approaches are
 recommended.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 907-910, 915, 919, 920
-@dams_new_robot
 
 ## Page 284
 Q8. A patient stopped alcohol consumption for 3 days and presented with irritability,
@@ -7038,7 +6791,6 @@ movement ( nystagmus ), coordination ( ataxia) , and confusion . Korsakoff psych
 untreated Wernicke encephalopathy. It presents with the following symptoms. Impaired mental syndrome - recent
 memory Anterograde amnesia Confabulation
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 890, 891, 892, 893
-@dams_new_robot
 
 ## Page 285
 Q9. What is a true statement about nicotine substitution therapy?
@@ -7075,7 +6827,6 @@ thoughts. Nicotine chewing gum is better for constant use as it gives a 25% high
 (Option D): It is not valid, as nicotine gums and lozenges are equally effective, and one does not show a 25%
 higher blood level.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 11th Edition, Page 682-684
-@dams_new_robot
 
 ## Page 286
 Q10. Which of the following statements accurately describes Korsakoff syndrome?
@@ -7095,7 +6846,6 @@ severe anterograde amnesia and loss of recent memory. Some may present with retr
 anterograde amnesia is more commonly observed. Loss of implicit memory and immediate recall (Option D) is not
 seen with Korsakoff syndrome. It affects explicit memories, not implicit memory.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 890, 891, 892, 893
-@dams_new_robot
 
 ## Page 287
 Q11. What is the initial indication of alcohol withdrawal?
@@ -7119,7 +6869,6 @@ Generalized tonic-clonic seizures typically occur within 12-24 hours of stopping
 D): Alcoholic hallucinosis (commonly auditory, but visual may occur) arises within 8-12 hours after cessation and
 occurs with clear consciousness, without impairment.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 890, 891, 892, 893
-@dams_new_robot
 
 ## Page 288
 Q12. A known alcoholic patient is brought to the emergency in a disoriented state. He
@@ -7142,7 +6891,6 @@ Olanzapine or Haloperidol. Lorazepam (Option B) Here, the patient also exhibits 
 deficiency, so Lorazepam alone does not suffice. Thiamine should be given along with lorazepam.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 907-910, 915, 919, 920 Management of
 Alcohol Withdrawal Syndrome in Patients with Alcoholic Liver Disease .
-@dams_new_robot
 
 ## Page 289
 Q13. In the scenario provided, what is the probable diagnosis for a patient who ceased
@@ -7169,7 +6917,6 @@ is a chronic neurologic disorder characterized by impaired mental syndrome and a
 and responsive patient. In Alcohol-Induced Psychosis (Option D) , patients experience auditory hallucinations or
 paranoid delusions. The clear sensorium is a distinctive feature.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 890, 891, 892, 893
-@dams_new_robot
 
 ## Page 290
 Q14. A patient with a history of chronic alcohol use (24 units per day for the past 10
@@ -7196,7 +6943,6 @@ schizophrenia or other psychotic disorders, not alcohol withdrawal. Although the
 hallucinations and delusions, these are likely related to alcohol withdrawal, which should be treated with
 benzodiazepines.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 907-910, 915, 919, 920
-@dams_new_robot
 
 ## Page 291
 Q15. A patient with a history of chronic alcohol use (24 units per day for the past 10
@@ -7222,7 +6968,6 @@ useful for maintaining abstinence once the patient has been stabilized and no lo
 alcohol withdrawal. Although the patient has auditory hallucinations and delusions, these are likely related to
 alcohol withdrawal, which should be treated with benzodiazepines.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 907-910, 915, 919, 920
-@dams_new_robot
 
 ## Page 292
 Q16. What is the predominant manifestation experienced with cannabis consumption?
@@ -7250,7 +6995,6 @@ actually improve mood and alleviate symptoms of depression. Decreased appetite (
 for causing "the munchies," or an increase in appetite rather than a decrease. While some strains may have more
 appetite-suppressing effects, this is not the most common symptom.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 930, 931, 940, 941 Pubmed
-@dams_new_robot
 
 ## Page 293
 Q17. A 55-year-old man presents to the hospital with auditory hallucinations and
@@ -7278,7 +7022,6 @@ Schizophrenia (Option D) is a chronic psychiatric disorder with persistent hallu
 disorganized thought processes . However, the sudden onset following alcohol cessation makes an alcohol-related
 withdrawal syndrome far more likely.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Pg 654
-@dams_new_robot
 
 ## Page 294
 Q18. A 65-year-old chronic alcoholic who began binge drinking ten days ago is
@@ -7297,7 +7040,6 @@ thiamine deficiency in the brain, exacerbating the condition. Therefore, giving 
 complication. Incorrect Options: Option A – Normal saline hydration: Normal saline alone does not correct
 hypoglycemia. Options C and D are incorrect , as prior thiamine supplementation is necessary before glucose
 administration.
-@dams_new_robot
 
 ## Page 295
 Q19. A mother brings her daughter to the emergency room, reporting that she
@@ -7313,7 +7055,6 @@ Explanation: Correct Option C – Cocaine: Cocaine acts by increasing levels of 
 serotonin. The symptoms described are all classic signs of cocaine intoxication. Incorrect Options: Options A and
 B – Heroin and morphine: It leads to respiratory depression, hypotension, bradycardia, and pinpoint pupils
 (miosis). Option D - Chlorpheniramine: It is an antihistamine and is not associated with the given symptoms.
-@dams_new_robot
 
 ## Page 296
 Q20. A patient is brought to the hospital following a road traffic accident (RTA). He
@@ -7329,7 +7070,6 @@ Explanation: Correct Option C - Lorazepam: Lorazepam is a short-acting benzodiaz
 choice for managing alcohol withdrawal symptoms. Benzodiazepines are effective in reducing the symptoms of
 alcohol withdrawal, including anxiety, seizures, and delirium tremens (DTs). Incorrect Options: Options A, B, and
 D have no role in treating alcohol withdrawal symptoms.
-@dams_new_robot
 
 ## Page 297
 Q21. A patient presented to the emergency department with diplopia and ataxia, and
@@ -7361,7 +7101,6 @@ C) is also helpful in the management of Wernicke’s encephalopathy but is not t
 Vitamin B12 (Option D) is also used in the management of Wernicke’s encephalopathy but is not the initial step of
 management.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Page 799, 895
-@dams_new_robot
 
 ## Page 298
 Q22. A 50-year-old male with a 20-year history of chronic alcohol consumption,
@@ -7393,7 +7132,6 @@ substance is required to produce the desired effects previously produced by lowe
 (2-3 days of repeated use), lost after 4-6 days of abstinence. Reaction due to alcohol (Option D) is an immediate
 response following alcohol consumption.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 890, 891, 892, 893.
-@dams_new_robot
 
 ## Page 299
 Q23. A patient was taking metronidazole for diarrhoea. He attended a party where he
@@ -7423,7 +7161,6 @@ leads to symptoms such as severe headaches, palpitations, and high blood pressur
 includes phentolamine, an alpha-blocker, to help manage the symptoms.
 Reference: Goodman and Gilman’s Pharmaceutical Basis of Therapeutics, 14th Edition, Page 527,528. KD Tripathi
 Essentials of Medical Pharmacology 8th Edition, Page 421,422.
-@dams_new_robot
 
 ## Page 301
 Q24. The tactile hallucinations seen in cases of chronic cocaine intoxication are:
@@ -7450,7 +7187,6 @@ tearing of one's clothes, bedding, or other objects, often seen in individuals w
 conditions.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page, 984. KS Narayan Reddy Essentials of
 forensic medicine and toxicology, 35th Edition, Page 441, 443, 458, 459.
-@dams_new_robot
 
 ## Page 302
 Q25. Which of the following is used to define dependence: a. Strong desire to use the
@@ -7478,7 +7214,6 @@ despite knowledge of physical or psychological problems caused or exacerbated by
 experiencing reduced effects with the same amount. (Statement c) Withdrawal: Experiencing characteristic
 withdrawal symptoms or using the substance to relieve withdrawal.
 Reference: Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5), Page 483, 484.
-@dams_new_robot
 
 ## Page 303
 Q26. A 62-year-old male with a history of chronic alcohol consumption is admitted to
@@ -7497,7 +7232,6 @@ options: Option A - Ascorbic acid (Vitamin C): Ascorbic acid deficiency leads to
 weakness, joint pain, bleeding gums, and skin changes. Option B - Retinol (Vitamin A): Retinol deficiency can
 lead to night blindness, dry skin, and vision-related issues. Option D - Folate (Vitamin B9): Folate deficiency can
 cause megaloblastic anemia and neural tube defects in pregnant women.
-@dams_new_robot
 
 ## Page 304
 Q27. Consider the following statements Statement 1-Contemplation - A person who
@@ -7526,7 +7260,6 @@ maintain those changes. Maintenance (Statement 3) The individual has sustained t
 than 6 months Working to prevent relapse.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Page 881. Stages of Change Theory -
 StatPearls - NCBI Bookshelf In search of how people change. Applications to addictive behaviors
-@dams_new_robot
 
 ## Page 306
 Q28. What is the probable diagnosis for a chronic alcoholic who arrives at the
@@ -7557,7 +7290,6 @@ rapid heartbeat, and fever. However, there is no involvement of the 6 th cranial
 De Clerambault syndrome (Option D) is a delusional disorder in which a person believes that another person,
 typically of higher social status, is in love with them. It has nothing to do with alcohol.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Page 799, 895.
-@dams_new_robot
 
 ## Page 307
 Q29. A 62-year-old male with a history of chronic alcohol consumption is admitted to
@@ -7583,7 +7315,6 @@ skin changes. Retinol (Vitamin A) (Option B) Retinol deficiency can lead to nigh
 vision-related issues. Folate (Vitamin B9) (Option D) Folate deficiency can cause megaloblastic anaemia and
 neural tube defects in pregnant women.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Page 895, 896
-@dams_new_robot
 
 ## Page 308
 Q30. Which drug among the options provided would assist a chronic smoker in their
@@ -7605,7 +7336,6 @@ and is usually started 1 week before the quit date. Incorrect Options: Option B 
 approved by the FDA for smoking cessation and has not been shown to be effective in helping individuals quit
 smoking.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 309
 Q31. What is the etiology of delirium tremens in a 48-year-old male who presents to
@@ -7625,7 +7355,6 @@ consequence of chronic alcohol abuse but does not directly lead to delirium trem
 regular consumption of alcohol: Small doses of regular alcohol consumption are not the cause of delirium tremens.
 It occurs with the withdrawal of alcohol rather than regular consumption.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 310
 Q32. Which drug listed below is utilized as an agent for smoking cessation?
@@ -7644,7 +7373,6 @@ drinking alcohol to maintain abstinence by reducing cravings and withdrawal symp
 Gabapentin is primarily used as an antiepileptic medication, but it can also be prescribed for certain types of
 chronic pain or neuropathic conditions.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 311
 Child Psychiatry-Child Psychiatry
@@ -7681,7 +7409,6 @@ Combine various teaching methods, incorporating behavioural analysis and languag
 Computer-Based and Virtual Reality Approaches: Computer programs are used to teach language and reading
 skills, such as the “Let's Face It!” program.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 408-412, 416
-@dams_new_robot
 
 ## Page 312
 Q2. A 10 year old girl is brought to the clinic with concerns about her frequent
@@ -7716,7 +7443,6 @@ distress, making them a secondary option after psychoeducation. Noradrenergic Ag
 : These agents can be considered later, especially if there is comorbid ADHD, but they are not the first line in this
 scenario.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Pages 496-500, 504-505, 508-516
-@dams_new_robot
 
 ## Page 313
 Q3. A 9 year old girl has repetitive shoulder-shrugging and grunting sounds that
@@ -7741,7 +7467,6 @@ sniffing), echopraxia (imitation of observed behaviour), and copropraxia (displa
 Vocal Tics (Option C) Elaborate phrases or behaviours (e.g., coprolalia - involuntary use of obscene words;
 palilalia - repeating one’s own words; echolalia - repeating the last heard words from others).
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Pages 496-498
-@dams_new_robot
 
 ## Page 314
 Q4. A 9 year old boy has frequent temper outbursts at home and school that are out of
@@ -7772,7 +7497,6 @@ Disorder (Option B): Conduct disorder involves aggression and violation of other
 mentioned in this case. Attention Deficit Hyperactivity Disorder (Option D): ADHD is characterised by
 inattention, hyperactivity, and impulsivity, but not the frequent, severe outbursts seen in DMDD.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Pages 587-589, 591-593
-@dams_new_robot
 
 ## Page 315
 Q5. A 9 year old boy frequently argues with his parents and teachers, often refuses to
@@ -7810,7 +7534,6 @@ Attention-Deficit/Hyperactivity Disorder (Option C) : No signs of inattention or
 which are key in ADHD. Disruptive Mood Dysregulation Disorder (DMDD) (Option D) : Lacks the severe,
 recurrent temper outbursts and mood dysregulation typical of DMDD.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Pages 593-606, 610-617
-@dams_new_robot
 
 ## Page 316
 Q6. A multidisciplinary team is reviewing treatment protocols for a 10 year old child
@@ -7844,7 +7567,6 @@ Education (Option D) : Educate families on enhancing competence and managing exp
 counselling and support. Share current medical information and resources. Social Intervention: Improve social
 skills and reduce isolation. Programs like the Special Olympics enhance fitness, friendships, and self-esteem.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 323-327, 328-347
-@dams_new_robot
 
 ## Page 318
 Q7. A 12 year old boy is brought to a clinic for evaluation. His parents report that he
@@ -7868,7 +7590,6 @@ can be achieved - 6 years Can perform simple tasks under close supervision Profo
 common - 1-2% of cases. IQ < 20 (Option D) No formal education Need support in basic things such as eating,
 and using the washroom Maximum mental age that can be achieved - 3 years Need continuous supervision
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 309-314 ICD-10 Version:2019
-@dams_new_robot
 
 ## Page 319
 Q8. A 15 year old boy has been assessed for cognitive abilities, and his mental age is
@@ -7889,7 +7610,6 @@ intellect. Various tests are done to calculate mental age. Normal IQ: 90-109 Bor
 retardation: IQ < 70
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 306, 307 IQ | Intelligence Testing,
 Cognitive Ability & Mental Age IQ scores
-@dams_new_robot
 
 ## Page 320
 Q9. A 10 year old girl has always loved school but is now struggling academically. Her
@@ -7922,7 +7642,6 @@ A), Specific learning disorder with impairment in written expression (Option B),
 with impairment in mathematics (Option C) each focus on individual disabilities associated with reading, writing,
 and math, respectively, while this child exhibits difficulties across all three areas.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 452-478
-@dams_new_robot
 
 ## Page 321
 Q10. A 7 year old boy diagnosed with Autism Spectrum Disorder presents with
@@ -7951,7 +7670,6 @@ clinically for treating aggressive or self-injurious behaviours when antipsychot
 Clonidine (Option C) may help with hyperactivity but is not specifically a first-line treatment for irritability in
 children with ASD.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 412- 415, 1939
-@dams_new_robot
 
 ## Page 322
 Q11. A 6 year old boy is brought to the clinic due to concerns about his inability to
@@ -7978,7 +7696,6 @@ waiting for their turn Interrupting others Blurting out answers Emotional labili
 Memory and thinking defects Specific learning difficulties Speech and Hearing deficits Conduct Disorder (Option
 D): Conduct Disorder is associated with aggressive behaviour and rule violations, which are not observed here.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 422-431, 601
-@dams_new_robot
 
 ## Page 323
 Q12. A 4 year old boy is brought to the clinic because his parents have noticed a
@@ -8008,7 +7725,6 @@ as it is a form of autism without significant delays in language or cognitive de
 previously acquired developmental skills. Rett syndrome (Option D) primarily affects girls and usually presents
 with stereotypical hand-wringing and loss of motor function, not seen in this case.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Pages 338, 393
-@dams_new_robot
 
 ## Page 324
 Q13. A 2 year old girl is brought to the paediatrician due to concerns about her
@@ -8041,7 +7757,6 @@ impairment without the specific regression and stereotypical movements seen in R
 Developmental Delay (Option D) refers to delays across multiple developmental domains but doesn't typically
 include the loss of previously acquired skills.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 336, 337, 3121
-@dams_new_robot
 
 ## Page 325
 Q14. Which of the following is NOT a common behavioural symptom associated with
@@ -8069,7 +7784,6 @@ Sensory Stimuli Over- or under-responsiveness to sensory input such as sound or 
 Inattention Common in young children with ASD Precocious Skills Exceptional abilities in specific areas such as
 rote memory, calculation, or music
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 394-401
-@dams_new_robot
 
 ## Page 326
 Q15. A 5 year old child with known Autism Spectrum Disorder (ASD) exhibits
@@ -8106,7 +7820,6 @@ occasionally be observed in children with ASD, but it is not a core feature of t
 this scenario shows social withdrawal and a preference for solitary play, which are more indicative of impaired
 social communication rather than aggression
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 394-400, 417-421
-@dams_new_robot
 
 ## Page 327
 Q16. A 10 year old boy with a history of Attention-Deficit/Hyperactivity Disorder
@@ -8130,7 +7843,6 @@ can exacerbate tics, therefore avoided in such conditions. Modafinil (Option C) 
 ## Page 328
 used in the treatment of ADHD but it is not FDA approved.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Pages 434-440
-@dams_new_robot
 
 ## Page 329
 Q17. A 9 year old boy is brought to the clinic by his parents due to difficulties in
@@ -8154,7 +7866,6 @@ children and adolescents, helping them develop coping strategies. Psychosocial i
 involving paying attention, waiting for their turn, and following instructions. However, it is not the primary
 treatment in younger children with ADHD.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 434,443,2154
-@dams_new_robot
 
 ## Page 331
 Q18. Which of the following is a known contributing factor to the development of
@@ -8181,7 +7892,6 @@ indicated in ADHD, not the serotonin. ADHD medications work to increase the leve
 Increased activity of norepinephrine (Option D): Norepinephrine activity is usually decreased in patients with
 ADHD.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 445-448
-@dams_new_robot
 
 ## Page 332
 Q19. A 7 year old boy is referred for evaluation due to behavioural concerns. He
@@ -8204,7 +7914,6 @@ not a requirement for diagnosis, though it can affect long-term management. Symp
 (Option D): According to diagnostic criteria, ADHD symptoms must be observed before age 12. If symptoms
 emerge after this age, they may be attributable to other factors or conditions.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 422, 427
-@dams_new_robot
 
 ## Page 333
 Child Psychiatry-Previous Year Questions
@@ -8219,7 +7928,6 @@ Explanation: Correct Option B – Reboxetine: Reboxetine is a selective norepine
 used in the management of Attention Deficit Hyperactivity Disorder (ADHD). However, it is not FDA-approved,
 so it is not used in India and is currently limited to Europe. Incorrect Options: Options A, C, and D are used in the
 management of ADHD but are not selective norepinephrine reuptake inhibitors.
-@dams_new_robot
 
 ## Page 334
 Q2. A child with untreated ADHD is most likely to develop which of the following
@@ -8232,7 +7940,6 @@ Correct Answer: D. Conduct disorder
 Explanation: Correct Option D - Conduct disorder: Children with untreated ADHD are at an increased risk of
 developing conduct disorder during adolescence. Incorrect Options: Options A, B, and C are less likely to develop
 in the adolescence of a child with untreated ADHD.
-@dams_new_robot
 
 ## Page 335
 Q3. A 6-year-old boy was presented in the psychiatric OPD with complaints of
@@ -8267,7 +7974,6 @@ FDA-approved for ADHD ) Psychosocial interventions Atenolol (Option C) is a beta
 treatment of hypertension. It has no role in the management of ADHD. Amitriptyline (Option D) belongs to the
 class of tricyclic antidepressant drugs (TCA). It has no role in the management of ADHD.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th edition, Page 422, 423, 429, 430, 431, 601
-@dams_new_robot
 
 ## Page 336
 Q4. Which of the following is not included in diagnosing autism spectrum disorder?
@@ -8286,7 +7992,6 @@ included in diagnosing ASD. Abnormalities in socialization, such as difficulty i
 understanding relationships, are a key component of ASD diagnosis. Option D - Restricted pattern of behaviour
 and interest: This is included in diagnosing ASD. Individuals with ASD often exhibit restricted and repetitive
 patterns of behavior, interests, or activities. This is a core criterion for ASD diagnosis.
-@dams_new_robot
 
 ## Page 337
 Q5. Which of the following is a new drug approved for Rett syndrome?
@@ -8306,7 +8011,6 @@ effects. Opioids, on the other hand, are a class of medications used for pain re
 approved drugs specifically indicated for the treatment of Rett syndrome.
 Reference: Trofinetide for Rett Syndrome: Highlights on the Development and Related Inventions of the First
 USFDA-Approved Treatment for Rare Pediatric Unmet Medical Need
-@dams_new_robot
 
 ## Page 338
 Q6. What should be the treatment approach for a 7-year-old child who has been
@@ -8335,7 +8039,6 @@ micturition during daytime (Option C) : While bladder training can be effective 
 it is generally not as effective for nocturnal enuresis . It might improve bladder control but does not specifically
 address bed-wetting at night.
 Reference: Nelson’s Textbook of Paediatrics, 21st Edition, Pages 396 2547 2820,2821
-@dams_new_robot
 
 ## Page 339
 Q7. What could be the diagnosis for a child who exhibits below-average mathematical
@@ -8362,7 +8065,6 @@ Asperger’s Syndrome (Option C) (now classified under Autism Spectrum Disorder 
 difficulties with social communication and restricted interests, not specific academic skills like mathematics.
 Children with Asperger’s often excel academically, including in mathematics.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 422, 423, 429, 430, 431, 601
-@dams_new_robot
 
 ## Page 340
 Q8. The likely diagnosis for a girl who exhibits typical language milestones but
@@ -8391,7 +8093,6 @@ that predominantly affects females. It is characterised by severe cognitive and 
 purposeful hand skills, and the development of repetitive hand movements.
 Reference: DSM-5 (Diagnostic and Statistical Manual of Mental Disorders) by the American Psychiatric
 Association, 5th Edition, Pages 50–59.
-@dams_new_robot
 
 ## Page 341
 Q9. The parents of a 13-year-old boy have sought the assistance of a child psychiatrist
@@ -8429,7 +8130,6 @@ requires a history of symptoms extending into adulthood. Disruptive mood dysregu
 involves severe temper outbursts and a consistently irritable mood, not the antisocial behaviours observed here.
 The child’s actions, such as stealing and bullying, suggest Conduct Disorder rather than mood regulation issues.
 Reference: Kaplan and Sodock’s Synopsis of Psychiatry, 12th Edition, Page 593-606, 610-617
-@dams_new_robot
 
 ## Page 342
 Q10. A patient is showing stubbornness, rigidity and frugality . In which stage we can
@@ -8455,7 +8155,6 @@ onwards. This stage is characterized by the mature development of sexual interes
 healthy intimate relationships. Fixation during this stage might lead to difficulties in forming lasting relationships
 and a lack of fulfillment in adult sexual relationships.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 343
 Q11. What is the term used to describe the phenomenon where a patient in the ward
@@ -8476,7 +8175,6 @@ Echopraxia: Echopraxia is a phenomenon where a person imitates the movements of 
 apparent purpose. Option C - Copropraxia: Copropraxia is a symptom of Tourette’s syndrome, where the person
 involuntarily makes obscene gestures or movements.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 344
 Q12. According to the revision of DSM-5 by the American Psychiatric Association,
@@ -8494,7 +8192,6 @@ diagnostic criteria. Option B - Mental subnormality: Mental subnormality is anot
 previously used to describe individuals with intellectual disabilities. It is no longer used in current diagnostic
 criteria. Option D - Intellectually challenged: This term is not used in professional diagnostic criteria.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 345
 Q13. Which disorder was previously known as Minimal brain dysfunction ?
@@ -8514,7 +8211,6 @@ Option D - Oligophrenia: Oligophrenia is another outdated term that was used to 
 intellectual disability. It refers to a condition characterized by significantly below-average intellectual functioning
 and limitations in adaptive behavior.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 346
 Neurocognitive Disorders-Neurocognitive Disorders
@@ -8554,7 +8250,6 @@ nucleus basalis of Meynert. Noradrenergic and serotonergic depletion: From degen
 dysfunction in the cholinergic system. Neurofibrillary tangles
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Pages 778-785 Harrison's Principles of
 Internal Medicine, 21st edition, Pages 3372-3374
-@dams_new_robot
 
 ## Page 348
 Q2. A 45-year-old man is brought to the clinic by his wife due to recent personality
@@ -8582,7 +8277,6 @@ seen in this patient. (Option A) Parietal lobe damage is more associated with sp
 sensory integration issues, not the behavioral changes described. (Option B) The occipital lobe is primarily
 involved in visual processing, and damage here would cause visual deficits, not behavioral changes. (Option C)
 Reference: Pubmed
-@dams_new_robot
 
 ## Page 349
 Q3. A 65-year-old man with a history of chronic alcohol use is brought to the
@@ -8620,7 +8314,6 @@ within 24 hours. It doesn't explain the chronic nature of this patient's symptom
 (Option B) While multiple sclerosis can cause cognitive symptoms, including memory problems, it typically
 presents with other neurological symptoms and is not associated with chronic alcohol use. (Option D)
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Page 795-807
-@dams_new_robot
 
 ## Page 350
 Q4. A 72-year-old woman is brought to the clinic by her daughter due to progressive
@@ -8652,7 +8345,6 @@ severe behavioral disturbances, not as a first-line treatment for cognitive symp
 may be used in dementia patients with comorbid depression, but they're not the primary treatment for cognitive
 symptoms. (Option D)
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Pages 775, 776, 777
-@dams_new_robot
 
 ## Page 351
 Q5. A 70-year-old woman is brought to the clinic by her son due to concerns about her
@@ -8678,7 +8370,6 @@ age, and education level, necessitating the development of local standards for e
 D) The MMSE was not originally designed to identify early stages of dementia or distinguish between different
 types of dementia. (Option A)
 Reference: 1. Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Pages 758, 759 2. Pubmed
-@dams_new_robot
 
 ## Page 353
 Q6. A 45-year-old man presents with progressive cognitive decline over the past 6
@@ -8712,7 +8403,6 @@ progression is typically not as rapid as described in this case. Alzheimer's Dis
 the progression is too rapid for typical Alzheimer's, and the presence of myoclonic jerks is more suggestive of
 prion disease.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Pages 763, 764, 765
-@dams_new_robot
 
 ## Page 354
 Q7. A 68-year-old female presents to the clinic with noticeable cognitive decline. She is
@@ -8752,7 +8442,6 @@ the cerebral cortex and substantia nigra . In cases where Lewy body pathology co
 amygdala is often the only affected region. Patients with Lewy body dementia may exhibit Capgras syndrome
 (reduplicative paramnesia), highlighting the complex nature of their symptoms. Lewy bodies
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Pages 788, 762
-@dams_new_robot
 
 ## Page 356
 Q8. A 65-year-old male presents to the clinic with noticeable personality changes,
@@ -8804,7 +8493,6 @@ to vascular issues, not marked by the significant behavioral symptoms present in
 Dementia (Option C): Features cognitive fluctuations and visual hallucinations, with motor symptoms; the
 patient's main issues are behavioral, not motor.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 761, 787, 788
-@dams_new_robot
 
 ## Page 358
 Q9. A 75-year-old male with a history of diabetes and hypertension is evaluated for
@@ -8830,7 +8518,6 @@ in Alzheimer’s disease. (Option A ruled out) Symptoms may include carotid brui
 enlarged cardiac chambers. (Option D ruled out) Diagnosis requires clinical or laboratory evidence of a vascular
 cause.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 785, 786, 768, 763
-@dams_new_robot
 
 ## Page 359
 Q10. Which statement best describes the key difference between twilight state and
@@ -8881,7 +8568,6 @@ accurate. Both states can be influenced by external stimuli, but the experience 
 dream in response to both internal and external cues.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Page 3586
 https://pubmed.ncbi.nlm.nih.gov/11201932/
-@dams_new_robot
 
 ## Page 361
 Q11. A 50-year-old female presents to the clinic with complaints of progressive
@@ -8915,7 +8601,6 @@ Risk : Additional genes (e.g., CLU, PICALM, CR1) involved, with smaller individu
 significantly increase AD risk (odds ratios 3-4).
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Pages 759, 760 Harrison's Principles of
 Internal Medicine, 21st edition, Pages 3370, 3373
-@dams_new_robot
 
 ## Page 362
 Q12. A 68-year-old male presents with progressive memory loss, difficulty
@@ -8981,7 +8666,6 @@ the established dementia is not typically reversible . Creutzfeldt-Jakob disease
 dementia caused by prion disease. It leads to severe neurological deficits, including myoclonus and ataxia, with
 death typically occurring within a year. It is not reversible.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 757-794
-@dams_new_robot
 
 ## Page 364
 Q13. A 75-year-old woman is brought in due to progressive memory loss over two
@@ -9033,7 +8717,6 @@ without obvious triggers. Motor Symptoms Motor symptoms such as tremors, rigidit
 accompany cognitive decline in certain types of dementia, like Parkinson’s disease or Lewy body dementia.
 Neurologic findings such as seizures or primitive reflexes (e.g., grasp reflex) may appear in some patients.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 757-794
-@dams_new_robot
 
 ## Page 366
 Q14. A 65-year-old female is brought by her daughter, who reports that her mother
@@ -9066,7 +8749,6 @@ consciousness and disorientation, which are not present in this caseI. Major Dep
 psychotic features could cause paranoia, but the absence of other classic depressive symptoms such as a low mood
 and loss of interest makes this diagnosis less likelyI.
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page 741-750
-@dams_new_robot
 
 ## Page 367
 Q15. A 75-year-old male with a history of hypertension and type 2 diabetes is admitted
@@ -9121,7 +8803,6 @@ discontinued after careful consideration. Start long-term benzodiazepine therapy
 contraindicated in most forms of delirium except for those caused by alcohol or benzodiazepine withdrawal. They
 can worsen confusion and increase the risk of falls in elderly patients.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 741-750
-@dams_new_robot
 
 ## Page 369
 Q16. A 75-year-old male with a history of hypertension and diabetes is admitted to the
@@ -9174,7 +8855,6 @@ psychotic features (Option D): This condition can include psychosis, such as hal
 primary feature is a depressed mood lasting for at least two weeks. The cognitive disturbances in depression are
 more static and do not exhibit the fluctuating, acute course seen in delirium.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 734-739
-@dams_new_robot
 
 ## Page 371
 Q17. A 45-year-old man came to OPD with complaints of impaired consciousness,
@@ -9227,7 +8907,6 @@ where thought processes are often disorganized and incoherent. Fixed and focused
 delirium, attention is typically impaired, making this option incorrect. Patients may have difficulty sustaining
 attention or may become easily distracted.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Pages 734-735
-@dams_new_robot
 
 ## Page 373
 Neurocognitive Disorders-Previous Year Questions
@@ -9245,7 +8924,6 @@ contributor to the global burden of disease. Option C - Schizophrenia: Included 
 individuals and healthcare systems. Option D - Childhood mental disorder: Included to address the early onset and
 potential long-term consequences of these disorders.
 Reference: .
-@dams_new_robot
 
 ## Page 374
 Q2. Supportive therapy can be given for all of the following candidates except?
@@ -9265,7 +8943,6 @@ adapting communication to their abilities. Option D - Person who is severely ill
 Supportive therapy can be beneficial even for severely ill individuals by providing a structured and supportive
 environment, although the approach may need to be highly specialized.
 Reference: .
-@dams_new_robot
 
 ## Page 375
 Q3. Cannabinoids are not used for which of the following conditions?
@@ -9283,7 +8960,6 @@ grow in the brain and other vital organs. Option C - Lennox-Gastaut syndrome: Le
 severe epileptic disorder in children, is another condition for which cannabinoids are an approved treatment to help
 manage seizures.
 Reference: .
-@dams_new_robot
 
 ## Page 376
 Q4. A patient with Alzheimer’s disease refused to take oral drugs. Which of the
@@ -9312,7 +8988,6 @@ disease. While they are available in both oral and transdermal patch forms, only
 India, making them incorrect options.
 Reference: Harrison’s Principles of Internal Medicine, 21st Edition, Page 3374. Rivastigmine Transdermal Patch:
 MedlinePlus Drug Information
-@dams_new_robot
 
 ## Page 377
 Q5. What was the intended function of thiopentone and succinylcholine given to a
@@ -9336,7 +9011,6 @@ are not intended to prevent memory loss. These drugs serve to induce anaesthesia
 the patient remain unconscious and prevent muscle contractions during the induced seizure.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 2305 Goodman and Gilman's
 Pharmacological Basis of Therapeutics 14th Edition. Pages 241, 441, 476, 486
-@dams_new_robot
 
 ## Page 378
 Q6. Which statement most accurately characterizes paradoxical suicide?
@@ -9354,7 +9028,6 @@ specifically. The dosage of the drug is not a defining factor in paradoxical sui
 completion of suicide: Paradoxical suicide is not accidental but rather a deliberate act. Option D : None of the
 above: This is an incorrect option as option A accurately describes paradoxical suicide.
 Reference: .
-@dams_new_robot
 
 ## Page 379
 Q7. Under the Mental Health Care Act 2017, a patient has the right to choose his or
@@ -9379,7 +9052,6 @@ action in treatment. Option C -Future directive: "Future directive" is a general
 legal documents or provisions related to specifying preferences or instructions for future medical or mental health
 treatment. However, it is not a specific term associated with the Mental Health Care Act 2017.
 Reference: .
-@dams_new_robot
 
 ## Page 380
 Sleep Disorders-Sleep Disorders
@@ -9406,7 +9078,6 @@ in a fully awake person (eyes open). (Option C) Frequency: Higher, 14-30 Hz. Low
 frontal and parietal areas. Gamma wave High-frequency brain activity. Frequencies between 30-100 Hz.
 Prominent during REM sleep. Contribute to the consolidation of memories and processing of information.
 Reference: EEG Normal Sleep
-@dams_new_robot
 
 ## Page 382
 Q2. Which stage of sleep is primarily associated with the deepest sleep, characterized
@@ -9428,7 +9099,6 @@ activity {{caption_text}} Stage 4 NREM (Option D) is sometimes differentiated bu
 in terms of characteristics. Predominantly delta waves (low-frequency, high-amplitude brain waves), indicate very
 deep sleep.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Page1553
-@dams_new_robot
 
 ## Page 383
 Q3. Examine the given EEG, EOG, and EMG recordings. Which of the following
@@ -9459,7 +9129,6 @@ in paralysis) with phasic twitches (Option D) EEG shows slow waves; EOG shows no
 regular muscle contractions (Option C): Slow waves are seen in deep NREM sleep (N3), not REM sleep, and there
 are no muscle contractions in REM due to atonia.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1554
-@dams_new_robot
 
 ## Page 385
 Q4. What does a sleep stage histogram typically represent in sleep studies, and which
@@ -9488,7 +9157,6 @@ sleep stage histogram. The hypnogram instead emphasizes sleep stages, not detail
 
 ## Page 386
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1554 (PDF)
-@dams_new_robot
 
 ## Page 387
 Q5. A sleep study reveals that a patient experiences increased muscle tone and vivid
@@ -9533,7 +9201,6 @@ stages, including light sleep (Stage 1), moderate sleep (Stage 2), and deep slee
 by slower brain waves, including delta waves in deep sleep . Muscle tone is generally more preserved during
 NREM sleep compared to REM.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1555
-@dams_new_robot
 
 ## Page 389
 Q6. A 45-year-old man presents with difficulty falling asleep and frequent awakenings
@@ -9575,10 +9242,7 @@ Reference: Pharmacological Treatment of Insomnia - PMC Insomnia - Treatment | NH
 Guidebook, Pages 242-245
 
 ## Page 390
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 391
 Q7. A 45-year-old woman presents with complaints of difficulty falling asleep and
@@ -9620,10 +9284,7 @@ discomfort in the legs.
 Reference: Restless Legs Syndrome | National Institute of Neurological Disorders and Stroke
 
 ## Page 392
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 393
 Q8. A 25-year-old male presents with excessive daytime sleepiness for the past six
@@ -9666,10 +9327,7 @@ cataplexy. The presence of cataplexy in this patient favors Narcolepsy Type 1.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1551, 1572-1575
 
 ## Page 394
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 395
 Q9. A 30-year-old woman is diagnosed with narcolepsy after presenting with excessive
@@ -9701,7 +9359,6 @@ patients. Fluoxetine (Option D) is a selective serotonin reuptake inhibitor (SSR
 by reducing the frequency of episodes, but it is not the initial treatment for excessive daytime sleepiness. It may be
 considered an adjunct therapy for cataplexy management.
 Reference: Narcolepsy
-@dams_new_robot
 
 ## Page 396
 Q10. A 19-year-old male presents with recurrent episodes of excessive sleep lasting for
@@ -9736,7 +9393,6 @@ with hypersexuality and irritability, but it is typically associated with a redu
 hypersomnia. Additionally, mania includes symptoms like grandiosity, pressured speech, and increased
 goal-directed activity, which are not features of Kleine-Levin Syndrome.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1567,1568
-@dams_new_robot
 
 ## Page 397
 Q11. A 32-year-old woman presents to a sleep clinic with episodes of walking around
@@ -9770,7 +9426,6 @@ occurrences to frequent episodes, lasting for a few seconds or minutes. Can occu
 parasomnias like sleepwalking or night terrors. Stress, sleep deprivation, alcohol, or fever may trigger episodes.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1587- 1593 Parasomnias - StatPearls -
 NCBI Bookshelf
-@dams_new_robot
 
 ## Page 398
 Q12. A 28-year-old man is brought to the clinic by his partner, who reports that he
@@ -9806,7 +9461,6 @@ non-REM sleep, involve screaming or intense fear, and are usually not remembered
 waking.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1593, 1598, 1599, 1637-1639
 Parasomnias - StatPearls - NCBI Bookshelf
-@dams_new_robot
 
 ## Page 399
 Sleep Disorders-Previous Year Questions
@@ -9837,7 +9491,6 @@ Loss of alpha waves, theta waves (4-7 Hz) Slow eye movements Tonic activity decr
 Sleep) (Option C) Sleep spindles (12-14 Hz), K complexes (sharp negative followed by positive waves) None
 Very low tonic activity N3 Stage (Deep Sleep) (Option D) Delta waves (slow, high amplitude) None Low tonic
 activity
-@dams_new_robot
 
 ## Page 401
 Q2. What does the given image represent?
@@ -9888,7 +9541,6 @@ evaluate sleep quality. Epworth sleep assessment (Option D) is a questionnaire u
 daytime sleepiness or propensity to fall asleep in various situations. It does not involve monitoring physiological
 parameters or providing a visual representation like the other options mentioned.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1554
-@dams_new_robot
 
 ## Page 403
 Q3. What medication is typically prescribed to treat the condition experienced by a
@@ -9920,7 +9572,6 @@ Engage in moderate exercise. Use leg massage, warm baths, heating pads, or foot 
 (Option C) deficiency can contribute to neuropathy , but it is not a primary cause of Restless Legs Syndrome .
 Vitamin B12 would be prescribed only if a deficiency was identified, but it is not a treatment for RLS.
 Reference: NIH Link
-@dams_new_robot
 
 ## Page 404
 Q4. Please determine the sleep stage based on the red-highlighted EEG findings.
@@ -9938,7 +9589,6 @@ followed by positive waves) N3 Stage (Deep Sleep) (Option C ruled out) Delta wav
 Stage It largely overlaps with Stage 3 in terms of characteristics. Predominantly delta waves (low-frequency,
 high-amplitude brain waves) indicate very deep sleep.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 155
-@dams_new_robot
 
 ## Page 405
 Q5. Which of the following statements about somnambulism is incorrec t?
@@ -9959,7 +9609,6 @@ While somnambulism can occur in otherwise healthy individuals, there can also be
 conditions or factors that contribute to its occurrence. These may include conditions such as epilepsy, sleep
 disorders, or certain medications.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 406
 Q6. What does the given image represent?
@@ -9982,7 +9631,6 @@ assessment: The Epworth Sleepiness Scale is a questionnaire used to assess an in
 propensity to fall asleep in various situations. It does not involve monitoring physiological parameters or providing
 a visual representation like the other options mentioned.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 407
 Sexual Disorders-Sexual Disorders
@@ -10009,7 +9657,6 @@ ejaculation, delayed ejaculation. Resolution Stage The body gradually returns to
 shrinks; includes a refractory period where further arousal is not possible. Females: No refractory period; can
 become aroused again quickly.
 Reference: Sexual response cycle
-@dams_new_robot
 
 ## Page 408
 Q2. A 50-year-old man reports to his doctor that he is having difficulty achieving an
@@ -10058,7 +9705,6 @@ be given and received by methods other than sexual intercourse (penetration). Ot
 Hypnotherapy Psychoanalysis
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1654- 1656, 1684-1693 Organic
 Impotence - Clinical Methods
-@dams_new_robot
 
 ## Page 410
 Q3. A 30-year-old man visits his doctor expressing frustration with his sexual
@@ -10078,7 +9724,6 @@ following vaginal penetration The cause of PME is usually psychogenic. Ejaculati
 data-author="" data-hash="1174" data-license="" data-source="" data-tags="March2025"
 src="https://image.prepladder.com/notes/FEpnBa0ExDBZVS8Yf0SO1742541734.png" />
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Pages 1663, 1664, 1686, 1688-1692
-@dams_new_robot
 
 ## Page 411
 Q4. A 32-year-old woman presents to her gynecologist with concerns about her
@@ -10105,7 +9750,6 @@ interest/arousal disorder (Option B): Female sexual interest/arousal disorder in
 arousal, which is not the primary complaint here. Sexual aversion disorder (Option D): Sexual aversion disorder is
 not a DSM-5 diagnosis and involves an aversion to sexual contact, which is not described in this case.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1657, 1658, 1659
-@dams_new_robot
 
 ## Page 412
 Q5. A 7-year-old child assigned female at birth has been consistently expressing a
@@ -10134,7 +9778,6 @@ sex, often seeking surgery and hormone therapy. Dual-role transvestism (Option B
 desire for permanent sex change. Gender identity disorder of childhood : Persistent discomfort with one's gender
 starting in childhood.
 Reference: ICD-11 WHO
-@dams_new_robot
 
 ## Page 413
 Q6. A 28-year-old male presents to the psychiatric clinic with distressing thoughts and
@@ -10168,7 +9811,6 @@ on a partner/to be defecated on/eat feces. Urophilia: Sexual pleasure associated
 partner/to be urinated on. Klismaphilia: Use of enemas for sexual stimulation. Treatment: Psychotherapy -
 Cognitive Behavior Therapy (CBT)
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1695-1710
-@dams_new_robot
 
 ## Page 414
 Q7. Which of the following paraphilias involves sexual arousal from interaction with
@@ -10188,7 +9830,6 @@ for sexual stimulation. Nymphomania (Option D) is a type of sexual addiction whi
 excessive, insatiable desire in a woman for sexual intercourse. In a man, a similar condition is called satyriasis ,
 which involves excessive sexual desire in males.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1695-1710
-@dams_new_robot
 
 ## Page 415
 Q8. Which of the following sexual pain disorders involves painful intercourse due to
@@ -10212,7 +9853,6 @@ dyspareunia. Sexual aversion disorder (Option A) is characterized by a strong av
 than physical pain during penetration. Vulvodynia (Option D) refers to chronic vulvar pain that is not associated
 with an identifiable cause, which can occur during sexual activity, but it is not primarily caused by muscle spasms.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1666-1670
-@dams_new_robot
 
 ## Page 416
 Sexual Disorders-Previous Year Questions
@@ -10232,7 +9872,6 @@ identity does not align with their biological sex. Option C - Hermaphroditism: H
 individual is born with ambiguous genitalia or both male and female reproductive organs. Option D - Gay identity
 disorder: Gay identity disorder refers to homosexuality, in which a person is attracted to individuals of the same
 sex.
-@dams_new_robot
 
 ## Page 417
 Q2. What non-pharmacological measures can be recommended to a middle-aged man
@@ -10257,10 +9896,7 @@ dysfunctions, it is not specifically targeted toward premature ejaculation.
 Reference: Kaplan and Sadock’s Synopsis of Psychiatry, 12th edition, Page 1663, 1664, 1686, 1688-1692
 
 ## Page 418
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 419
 Q3. Match the following: 1. Eonism A. Exposure of one’s genitals to an unsuspecting
@@ -10276,7 +9912,6 @@ Explanation: Eonism Sexual pleasure by wearing clothes of the opposite sex Exhib
 genitals to an unsuspecting stranger Frotteurism Sexual gratification by rubbing private parts against another
 person Necrophilia Sexual gratification by intercourse with dead bodies
 Reference: Gautam Biswas, Review of Forensic Medicine and Toxicology, 3rd Edition, Page 395-397
-@dams_new_robot
 
 ## Page 420
 Q4. Match the following: Eonism Exposure of one’s genitals to an unsuspecting
@@ -10293,7 +9928,6 @@ the opposite sex Exhibitionism Exposure of one’s genitals to an unsuspecting s
 gratification by rubbing private parts against another person Necrophilia Sexual gratification by intercourse with
 dead bodies
 Reference: Gautam Biswas, Review of Forensic Medicine and Toxicology, 3rd Edition, Page 395-397
-@dams_new_robot
 
 ## Page 421
 Q5. What diagnosis would you give to a 30-year-old woman who is brought to the
@@ -10327,7 +9961,6 @@ claimed that the tube light of his apartment was flickering as there was a camer
 movements were being recorded. Delusion of control (Option C) : The patient believes others are trying to control
 their thoughts or behaviours. For example: ”My doctor is trying to plant thoughts inside my head.”
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1117, 1120.
-@dams_new_robot
 
 ## Page 422
 Q6. Premature ejaculation is a disorder of which phase of the normal sexual cycle ?
@@ -10346,7 +9979,6 @@ activity, such as increased heart rate, genital vasocongestion, and subjective s
 pain phase refers to the presence of pain or discomfort during sexual activity, which can be caused by various
 factors such as medical conditions or psychological issues.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 423
 Q7. For which of the following conditions is the squeeze technique utilized ?
@@ -10366,7 +9998,6 @@ Painful ejaculation, also known as dysorgasmia, refers to discomfort or pain dur
 various factors, including infections, inflammation, structural abnormalities, or psychological factors. The
 approach to managing painful ejaculation involves identifying and addressing the underlying cause.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 424
 Eating Disorders-Eating Disorders
@@ -10409,7 +10040,6 @@ normal or slightly elevated weight, which contrasts with this patient’s underw
 without compensatory actions. Orthorexia nervosa (Option D): An unhealthy preoccupation with healthy eating,
 does not fit the symptoms presented here.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1501-1504
-@dams_new_robot
 
 ## Page 426
 Q2. A 22-year-old female who is an aspiring model presents with complaints of
@@ -10440,7 +10070,6 @@ nervosa is characterized by recurrent episodes of binge eating followed by inapp
 D): This is defined by recurrent episodes of binge eating without compensatory behaviors. This patient does
 engage in binge eating, but she also uses laxatives to prevent weight gain.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1504
-@dams_new_robot
 
 ## Page 427
 Q3. A 19-year-old female presents with significant anxiety about gaining weight. She
@@ -10472,7 +10101,6 @@ patients with anorexia or bulimia due to the increased risk of seizures. Nutriti
 portion control (Option D): is inadequate because it does not sufficiently address her psychological issues, which
 are crucial in her treatment.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1518-1520
-@dams_new_robot
 
 ## Page 428
 Q4. A 15-year-old boy presents to the hospital with lethargy and giddiness. He has a
@@ -10512,7 +10140,6 @@ potassium, and magnesium. Provide thiamine supplementation before correcting glu
 (Option D): This does not align with the rapid weight loss and subsequent neurological disturbances observed in
 this case.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK564513/
-@dams_new_robot
 
 ## Page 430
 Q5. A 22-year-old female medical student presents with a preoccupation with her
@@ -10545,7 +10172,6 @@ C): Her concerns are more related to her eating behavior rather than a specific 
 Obsessive-compulsive Disorder (Option D): Although her constant mirror checking could suggest OCD, the
 primary focus on binge eating and compensatory behaviors aligns more with Bulimia nervosa.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1506
-@dams_new_robot
 
 ## Page 432
 Q6. A 30-year-old woman presents with symptoms of anxiety that have persisted for
@@ -10572,7 +10198,6 @@ Evidence indicates that CBT and medications (particularly fluoxetine) are the mo
 Escitalopram, Duloxetine, and Venlafaxine (Option A, B, and C): are generally considered safer options for
 treating anxiety in patients with a history of eating disorders.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1522
-@dams_new_robot
 
 ## Page 433
 Q7. A 32-year-old woman with a BMI of 32 kg/m² reports frequent episodes of
@@ -10607,7 +10232,6 @@ Some evidence supports its use for BED. Psychopharmacotherapy Medication Effecti
 sustained weight loss Topiramate & Zonisamide (Option D) Moderate weight loss and reduced binge episodes
 Combined CBT + Medication More effective for weight loss than medication or CBT alone
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1509, 1510, 1514, 1516
-@dams_new_robot
 
 ## Page 434
 Q8. A 10-year-old boy is brought to the pediatrician by his parents due to concerns
@@ -10644,7 +10268,6 @@ episodes followed by purging behavior (Option D) Binge-eating followed by purgin
 nervosa, not ARFID.
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10453506/
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8185640/ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7380203/
-@dams_new_robot
 
 ## Page 435
 Q9. Which of the following best differentiates night-eating syndrome from
@@ -10670,7 +10293,6 @@ Incorrect. Both conditions may present with or without concern about weight, and
 Increased risk of developing obesity and metabolic syndrome (Option D): Incorrect. Both NES and SRED can lead
 to weight gain and metabolic issues, so this is not unique to either.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1514, 1515
-@dams_new_robot
 
 ## Page 436
 Eating Disorders-Previous Year Questions
@@ -10701,7 +10323,6 @@ leading to COI retention and a drop in pH . Vomiting does not cause respiratory 
 does not affect breathing. Metabolic acidosis (Option C): Seen in conditions such as diarrhea, diabetic ketoacidosis
 (DKA), or renal failure , where there is an excess loss of bicarbonate (HCOII) or acid buildup. Vomiting
 removes acid rather than increasing it , making metabolic acidosis unlikely.
-@dams_new_robot
 
 ## Page 438
 Q2. A mother presented her daughter with complaints that she has started behaving
@@ -10738,7 +10359,6 @@ disorder. It is characterised by persistent, unwanted thoughts (obsessions) and 
 performed to reduce anxiety. Individuals often feel compelled to engage in these actions despite recognising them
 as irrational.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1506.
-@dams_new_robot
 
 ## Page 440
 Q3. SCOFF criteria is used as a screening tool for which of the following disorders?
@@ -10765,7 +10385,6 @@ thinking, and impaired social functioning. The SCOFF criteria are specific to sc
 not assess symptoms related to schizophrenia.
 Reference: WHO EMRO | Validation of the Arabic version of the SCOFF questionnaire for the screening of eating
 disorders | Volume 21, issue 5 .
-@dams_new_robot
 
 ## Page 441
 Q4. A patient presented with alopecia of unknown origin and abdominal discomfort.
@@ -10783,7 +10402,6 @@ trichobezoar, which explains the patient's symptoms of abdominal discomfort. The
 unknown origin, which further suggests a connection to trichotillomania. Incorrect Options: Option B, C and D are
 incorrect. Refer to the explanation of correct answer.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 442
 Q5. What is a true statement regarding depersonalization disorder?
@@ -10804,7 +10422,6 @@ both males and females equally. Options D - Mean age at onset is 25 years: The a
 disorder can vary, and there is no specific mean age at onset. It can occur at any age, but it often manifests during
 adolescence or early adulthood.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 443
 Q6. What should be done if a patient with anorexia nervosa follows the recommended
@@ -10829,7 +10446,6 @@ Increasing water intake: While adequate hydration is important for overall healt
 unlikely to address the lack of weight change in this scenario. It is crucial to evaluate the patient comprehensively
 and focus on potential behavioural factors or medical conditions that may be impacting weight.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 444
 Q7. What will be your next course of action upon noticing multiple cigarette burns on
@@ -10859,7 +10475,6 @@ colleagues, especially if they have experience or expertise in child protection,
 scenario. The priority is to ensure the immediate safety and medical care of the patient through a thorough
 examination and, if necessary, involving a social worker or appropriate authorities.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 445
 Personality Disorders-Personality Disorders
@@ -10904,7 +10519,6 @@ Antidepressants : Used for depressive symptoms Avoidant Personality Disorder (Op
 withdrawal due to fear of rejection, but those individuals still desire social connections, unlike schizoid personality
 disorder (Cluster C Personality Disorder).
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry,12th Edition Page 1778, 1781, 1785- 1788, 1801- 1825
-@dams_new_robot
 
 ## Page 447
 Q2. A 40-year-old man is brought to therapy by his partner, who is frustrated with his
@@ -10939,7 +10553,6 @@ entitlement, poor tolerance to criticism, fantasies of unlimited power/ success 
 therapy Pharmacotherapy: Lithium for mood swings, antidepressants *DBT- Dialectical behavior therapy *MDT-
 Mentalization-based therapy *TFP- Transference-focussed psychotherapy
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1778, 1781, 1788-1795, 1801-1825
-@dams_new_robot
 
 ## Page 448
 Q3. A 29-year-old woman with a history of self-harm, chronic emptiness, and unstable
@@ -10972,7 +10585,6 @@ Rationalization (Option C) involves explaining away or justifying behaviors or f
 acceptable or less distressing. Displacement (Option D) involves shifting emotions from a threatening target to a
 safer one, such as expressing anger toward a friend instead of an authority figure.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1790, 1791
-@dams_new_robot
 
 ## Page 449
 Q4. A 28-year-old woman presents with intense fear of rejection, leading her to avoid
@@ -11015,10 +10627,7 @@ seen in avoidant personality disorder.
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page 1778,1781,1795-1800,1801- 1825
 
 ## Page 450
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 451
 Q5. A 30-year-old male presents with episodes of sudden aggression, leading to
@@ -11063,7 +10672,6 @@ punishment; may act impulsively to escape negative emotions (Eg. May develop kle
 
 ## Page 452
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1758-1773
-@dams_new_robot
 
 ## Page 453
 Q6. A 42-year-old man presents to the clinic, expressing concern over his frequent and
@@ -11093,7 +10701,6 @@ behavior disorder involves uncontrollable sexual urges or behaviors that cause d
 this case.
 Reference: https://pmc.ncbi.nlm.nih.gov/articles/PMC5775124/#:~:text=Compulsive%20sexual%20behaviour%20d
 isorder%20has,or%20no%20satisfaction%20from%20it .
-@dams_new_robot
 
 ## Page 454
 Personality Disorders-Previous Year Questions
@@ -11113,7 +10720,6 @@ Personality Disorder (NPD): It is characterized by a grandiose sense of self-imp
 admiration, and a lack of empathy for others. Option C - Schizotypal Personality Disorder: It involves social
 difficulties and eccentric behavior. The patient may exhibit odd beliefs and magical thinking. Option D - Paranoid
 Personality Disorder: It is characterized by a pervasive distrust and suspicion of others.
-@dams_new_robot
 
 ## Page 455
 Q2. A young male who is shy and prefers social isolation appears to be emotionally
@@ -11153,7 +10759,6 @@ pervasive pattern of instability in mood, self-image, and interpersonal relation
 often experience intense and rapidly shifting emotions, engage in impulsive behaviour, and have difficulties
 maintaining stable relationships.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1778, 1781, 1785- 1788, 1801- 1825
-@dams_new_robot
 
 ## Page 456
 Q3. Among the following, what is the most common symptom of adult
@@ -11181,7 +10786,6 @@ in adult OCD. Sexual symptoms (Option D) are not the most common in OCD. Sexual 
 distress, prompting individuals to engage in repetitive behaviours or mental rituals to suppress or neutralise these
 thoughts.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 11th Edition, Page 868-877
-@dams_new_robot
 
 ## Page 457
 Q4. What is the most appropriate treatment for a patient who frequently experiences
@@ -11221,7 +10825,6 @@ aversive conditioning are also used to treat OCD. However, exposure and response
 managing this condition. CBT (Option D) Exposure and response prevention is a kind of CBT that helps reduce
 anxiety and distress associated with repeated exposure to thoughts or objects triggering the condition.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 11th Edition, Page 868-877
-@dams_new_robot
 
 ## Page 458
 Q5. What is the probable diagnosis for a 16-year-old girl who exhibits symptoms such
@@ -11259,7 +10862,6 @@ characterised by chronic mood fluctuations Over at least 2 years, including peri
 symptoms. The patient’s symptoms have lasted only 5 days Do not include depressive episodes. Schizomania
 (Option D) is a mood disorder with manic and mixed episodes in the bipolar type of schizoaffective disorder.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Page 1180, 1182, 1206 - 1211
-@dams_new_robot
 
 ## Page 459
 Q6. In the psychiatry OPD, a male patient aged 40 presents with a concern regarding
@@ -11284,7 +10886,6 @@ or disjointed. Here, the problem isn't with the logical structure of his thought
 Content (Option D) refers to the actual subject of the thought, but it doesn't address the distress and lack of control
 experienced by the patient.
 Reference: Online source Link
-@dams_new_robot
 
 ## Page 460
 Q7. A young male who is shy and prefers social isolation appears to be emotionally
@@ -11316,7 +10917,6 @@ D), also called Borderline personality disorder, presents with Tumultuous relati
 swings, impulsivity, fear of abandonment, Feeling empty inside and h/o suicidal attempts, which is more common
 in females, none of which are present here.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Pages 1778, 1781, 1788 - 1795, 1801- 1825
-@dams_new_robot
 
 ## Page 461
 Forensic Psychiatry-Forensic Psychiatry
@@ -11348,7 +10948,6 @@ applies only if the intoxication was caused against their will or without their 
 knowledge to commit a crime, despite their intoxication.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 2657, 2659. Review of Forensic Medicine
 and Toxicology by Gautam Biswas, 3rd Edition, Page 416, 417.
-@dams_new_robot
 
 ## Page 462
 Q2. A 29-year-old woman with severe depression and anxiety relapses due to job loss
@@ -11376,7 +10975,6 @@ consequences arise from following a valid advance directive. Advance directives 
 treatment situations. (Statement 4 ruled out) .
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Page 2702.
 https://mhca2017.com/index.php/act/chapter-iii-advance-directive#ad
-@dams_new_robot
 
 ## Page 463
 Q3. According to the Mental Health Care Act (MHCA) 2017, which section deals with
@@ -11402,7 +11000,6 @@ support may extend beyond 30 days.
 Reference: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6482688/#:~:text=According%20to%20Section%2086%
 20of,patient%20will%20benefit%20from%20admission .
 https://mhca2017.com/index.php/act/chapter-xii-admission-treatment-and-discharge
-@dams_new_robot
 
 ## Page 464
 Q4. Which of the following statements is not true regarding the decriminalisation of
@@ -11424,7 +11021,6 @@ professionals are now mandated to provide appropriate psychosocial support and t
 health conditions. This act also helps reduce the stigma associated with mental illness, encouraging individuals to
 seek help without fear of legal repercussions. (Option D ruled out)
 Reference: Gautam Biswas, Review of Forensic Medicine and Toxicology, Edition 3, Page 298
-@dams_new_robot
 
 ## Page 465
 Q5. A 12-year-old girl presents with social withdrawal, anxiety, and bruises. She
@@ -11449,7 +11045,6 @@ the abuse. Discuss the situation with the patient’s parents before taking any 
 situation with the parents before reporting can compromise the investigation and may put the child at further risk.
 Reference: Gautam Biswas, Review of Forensic Medicine and Toxicology, 3rd Edition, Page 38 India Code, Section
 5 Link
-@dams_new_robot
 
 ## Page 466
 Q6. Under the Protection of Children from Sexual Offences (POCSO) Act, which of
@@ -11469,7 +11064,6 @@ becoming mentally ill. Causes pregnancy in a female child. When it is committed 
 under 12 years of age. Occurs during communal or sectarian violence.
 Reference: Gautam Biswas, Review of Forensic Medicine and Toxicology, Edition 3, Page 38 India Code, section 5
 Link
-@dams_new_robot
 
 ## Page 467
 Q7. A 62-year-old man recently lost his spouse and has been experiencing a profound
@@ -11495,7 +11089,6 @@ in activities. Symptoms include severe sadness, worthlessness, suicidal thoughts
 normal bereavement processes.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th edition, Page 2674, 2675, 2680, 2682 Chapter 29, End
 of life issues and palliative care, subtopic - Bereavement, Grief and Mourning.
-@dams_new_robot
 
 ## Page 468
 Q8. A 62-year-old man is navigating the emotional process following the death of his
@@ -11523,7 +11116,6 @@ this stage, patients accept their mortality, & realise death is inevitable. Open
 and spiritual beliefs may provide comfort.
 Reference: https://www.ncbi.nlm.nih.gov/books/NBK507885/ Kaplan & Sadock’s Synopsis of Psychiatry, 12th
 Edition, Pages 2668, 2669, 2670 Chapter 29: End-of-Life Issues and Palliative Care, Stages of Death and Dying.
-@dams_new_robot
 
 ## Page 469
 Q9. Which of the following is least aligned with the SPIKES protocol?
@@ -11550,7 +11142,6 @@ Collaborative Decision-Making : Involve the patient in planning. Clarify Underst
 comprehension
 Reference: https://pubmed.ncbi.nlm.nih.gov/10964998/
 https://academic.oup.com/oncolo/article/5/4/302/6386019?login=false
-@dams_new_robot
 
 ## Page 470
 Forensic Psychiatry-Previous Year Questions
@@ -11570,7 +11161,6 @@ approach,and family therapy is essential for youth. Limited medication options; 
 lithium, and naltrexone. Mutilomania It is the intense desire to mutilate Dipsomania It is the intense desire to drink
 alcoholic drinks
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry,12th Edition, Pages 1758 - 1773, 3566
-@dams_new_robot
 
 ## Page 471
 Q2. Under the Mental Health Care Act 2017, a patient has the right to choose his or
@@ -11594,7 +11184,6 @@ of autonomy in mental health treatment decisions. Future directive (Option C) It
 to various legal documents or provisions related to specifying preferences or instructions for future medical or
 mental health treatment.
 Reference: Mental Healthcare Act 2017 – Aspiration to action - PMC
-@dams_new_robot
 
 ## Page 472
 Q3. What is the term used to refer to the provision in the Mental Health Care Act
@@ -11619,7 +11208,6 @@ doctor cannot be held liable if unforeseen consequences arise from following a v
 directives are not applicable in emergency treatment situations.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 2702
 https://mhca2017.com/index.php/act/chapter-iii-advance-directive#ad
-@dams_new_robot
 
 ## Page 473
 Q4. Which statement most accurately characterizes paradoxical suicide?
@@ -11635,7 +11223,6 @@ or motivation to carry out the act that they were previously too lethargic or ho
 paradoxical, as one might expect that the risk of suicide reduces as the patient recovers, but actually, the risk of
 suicide is increased.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 1218
-@dams_new_robot
 
 ## Page 474
 Q5. Under the Mental Healthcare Act 2017, what is the longest duration for which an
@@ -11656,7 +11243,6 @@ bodily harm to themselves or others or who is unable to care for themselves and 
 decisions regarding their mental healthcare or treatment. A nominated representative can provide consent for the
 admission. Section 90 Supported admission beyond 30 days.
 Reference: India code Link NIH Link
-@dams_new_robot
 
 ## Page 475
 Q6. Which one of the options pertains to McNaughten's rule?
@@ -11671,7 +11257,6 @@ Incorrect Options: Option B: IPC 85: An act of a person rendered incapable of ju
 committed against his will. Option C: IPC 86: Offence committed by an intoxicated person that requires specific
 knowledge or intent. Option D: IPC 87: Act that was done with permission but wasn't done with the intention of
 causing death or serious harm.
-@dams_new_robot
 
 ## Page 476
 Q7. What is the term used to refer to the provision in the Mental Health Care Act
@@ -11694,7 +11279,6 @@ legislation. Option C . Future directive: Although similar in meaning to an adva
 "future directive" is not commonly used in the context of the Mental Health Care Act 2017 or mental health
 legislation in general.
 Reference: .
-@dams_new_robot
 
 ## Page 477
 Psychology-Psychology
@@ -11713,7 +11297,6 @@ therapist Feelings of a therapist towards patient Can be positive or negative (O
 unconscious (predominantly unconscious) (Option D) Interferes with treatment of the patient (Option B) (as there
 could be exaggerated/diminished reactions due to this)
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Pages 29, 30
-@dams_new_robot
 
 ## Page 478
 Q2. All of the following are components of the topographical model of mind described
@@ -11733,7 +11316,6 @@ tongue) Abreaction (recollection of repressed memories with the release of emoti
 thiopentone - the same principle used in Narco analysis ) Dreamwork: Condensation Displacement Symbolic
 representation Secondary revision
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Pages 3320-3325
-@dams_new_robot
 
 ## Page 479
 Q3. Analyze the following statements regarding the structural model of mind and
@@ -11752,7 +11334,6 @@ the reality principle Lies in all three - conscious, preconscious and unconsciou
 compass insisting on socially acceptable behavior Develops after 5 years (after resolution of oedipal complex)
 Predominantly present in the unconscious part of the mind
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page 3339-3341 (PDF)
-@dams_new_robot
 
 ## Page 480
 Q4. Karthik says ‘Siddharth hates me’, but in reality Karthik hates Siddharth. What
@@ -11773,7 +11354,6 @@ good/bad without considering the whole range. Seen in Borderline personality dis
 moustache as feminine. Regression (Option C): Type of immature defense. A person returns to an earlier stage of
 development (acts childish).
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 3345,3346
-@dams_new_robot
 
 ## Page 481
 Q5. All of the following are neurotic defenses except
@@ -11804,7 +11384,6 @@ world. Similar to projection. An argumentative type of person believes others ar
 blameless. Retroflexion Unconscious projection of another's personality to one’s hostility. Mr.X (arrogant and
 short-tempered in reality) hates me because I am not worth enough.
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Pages 3349-3351
-@dams_new_robot
 
 ## Page 482
 Q6. Leena, the sister of Garv disciplines her brother like her mother would when she
@@ -11831,7 +11410,6 @@ exams. Hypo- chondriasis Unconscious transforming of unacceptable impulses to un
 pain, and illness. Exaggerating a physical symptom (e.g. headache) for the purpose of regression. Passive
 aggression Indirectly expressing aggression towards others. Refusing to take medications after a family quarrel.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry, 12th Edition, Page 3346-3349
-@dams_new_robot
 
 ## Page 483
 Q7. A medical student feeling overwhelmed by academic pressure starts writing short
@@ -11863,7 +11441,6 @@ handle immediate, urgent tasks effectively. A student decides to forget about th
 break.
 Reference: The Hierarchy of Defense Mechanisms: Assessing Defensive Functioning With the Defense Mechanisms
 Rating Scales Q-Sort
-@dams_new_robot
 
 ## Page 484
 Q8. Given are various stages of psychosexual development. Which stage of
@@ -11884,7 +11461,6 @@ sports, and social relationships. Fixation: Neurotic disorders Stage V: Genital 
 Genital The ego is fully developed and seeks independence and meaningful relationships. Fixation: Neurotic
 disorders
 Reference: Freud's Developmental Theory - StatPearls - NCBI Bookshelf
-@dams_new_robot
 
 ## Page 485
 Q9. A child accidentally trips over a toy car and scolds it, saying, "Bad car! You made
@@ -11907,7 +11483,6 @@ Formal Operations (Option D) 11 years through the end of adolescence Hypothetica
 develops. Imaginary audience- everyone is looking at them Personal fable- inflated opinion of themselves
 Propositional or abstract thinking
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page 2801-2804
-@dams_new_robot
 
 ## Page 486
 Q10. Which of the following findings in Pavlov’s experiment explains extinction?
@@ -11930,7 +11505,6 @@ Pavlov rang the bell (conditioned stimulus) without presenting food (uncondition
 eventually stop salivating at the sound of the bell (conditioned response) If Pavlov’s dogs salivated in response to a
 sound similar to the bell, such as a cell phone ringing, this would illustrate stimulus generalization.
 Reference: Classical Conditioning
-@dams_new_robot
 
 ## Page 487
 Q11. Which of the following describes negative reinforcement?
@@ -11949,7 +11523,6 @@ ruled out) Negative punishment Removing a favorable stimulus (e.g., money or pri
 (Option D ruled out) Absence of reinforcement/punishment No consequence, leading to a likely decrease in
 behavior.
 Reference: Operant Conditioning - an overview
-@dams_new_robot
 
 ## Page 488
 Q12. Which of the following is the most widely used projective personality test?
@@ -11972,7 +11545,6 @@ cards with 45 cards per form Only one response is allowed per card Figure Drawin
 human forms, houses, or other figures Make-a-Picture Story (MAPS) Similar to TAT; stimuli can be manipulated
 by the patient
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page 190-191 (PDF)
-@dams_new_robot
 
 ## Page 490
 Q13. A 45-year-old man has recently experienced several setbacks, including the loss
@@ -12002,7 +11574,6 @@ meaningful relationships, or experience loneliness and isolation. Stage 7 Genera
 broader purposes. Stage 8 Integrity vs. Despair (60 years to death) Older adults reflect on their life, either feeling a
 sense of fulfilment and integrity, or regret and despair. (Option D)
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Pages 3370-3378
-@dams_new_robot
 
 ## Page 491
 Psychology-Previous Year Questions
@@ -12026,7 +11597,6 @@ suppression.
 
 ## Page 492
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page 3345-3353.
-@dams_new_robot
 
 ## Page 493
 Q2. HEADSS assessment is done for the?
@@ -12059,7 +11629,6 @@ psychological counselling History of suicide attempts in family or peers History
 Psychosomatic symptomology Suicidal ideation (including significant current and past losses) Decreased affect on
 interview, avoidance of eye contact--depression posturing Preoccupation with death (clothing, media, music, art).
 Reference: HEADSS.pdf
-@dams_new_robot
 
 ## Page 494
 Q3. Which of the following is not a management approach used for a violent patient in
@@ -12086,7 +11655,6 @@ used to manage acute agitation and aggression in psychiatric patients. It is oft
 settings to rapidly control violent behaviour.
 Reference: Diagnostic and Statistical Manual of Mental Disorders (DSM-5), 5th Edition, by American Psychiatric
 Association
-@dams_new_robot
 
 ## Page 495
 Q4. What is the term used to describe the occurrence when a therapist experiences a
@@ -12110,7 +11678,6 @@ thoughts, emotions, or experiences. It often occurs as a response to trauma or o
 Preoccupation (Option D) is an intense and persistent focus or preoccupation with a specific thought, feeling, or
 idea, often interfering with daily functioning and causing distress.
 Reference: Kaplan & Saddock’s Synopsis of Psychiatry, 12th Edition, Page 29 - 30
-@dams_new_robot
 
 ## Page 496
 Q5. Which of the following is not a management approach used for a violent patient in
@@ -12139,7 +11706,6 @@ Haloperidol: Haloperidol is an antipsychotic medication commonly used in psychia
 typical antipsychotics and is known for its sedative and antipsychotic properties. Haloperidol can be used to
 manage acute agitation and aggression in psychiatric patients. It is often administered in emergency settings to
 rapidly control violent behavior.
-@dams_new_robot
 
 ## Page 497
 Somatic Symptom And Related Disorders-Somatic
@@ -12178,10 +11744,7 @@ loss, not by feelings of detachment.
 Reference: Kaplan and Sodock Psychiatry. 12th edition. Pg. 1402-1404 Substance abuse
 
 ## Page 498
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 499
 Q2. A 40 y/o woman visits a cultural healer, stating that she sometimes feels
@@ -12213,7 +11776,6 @@ not describe this feeling, so it doesn't match her symptoms. Multiple Personalit
 distinct personality states developed within the individual. The woman’s experience is attributed to a spirit, not a
 new personality, making this diagnosis unsuitable.
 Reference: Kaplan and Soddock Psychiatry, 12th Edition, Page 1423 Example
-@dams_new_robot
 
 ## Page 500
 Q3. A 28-year-old woman reports feeling as if she’s living in a dream, with her
@@ -12251,7 +11813,6 @@ sudden, unexpected travel away from home or customary work locations, often acco
 recall one's past. The patient's symptoms do not include travel or amnesia for identity.
 Reference: Kaplan and Soddock Psychiatry, 12th edition, Pages 1411- 1414 Dissociative disorder Pages 2, 44
 Defence mechanism
-@dams_new_robot
 
 ## Page 501
 Q4. A 25-year-old woman develops severe back pain after a breakup, with no physical
@@ -12290,7 +11851,6 @@ in conditions like conversion disorder. While it may also be seen in seriously i
 attitude, it is not exclusive to conversion disorder. For instance, the girl who is not able to see; may be sitting very
 calmly.
 Reference: Kaplan and Sadock Psychiatry, 12th edition, Pages 1453- 1458
-@dams_new_robot
 
 ## Page 502
 Q5. A 30 y/o woman, recently rescued from a religious cult, exhibits severe anxiety
@@ -12320,7 +11880,6 @@ focusing on reeducation and ongoing support rather than short-term interventions
 interactions (Option D): Isolation can be a tactic used in brainwashing but is not a treatment strategy; rather, the
 treatment aims to re-engage individuals with supportive social interactions.
 Reference: Kaplan and Soddock Psychiatry, 12th edition, Pages 1426, 1433, 1861 Deprogramming
-@dams_new_robot
 
 ## Page 503
 Q6. A 45 y/o man frequently visits multiple doctors over the past year, expressing
@@ -12356,7 +11915,6 @@ deliberately fabricating or inducing symptoms to assume the sick role, as seen i
 Malingering (Option D) implies the intentional fabrication of symptoms for secondary gain, which is not
 suggested in the scenario.
 Reference: Kaplan and Soddock Psychiatry, 12th Edition, Page 1443,1445,1448,1449,1451 Delusional disorder
-@dams_new_robot
 
 ## Page 504
 Q7. A 35-year-old woman frequently brings her 8-year-old son to the emergency
@@ -12385,7 +11943,6 @@ Symptom Disorder (Option B) : This diagnosis is characterized by excessive focus
 feigning or fabricating illnesses. Illness Anxiety Disorder (Option D) : This disorder involves excessive worry
 about having a serious illness, but the focus here is on the mother's manipulation of her child's health.
 Reference: Kaplan and Saddock Psychiatry, 12th Edition, Page 1459, 1460, 1462, 1463
-@dams_new_robot
 
 ## Page 505
 Q8. A 28-year-old man presents to the clinic expressing profound discomfort with his
@@ -12428,10 +11985,7 @@ body part.
 Reference: Kaplan and Sadock Psychiatry, 12th Edition, Page 1841, 1847, 1848
 
 ## Page 506
-@dams_new_robot
-
 [Additional text recognized in page images]
-@dams_new_robot
 
 ## Page 507
 Q9. A 35-year-old man complains of headaches, irritability, and difficulty
@@ -12462,7 +12016,6 @@ Reproductive Male: Lowers testosterone, impacting libido and sperm quality. Fema
 and fertility; increases anxiety in pregnancy and menopause. Recovery Stage (Option D) : This stage implies the
 patient is starting to recover from stress, which is not the case given his current symptoms.
 Reference: Kaplan and Soddock Psychiatry, 12th edition, Pages 1841, 1847, 1848
-@dams_new_robot
 
 ## Page 508
 Q10. A 28 y/o woman visits a therapist. She describes experiencing morning sickness,
@@ -12492,7 +12045,6 @@ symptoms. Lilliputian hallucination (Option D) refers to visual sensations where
 than they are, also called micropsia. The patient’s symptoms do not involve visual distortions, making this
 diagnosis irrelevant.
 Reference: Kaplan and Soddock Psychiatry, 12th edition, Pages 3581, 3582, 3579, 3575
-@dams_new_robot
 
 ## Page 509
 Q11. A 35 y/o male is disoriented and gives bizarre answers, responding "5" to "What
@@ -12522,7 +12074,6 @@ involves the presence of two or more distinct identities or personalities, which
 Schizophrenia (Option D) could present with hallucinations, but it does not typically involve giving approximate
 answers (paralogia), and the rapid onset of symptoms makes Ganser syndrome more likely.
 Reference: Kaplan and Soddock Psychiatry. 12th edition. Pg. 1424,1425,1436,1437,1438,1439
-@dams_new_robot
 
 ## Page 510
 Q12. A 26 y/o male from a rural area in India presents to the clinic with complaints of
@@ -12568,7 +12119,6 @@ perceived effects, not on ejaculation timing. Hypochondriasis (Option D) involve
 ## Page 511
 Dhat syndrome specifically involves culturally bound fears of semen loss rather than general health anxiety.
 Reference: Kaplan and Soddock Psychiatry, 12th edition. Pages 1424, 1425, 1436, 1437, 1438, 1439
-@dams_new_robot
 
 ## Page 512
 Somatic Symptom And Related Disorders-Previous
@@ -12597,7 +12147,6 @@ persistent feelings of sadness, loss of interest or pleasure, and other symptoms
 disturbances, and thoughts of death or suicide. Individuals with depression typically experience emotional distress
 and are unlikely to display the indifference associated with la belle indifférence.
 Reference: Kaplan and Saddock’s Synopsis of Psychiatry, 12th Edition, Page 1457.
-@dams_new_robot
 
 ## Page 513
 Q2. What deficiency is responsible for cognitive impairment in the elderly?
@@ -12616,7 +12165,6 @@ Deficiency leads to Wernicke’s encephalopathy and Korsakoff’s syndrome, but 
 cognitive impairment in the general elderly population compared to B12 deficiency.
 Reference: DSM-5 (Diagnostic and Statistical Manual of Mental Disorders, 5th Edition), by the American
 Psychiatric Association, 2013, Pages 591–600
-@dams_new_robot
 
 ## Page 514
 Q3. A 40-year-old woman has a history of urinating in public without having any
@@ -12639,7 +12187,6 @@ perception, object recognition, and visual memory. Temporal lobe It involves var
 language processing, auditory perception, and emotional regulation.
 Reference: Personality in Frontal Lobe Disorders - StatPearls Neuroanatomy, Temporal Lobe - StatPearls
 Physiology, Cerebral Cortex Functions - StatPearls
-@dams_new_robot
 
 ## Page 515
 Q4. What are the distinguishing characteristics between delirium and dementia in
@@ -12667,7 +12214,6 @@ confusion, and fluctuating attention, whereas agitation in dementia is usually s
 irritation (Option D) are also present in delirium and dementia; hence, they are not the primary distinguishing
 features.
 Reference: Kaplan & Sadock’s Synopsis of Psychiatry,12th Edition, Pages 734, 735
-@dams_new_robot
 
 ## Page 516
 Q5. A concerned grandmother brings an 18-year-old boy to you, reporting that he had
@@ -12697,7 +12243,6 @@ minor symptoms as signs of a severe illness, even when thorough medical evaluati
 This anxiety, rather than the symptoms themselves, causes significant distress and disrupts daily life.
 Reference: Diagnostic and Statistical Manual of Mental Disorders (DSM-5) by American Psychiatric Association,
 5th Edition, Pages 726–732
-@dams_new_robot
 
 ## Page 517
 Q6. A 65-year-old patient presents with a unique psychological phenomenon in which
@@ -12714,7 +12259,6 @@ symptoms. Capgras syndrome involves a delusion that a familiar person has been r
 Incorrect Options: Option A, C & D are incorrect because Capgras syndrome is not associated with option A, C
 and D
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 518
 Q7. Confusion assessment test is used in:
@@ -12738,7 +12282,6 @@ state, such as persistent sadness, loss of interest, and changes in appetite or 
 sometimes lead to cognitive impairments, the CAM is not specifically designed for assessing depression or its
 cognitive symptoms.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 519
 Q8. Which of the following characteristics provides stronger evidence in support of
@@ -12760,7 +12303,6 @@ restless) to hypoactive (lethargic and withdrawn). While consciousness is impair
 option incorrect. Option D - Commonly associated with auditory hallucinations: Delirium is more commonly
 associated with perceptual disturbances, such as visual hallucinations or illusions.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 520
 Q9. What is the purpose of utilizing the confusion assessment test?
@@ -12784,7 +12326,6 @@ disorder characterized by hallucinations, delusions, disorganized thinking, and 
 CAT is not specifically designed to assess schizophrenia. The diagnosis of schizophrenia involves a
 comprehensive evaluation of symptoms, duration, and functional impairment.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 521
 Q10. Which of the following statements is false regarding Alzheimer's disease?
@@ -12809,7 +12350,6 @@ symptom of Alzheimer's disease. As the disease progresses, individuals may have 
 new information, experiencing deficits in short-term memory. This is often one of the initial cognitive symptoms
 noticed in Alzheimer's disease.
 Reference: Prepladder Notes
-@dams_new_robot
 
 ## Page 522
 Q11. What is the psychiatric disorder most frequently observed in patients with
@@ -12839,5 +12379,4 @@ patients, it is not the most commonly encountered psychiatric illness in this po
 onset and fluctuating course, is more frequently observed in the hospital setting compared to chronic conditions
 like dementia.
 Reference: Prepladder Notes
-@dams_new_robot
 

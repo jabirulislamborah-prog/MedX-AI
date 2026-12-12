@@ -8,6 +8,7 @@ const NAV = [
   { href:'/dashboard', icon:'🏠', label:'Dashboard' },
   { href:'/learn', icon:'📚', label:'Learn' },
   { href:'/simulate', icon:'🔬', label:'Exam Sim' },
+  { href:'/fmge', icon:'🩺', label:'FMGE Prep' },
   { href:'/qbank', icon:'🎯', label:'QBank' },
   { href:'/flashcards', icon:'🃏', label:'Flashcards' },
   { href:'/battle', icon:'⚔️', label:'Battle' },

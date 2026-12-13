@@ -1,0 +1,35 @@
+# Local credentials and generated environment files
+.env*
+env*.local
+
+# Workspace snapshots, archives, and backups
+*.zip
+*.bak-*
+
+# Duplicate recovery copies created in this checkout
+AGENTS (1).md
+AGENTS 2.md
+README (1).md
+README 2.md
+jsconfig 2.json
+next.config (1).mjs
+next.config 2.mjs
+package 2.json
+package-lock (1).json
+package-lock 2.json
+proxy 2.js
+gitignore
+npmrc
+
+# Test-only scripts include non-production data and hard-coded test login details
+test-upload.mjs
+verify_live.py
+qa_test.py
+tests/qa_test.py
+
+# Local build/dependency/cache data
+node_modules
+.next
+.vercel
+venv
+supabase/.temp

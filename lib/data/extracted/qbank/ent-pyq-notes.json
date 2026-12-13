@@ -1,0 +1,1265 @@
+[
+  {
+    "question": "In nasopharyngeal carcinoma, which of the following is a component of trotter's triad?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conductive hearing loss, ipsilateral temporoparietal neuralgia, palatal paralysis"
+      },
+      {
+        "id": "b",
+        "text": "Sensorineural hearing loss, contralateral temporoparietal neuralgia, palatal paralysis"
+      },
+      {
+        "id": "c",
+        "text": "Sensorineural hearing loss, ipsilateral temporoparietal neuralgia, palatal paralysis"
+      },
+      {
+        "id": "d",
+        "text": "Conductive hearing loss, contralateral temporoparietal neuralgia, palatal paralysis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Conductive hearing loss, ipsilateral temporoparietal neuralgia, palatal paralysis",
+    "explanation": "Correct Answer: A) Conductive hearing loss, ipsilateral temporoparietal neuralgia, palatal paralysis Explanation: Trotter's triad is a classic presentation of nasopharyngeal carcinoma (NPC) involving: Conductive hearing loss : Due to obstruction of the Eustachian tube by the tumour, leading to middle ear effusion. Ipsilateral temporoparietal neuralgia : Caused by tumour infiltration into the base of the skull, affecting branches of the trigeminal nerve. Palatal paralysis : Resulting from involvement of the pharyngeal plexus or cranial nerves IX and X. Sensorineural hearing loss, contralateral temporoparietal neuralgia, palatal paralysis (Option B) : Sensorineural hearing loss is not typically seen in NPC unless there is advanced cranial nerve involvement. Neuralgia and paralysis are ipsilateral to the tumour, not contralateral. Sensorineural hearing loss, ipsilateral temporoparietal neuralgia, palatal paralysis (Option C) : As mentioned, hearing loss in NPC is usually conductive, not sensorineural. Conductive hearing loss, contralateral temporoparietal neuralgia, palatal paralysis (Option D) : While conductive hearing loss and palatal paralysis are consistent with NPC, the neuralgia is ipsilateral to the tumour, not contralateral.",
+    "source_pages": [
+      664
+    ],
+    "id": "ent-pyq-664-1",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Nose And Paranasal Sinuses",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 664,
+    "difficulty": null
+  },
+  {
+    "question": "A female patient came with complaints of nasal obstruction, loss of smell and foul smelling nasal discharge. On examination, presence of yellowish-green crusts in the nasal cavity along with merciful anosmia is observed. Which of the following additional findings may be observed in this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Roomy nasal cavity"
+      },
+      {
+        "id": "b",
+        "text": "Nasal polyps"
+      },
+      {
+        "id": "c",
+        "text": "Inferior turbinate hypertrophy"
+      },
+      {
+        "id": "d",
+        "text": "Foreign body"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Roomy nasal cavity",
+    "explanation": "Correct Answer A - Roomy nasal cavity The patient's symptoms, nasal obstruction, anosmia (loss of smell), foul-smelling nasal discharge, and yellowish-green crusts , are highly suggestive of Atrophic Rhinitis . Atrophic Rhinitis is a chronic nasal condition characterized by: Progressive atrophy of the nasal mucosa and turbinates Formation of thick, foul-smelling nasal crusts Merciful anosmia (patients are unaware of the foul smell) Roomy nasal cavity due to atrophy of nasal structures Nasal polyps (Option B): Incorrect because nasal polyps present with bilateral nasal obstruction , watery rhinorrhea, and no foul smell . They are soft, pale, and non-crusting, unlike the yellowish-green crusts in Atrophic Rhinitis. Inferior turbinate hypertrophy (Option C): Incorrect because Atrophic Rhinitis causes atrophy of the turbinates, not hypertrophy. Hypertrophy occurs in allergic rhinitis or chronic rhinitis , which presents with congestion rather than a foul-smelling discharge. Foreign body (Option D): Incorrect because a foreign body in the nose is more common in children and typically causes unilateral foul-smelling nasal discharge , rather than bilateral atrophic changes seen in Atrophic Rhinitis.",
+    "source_pages": [
+      665
+    ],
+    "id": "ent-pyq-665-2",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Nose And Paranasal Sinuses",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 665,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is not considered a major diagnostic criterion for allergic fungal sinusitis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fungal culture"
+      },
+      {
+        "id": "b",
+        "text": "Presence of Allergic Mucin"
+      },
+      {
+        "id": "c",
+        "text": "Characteristic CT findings: Double Density"
+      },
+      {
+        "id": "d",
+        "text": "Positive KOH stain"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Fungal culture",
+    "explanation": "Correct answer: Option A) Fungal culture Explanation: Based on the Bent and Kuhn criteria for diagnosing allergic fungal sinusitis, fungal culture is a minor criterion. Allergic Fungal Rhinosinusitis (AFRS): Non-invasive fungal disease commonly affects younger individuals, especially those in warm, humid climates and lower socio-economic conditions. Common causative organism: Aspergillus . Atopic individuals are more prone to AFRS. Symptoms: Unilateral or bilateral nasal congestion, post-nasal drip, and thick, dark nasal discharge. CT Scan: Shows pansinusitis, hyper attenuated intrasinus contents (allergic mucin), and potential erosion of sinus walls due to inflammation. Bent and Kuhn Diagnostic Criteria for AFRS: Major Criteria (must meet all) Minor Criteria (supportive) Type I hypersensitivity (history, skin test, or in vitro testing) Nasal polyposis (Option A) Characteristic CT findings (Option C ruled out) Eosinophilic mucin without fungal invasion (Option B ruled out) Positive fungal stain (Option D ruled out) Asthma Unilateral disease Radiological bone erosion Fungal cultures (Option A) Serum eosinophilia Charcot-Leyden crystals",
+    "source_pages": [
+      666
+    ],
+    "id": "ent-pyq-666-3",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Nose And Paranasal Sinuses",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 666,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following nerves is responsible for referred otalgia from tonsillitis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Glossopharyngeal nerve"
+      },
+      {
+        "id": "b",
+        "text": "Facial nerve"
+      },
+      {
+        "id": "c",
+        "text": "Trigeminal nerve"
+      },
+      {
+        "id": "d",
+        "text": "Vagus nerve"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Glossopharyngeal nerve",
+    "explanation": "Correct Option A: Glossopharyngeal nerve The ear pain sensation originating from the non-otologic source or outside the ear is called Referred Otalgia, also known as secondary otalgia. In the case of tonsillitis, the glossopharyngeal nerve (CN IX) is primarily responsible for this condition. Incorrect Options Option B : The facial nerve controls the muscles of the face. Option C : The trigeminal nerve provides sensory innervation to the face. It is not specifically responsible for transmitting pain signals from tonsillitis to the ear. Option D : The vagus nerve mainly regulates the function of various organs in the thorax and abdomen.",
+    "source_pages": [
+      880
+    ],
+    "id": "ent-pyq-880-1",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 880,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is the likely cause for the complaints of a 9-year-old boy presenting with right ear pain, difficulty in opening the mouth, painful swallowing, and fever, when the oral cavity examination shows no abnormalities in the external facial examination?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pharyngitis"
+      },
+      {
+        "id": "b",
+        "text": "Parotid abscess"
+      },
+      {
+        "id": "c",
+        "text": "Bezold’s Abscess"
+      },
+      {
+        "id": "d",
+        "text": "Quinsy"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Quinsy",
+    "explanation": "Correct Answer D - Quinsy: Quinsy (Peritonsillar abscess): Quinsy is the most likely diagnosis based on the symptoms. It typically follows an episode of acute tonsillitis and presents with fever, sore throat, difficulty swallowing (odynophagia), pain referred to the ear, and trismus (difficulty opening the mouth). The absence of abnormalities on oral examination and the external facial exam makes this a more probable diagnosis. Pharyngitis (Option A): is incorrect because pharyngitis generally presents with sore throat and fever, but it typically does not cause significant difficulty in opening the mouth or severe ear pain as seen in this case. There is no mention of visible throat redness or swelling, which would be expected in pharyngitis. Parotid abscess (Option B): is incorrect because a parotid abscess usually causes swelling in the parotid gland area, which is not described here. Though ear pain is a symptom, there is no external facial swelling or pus drainage from the duct, which are typical signs of a parotid abscess. Bezold’s Abscess (Option C): is incorrect because Bezold's abscess is a deep neck abscess that occurs as a complication of mastoiditis, usually presenting with swelling in the neck or behind the ear. The absence of such features and mastoiditis symptoms makes this diagnosis unlikely in this case.",
+    "source_pages": [
+      881,
+      882
+    ],
+    "id": "ent-pyq-881-2",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 881,
+    "difficulty": null
+  },
+  {
+    "question": "A 5-year-old girl is brought by her mother, with the complaint that the child is experiencing difficulties breathing through her nose. The girl's face appears elongated and lacks expression, and her mouth remains open. Upon examination, it is observed that she has a palate with a high arch and her upper teeth are crowded. An X-ray image is provided for reference. Based on these findings, what is the most probable diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lingual tonsils"
+      },
+      {
+        "id": "b",
+        "text": "Quinsy"
+      },
+      {
+        "id": "c",
+        "text": "Tonsillar hypertrophy"
+      },
+      {
+        "id": "d",
+        "text": "Adenoid hypertrophy"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Adenoid hypertrophy",
+    "explanation": "The symptoms described- difficulty breathing through the nose, an elongated face, lack of expression, mouth-breathing, high-arched palate, and crowded upper teeth- are classic signs of adenoid hypertrophy . Adenoid hypertrophy occurs when the adenoid tissue, located in the nasopharynx, becomes enlarged, obstructing airflow through the nasal passages. This leads to mouth breathing , sleep disturbances , and characteristic facial features, including an elongated face and a high-arched palate due to the prolonged open-mouth breathing pattern. Adenoid Hypertrophy: Adenoid hypertrophy is common in young children and can cause nasal obstruction , leading to mouth breathing and sleep disturbances (e.g., snoring, sleep apnea). It may also result in facial deformities like the elongated face, high-arched palate, and crowded teeth due to chronic open-mouth breathing. X-ray imaging typically shows enlargement of the adenoid tissue in the nasopharyngeal region. Incorrect Options: Lingual tonsils (Option A) : is incorrect because while the lingual tonsils can contribute to obstructive symptoms, they are located at the base of the tongue, not in the nasopharynx. Quinsy (Option B) : is incorrect because quinsy refers to a peritonsillar abscess , typically presenting with severe throat pain , fever, and trismus , not with chronic nasal obstruction and facial deformities. Tonsillar hypertrophy (Option C) : is incorrect because tonsillar hypertrophy refers to the enlargement of the palatine tonsils , which is more likely to cause throat-related symptoms like difficulty swallowing , rather than the nasal obstruction seen in this case.",
+    "source_pages": [
+      884,
+      885
+    ],
+    "id": "ent-pyq-884-4",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 884,
+    "difficulty": null
+  },
+  {
+    "question": "A 20 year old female patient presented with throat pain and difficulty in swallowing. On examination, her right tonsil was found to be congested and uvula pushed to opposite side, left side tonsil was normal, what could be the diagnosis ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retropharyngeal abscess"
+      },
+      {
+        "id": "b",
+        "text": "Acute parenchymatous tonsillitis"
+      },
+      {
+        "id": "c",
+        "text": "Quinsy"
+      },
+      {
+        "id": "d",
+        "text": "Parapharyngeal abscess"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Quinsy",
+    "explanation": "Correct option: Option C: Quinsy Quinsy, also known as peritonsillar abscess, shows the characteristic feature of severe pain in the throat, which is usually unilateral odynophagia that is difficult to swallow saliva. On examination, congested tonsils and uvula are pushed to the opposite side. Quinsy is a complication of acute tonsillitis where pus accumulates between the tonsillar capsule and the surrounding tissue. Incorrect options: Option A: Retropharyngeal abscess; A retropharyngeal abscess is an infection that develops in the space located behind the pharynx. It is more commonly seen in children and typically presents with symptoms such as high fever, severe neck pain, difficulty swallowing, and a stiff neck. In the given scenario, the symptoms and examination findings do not suggest a retropharyngeal abscess. Option B: Acute parenchymatous tonsillitis; refers to inflammation and infection of the tonsils. It typically presents with symptoms such as sore throat, difficulty swallowing, fever, and enlarged and erythematous tonsils. However, the described examination findings of congested right tonsil and the pushing of the uvula to the opposite side are more indicative of a localized abscess, specifically quinsy, rather than generalized tonsillitis. Option D: Parapharyngeal abscess; A parapharyngeal abscess is an infection that develops in the space adjacent to the pharynx, located between the pharyngeal muscles and the deep neck fascia. It can cause symptoms such as severe sore throat, difficulty swallowing, neck pain, and swelling in the neck. However, the presented scenario describes findings consistent with a peritonsillar abscess (quinsy) rather than a parapharyngeal abscess.",
+    "source_pages": [
+      887
+    ],
+    "id": "ent-pyq-887-6",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 887,
+    "difficulty": null
+  },
+  {
+    "question": "A patient presented with a 2 day history of fever and difficulty in swallowing. On examination there was swelling seen in the oropharynx pushing tonsil to midline and swelling over the upper part of neck . What is the most likely diagnosis:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quinsy"
+      },
+      {
+        "id": "b",
+        "text": "Parapharyngeal abscess"
+      },
+      {
+        "id": "c",
+        "text": "Retropharyngeal abscess"
+      },
+      {
+        "id": "d",
+        "text": "Tonsillitis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Parapharyngeal abscess",
+    "explanation": "Based on the clinical presentation described, the most likely diagnosis is 2. Parapharyngeal abscess. Here's an explanation of the options: Quinsy (Peritonsillar Abscess): Quinsy is an abscess that forms in the peritonsillar space, which is located around the tonsils. It can cause severe throat pain, difficulty swallowing, and the tonsil on one side may be pushed toward the midline due to the accumulation of pus. While it shares some similarities with parapharyngeal abscess, the key difference is that quinsy specifically involves the peritonsillar space. Parapharyngeal Abscess: A parapharyngeal abscess is an infection and collection of pus located in the parapharyngeal space, which is situated behind the pharynx (throat) and extends into the upper part of the neck. It often presents with fever, difficulty swallowing, and swelling over the upper part of the neck, as described in the scenario. Retropharyngeal Abscess: A retropharyngeal abscess is an infection and collection of pus in the retropharyngeal space, which is located behind the throat and in front of the cervical spine. It can also cause difficulty swallowing and neck swelling. However, it typically presents in a different anatomical location compared to the parapharyngeal abscess. Tonsillitis: Tonsillitis is an infection or inflammation of the tonsils, which can cause sore throat, fever, and difficulty swallowing. While tonsillitis may involve swelling of the tonsils, it doesn't typically cause the specific neck swelling described in the scenario.",
+    "source_pages": [
+      888
+    ],
+    "id": "ent-pyq-888-7",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 888,
+    "difficulty": null
+  },
+  {
+    "question": "Deep lobe of parotid gland swelling presents at",
+    "options": [
+      {
+        "id": "a",
+        "text": "Below the ear lobe"
+      },
+      {
+        "id": "b",
+        "text": "Cheek"
+      },
+      {
+        "id": "c",
+        "text": "Temporal lobe"
+      },
+      {
+        "id": "d",
+        "text": "Parapharyngeal Space"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Parapharyngeal Space",
+    "explanation": "Correct Option D Parapharyngeal Space: This option is correct. The deep lobe of the parotid gland can extend into the parapharyngeal space, leading to swelling in that region. Incorrect Options: Option A - Below the ear lobe: This option is incorrect. Swelling below the ear lobe is not specific to the deep lobe of the parotid gland. Option B - Cheek: This option is incorrect. While parotid gland swelling can cause cheek enlargement, it is not specific to the deep lobe. Option C - Temporal lobe: This option is incorrect. The temporal lobe is a part of the brain and is not related to parotid gland swelling.",
+    "source_pages": [
+      889
+    ],
+    "id": "ent-pyq-889-8",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 889,
+    "difficulty": null
+  },
+  {
+    "question": "Parotid gland is supplied by which nerve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Facial Nerve"
+      },
+      {
+        "id": "b",
+        "text": "Glossopharyngeal"
+      },
+      {
+        "id": "c",
+        "text": "Vagus Nerve"
+      },
+      {
+        "id": "d",
+        "text": "Hypoglossal Nerve"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Glossopharyngeal",
+    "explanation": "Correct option - B Glossopharyngeal: Glossopharyngeal: The glossopharyngeal nerve supply the parotid gland. Incorrect options: Option A - Facial Nerve: The facial nerve does not supply the parotid gland. Option C - Vagus Nerve: The vagus nerve does not supply the parotid gland. Option D - Hypoglossal Nerve: The hypoglossal nerve is primarily responsible for innervating the muscles of the tongue and does not supply the parotid gland.",
+    "source_pages": [
+      890
+    ],
+    "id": "ent-pyq-890-9",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 890,
+    "difficulty": null
+  },
+  {
+    "question": "What is the most frequent presentation of nasopharyngeal carcinoma?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Epistaxis"
+      },
+      {
+        "id": "b",
+        "text": "Headache"
+      },
+      {
+        "id": "c",
+        "text": "Nasal obs"
+      },
+      {
+        "id": "d",
+        "text": "Cervical lymphadenopathy"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Cervical lymphadenopathy",
+    "explanation": "Correct Option D: Cervical lymphadenopathy, which refers to enlarged lymph nodes in the neck, is the most common manifestation of nasopharyngeal carcinoma. The cancerous cells in the nasopharynx can spread to the nearby lymph nodes , leading to their enlargement. Incorrect Options Option A : Epistaxis (nosebleeds) can occur in nasopharyngeal carcinoma, but it is not the most common manifestation. Option B : Headache can occur in nasopharyngeal carcinoma, but it is not the most common manifestation. Option C : Nasal obstruction is a common symptom of nasopharyngeal carcinoma, but it is not the most common manifestation.",
+    "source_pages": [
+      892
+    ],
+    "id": "ent-pyq-892-11",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 892,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following statements is not true about Frey's Syndrome?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gustatory sweating"
+      },
+      {
+        "id": "b",
+        "text": "Aberrant misdirection of parasympathetic fibers of auriculotemporal nerve"
+      },
+      {
+        "id": "c",
+        "text": "Botulinum toxin is one of the treatment suggested"
+      },
+      {
+        "id": "d",
+        "text": "Less chances with enucleation than paratidectomy"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Less chances with enucleation than paratidectomy",
+    "explanation": "Correct Option: Option D. Less chances with enucleation than parotidectomy: This statement is incorrect. Enucleation, a surgical procedure to remove a tumor or lesion without removing surrounding tissue, does not prevent the aberrant regeneration of parasympathetic fibers. As a result, Frey's syndrome can still occur after enucleation, although it might be less severe compared to cases where extensive parotidectomy (removal of the parotid gland) is performed. Frey's syndrome involves gustatory sweating due to the misdirection of parasympathetic fibers of the auriculotemporal nerve. Botulinum toxin injections are a suggested treatment, and the condition can still occur after enucleation, although it is generally less severe than after parotidectomy. Incorrect Options: Option A. Gustatory sweating: Frey's syndrome, also known as gustatory sweating, is characterized by sweating and flushing of the skin on the cheek during eating. It occurs due to aberrant regeneration of damaged postganglionic parasympathetic secretomotor fibers, which were originally destined for the parotid gland but now stimulate sweat glands and blood vessels in the skin. Option B. Aberrant misdirection of parasympathetic fibers of the auriculotemporal nerve: This statement is accurate. Frey's syndrome results from the aberrant misdirection of parasympathetic fibers of the auriculotemporal nerve to the sweat glands and blood vessels of the skin, leading to the characteristic symptoms of sweating and flushing during eating. Option C. Botulinum toxin is one of the treatment suggested: Botulinum toxin injections are a common treatment for Frey's syndrome. By injecting botulinum toxin into the affected area, the overactive sweat glands can be temporarily paralyzed, reducing symptoms of sweating and flushing. This statement is true.",
+    "source_pages": [
+      893
+    ],
+    "id": "ent-pyq-893-12",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 893,
+    "difficulty": null
+  },
+  {
+    "question": "What is true about Torus tubarius, which is formed by the cartilaginous part of the eustachian tube?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Associated with pharyngeal bursitis"
+      },
+      {
+        "id": "b",
+        "text": "Most common site of carcinoma nasopharynx"
+      },
+      {
+        "id": "c",
+        "text": "mucosal elevation in the lateral wall of the nasopharynx"
+      },
+      {
+        "id": "d",
+        "text": "Gives rise to Rathke's pouch"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "mucosal elevation in the lateral wall of the nasopharynx",
+    "explanation": "Correct Option C: mucosal elevation in the lateral wall of the nasopharynx Torus Tubarius is a mucosal elevation in the lateral aspect of the nasopharynx. Above and behind the tubal elevation is a recess - fossa of Rosenmuller (the commonest site for the origin of carcinoma). Ridge extends from the lower end of the torus tubarius to the lateral pharyngeal wall – the salpingopharyngeal fold. Option A: Associated with pharyngeal bursitis The pharyngeal bursa is located in the adenoid mass's midline of the posterior wall of the nasopharynx. Pharyngeal bursitis is an infection of the pharyngeal bursa, which is a median recess representing attachment of notochord to endoderm of the primitive pharynx. Torus tubarius has no association with pharyngeal bursitis. Option B: Most common site of carcinoma nasopharynx The commonest site of origin Of carcinoma nasopharynx is the fossa of Rosenmuller, not the torus tubarius. Option D: Gives rise to Rathke's pouch Rathke's pouch is a diverticulum of nasopharyngeal mucosa that forms the anterior lobe of the pituitary. Its track may persist in the cricopharyngeal canal and give rise to craniopharyngioma. It has no association with Torus tubarius",
+    "source_pages": [
+      896
+    ],
+    "id": "ent-pyq-896-14",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 896,
+    "difficulty": null
+  },
+  {
+    "question": "What is the probable diagnosis of a patient who has a two-day history of fever, with a neck swelling and displacement of one tonsil towards the midline upon examination?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Quinsy"
+      },
+      {
+        "id": "b",
+        "text": "Parapharyngeal abscess"
+      },
+      {
+        "id": "c",
+        "text": "Retropharyngeal abscess"
+      },
+      {
+        "id": "d",
+        "text": "Tonsillitis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Parapharyngeal abscess",
+    "explanation": "Correct option B Parapharyngeal abscess: This is the correct option. A parapharyngeal abscess is an infection that occurs in the space behind the tonsil and next to the pharynx. It can cause swelling in the neck and displacement of the tonsil towards the midline, which matches the patient's presentation. Incorrect options: Option A . Quinsy: Quinsy, also known as peritonsillar abscess, is a complication of tonsillitis. It involves the collection of pus between the tonsillar capsule and the surrounding tissues. While it can cause swelling in the neck, it typically presents with severe throat pain, difficulty swallowing, and a \"hot potato\" voice. The patient in the scenario does not exhibit these typical symptoms, making quinsy less likely. Option C . Retropharyngeal abscess: A retropharyngeal abscess is an infection that occurs in the space behind the pharynx and in front of the cervical vertebrae. It typically presents with neck pain, difficulty swallowing, and a stiff neck. The patient in the scenario does not exhibit these typical symptoms, making retropharyngeal abscess less likely. Option D . Tonsillitis: Tonsillitis is inflammation of the tonsils and can present with symptoms such as sore throat, difficulty swallowing, and fever. While the patient in the scenario has a fever, the presence of a swelling in the neck and the displacement of the tonsil towards the midline suggests a more localized infection, making tonsillitis less likely.",
+    "source_pages": [
+      897
+    ],
+    "id": "ent-pyq-897-15",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 897,
+    "difficulty": null
+  },
+  {
+    "question": "From the first pharyngeal arch, which muscle originates among the options provided?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stapedius muscle"
+      },
+      {
+        "id": "b",
+        "text": "Anterior belly of digastric muscle"
+      },
+      {
+        "id": "c",
+        "text": "Posterior belly of digastric muscle"
+      },
+      {
+        "id": "d",
+        "text": "Stylopharyngeus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Anterior belly of digastric muscle",
+    "explanation": "Correct Option B- Anterior belly of digastric muscle: Anterior belly of digastric muscle: This option is correct. The anterior belly of the digastric muscle originates from the first pharyngeal arch. It plays a role in opening the mouth and depressing the mandible. Incorrect Options: Option A- Stapedius muscle: The stapedius muscle is not derived from the first pharyngeal arch. It arises from the second pharyngeal arch and is involved in the movement and stabilization of the stapes bone within the middle ear. Option C- Posterior belly of digastric muscle: The posterior belly of the digastric muscle does not originate from the first pharyngeal arch. It arises from the second pharyngeal arch and assists in the movement of the hyoid bone. Option D- Stylopharyngeus: The stylopharyngeus muscle is not derived from the first pharyngeal arch. It originates from the third pharyngeal arch and helps elevate the pharynx during swallowing and speech. In summary, the muscle that originates from the first pharyngeal arch is the anterior belly of the digastric muscle.",
+    "source_pages": [
+      898
+    ],
+    "id": "ent-pyq-898-16",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 898,
+    "difficulty": null
+  },
+  {
+    "question": "Which muscle is responsible for the spasm causing trismus in parapharyngeal abscess?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medial pterygoid"
+      },
+      {
+        "id": "b",
+        "text": "Lateral pterygoid"
+      },
+      {
+        "id": "c",
+        "text": "Masseter"
+      },
+      {
+        "id": "d",
+        "text": "Temporalis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Medial pterygoid",
+    "explanation": "Correct option A Medial pterygoid: The spasm of the Medial pterygoid muscle can cause trismus in parapharyngeal abscess. This muscle is involved in closing the jaw. Incorrect options : Option B . Lateral pterygoid: The Lateral pterygoid muscle is responsible for protrusion and side-to-side movements of the jaw, but it is not directly associated with trismus in parapharyngeal abscess. Option C . Masseter: The Masseter muscle is one of the main muscles involved in closing the jaw. However, in parapharyngeal abscess, the spasm of the Medial pterygoid muscle is primarily responsible for trismus. Option D . Temporalis: The Temporalis muscle is another muscle involved in closing the jaw. However, it is not specifically associated with trismus in parapharyngeal abscess. In summary, the correct muscle responsible for trismus in parapharyngeal abscess is the Medial pterygoid muscle (option A). It is important to note that proper diagnosis and treatment by a healthcare professional are essential for managing this condition.",
+    "source_pages": [
+      899
+    ],
+    "id": "ent-pyq-899-17",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 899,
+    "difficulty": null
+  },
+  {
+    "question": "Which one of the subsequent options does not represent a premalignant lesion or condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chronic hypertrophic candidiasis"
+      },
+      {
+        "id": "b",
+        "text": "Oral submucosal fibrosis"
+      },
+      {
+        "id": "c",
+        "text": "Lichen planus"
+      },
+      {
+        "id": "d",
+        "text": "Leukoplakia"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Chronic hypertrophic candidiasis",
+    "explanation": "Correct option A Chronic hypertrophic candidiasis: Chronic hypertrophic candidiasis is a fungal infection caused by Candida species. It is not considered a premalignant lesion or condition. Incorrect options: Option B . Oral submucosal fibrosis: Oral submucosal fibrosis is a chronic, progressive condition characterized by the formation of fibrous bands in the oral cavity. It is associated with the habitual use of betel quid, tobacco, and certain spices. It is considered a premalignant condition because it carries an increased risk of developing oral squamous cell carcinoma. Option C . Lichen planus: Lichen planus is an autoimmune condition that affects the skin and mucous membranes, including the oral mucosa. While lichen planus itself is not considered premalignant, it has been associated with an increased risk of oral squamous cell carcinoma in some cases. Option D . Leukoplakia: Leukoplakia refers to white or gray patches that develop on the mucous membranes, including the oral mucosa. It is considered a premalignant lesion because it has the potential to transform into oral cancer.",
+    "source_pages": [
+      900
+    ],
+    "id": "ent-pyq-900-18",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 900,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following muscles is not innervated by the hypoglossal nerve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Palatoglossus"
+      },
+      {
+        "id": "b",
+        "text": "Styloglossus"
+      },
+      {
+        "id": "c",
+        "text": "Genioglossus"
+      },
+      {
+        "id": "d",
+        "text": "Hyoglossus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Palatoglossus",
+    "explanation": "Correct option A Palatoglossus: This is the correct option. The hypoglossal nerve (cranial nerve XII) does not supply the palatoglossus muscle. The palatoglossus muscle is innervated by the vagus nerve (cranial nerve X). Therefore, option A is correct. Incorrect options: Option B . Styloglossus: The hypoglossal nerve supplies the styloglossus muscle. The styloglossus muscle is responsible for retracting and elevating the tongue. Therefore, option B is incorrect. Option C . Genioglossus: The hypoglossal nerve supplies the genioglossus muscle. The genioglossus muscle is the main muscle responsible for protruding and retracting the tongue. It plays a crucial role in swallowing and speech. Therefore, option C is incorrect. Option D . Hyoglossus: The hypoglossal nerve supplies the hyoglossus muscle. The hyoglossus muscle helps depress and retract the tongue. Therefore, option D is incorrect.",
+    "source_pages": [
+      901
+    ],
+    "id": "ent-pyq-901-19",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 901,
+    "difficulty": null
+  },
+  {
+    "question": "Which muscle among the options provided functions as an accessory muscle in the process of mastication?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Buccinator"
+      },
+      {
+        "id": "b",
+        "text": "Masseter"
+      },
+      {
+        "id": "c",
+        "text": "Medial pterygoid"
+      },
+      {
+        "id": "d",
+        "text": "Lateral pterygoid"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Buccinator",
+    "explanation": "Correct option A This is the correct option. The buccinator muscle is an accessory masticatory muscle. It is a flat, thin muscle located in the cheek region. The buccinator muscle plays a role in actions such as compressing the cheeks against the teeth, assisting in chewing and swallowing, and maintaining oral competence. Therefore, option A is correct. Incorrect options: Option B . Masseter: The masseter muscle is not an accessory masticatory muscle but one of the primary muscles involved in mastication (chewing). It is a powerful muscle located at the side of the face, covering the jawbone. The masseter muscle is responsible for the elevation and protrusion of the mandible during chewing. Therefore, option B is incorrect. Option C . Medial pterygoid: The medial pterygoid muscle is not an accessory masticatory muscle but another primary muscle involved in mastication. It is located on the inner side of the mandible and functions in elevating and protruding the mandible during chewing. Therefore, option C is incorrect. Option D . Lateral pterygoid: The lateral pterygoid muscle is not an accessory masticatory muscle but one of the primary muscles involved in mastication. It is located in the region of the temporomandibular joint (TMJ) and is responsible for the forward movement (protrusion) and lateral movement (side-to-side) of the mandible during chewing. Therefore, option D is incorrect.",
+    "source_pages": [
+      902
+    ],
+    "id": "ent-pyq-902-20",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 902,
+    "difficulty": null
+  },
+  {
+    "question": "A patient comes with an ulcer on the tongue with a duration of 3 months. On examination, there is a 3.5cm x 2.5 cm lesion with induration of 8mm. There was no lymphadenopathy. What is the stage of this lesion according to 8the AJCC guidelines ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stage I"
+      },
+      {
+        "id": "b",
+        "text": "Stage II"
+      },
+      {
+        "id": "c",
+        "text": "Stage III"
+      },
+      {
+        "id": "d",
+        "text": "Stage IV"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Stage II",
+    "explanation": "Correct Option: B The staging of oral cavity cancers, including tongue cancer, is typically based on the guidelines provided by the American Joint Committee on Cancer (AJCC). The AJCC staging system takes into account various factors, including the size of the primary tumor (T), the presence of regional lymph node involvement (N), and the presence of distant metastasis (M). In this scenario, the patient presents with an ulcer on the tongue that has been present for 3 months. The examination reveals a lesion measuring 3.5 cm x 2.5 cm with an induration (hardening) of 8 mm. However, there is no lymphadenopathy (enlarged lymph nodes). Based on this information, we can determine the stage of the lesion. According to the AJCC guidelines for oral cavity cancer, the T category is based on the size and extent of the primary tumor. In this case, the size of the lesion is 3.5 cm x 2.5 cm, which corresponds to a T3 tumor (greater than 4 cm in greatest dimension). The induration of 8 mm indicates invasion beyond the submucosa. The N category, which assesses regional lymph node involvement, is determined by the absence or presence of lymphadenopathy. Since there is no lymphadenopathy reported in the scenario, the N category is N0 (no regional lymph node involvement). Based on the T and N categories, the staging can be determined. According to the AJCC guidelines, the combination of a T3 tumor (size >4 cm with invasion beyond submucosa) and N0 (no regional lymph node involvement) corresponds to Stage II. Incorrect Options : Option A : Stage I. Stage I is typically characterized by smaller tumors, usually less than 2 cm in greatest dimension, without evidence of invasion beyond the submucosa. In this scenario, the size of the lesion is larger than 2 cm, and there is evidence of invasion beyond the submucosa, making it inappropriate to classify it as Stage I. Option C : Stage III. Stage III usually indicates larger tumors with extensive local invasion or regional lymph node involvement. In this scenario, there is no evidence of regional lymph node involvement, making Stage III an incorrect classification. Option D : Stage IV. Stage IV typically indicates advanced disease with extensive local invasion, regional lymph node involvement, and/or distant metastasis. Since there is no lymphadenopathy reported and no mention of distant metastasis in the scenario, Stage IV is not the appropriate classification.",
+    "source_pages": [
+      903
+    ],
+    "id": "ent-pyq-903-21",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 903,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following features will not be manifested in an infection of the post-styloid compartment of the parapharyngeal space ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trismus"
+      },
+      {
+        "id": "b",
+        "text": "Vocal cord palsy"
+      },
+      {
+        "id": "c",
+        "text": "Parotid swelling"
+      },
+      {
+        "id": "d",
+        "text": "Horner’s syndrome"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Trismus",
+    "explanation": "Correct Option: 1 2. Vocal cord palsy: Infection in the parapharyngeal space can potentially cause compression or involvement of the cranial nerves, including the recurrent laryngeal nerve. Damage to this nerve can result in vocal cord palsy, affecting the movement of the vocal cords. 3.Parotid swelling: Parotid swelling is typically not a direct manifestation of an infection in the post-styloid compartment of the parapharyngeal space. The parotid gland is located outside this space. Parotid swelling could occur in other conditions, such as parotitis (inflammation of the parotid gland), but it is not a direct consequence of parapharyngeal space infection. 4. Horner's syndrome: Horner's syndrome results from a disruption of sympathetic nerve pathways, typically involving damage to the sympathetic nerves in the neck. Infection in the post-styloid compartment of the parapharyngeal space may not directly affect the sympathetic nerves responsible for Horner's syndrome. However, it can cause other neurological symptoms related to cranial nerves and structures in that area.",
+    "source_pages": [
+      906
+    ],
+    "id": "ent-pyq-906-23",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 906,
+    "difficulty": null
+  },
+  {
+    "question": "In a 10-year-old child with symptoms of throat pain, fever, and ear pain, the diagnosis is recurrent tonsillitis. Which specific nerve is associated with the ear pain in this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tympanic branch of the glossopharyngeal nerve"
+      },
+      {
+        "id": "b",
+        "text": "Greater auricular nerve"
+      },
+      {
+        "id": "c",
+        "text": "Auriculotemporal nerve"
+      },
+      {
+        "id": "d",
+        "text": "Auricular branch of the vagus nerve"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Tympanic branch of the glossopharyngeal nerve",
+    "explanation": "Correct Option: A) Tympanic branch of the glossopharyngeal nerve T he glossopharyngeal nerve is provides sensory and motor innervation to the tongue, pharynx, and middle ear. The tympanic branch of the glossopharyngeal nerve, also known as Jacobson's nerve, provides sensory innervation to the middle ear cavity and the eustachian tube. In cases of middle ear infections or inflammation, such as those associated with tonsillitis, stimulation of this nerve can cause pain in the ear. Incorrect Options: Greater auricular nerve (Option B) : The greater auricular nerve is a sensory nerve that arises from the cervical plexus and provides innervation to the skin on the side of the head and neck, including the area around the ear. It is not typically involved in ear pain associated with tonsillitis. Auriculotemporal nerve (Option C): The auriculotemporal nerve is a branch of the trigeminal nerve and provides sensory innervation to the skin of the temporal region, including the area in front of the ear. It is not typically involved in ear pain associated with tonsillitis. Auricular branch of the vagus nerve (Option D): The auricular branch of the vagus nerve is a sensory nerve that arises from the vagus nerve and provides innervation to the skin of the ear canal and outer ear. However, it is not typically involved in ear pain associated with tonsillitis.",
+    "source_pages": [
+      907
+    ],
+    "id": "ent-pyq-907-24",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 907,
+    "difficulty": null
+  },
+  {
+    "question": "Impaired gag reflex is caused by a lesion in which of the following cranial nerves?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CN V and VI"
+      },
+      {
+        "id": "b",
+        "text": "CN X and XI"
+      },
+      {
+        "id": "c",
+        "text": "CN IX and X"
+      },
+      {
+        "id": "d",
+        "text": "CN VII and VIII"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "CN IX and X",
+    "explanation": "Correct Option C - CN IX and X: The sensory supply of the oropharynx is via the glossopharyngeal nerve (CN IX), and the motor supply is via the vagus nerve (CN X), so any lesion in these nerves will lead to an impaired gag reflex. Incorrect Options: Options A, B, and D are incorrect, as explained above.",
+    "source_pages": [
+      910
+    ],
+    "id": "ent-pyq-910-26",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 910,
+    "difficulty": null
+  },
+  {
+    "question": "A 13-year-old boy presents with right-sided nasal obstruction and recurrent epistaxis for the past 6 months. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "JNA"
+      },
+      {
+        "id": "b",
+        "text": "Allergic rhinitis"
+      },
+      {
+        "id": "c",
+        "text": "Coagulation disorder"
+      },
+      {
+        "id": "d",
+        "text": "Antrochoanal polyp"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "JNA",
+    "explanation": "Correct Option A - JNA: Juvenile nasopharyngeal angiofibroma is a rare, benign, vascular tumor of nasopharynx exclusively seen in the juvenile age group and in males. Most common site of origin is sphenopalatine foramen. Clinical features include: Recurrent unprovoked profuse epistaxis Anemia Nasal obstruction- Hyponasal speech and frog face deformity Eustachian tube obstruction Incorrect Options: Option B - Allergic rhinitis: Allergic rhinitis presents with paroxysmal sneezing, nasal obstruction, iching in the nose, watery nasal discharge, asthma, dryness of the skin. Option C - Coagulation disorder: Coagulation disorders does not present with unilateral nasal obstruction. Option D - Antrochoanal polyp: Antrochoanal polyp does not present with profuse recurrent epistaxis.",
+    "source_pages": [
+      915
+    ],
+    "id": "ent-pyq-915-29",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 915,
+    "difficulty": null
+  },
+  {
+    "question": "Which structure is typically involved in causing lower lip paralysis following a parotidectomy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Facial-cervical branches of FN"
+      },
+      {
+        "id": "b",
+        "text": "Facial-main trunk of FN"
+      },
+      {
+        "id": "c",
+        "text": "Facial-temporal part of FN"
+      },
+      {
+        "id": "d",
+        "text": "Parotid duct"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Facial-main trunk of FN",
+    "explanation": "Correct Option: B) Facial-main trunk of FN The lower lip is supplied by the marginal mandibular nerve. Injury to the main trunk of the facial nerve will cause paralysis of lower lip. Incorrect Options: (Option A) Facial-cervical branch: Cervical branch injury can be distinguished from marginal mandibular nerve injury by the fact that the patient will be able to evert the lower lip because of a functioning mentalis muscle. (Option C) Facial-temporal part: Injury to the temporal part of the facial nerve leads to paralysis of the upper part of the face. (Option D) Parotid duct: Injury to the parotid duct is not related to lower lip paralysis.",
+    "source_pages": [
+      916
+    ],
+    "id": "ent-pyq-916-30",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 916,
+    "difficulty": null
+  },
+  {
+    "question": "What is the preferred management for a pediatric patient with symptomatic adenoid hypertrophy causing chronic nasal obstruction and sleep apnea?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adenoidectomy"
+      },
+      {
+        "id": "b",
+        "text": "Adenoidectomy with grommet insertion"
+      },
+      {
+        "id": "c",
+        "text": "Antibiotic therapy"
+      },
+      {
+        "id": "d",
+        "text": "Watchful waiting"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Adenoidectomy",
+    "explanation": "The preferred management for a pediatric patient with symptomatic adenoid hypertrophy causing nasal obstruction and sleep apnea is adenoidectomy. Management of Adenoid Hypertrophy: Medical Management: (For Mild Cases initially) Breathing exercises Decongestant nasal drops Antihistamines for any nasal allergies Topical Nasal Steroids may reduce adenoid size and improve related symptoms. Surgical Intervention: (Adenoidectomy) Traditional Methods: Blind curettage adenoidectomy remains common, but it has disadvantages, including unpredictable bleeding and poor access to the choanal adenoid. Hence, Endoscopic management is currently preferred. Direct Vision Techniques: Suction Diathermy Endoscopic Coblation/Microdebridement involves using endoscopy to visualise and allows for precise removal of obstructive adenoid tissue, addressing the underlying issue directly. KTP Laser: Associated with a higher risk of nasopharyngeal stenosis, while the gold laser has not shown this risk. Incorrect Options: Adenoidectomy with grommet insertion (Option B): would be the answer if the patient had serous otitis media with failed medical therapy (steroid nasal spray). Antibiotic therapy (Option C): is usually preferred in an acute tonsillitis case. Watchful waiting (Option D): Since the patient is symptomatic watchful waiting is not appropriate.",
+    "source_pages": [
+      917
+    ],
+    "id": "ent-pyq-917-31",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 917,
+    "difficulty": null
+  },
+  {
+    "question": "A child with a mild cold who also has adenoid facies has been identified as having chronic adenoid hypertrophy. Which is the best surgical management for this condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Coblator"
+      },
+      {
+        "id": "b",
+        "text": "Microdebrider"
+      },
+      {
+        "id": "c",
+        "text": "Curettage"
+      },
+      {
+        "id": "d",
+        "text": "Breathing exercise and symptomatic treatment"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Coblator",
+    "explanation": "Correct Option A - Coblator: For a child with chronic adenoid hypertrophy and adenoid facies, the best surgical management option among the given choices is Option A: Coblator. This technique offers precise tissue removal with minimal damage, reduced postoperative pain, and faster recovery Incorrect Options: Option B - Microdebrider: A microdebrider is a surgical instrument that uses suction and a rotating blade to remove tissue. It is another option for performing adenoidectomy. While it offers precise removal of tissue, it may generate more postoperative bleeding compared to Coblation. Microdebrider-assisted adenoidectomy can also be effective in treating chronic adenoid hypertrophy. Option C - Curettage: Curettage involves scraping or scooping out tissue using a curette, a surgical instrument with a spoon-shaped end. While this technique was used in the past, it has largely been replaced by more advanced methods like Coblation and microdebrider due to their advantages in terms of reduced bleeding, decreased postoperative pain, and improved recovery. Option D - Breathing exercise and symptomatic treatment: This option involves non-surgical management of chronic adenoid hypertrophy. Breathing exercises and symptomatic treatments may help manage the symptoms associated with adenoid hypertrophy, but they do not address the underlying issue of enlarged adenoid tissue. In cases where the adenoids are significantly enlarged and causing persistent symptoms, surgical intervention is often recommended to provide more effective and long-lasting relief.",
+    "source_pages": [
+      921
+    ],
+    "id": "ent-pyq-921-34",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 921,
+    "difficulty": null
+  },
+  {
+    "question": "A 2-year-old was brought to the emergency department with difficulty swallowing for the last few hours. The X-ray is given below. Which is the next best step to manage this patient? [",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bronchoscopy"
+      },
+      {
+        "id": "b",
+        "text": "Esophagoscopy"
+      },
+      {
+        "id": "c",
+        "text": "Tracheostomy"
+      },
+      {
+        "id": "d",
+        "text": "Heimlich's manoeuvre"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Esophagoscopy",
+    "explanation": "The X-ray shows a radiopaque foreign body in the esophagus, which is a common foreign body ingestion in children. Esophagoscopy is the preferred method for both diagnosing and safely removing the foreign body. The esophagus is the likely location when the object’s flat surface is seen on the anteroposterior (AP) X-ray because coins align flatly in the esophagus, unlike in the trachea, where the edge appears in the AP view. {{caption_text}} {{caption_text}} Foreign body in esophagus: Category Indications Management Emergency Esophageal obstruction (inability to handle oral secretions) Disk batteries Sharp-pointed objects Immediate endoscopic removal Urgent Blunt objects Incomplete obstruction Multiple magnets (or single magnet plus another ferromagnetic object within endoscopic reach) Coins Endoscopic removal within 12 to 24 hours Non Urgent Objects in stomach >2.5cm diameter Disc battery in the stomach for up to 48 hrs if asymptomatic Blunt objects that fail to pass the stomach in 3-4 weeks Observation Bronchoscopy (Option A): is not appropriate as the foreign body is in the esophagus and not the airway. Tracheostomy (Option C): is not necessary as the airway is not obstructed. Heimlich's maneuver (Option D): may be appropriate for foreign bodies in the trachea and choking due to food or other material.",
+    "source_pages": [
+      925,
+      926,
+      927
+    ],
+    "id": "ent-pyq-925-37",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 925,
+    "difficulty": null
+  },
+  {
+    "question": "What would be the next step in managing the symptoms of a 7-year-old child who underwent a tonsillectomy and now presents with snoring, palpitations, mouth breathing, a slight hearing loss, a high arched palate, and a decline in school performance, causing concern to the mother?",
+    "options": [
+      {
+        "id": "a",
+        "text": "a.Adenoidectomy"
+      },
+      {
+        "id": "b",
+        "text": "b.Myringoplasty"
+      },
+      {
+        "id": "c",
+        "text": "c.Adenoidectomy with grommet insertion"
+      },
+      {
+        "id": "d",
+        "text": "d.Conservative management"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "c.Adenoidectomy with grommet insertion",
+    "explanation": "The next course of treatment for this youngster would be an adenoidectomy with grommet insertion based on the symptoms and examination results. Snoring, mouth breathing, and a minor loss of hearing in the children are indications that the upper airway may be blocked, possibly as a result of swollen adenoids. The child's breathing would be made better by an adenoidectomy by removing the adenoids. Grommets would facilitate greater middle ear fluid outflow, enhancing the child's hearing. Adenoidectomy and grommet insertion may help the child's symptoms, which may also be caused by the child's high-arched palate. Incorrect choices: Option a: Adenoidectomy: In some instances where swollen adenoids are the cause of upper airway obstruction, adenoidectomy alone may be adequate. However, the child in this instance also has a high arched palate and a slight hearing loss, which indicates that there may be additional factors causing his symptoms. Option b: Myringoplasty: A surgical treatment called myringoplasty can be used to seal an eardrum hole. However, in this instance, the child's primary symptoms are obstruction of the upper airway. Myringoplasty is not a suitable course of treatment for this reason. Option d: Conservative management: For some cases of upper airway blockage brought on by enlarged adenoids, conservative care, such as observation and symptomatic treatment, may be suitable. The child's symptoms are, however, impacting his academic performance in this instance, and consequences could arise if the obstruction is not removed. The child's symptoms may not be sufficiently addressed and his quality of life may not be improved by conservative management, for this reason.",
+    "source_pages": [
+      928
+    ],
+    "id": "ent-pyq-928-38",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 928,
+    "difficulty": null
+  },
+  {
+    "question": "A young male who is a professional trumpet blower presented with a swelling on the left side of the neck. On examination, there is a gurgling sound compressing the swelling. X-ray of the neck is seen below. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pharyngeal pouch"
+      },
+      {
+        "id": "b",
+        "text": "Laryngocele"
+      },
+      {
+        "id": "c",
+        "text": "Trachea-oesophageal fistula"
+      },
+      {
+        "id": "d",
+        "text": "Tonsillar cyst"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Laryngocele",
+    "explanation": "The clinical presentation of a professional trumpet blower with a swelling on the side of the neck, associated with a gurgling sound upon compression, strongly suggests a laryngocele . A laryngocele is an abnormal air-filled dilation of the laryngeal saccule that can communicate with the laryngeal lumen. It is often seen in individuals who engage in activities requiring frequent or high-pressure breathing, such as wind instrument players or glassblowers. Key clinical features of a laryngocele: Swelling in the neck that may increase in size with activities like blowing. Gurgling sound or fluctuation on palpation if it contains mucus or air. Can present as an internal, external, or mixed type (external is visible as a neck swelling). Incorrect Options: Pharyngeal pouch (Option A) : Typically presents with dysphagia, regurgitation of undigested food, and a swelling that may gurgle but is located posterior to the pharynx. It is not associated with trumpet blowing or activities requiring forced expiration. Trachea-oesophageal fistula (Option C) : This is a congenital or acquired condition presenting with recurrent aspiration, coughing, and feeding difficulties. It does not cause a compressible neck swelling or gurgling sound. Tonsillar cyst (Option D) : This would present as a localized swelling near the tonsillar region without the gurgling sound or association with forced expiratory activities.",
+    "source_pages": [
+      929
+    ],
+    "id": "ent-pyq-929-39",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Pharynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 929,
+    "difficulty": null
+  },
+  {
+    "question": "Except in which of the following is laryngeal crepitus not present?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Post-cricoid malignancy"
+      },
+      {
+        "id": "b",
+        "text": "Hypopharyngeal abscess"
+      },
+      {
+        "id": "c",
+        "text": "Parapharyngeal abscess"
+      },
+      {
+        "id": "d",
+        "text": "Prevertebral abscess"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Prevertebral abscess",
+    "explanation": "Laryngeal crepitus refers to the movement of the larynx over the cervical spine during swallowing. It is absent when the larynx is fixed due to an underlying pathology. In a prevertebral abscess , infection spreads in the prevertebral space , restricting the mobility of the larynx, thus abolishing crepitus. {{caption_text}} Laryngeal Crepitus and Its Absence Condition Laryngeal Crepitus Presence Reason Post-cricoid malignancy Present (unless advanced) Tumors in this area usually do not fix the larynx early Hypopharyngeal abscess Present or reduced May affect laryngeal movement but not always abolish crepitus Parapharyngeal abscess Present or reduced Can restrict lateral movement but does not fix larynx completely Prevertebral abscess Absent Fixes the larynx to the spine, preventing movement Incorrect Options: Post-cricoid malignancy (Option A): is incorrect because early-stage malignancies do not fix the larynx. Crepitus is lost only in advanced cases where the tumor invades deeper tissues. Hypopharyngeal abscess (Option B): is incorrect because while it can partially restrict laryngeal movement, crepitus is not always completely absent unless the abscess is large. Parapharyngeal abscess (Option C): is incorrect because this abscess is lateral to the larynx and does not always cause fixation. However, extensive cases may restrict movement.",
+    "source_pages": [
+      1043
+    ],
+    "id": "ent-pyq-1043-1",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Larynx",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 1043,
+    "difficulty": null
+  },
+  {
+    "question": "Which structures are left intact during radical neck dissection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tall of parotid"
+      },
+      {
+        "id": "b",
+        "text": "Sublingual gland"
+      },
+      {
+        "id": "c",
+        "text": "Submandibular gland"
+      },
+      {
+        "id": "d",
+        "text": "Level 2b lymph nodes"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Sublingual gland",
+    "explanation": "Correct Ans: B Sublingual gland: The sublingual gland is not removed in a radical neck dissection. Radical neck dissection is a surgical procedure performed to remove lymph nodes and other structures in the neck to treat head and neck cancers. The sublingual gland is located beneath the tongue and is not typically involved in lymph node metastasis or directly affected by head and neck cancers. Therefore, it is preserved during the surgical procedure. Option A. Tail of parotid: The tail of the parotid gland, which is the largest salivary gland located in the cheek, can be removed in certain cases of radical neck dissection if it is involved by tumour or affected by lymph node metastasis. Option C. Submandibular gland: The submandibular gland, another salivary gland located beneath the lower jaw, may be removed in specific cases of radical neck dissection if it is involved by tumour or affected by lymph node metastasis. Option D. Level 2b lymph nodes: Level 2b lymph nodes are typically included in a radical neck dissection. These lymph nodes are in the upper neck region, near the angle of the mandible. They are commonly removed to ensure adequate clearance of lymphatic tissue in cases of head and neck cancer.",
+    "source_pages": [
+      1154
+    ],
+    "id": "ent-pyq-1154-1",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Miscellaneous Topics",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 1154,
+    "difficulty": null
+  },
+  {
+    "question": "What is the most probable reason for the swelling in the tonsils of a 40-year-old woman who has difficulty swallowing food, no past medical history of fever, sore throat, or smoking, but a family history of Marfan's syndrome in her father, and shows unilateral swelling of the tonsils along with pulsation upon oral examination?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Extracranial internal carotid artery aneurysm"
+      },
+      {
+        "id": "b",
+        "text": "Intracranial external carotid artery aneurysm"
+      },
+      {
+        "id": "c",
+        "text": "Extracranial external carotid artery aneurysm"
+      },
+      {
+        "id": "d",
+        "text": "Intracranial internal carotid artery aneurysm"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Extracranial internal carotid artery aneurysm",
+    "explanation": "The unilateral tonsillar swelling with pulsation suggests a vascular etiology , and the presence of Marfan’s syndrome in the family history increases the likelihood of an aneurysm due to connective tissue disorder . The extracranial internal carotid artery (ICA) aneurysm is a rare but recognized cause of tonsillar swelling and can mimic a mass lesion. It is located medially to the tonsil and can be identified by pulsation on examination. Extracranial Internal Carotid Artery Aneurysm Feature Description Cause Weakening of ICA wall (due to atherosclerosis, Marfan’s syndrome, Ehlers-Danlos syndrome, infections, or trauma ) Symptoms 1. Unilateral tonsillar swelling 2. Dysphagia (difficulty swallowing) 3. Pulsation on oral exam 4. Absence of infection or inflammatory signs Risk Factors Connective tissue disorders (Marfan's, Ehlers-Danlos), atherosclerosis, hypertension Complications Rupture, thrombosis, stroke, or cranial nerve compression Diagnosis CT/MR angiography, Doppler ultrasound Treatment Surgical repair or endovascular stenting Incorrect Options: Intracranial External Carotid Artery Aneurysm (Option B): is incorrect because the external carotid artery does not run close to the tonsils, and intracranial aneurysms do not present as tonsillar swelling . Extracranial External Carotid Artery Aneurysm (Option C): is incorrect because the external carotid artery runs laterally in the neck , not medially near the tonsils. Intracranial Internal Carotid Artery Aneurysm (Option D): is incorrect because an intracranial ICA aneurysm presents with stroke-like symptoms (headache, visual disturbances, or cranial nerve palsies) rather than tonsillar swelling .",
+    "source_pages": [
+      1155
+    ],
+    "id": "ent-pyq-1155-1",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Miscellaneous",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 1155,
+    "difficulty": null
+  },
+  {
+    "question": "A 23-year-old male patient visits you reporting a nasal discharge that appears like the image shown on a handkerchief. Which of the following characteristics aids in identifying the presence of CSF rhinorrhoea in this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Halo sign"
+      },
+      {
+        "id": "b",
+        "text": "Handkerchief sign"
+      },
+      {
+        "id": "c",
+        "text": "Schwartz sign"
+      },
+      {
+        "id": "d",
+        "text": "Phelps sign"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Halo sign",
+    "explanation": "The Halo sign is a classic characteristic used to identify CSF rhinorrhea . It is observed when nasal discharge on a handkerchief or tissue shows a central clear fluid surrounded by a ring of blood , creating a halo pattern. This indicates the presence of cerebrospinal fluid (CSF) leaking from the subarachnoid space into the nasal cavity, usually due to a fracture in the skull base, often in the area around the ethmoid sinuses . CSF Rhinorrhea: CSF rhinorrhea occurs when cerebrospinal fluid leaks from the brain's subarachnoid space into the nasal cavity. This may be due to a skull base fracture , usually from trauma or surgery. The Halo sign is diagnostic when the fluid leaks from the nose and has a clear center with a blood ring around it, indicative of CSF. Symptoms often include clear nasal discharge , headaches , and a history of trauma . Incorrect Options: Handkerchief sign (Option B) : is incorrect because it is not a widely recognized term in clinical practice and does not specifically refer to the pattern seen in CSF rhinorrhea. Schwartz sign (Option C) : is incorrect because it refers to a sign used in Biermer's disease (megaloblastic anemia) and is unrelated to CSF rhinorrhea. Phelps sign (Option D) : is incorrect because it does not refer to any known clinical sign associated with CSF rhinorrhea.",
+    "source_pages": [
+      1158,
+      1159
+    ],
+    "id": "ent-pyq-1158-3",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Miscellaneous",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 1158,
+    "difficulty": null
+  },
+  {
+    "question": "What is the appropriate approach to treat a child who is attending school and has a repeated occurrence of infections in the upper respiratory tract, difficulty in breathing through the nose, and hearing problems, along with the observation of a palate that is significantly raised in shape?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tonsillectomy"
+      },
+      {
+        "id": "b",
+        "text": "Adenoidectomy"
+      },
+      {
+        "id": "c",
+        "text": "Adenoidectomy with grommet insertion"
+      },
+      {
+        "id": "d",
+        "text": "Myringotomy with grommet insertion"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Adenoidectomy with grommet insertion",
+    "explanation": "Adenoidectomy with grommet insertion is the preferred approach for a child presenting with recurrent upper respiratory tract infections, nasal breathing difficulty, hearing problems, and a high-arched palate. These symptoms suggest adenoid hypertrophy causing upper airway obstruction and Eustachian tube dysfunction, leading to otitis media with effusion (OME). Adenoidectomy relieves nasal obstruction and reduces recurrent infections. Grommet insertion helps in draining middle ear fluid, improving hearing. Tonsillectomy (Option A) : Tonsillectomy alone is not indicated as the child primarily has symptoms related to adenoid hypertrophy and Eustachian tube dysfunction, not recurrent tonsillitis. Adenoidectomy (Option B) : While adenoidectomy addresses the nasal obstruction and infections, it does not directly manage the hearing problems caused by OME. Grommet insertion is essential for addressing middle ear fluid. Myringotomy with grommet insertion (Option D) : While this resolves middle ear fluid, it does not address the underlying issue of adenoid hypertrophy causing nasal obstruction and recurrent infections.",
+    "source_pages": [
+      1165
+    ],
+    "id": "ent-pyq-1165-1",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Ent Surgeries",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 1165,
+    "difficulty": null
+  },
+  {
+    "question": "Which nerve is accountable for causing ear pain following a tonsillectomy procedure among the options provided?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Glossopharyngeal nerve"
+      },
+      {
+        "id": "b",
+        "text": "Facial nerve"
+      },
+      {
+        "id": "c",
+        "text": "Trigeminal nerve"
+      },
+      {
+        "id": "d",
+        "text": "Vagus nerve"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Glossopharyngeal nerve",
+    "explanation": "Glossopharyngeal nerve: The glossopharyngeal nerve (cranial nerve IX) provides sensory innervation to the oropharynx and tonsillar region. It also has referred sensory pathways to the ear through its tympanic branch (Jacobson's nerve). This referral pathway explains the ear pain commonly experienced after a tonsillectomy. Facial nerve (Option B) : The facial nerve (cranial nerve VII) is primarily involved in motor innervation to the muscles of facial expression and does not provide sensory innervation to the tonsillar or pharyngeal region. Trigeminal nerve (Option C) : The trigeminal nerve (cranial nerve V) provides sensory innervation to the face, including the external ear via its auriculotemporal branch, but it is not directly involved in tonsillar pain. Vagus nerve (Option D) : The vagus nerve (cranial nerve X) provides sensory innervation to parts of the larynx and pharynx, but it is less commonly associated with referred ear pain in tonsillectomy cases.",
+    "source_pages": [
+      1166
+    ],
+    "id": "ent-pyq-1166-2",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Ent Surgeries",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 1166,
+    "difficulty": null
+  },
+  {
+    "question": "A female homemaker arrives with symptoms of nasal congestion, reduced sense of smell, and a dry discharge from the nose that is greenish and crusty. Upon examination, the nasal passages appear spacious, and the turbinates are found to be shriveled. Which surgical procedure would be suitable for this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Submucous resection"
+      },
+      {
+        "id": "b",
+        "text": "Young’s operation"
+      },
+      {
+        "id": "c",
+        "text": "Septoplasty"
+      },
+      {
+        "id": "d",
+        "text": "Vidian neurectomy"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Young’s operation",
+    "explanation": "Young's operation is a surgical procedure used to treat atrophic rhinitis (also known as \"ozena\"), which is characterized by dryness of the nasal mucosa , crusting , and sometimes foul-smelling discharge . This condition can cause nasal congestion and a reduced sense of smell, which aligns with the symptoms described in this patient. Young’s operation involves removing the affected mucosa and sometimes involves creating a more functional nasal environment. Young’s Operation: Indication : Young’s operation is commonly used in cases of atrophic rhinitis where there is dry, crusty discharge from the nasal passages along with a reduced sense of smell and nasal obstruction. Procedure : The surgery typically involves removing the affected, atrophic mucosa and possibly re-establishing the function of the nasal passages to improve breathing and reduce symptoms like dryness and crusting. Incorrect Options: Submucous resection (Option A) : is incorrect because it is performed to treat nasal septal deviation , not for conditions with excessive dryness or crusting, such as atrophic rhinitis. Vidian neurectomy (Option D) : is incorrect because Vidian neurectomy is used to reduce excessive nasal secretion in chronic rhinitis or other conditions with excessive nasal discharge, but not for atrophic rhinitis. Septoplasty (Option C) : is incorrect as it is performed for nasal septal deviation to correct airflow, but the patient in question is dealing with dryness and crusting, rather than a structural issue like septal deviation.",
+    "source_pages": [
+      1171
+    ],
+    "id": "ent-pyq-1171-5",
+    "subject": "ENT PYQ (Notes)",
+    "topic": "Ent Surgeries",
+    "exam": null,
+    "source": "ENT (Full Notes)",
+    "source_page": 1171,
+    "difficulty": null
+  }
+]

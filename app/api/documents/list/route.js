@@ -7,11 +7,11 @@ export async function GET(request) {
 
   const { data: documents } = await supabase
     .from('documents')
-    .select('id, title, subject, status, created_at')
+    .select('id,title,subject,status,created_at,source_type,file_name,generated_assets,status_message')
     .eq('user_id', user.id)
-    .eq('status', 'ready')
     .order('created_at', { ascending: false })
-    .limit(20)
+    .limit(100)
 
-  return Response.json({ documents: documents || [] })
+  if (!documents) return Response.json({ error: 'Could not load your study library' }, { status: 500 })
+  return Response.json({ documents }, { headers: { 'Cache-Control': 'private, no-store' } })
 }

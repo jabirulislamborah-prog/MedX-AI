@@ -2,6 +2,7 @@ import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
 import Link from 'next/link'
 import Sidebar from '@/components/layout/Sidebar'
+import SamplePackCard from '@/components/SamplePackCard'
 
 const PRE_BUILT_TRACKS = [
   {
@@ -97,12 +98,13 @@ export default async function LearnPage() {
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) redirect('/login')
 
-  const { data: profile } = await supabase.from('profiles').select('*').eq('id', user.id).single()
-  const { data: documents } = await supabase
-    .from('documents')
-    .select('*,lessons(id,title,is_completed,xp_reward,total_questions)')
-    .eq('user_id', user.id)
-    .order('created_at', { ascending: false })
+  const [{ data: profile }, { data: documents }, { data: planData }] = await Promise.all([
+    supabase.from('profiles').select('full_name,xp,level,streak_days,exam_target,plan').eq('id', user.id).single(),
+    supabase.from('documents')
+      .select('id,title,subject,status,created_at,file_name,source_type,generated_assets,status_message,lessons(id,title,is_completed,xp_reward,total_questions)')
+      .eq('user_id', user.id).order('created_at', { ascending: false }).limit(100),
+    supabase.from('profiles').select('plan').eq('id', user.id).single(),
+  ])
 
   const safeProfile = profile ? {
     full_name: profile.full_name || null,
@@ -111,6 +113,8 @@ export default async function LearnPage() {
     streak_days: profile.streak_days || 0,
     exam_target: profile.exam_target || null,
   } : null
+  const hasCuratedAccess = planData?.plan === 'all_access'
+  const samplePack = documents?.find(doc => doc.source_type === 'sample') || null
 
   return (
     <div style={{display:'flex'}}>
@@ -125,11 +129,19 @@ export default async function LearnPage() {
                 📚 Learning Library
               </h1>
               <p style={{color:'#A29BCC',lineHeight:1.5,fontSize:'0.88rem'}}>
-                Pre-built tracks ready to play, or upload your own PDFs for custom lessons.
+                Your private uploads stay separate from the curated library. Add notes or import your question sets below.
                 {safeProfile?.exam_target && <span style={{color:'#8B7CF6',fontWeight:600}}> · {safeProfile.exam_target}</span>}
               </p>
             </div>
-            <Link href="/upload" className="btn btn-primary btn-sm">+ Upload</Link>
+            <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
+              {hasCuratedAccess && <Link href="/curated" className="btn btn-ghost btn-sm">Curated library</Link>}
+              <Link href="/upload" className="btn btn-primary btn-sm">+ Upload</Link>
+            </div>
+          </div>
+
+          {/* ── SAMPLE PACK (no upload, always available) ── */}
+          <div style={{marginBottom:32}}>
+            <SamplePackCard sample={samplePack} />
           </div>
 
           {/* ── PRE-BUILT TRACKS ── */}
@@ -143,7 +155,7 @@ export default async function LearnPage() {
               <p style={{color:'#6B6490',fontSize:'0.85rem'}}>Zero upload needed — play immediately</p>
             </div>
 
-            <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(300px,1fr))',gap:16}}>
+            <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(min(300px,100%),1fr))',gap:16}}>
               {PRE_BUILT_TRACKS.map(track => (
                 <div key={track.id} style={{
                   borderRadius:20,overflow:'hidden',
@@ -241,34 +253,41 @@ export default async function LearnPage() {
                 background:'rgba(108,92,231,0.1)',border:'1px solid rgba(108,92,231,0.2)',
                 fontSize:'0.72rem',fontWeight:700,color:'#8B7CF6',letterSpacing:'0.06em',textTransform:'uppercase'
               }}>My Uploads</div>
-              <p style={{color:'#6B6490',fontSize:'0.85rem'}}>From your custom PDFs</p>
+              <p style={{color:'#6B6490',fontSize:'0.85rem'}}>Your private notes, quiz exports and PYQs</p>
             </div>
 
             {!documents?.length ? (
-              <Link href="/upload" className="upload-zone" style={{display:'block',textDecoration:'none',color:'inherit',maxWidth:480}}>
-                <div style={{fontSize:'3rem',marginBottom:12}}>📄</div>
-                <h3 style={{marginBottom:8}}>Upload your first PDF</h3>
-                <p style={{color:'#A29BCC',fontSize:'0.9rem'}}>Drop in your professor's slides, First Aid chapters, or any medical PDF. AI creates lessons in 60 seconds.</p>
-              </Link>
+              <div className="card" style={{maxWidth:560,padding:24}}>
+                <h3 style={{marginBottom:8}}>Your library is empty</h3>
+                <p style={{color:'#A29BCC',fontSize:'0.9rem',marginBottom:16}}>Start with the sample pack above — no upload needed. When you are ready, upload notes or bring in a CSV question bank with your original answer key.</p>
+                <Link href="/upload" className="btn btn-primary">Add study material</Link>
+              </div>
             ) : (
               <div style={{display:'flex',flexDirection:'column',gap:28}}>
                 {documents.map(doc=>(
                   <div key={doc.id}>
-                    <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:14}}>
+                    <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:14,flexWrap:'wrap',gap:12}}>
                       <div>
                         <h2 style={{fontSize:'1.1rem',marginBottom:4,fontFamily:"'Space Grotesk',sans-serif",fontWeight:700}}>📖 {doc.title}</h2>
-                        <span className={`badge ${doc.status==='ready'?'badge-success':'badge-warning'}`}>{doc.status}</span>
+                        <p style={{color:'#A29BCC',fontSize:'0.8rem',margin:'0 0 6px'}}>{doc.subject || 'No subject'} · {doc.source_type === 'csv_import' ? 'CSV question import' : doc.source_type === 'sample' ? 'Original MedDrill sample · CC BY 4.0' : doc.file_name || 'Uploaded material'}</p>
+                        <span className={`badge ${doc.status==='ready'?'badge-success':doc.status==='error'?'badge-error':'badge-warning'}`}>{doc.status}</span>
+                        {doc.source_type === 'sample' && <span className="badge badge-primary" style={{marginLeft:6,fontSize:'0.66rem'}}>Sample</span>}
+                        {doc.status==='error' && doc.status_message && <p role="alert" style={{color:'#FCA5A5',fontSize:'0.8rem',marginTop:6}}>{doc.status_message}</p>}
                       </div>
-                      {doc.status==='ready' && <Link href={`/qbank?doc=${doc.id}`} className="btn btn-ghost btn-sm">Practice QBank →</Link>}
+                      <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
+                        {(doc.generated_assets?.questions > 0) && <Link href={`/qbank?source=materials&doc=${doc.id}`} className="btn btn-ghost btn-sm">Practice {doc.generated_assets.questions} questions</Link>}
+                        {(doc.generated_assets?.flashcards > 0) && <Link href={`/flashcards?source=materials&doc=${doc.id}`} className="btn btn-ghost btn-sm">Review {doc.generated_assets.flashcards} flashcards</Link>}
+                        {doc.status==='ready' && <Link href={`/tutor?doc=${doc.id}`} className="btn btn-ghost btn-sm">Ask tutor</Link>}
+                      </div>
                     </div>
                     {doc.status==='processing' && (
                       <div className="card" style={{padding:24,textAlign:'center',color:'#A29BCC'}}>
                         <div className="animate-spin" style={{fontSize:'2rem',display:'inline-block',marginBottom:8}}>⟳</div>
-                        <p>AI is generating your lessons... usually takes 30–60 seconds</p>
+                        <p>Your material is being processed. Refresh in a moment to see available study tools.</p>
                       </div>
                     )}
                     {doc.lessons?.length > 0 && (
-                      <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(260px,1fr))',gap:14}}>
+                      <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(min(260px,100%),1fr))',gap:14}}>
                         {doc.lessons.map((lesson,i)=>(
                           <Link key={lesson.id} href={`/learn/lesson/${lesson.id}`} className="card card-glow" style={{padding:22,display:'block',position:'relative',overflow:'hidden'}}>
                             <div style={{position:'absolute',top:14,right:14,width:36,height:36,borderRadius:'50%',background:lesson.is_completed?'#00D2A0':'#2D2654',display:'flex',alignItems:'center',justifyContent:'center',fontSize:'1rem'}}>

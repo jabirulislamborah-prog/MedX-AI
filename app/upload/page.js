@@ -3,15 +3,37 @@ import { useState, useRef } from 'react'
 import { useRouter } from 'next/navigation'
 import Sidebar from '@/components/layout/Sidebar'
 import { NotificationToast } from '@/components/Celebration'
+import { QUESTION_CSV_TEMPLATE } from '@/lib/study/csv-question-import.mjs'
+import { isNativePlatform } from '@/lib/native/platform'
+import { pickStudyFiles } from '@/lib/native/files'
+
+const CSV_MIME_TYPES = new Set(['text/csv', 'application/csv', 'application/vnd.ms-excel', 'text/plain', 'application/octet-stream'])
 
 const ACCEPTED = {
   'application/pdf': { icon: '📄', label: 'PDF', color: '#FF6B6B' },
   'application/vnd.openxmlformats-officedocument.presentationml.presentation': { icon: '📊', label: 'PPTX', color: '#FF6B35' },
-  'application/vnd.ms-powerpoint': { icon: '📊', label: 'PPT', color: '#FF6B35' },
   'application/vnd.openxmlformats-officedocument.wordprocessingml.document': { icon: '📝', label: 'DOCX', color: '#3B82F6' },
-  'application/msword': { icon: '📝', label: 'DOC', color: '#3B82F6' },
   'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet': { icon: '📈', label: 'XLSX', color: '#00D2A0' },
   'text/plain': { icon: '📃', label: 'TXT', color: '#A29BCC' },
+  'text/csv': { icon: '📊', label: 'CSV', color: '#F59E0B' },
+}
+
+function acceptedMimeType(file) {
+  const mime = (file.type || '').split(';', 1)[0].trim().toLowerCase()
+  if (file.name.toLowerCase().endsWith('.csv')) {
+    return (!mime || CSV_MIME_TYPES.has(mime)) ? 'text/csv' : ''
+  }
+  const extension = file.name.split('.').pop()?.toLowerCase()
+  const inferredMime = ({
+    pdf: 'application/pdf',
+    pptx: 'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+    docx: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+    xlsx: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+    txt: 'text/plain',
+  })[extension] || ''
+  const genericMimeTypes = new Set(['application/octet-stream', 'binary/octet-stream'])
+  if (mime && !genericMimeTypes.has(mime)) return mime === inferredMime ? mime : ''
+  return inferredMime
 }
 
 const AI_OUTPUTS = [
@@ -37,13 +59,12 @@ export default function UploadPage() {
   const [dragging, setDragging] = useState(false)
   const [uploading, setUploading] = useState(false)
   const [currentStep, setCurrentStep] = useState(0)
-  const [completedCount, setCompletedCount] = useState(0)
   const [toast, setToast] = useState(null)
   const fileRef = useRef()
   let fileCounter = useRef(0)
 
   function getFileInfo(f) {
-    const mime = f.type
+    const mime = acceptedMimeType(f)
     const info = ACCEPTED[mime]
     return {
       name: f.name,
@@ -55,8 +76,9 @@ export default function UploadPage() {
   }
 
   function addFiles(newFiles) {
-    const valid = Array.from(newFiles).filter(f => ACCEPTED[f.type])
-    const invalid = Array.from(newFiles).filter(f => !ACCEPTED[f.type])
+    const isAcceptedFile = file => Boolean(acceptedMimeType(file))
+    const valid = Array.from(newFiles).filter(isAcceptedFile)
+    const invalid = Array.from(newFiles).filter(file => !isAcceptedFile(file))
     if (invalid.length > 0) {
       setToast({ message: `${invalid.length} unsupported file(s) skipped`, type: 'streak' })
     }
@@ -64,6 +86,7 @@ export default function UploadPage() {
       id: ++fileCounter.current,
       file: f,
       info: getFileInfo(f),
+      generated: null,
       status: 'queued', // queued | uploading | processing | done | error
       progress: 0,
       error: '',
@@ -88,6 +111,17 @@ export default function UploadPage() {
     e.target.value = ''
   }
 
+  async function openFilePicker() {
+    if (isNativePlatform()) {
+      try {
+        const picked = await pickStudyFiles()
+        if (picked?.length) addFiles(picked)
+      } catch {}
+      return
+    }
+    fileRef.current?.click()
+  }
+
   function removeFile(id) {
     setFiles(prev => prev.filter(f => f.id !== id))
   }
@@ -96,18 +130,24 @@ export default function UploadPage() {
     if (!files.length) return
     setUploading(true)
     setCurrentStep(1)
-    setCompletedCount(0)
 
     let allDone = true
-    for (const entry of files) {
+    let successCount = 0
+    const pendingEntries = files.filter(entry => entry.status !== 'done')
+    for (const entry of pendingEntries) {
       if (entry.status === 'done') continue
 
       // Update status
       setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'uploading', progress: 10 } : f))
 
       const formData = new FormData()
-      formData.append('file', entry.file)
+      const mimeType = acceptedMimeType(entry.file)
+      const uploadFile = entry.file.type.toLowerCase() === mimeType
+        ? entry.file
+        : new File([entry.file], entry.file.name, { type: mimeType })
+      formData.append('file', uploadFile)
       formData.append('subject', subject || entry.file.name.replace(/\.[^.]+$/, ''))
+      formData.append('title', entry.file.name.replace(/\.[^.]+$/, ''))
 
       setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, progress: 30 } : f))
       setCurrentStep(2)
@@ -116,14 +156,17 @@ export default function UploadPage() {
         setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'processing', progress: 50 } : f))
         setCurrentStep(3)
 
-        const res = await fetch('/api/documents/process', { method: 'POST', body: formData })
-        const data = await res.json()
+        const isCsv = entry.file.name.toLowerCase().endsWith('.csv')
+        const endpoint = isCsv ? '/api/documents/import-questions' : '/api/documents/process'
+        const res = await fetch(endpoint, { method: 'POST', body: formData })
+        const data = await res.json().catch(() => ({}))
 
-        if (!res.ok) throw new Error(data.error || 'Upload failed')
+        if (!res.ok) throw new Error(data.details?.join(' ') || data.error || 'Upload failed')
+        if (data.status !== 'ready' || !data.generated) throw new Error('The server did not confirm that study assets were created.')
 
-        setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'done', progress: 100 } : f))
+        successCount += 1
+        setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'done', progress: 100, generated: data.generated } : f))
         setCurrentStep(4)
-        setCompletedCount(c => c + 1)
       } catch (err) {
         setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'error', error: err.message } : f))
         allDone = false
@@ -131,15 +174,14 @@ export default function UploadPage() {
     }
 
     setCurrentStep(5)
-    setFiles(prev => prev.map(f => f.status === 'uploading' || f.status === 'processing' ? { ...f, status: 'done', progress: 100 } : f))
+    setFiles(prev => prev.map(f => f.status === 'uploading' || f.status === 'processing' ? { ...f, status: 'error', error: 'Processing did not finish. Retry this file.', progress: 0 } : f))
 
-    const successCount = files.filter(f => f.status !== 'error').length
-    setToast({ message: `+${successCount * 25} XP earned! ${successCount} file(s) processed.`, type: 'xp' })
+    setToast({ message: successCount ? `${successCount} file(s) added to your private library.` : 'No files were processed. Review the errors and try again.', type: successCount ? 'xp' : 'streak' })
 
     if (allDone && successCount > 0) {
       setTimeout(() => router.push('/learn'), 2500)
     } else if (successCount > 0) {
-      setTimeout(() => setUploading(false), 2000)
+      setUploading(false)
     } else {
       setUploading(false)
     }
@@ -159,12 +201,12 @@ export default function UploadPage() {
               📤 Upload Study Material
             </h1>
             <p style={{color:'#A29BCC',fontSize:'0.88rem',lineHeight:1.5}}>
-              Upload up to 10 files at once — PDF, PPTX, DOCX, or TXT. AI generates lessons, QBank, and flashcards for each.
+              Upload notes and PYQ exports to your private library. Free accounts can upload 5 files per month, AI-process 1 document and send 20 tutor messages. CSV imports count toward the upload limit but not the AI-processing limit.
             </p>
           </div>
 
           {/* File type chips */}
-          <div style={{display:'flex',flexWrap:'wrap',gap:8,marginBottom:16}}>
+          <div style={{display:'flex',alignItems:'center',flexWrap:'wrap',gap:8,marginBottom:16}}>
             {Object.entries(ACCEPTED).map(([mime, info]) => (
               <div key={mime} style={{
                 padding:'5px 10px',borderRadius:999,
@@ -172,6 +214,11 @@ export default function UploadPage() {
                 fontSize:'0.72rem',fontWeight:700,color:info.color,display:'flex',alignItems:'center',gap:4
               }}>{info.icon} {info.label}</div>
             ))}
+            <a
+              href={`data:text/csv;charset=utf-8,${encodeURIComponent(QUESTION_CSV_TEMPLATE)}`}
+              download="meddrill-question-import-template.csv"
+              style={{color:'#F59E0B',fontSize:'0.78rem',fontWeight:600,marginLeft:'auto'}}
+            >Download CSV template</a>
           </div>
 
           <div className="card" style={{padding:24}}>
@@ -183,9 +230,9 @@ export default function UploadPage() {
               onDragOver={e => { e.preventDefault(); setDragging(true) }}
               onDragLeave={() => setDragging(false)}
               onDrop={handleDrop}
-              onClick={() => fileRef.current?.click()}
+              onClick={openFilePicker}
             >
-              <input ref={fileRef} type="file" accept=".pdf,.pptx,.ppt,.docx,.doc,.xlsx,.txt" multiple style={{display:'none'}} onChange={handleFileChange} />
+              <input ref={fileRef} type="file" accept=".pdf,.pptx,.docx,.xlsx,.txt,.csv" multiple style={{display:'none'}} onChange={handleFileChange} />
               <div style={{display:'flex',flexDirection:'column',alignItems:'center',gap:8}}>
                 <div style={{fontSize:'2.5rem',animation: files.length ? 'none' : 'float 3s ease-in-out infinite'}}>
                   {files.length ? '📁' : '☁️'}
@@ -194,7 +241,7 @@ export default function UploadPage() {
                   {files.length ? `${files.length} file${files.length > 1 ? 's' : ''} selected — tap to add more` : 'Drop files here or click to browse'}
                 </p>
                 <p style={{color:'#A29BCC',fontSize:'0.8rem'}}>
-                  {files.length ? `${queued} queued · ${done} done · ${errorCount} failed` : 'Up to 10 files · PDF, PPTX, DOCX, TXT, XLSX'}
+                  {files.length ? `${queued} queued · ${done} done · ${errorCount} failed` : 'Up to 10 files · PDF, DOCX, PPTX, XLSX, TXT, CSV'}
                 </p>
               </div>
             </div>
@@ -231,7 +278,7 @@ export default function UploadPage() {
                         {entry.status === 'queued' && <span style={{color:'#6B6490',fontSize:'0.72rem'}}>Waiting...</span>}
                         {entry.status === 'uploading' && <span style={{color:'#8B7CF6',fontSize:'0.72rem'}}>Uploading...</span>}
                         {entry.status === 'processing' && <span style={{color:'#FDCB6E',fontSize:'0.72rem'}}>AI processing...</span>}
-                        {entry.status === 'done' && <span style={{color:'#00D2A0',fontSize:'0.72rem'}}>✓ Done · {(entry.file.size/1024/1024).toFixed(1)} MB</span>}
+                        {entry.status === 'done' && <span style={{color:'#00D2A0',fontSize:'0.72rem'}}>✓ Added · {entry.generated?.lessons || 0} lessons · {entry.generated?.questions || 0} questions · {entry.generated?.flashcards || 0} cards</span>}
                         {entry.status === 'error' && <span style={{color:'#FF6B6B',fontSize:'0.72rem'}}>✗ {entry.error || 'Failed'}</span>}
                         {entry.status !== 'done' && entry.status !== 'error' && entry.status !== 'queued' && (
                           <div className="progress-bar" style={{flex:1}}>
@@ -289,7 +336,7 @@ export default function UploadPage() {
             )}
 
             {/* What AI generates */}
-            <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(130px,1fr))',gap:8,marginBottom:20}}>
+            <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(130px,100%),1fr))',gap:8,marginBottom:20}}>
               {AI_OUTPUTS.map(output => (
                 <div key={output.label} style={{
                   padding:'12px 10px',borderRadius:10,
@@ -324,7 +371,7 @@ export default function UploadPage() {
             )}
 
             <p style={{textAlign:'center',color:'#6B6490',fontSize:'0.72rem',marginTop:10}}>
-              {uploading ? 'Processing can take 1-3 min for multiple files' : 'Up to 10 files · +25 XP per file · Processing 30-90 sec each'}
+              {uploading ? 'Processing can take a few minutes for multiple files' : 'Up to 10 files · Your files stay in your private library'}
             </p>
           </div>
         </div>

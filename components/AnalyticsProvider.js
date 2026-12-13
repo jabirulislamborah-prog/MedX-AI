@@ -7,51 +7,45 @@ let initialized = false
 export default function AnalyticsProvider({ children }) {
   const pathname = usePathname()
 
+  // Initialise PostHog and identify the logged-in user
   useEffect(() => {
-    // Initialize analytics on first load
-    if (!initialized && typeof window !== 'undefined') {
-      initialized = true
-      
-      // Initialize Posthog
+    if (initialized || typeof window === 'undefined') return
+    initialized = true
+
+    async function init() {
       try {
-        const { initPosthog, identifyUser } = require('@/lib/integrations/posthog')
-        
-        // Initialize
-        initPosthog()
-        
-        // Check for existing user
-        const userData = localStorage.getItem('meddrill_user')
-        if (userData) {
-          try {
-            const user = JSON.parse(userData)
-            if (user.id) {
-              identifyUser(user.id, {
-                email: user.email,
-                name: user.full_name
-              })
-            }
-          } catch (e) {
-            // Ignore parse errors
+        const { initPosthog, identifyUser } = await import('@/lib/integrations/posthog')
+        const ph = initPosthog()
+        if (!ph) return // key not configured
+
+        // Identify user via Supabase client
+        try {
+          const { createClient } = await import('@/lib/supabase/client')
+          const supabase = createClient()
+          const { data: { user } } = await supabase.auth.getUser()
+          if (user) {
+            identifyUser(user.id, {
+              email: user.email,
+              plan: user.user_metadata?.plan || 'free',
+            })
           }
+        } catch (e) {
+          // Supabase call failed — non-critical
         }
-        
-        console.log('[Analytics] Initialized')
       } catch (e) {
-        console.log('[Analytics] Posthog not configured')
+        // Analytics not configured — silent fail
       }
     }
+
+    init()
   }, [])
 
-  // Track page views
+  // Track page views on route changes
   useEffect(() => {
-    if (pathname && typeof window !== 'undefined') {
-      try {
-        const { trackEvent } = require('@/lib/integrations/posthog')
-        trackEvent('Page View', { page: pathname })
-      } catch (e) {
-        // Ignore if not configured
-      }
-    }
+    if (!pathname || typeof window === 'undefined') return
+    import('@/lib/integrations/posthog')
+      .then(({ trackEvent }) => trackEvent('Page View', { page: pathname }))
+      .catch(() => {})
   }, [pathname])
 
   return children

@@ -2,6 +2,9 @@
 import { useState, useEffect, useCallback, useRef } from 'react'
 import Sidebar from '@/components/layout/Sidebar'
 import Link from 'next/link'
+import { hapticNotify } from '@/lib/native/haptics'
+import { appOrigin } from '@/lib/native/platform'
+import { shareContent } from '@/lib/native/share'
 
 const MODES = [
   { id:'quick', label:'Quick Battle', questions:10, time:60, icon:'⚡', desc:'10 questions • 1 min each' },
@@ -119,6 +122,7 @@ export default function BattlePage() {
   }
 
   function handleAnswerSubmit(isCorrect) {
+    hapticNotify(isCorrect ? 'success' : 'error')
     const newScore = isCorrect ? score + 1 : score
     setScore(newScore)
     if (currentQ + 1 >= questions.length) {
@@ -148,7 +152,7 @@ export default function BattlePage() {
         <div style={{maxWidth:720,margin:'0 auto'}}>
           {phase === 'lobby' && (
             <>
-              <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(200px,1fr))',gap:16,marginBottom:24}}>
+              <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(200px,100%),1fr))',gap:16,marginBottom:24}}>
                 {MODES.map(m => (
                   <button key={m.id} onClick={() => setMode(m.id)} style={{
                     padding:'24px 20px',border:`2px solid ${mode===m.id?'#6C5CE7':'#2D2654'}`,
@@ -170,7 +174,12 @@ export default function BattlePage() {
                       <div style={{flex:1,background:'#0F0A1A',border:'1.5px solid #2D2654',borderRadius:10,padding:'14px 20px',fontWeight:700,fontSize:'1.4rem',letterSpacing:'0.15em',textAlign:'center',color:'#8B7CF6'}}>
                         {inviteCode}
                       </div>
-                      <button className="btn btn-primary btn-sm" onClick={copyCode}>{copied ? '✓' : '📋'}</button>
+                      <button className="btn btn-primary btn-sm" onClick={copyCode} aria-label="Copy battle code">{copied ? '✓' : '📋'}</button>
+                      <button className="btn btn-ghost btn-sm" aria-label="Share battle code" onClick={() => shareContent({
+                        title: 'MedDrill battle',
+                        text: `Join my MedDrill battle with code ${inviteCode}.`,
+                        url: `${appOrigin()}/battle`,
+                      })}>📤</button>
                     </div>
                   </div>
 

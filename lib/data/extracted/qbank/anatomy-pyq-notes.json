@@ -1,0 +1,2757 @@
+[
+  {
+    "question": "Which of the following options are included in the limbic system? 1. Amygdala 2. Hippocampus 3. Thalamus",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,2"
+      },
+      {
+        "id": "b",
+        "text": "1,3"
+      },
+      {
+        "id": "c",
+        "text": "2,3"
+      },
+      {
+        "id": "d",
+        "text": "1,2,3"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "1,2",
+    "explanation": "The limbic system is a collection of brain structures involved in emotion, memory, and motivation . The key components of the limbic system include: Amygdala → Plays a crucial role in emotion processing , particularly fear and aggression . Hippocampus → Essential for learning and memory , particularly long-term memory formation . Other Major Components of the Limbic System: Hypothalamus → Regulates autonomic functions and emotional responses . Cingulate gyrus → Involved in emotion formation and processing . Mammillary bodies → Associated with memory processing . Thalamus: While the thalamus is important for sensory relay , it is not strictly part of the limbic system . However, some parts of the thalamus (e.g., anterior nucleus and dorsomedial nucleus) are functionally linked to the limbic system.",
+    "source_pages": [
+      175
+    ],
+    "id": "anatomy-pyq-175-2",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 175,
+    "difficulty": null
+  },
+  {
+    "question": "Arrange in sequence the structures involved in the direct pathway of the basal ganglia:- 1. Striatum 2. Globus pallidus 3. Substantia nigra 4. Thalamus 5. Cortex",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,2,3,4,5"
+      },
+      {
+        "id": "b",
+        "text": "5,4,2,31"
+      },
+      {
+        "id": "c",
+        "text": "5,1,2,3,4"
+      },
+      {
+        "id": "d",
+        "text": "1,3,4,2,5"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "5,1,2,3,4",
+    "explanation": "Cortex (5) → Initiates movement and sends excitatory signals to the striatum. Striatum (1) (Caudate + Putamen) → Receives input from the cortex and modulates basal ganglia output. Globus pallidus (2) (Internal and External segments) → Affects the output to the thalamus. Substantia nigra (3) (Pars compacta and Pars reticulata) → Modulates the activity of the striatum and globus pallidus. Thalamus (4) → Relays processed signals back to the cortex for movement execution. Direct Pathway: Promotes movement by reducing inhibitory output from the GPi to the thalamus. Mechanism: The striatum inhibits the GPi, leading to less inhibition of the thalamus and increased motor activity. Indirect Pathway: Inhibits movement by increasing inhibitory output from the GPe to the thalamus. Mechanism: The striatum inhibits the GPe, resulting in less inhibition of the STN, which then excites the GPi. This increased activity of the GPi leads to more inhibition of the thalamus and decreased motor activity. {{caption_text}} Direct Pathway Indirect Pathway Function Facilitates motor activity Suppresses motor activity Input Excitatory input from the cerebral cortex Excitatory input from the cerebral cortex Target Striatum (caudate nucleus and putamen) Striatum (caudate nucleus and putamen) Striatum Output Inhibits internal segment of globus pallidus (GPi) Inhibits external segment of globus pallidus (GPe) GPi/SNr Effect Reduced inhibition of thalamus Increased inhibition of thalamus Thalamus Effect Increased thalamic activation Decreased thalamic activation Motor Cortex Effect Enhanced motor activity Reduced motor activity Subthalamic Nucleus (STN) Not directly involved Activated by reduced inhibition from GPe",
+    "source_pages": [
+      179,
+      180
+    ],
+    "id": "anatomy-pyq-179-4",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 179,
+    "difficulty": null
+  },
+  {
+    "question": "A 55-year-old man is accompanied by his wife to the Neurology OPD. His wife expressed concern about her husband's condition and they were directed to this facility by a local doctor. According to the doctor's note, the patient is unable to repeat spoken words but can comprehend them and respond appropriately by nodding. The patient also experiences difficulty in naming people and writing. The doctor referred the patient to a specialized facility for a CT brain scan. As the intern on duty, you would inform the Chief Medical Officer (CMO) that this condition could be indicative of a brain lesion in which specific area?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arcuate fasciculus"
+      },
+      {
+        "id": "b",
+        "text": "Anterior commissure"
+      },
+      {
+        "id": "c",
+        "text": "Corpus callosum"
+      },
+      {
+        "id": "d",
+        "text": "Fornix"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Arcuate fasciculus",
+    "explanation": "Difficulty in repeating spoken words, trouble with naming and writing, yet intact comprehension of spoken language, suggests Conduction Aphasia. It's caused by a disconnection between language centers in the brain, possibly affecting the Arcuate Fasciculus. This white matter tract links Broca's area (speech production) with Wernicke's area (language comprehension). Damage here can lead to symptoms like those described in conduction aphasia, where patients struggle to repeat words or phrases accurately despite understanding them. Aphasia Type Area Affected Features Broca's Aphasia Left frontal lobe (Broca's area) Non-fluent speech, difficulty forming sentences, good comprehension, and poor writing/speech output. Wernicke's Aphasia Left temporal lobe (Wernicke's area) Fluent speech with normal grammar, but speech is nonsensical or meaningless, poor comprehension. Conduction Aphasia Arcuate fasciculus (connecting Broca's and Wernicke's areas) Difficulty repeating words or phrases, fluent speech with errors, good comprehension. Global Aphasia Widespread damage to left hemisphere (Broca's, Wernicke's, and arcuate fasciculus) Severe communication deficits: non-fluent speech, poor comprehension, and inability to repeat. Incorrect Options: Anterior commissure (Option B): The anterior commissure is involved in the connection between the two cerebral hemispheres but is not typically associated with the specific language symptoms described. Corpus callosum (Option C): Damage to the corpus callosum can result in a variety of symptoms but is not specifically associated with the language deficits described. Fornix (Option D): The fornix is a white matter structure involved in memory processes but is not typically associated with the language symptoms described.",
+    "source_pages": [
+      182
+    ],
+    "id": "anatomy-pyq-182-6",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 182,
+    "difficulty": null
+  },
+  {
+    "question": "At what level does the spinal cord end in infants?",
+    "options": [
+      {
+        "id": "a",
+        "text": "L1"
+      },
+      {
+        "id": "b",
+        "text": "L2"
+      },
+      {
+        "id": "c",
+        "text": "L3"
+      },
+      {
+        "id": "d",
+        "text": "L4"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "L3",
+    "explanation": "At birth, the spinal cord extends down to L3 , but as the child grows, the vertebral column elongates more than the spinal cord, and by adulthood, it typically ends at L1-L2 . Spinal Cord Termination in Different Ages Age Group Spinal Cord Termination Level Clinical Relevance Fetus (24 weeks) Extends to S1 Early spinal development stage Newborn (Infants) Ends at L3 Important for lumbar puncture site selection Adults Ends at L1-L2 Safe lumbar puncture site is L3-L4 or L4-L5 L1 (Option A): Incorrect because in infants , the spinal cord does not end as high as L1; this is the adult level. L2 (Option B): Incorrect because the spinal cord in newborns extends lower, typically to L3. L4 (Option D): Incorrect because while the spinal cord is lower in fetuses, in infants, it usually stops at L3 , not L4.",
+    "source_pages": [
+      183
+    ],
+    "id": "anatomy-pyq-183-7",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 183,
+    "difficulty": null
+  },
+  {
+    "question": "Fibers from the marked structure end in which of the following areas of the thalamus?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Posterior nucleus"
+      },
+      {
+        "id": "b",
+        "text": "Reticular nucleus"
+      },
+      {
+        "id": "c",
+        "text": "Anterior nucleus"
+      },
+      {
+        "id": "d",
+        "text": "Ventral lateral nucleus"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Anterior nucleus",
+    "explanation": "The marked structure is the mammillary body , which is part of the Papez circuit , responsible for memory processing. The mammillothalamic tract carries fibers from the mammillary bodies to the anterior nucleus of the thalamus . The anterior nucleus further relays this information to the cingulate gyrus, playing a crucial role in learning and memory. Mammillary Bodies and Their Connections Feature Details Structure Mammillary bodies (part of the hypothalamus) Pathway Mammillothalamic tract Target in Thalamus Anterior nucleus of the thalamus Function Memory processing, part of the Papez circuit Clinical Significance Damage leads to memory deficits (e.g., Wernicke-Korsakoff syndrome) Posterior nucleus (Option A): Incorrect , as it is involved in pain perception and thermoregulation, not in the Papez circuit. Reticular nucleus (Option B): Incorrect , as it regulates thalamocortical activity but does not receive direct input from the mammillary bodies. Ventral lateral nucleus (Option D): Incorrect , as it is involved in motor relay from the cerebellum and basal ganglia, not memory processing.",
+    "source_pages": [
+      186,
+      187
+    ],
+    "id": "anatomy-pyq-186-9",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 186,
+    "difficulty": null
+  },
+  {
+    "question": "At which level does the nerve supply for the marked structure arise?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Red nucleus"
+      },
+      {
+        "id": "b",
+        "text": "Sub thalamic nuclei"
+      },
+      {
+        "id": "c",
+        "text": "Decussation of pyramidal tract"
+      },
+      {
+        "id": "d",
+        "text": "Olivary nucleus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Red nucleus",
+    "explanation": "The image is a coronal CT scan of the orbit , highlighting the extraocular muscles , specifically the medial rectus muscles (marked structures) . The medial rectus is supplied by the oculomotor nerve (CN III) , which originates from the oculomotor nucleus in the midbrain . The oculomotor nucleus receives input from the Red Nucleus, which is involved in coordinating eye movements and muscle tone through the rubro-oculomotor connections. The Red Nucleus is an important structure in the midbrain tegmentum , involved in motor coordination , particularly in controlling extraocular muscles via the rubro-oculomotor pathway . It plays a role in conjugate gaze and eye movement control , making it relevant to the medial rectus function . Oculomotor Nerve and Its Control Structure Function Oculomotor Nucleus (Midbrain) Origin of CN III, controls most extraocular muscles Red Nucleus (Midbrain) Regulates motor coordination and eye movements via rubro-oculomotor pathways Edinger-Westphal Nucleus Provides parasympathetic fibers for pupil constriction and accommodation Medial Rectus Muscle Controlled by CN III, responsible for adduction of the eye Blood Supply Supplied by paramedian branches of the basilar artery and PCA Clinical Correlation Oculomotor nerve palsy causes ptosis, mydriasis, and eye deviation (\"down and out\") Subthalamic Nucleus (Option B): Incorrect because it is primarily involved in indirect basal ganglia pathways and has no direct role in extraocular muscle control . Decussation of Pyramidal Tract (Option C): Incorrect because it primarily relates to corticospinal tract fibers , which control voluntary movements of the limbs, not the eyes . Olivary Nucleus (Option D): Incorrect because it is part of the olivocerebellar system , which is responsible for motor learning and coordination , rather than direct eye movement control.",
+    "source_pages": [
+      188,
+      189
+    ],
+    "id": "anatomy-pyq-188-10",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 188,
+    "difficulty": null
+  },
+  {
+    "question": "A 6-month-old boy was brought to the casualty with seizures. The pediatrician tries to do CSF sampling. What are the structures punctured by the pediatrician while piercing through the marked structure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scalp, dura mater, arachnoid mater"
+      },
+      {
+        "id": "b",
+        "text": "Scalp, epicranium, dura mater"
+      },
+      {
+        "id": "c",
+        "text": "Scalp synchondral membrane, dura mater, arachnoid mater"
+      },
+      {
+        "id": "d",
+        "text": "Pericranium, dura mater, endocranium"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Scalp, dura mater, arachnoid mater",
+    "explanation": "The anterior fontanelle is the largest fontanelle in an infant and remains open until around 18 months . It provides an accessible site for cranial ultrasound and CSF sampling in neonates. During CSF sampling via the anterior fontanelle , the needle pierces : Scalp (including skin and subcutaneous tissue) Dura mater (outermost meningeal layer) Arachnoid mater (middle meningeal layer) The pia mater is not pierced as it remains intact while CSF is drawn from the subarachnoid space . Anterior Fontanelle and CSF Sampling Feature Details Location Intersection of frontal and parietal bones Closure 12-18 months Clinical Uses CSF sampling in neonates Cranial ultrasound to assess hydrocephalus or hemorrhage Structures Pierced Scalp → Dura mater → Arachnoid mater → CSF space Why Not Endocranium? The endocranium is part of the bone , which is not yet ossified at the fontanelle. Scalp, epicranium, dura mater (Option B): incorrect because the epicranium is a broad term for the scalp layers, but arachnoid mater is missing , which is an essential layer pierced in CSF sampling. Scalp, synchondral membrane, dura mater, arachnoid mater (Option C): incorrect because there is no synchondral membrane at the fontanelle; it is composed of fibrous tissue , not cartilage. Pericranium, dura mater, endocranium (Option D): incorrect because endocranium is the inner table of the skull, which is not yet ossified at the fontanelle. The arachnoid mater is also missing in this option.",
+    "source_pages": [
+      190,
+      191
+    ],
+    "id": "anatomy-pyq-190-11",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 190,
+    "difficulty": null
+  },
+  {
+    "question": "A patient presented with vision loss. On radiological investigation, an aneurysm causing damage to the optic chiasma was noted. Which of the following arteries is most likely to be the artery that is causing the damage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anterior communicating artery"
+      },
+      {
+        "id": "b",
+        "text": "Anterior choroidal artery"
+      },
+      {
+        "id": "c",
+        "text": "Middle cerebral artery"
+      },
+      {
+        "id": "d",
+        "text": "Anterior cerebral artery"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Anterior communicating artery",
+    "explanation": "Answer A - Anterior communicating artery The optic chiasma is located just above the anterior communicating artery (AComA) in the suprasellar cistern . Aneurysms of the AComA are the most common intracranial aneurysms and can compress the optic chiasma , leading to bitemporal hemianopia (loss of peripheral vision in both eyes). These aneurysms often present with vision loss, headaches, and possibly subarachnoid hemorrhage if they rupture. Anterior choroidal artery (option B): This artery arises from the internal carotid artery and supplies parts of the optic tract, lateral geniculate body, and posterior limb of the internal capsule . Aneurysms here are rare and typically cause contralateral motor deficits rather than optic chiasma compression. Middle cerebral artery (option C): The MCA does not course near the optic chiasma . MCA aneurysms more commonly affect the lateral convexity of the brain , leading to contralateral hemiparesis, aphasia (dominant hemisphere), or neglect (non-dominant hemisphere). Anterior cerebral artery (option D): The ACA courses superior to the optic chiasma , but aneurysms at this location usually do not cause direct compression. ACA infarcts more commonly lead to leg weakness (contralateral) due to involvement of the paracentral lobule .",
+    "source_pages": [
+      194,
+      195
+    ],
+    "id": "anatomy-pyq-194-13",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 194,
+    "difficulty": null
+  },
+  {
+    "question": "The type of fibers present in the fornix are:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Association and commissural fibers"
+      },
+      {
+        "id": "b",
+        "text": "Association and projection fibers"
+      },
+      {
+        "id": "c",
+        "text": "Commissural and projection fibers"
+      },
+      {
+        "id": "d",
+        "text": "Association fibers"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Association and commissural fibers",
+    "explanation": "The fornix, vital for memory and limbic system functions, comprises association fibers and commissural fibers. Association fibers links nearby brain regions within the same hemisphere, like the hippocampus, mamillary bodies, and septal nuclei. Commissural fibers connect the hippocampus of one hemisphere to its counterpart in the other hemisphere through the anterior commissure. Commissural fibres Projection Association They connect one hemisphere to the opposite side, linking corresponding (homotopic) or different (heterotopic) areas. Eg: Corpus Callosum : The largest commissural structure connecting the two cerebral hemispheres, located at the bottom of the longitudinal fissure. Anterior Commissure : A smaller bundle of nerve fibres crossing the midline at the lamina terminalis. Fornix : Composed of myelinated fibres, it connects the hippocampus to the mammillary bodies in the hypothalamus. It connects the hippocampal formations of the 2 sides Projection fibres connect the cerebral cortex with subcortical structures, including the brainstem and spinal cord, and include both descending (corticofugal) and ascending (corticopetal) fibres. These fibres converge in the corona radiata , pass through the internal capsule , and are flanked by the caudate nucleus and thalamus medially, and the lentiform nucleus laterally. Association tracts connect different areas within the same hemisphere. Eg: Arcuate fasciculus Association and projection fibers (Option B): Projection fibers link the cerebral cortex with other brain areas or the spinal cord. However, projection fibers are not a major component of the fornix. Commissural and projection fibers (Option C): Commissural fibers connect corresponding regions between the two cerebral hemispheres, but projection fibers are not a significant part of the fornix. Association fibers (Option D): Association fibers are involved in connecting different regions within the same hemisphere. However, the fornix also contains commissural fibers.",
+    "source_pages": [
+      196
+    ],
+    "id": "anatomy-pyq-196-14",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 196,
+    "difficulty": null
+  },
+  {
+    "question": "The medial lemniscus is a continuation of which of the following structures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spinothalamic tract"
+      },
+      {
+        "id": "b",
+        "text": "Spinocerebellar tract"
+      },
+      {
+        "id": "c",
+        "text": "Spinotectal tract"
+      },
+      {
+        "id": "d",
+        "text": "Fasciculus gracilis"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Fasciculus gracilis",
+    "explanation": "The medial lemniscus is a continuation of the fasciculus gracilis and fasciculus cuneatus, which are part of the dorsal column-medial lemniscus pathway. This pathway carries sensory information related to fine touch, vibration, and proprioception from the lower body (fasciculus gracilis) and upper body (fasciculus cuneatus) to the brain. The fasciculus gracilis and fasciculus cuneatus are composed of ascending sensory fibers that originate from the dorsal root ganglia in the spinal cord. Dorsal Column (Posterior Column-Medial Lemniscus Pathway): Category Details Components Fasciculus Gracilis: Carries sensory information from the lower limbs (Option C) Fasciculus Cuneatus: Carries sensory information from the upper limbs Sensations Pressure Tactile discrimination Vibration Conscious Proprioception Stereognosis Neuronal Pathway 1st Order Neuron: Located in the dorsal root ganglion 2nd Order Neuron: Located in the medulla oblongata 3rd Order Neuron: Located in the thalamus Spinothalamic tract (Option A): The spinothalamic tract is a separate pathway that carries pain, temperature, and crude touch sensations from the body to the thalamus. Spinocerebellar tract (Option B): The spinocerebellar tracts are involved in carrying proprioceptive information from the spinal cord to the cerebellum, which helps in coordinating and fine-tuning motor movements. Spinotectal tract (Option C): The spinotectal tract is involved in conveying sensory information related to pain and temperature from the body to the superior colliculus in the midbrain, which plays a role in orienting visual and auditory responses to stimuli.",
+    "source_pages": [
+      199,
+      200
+    ],
+    "id": "anatomy-pyq-199-16",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 199,
+    "difficulty": null
+  },
+  {
+    "question": "Decussation of the superior cerebellar peduncle occurs at which level?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pons"
+      },
+      {
+        "id": "b",
+        "text": "Midbrain"
+      },
+      {
+        "id": "c",
+        "text": "Diencephalon"
+      },
+      {
+        "id": "d",
+        "text": "Medulla"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Midbrain",
+    "explanation": "The superior cerebellar peduncle, also known as the brachium conjunctivum, is one of the three major fiber tracts that connect the cerebellum with the rest of the brain. It is located on the dorsal aspect of the brainstem. The decussation of the superior cerebellar peduncle refers to the crossing over of its fibers from one side of the brainstem to the other. This decussation occurs at the level of the midbrain, specifically in the region called the upper midbrain tegmentum. Cerebellar Peduncle: It connects the cerebellum to the brainstem. Superior cerebellar peduncle connects the cerebellum to the midbrain. Middle cerebellar peduncle connects the cerebellum to the pons. Inferior cerebellar peduncle connects the cerebellum to the medulla. Pons (Option A): While the pons is involved in the transmission of various neural signals, the decussation of the superior cerebellar peduncle does not occur at this level. Diencephalon (Option C): The diencephalon, housing the thalamus and hypothalamus, lies above the midbrain. The superior cerebellar peduncle's decussation doesn't happen within the diencephalon. Medulla (Option D): While the medulla is involved in various vital functions, including cardiovascular and respiratory control, the decussation of the superior cerebellar peduncle does not occur at the level of the medulla.",
+    "source_pages": [
+      201
+    ],
+    "id": "anatomy-pyq-201-17",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 201,
+    "difficulty": null
+  },
+  {
+    "question": "Where is the probable location of the lesion in a patient who has presented with weakness and loss of pain and temperature sensation on the right side of the face along with loss of pain and temperature sensation on the left leg?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medial medulla"
+      },
+      {
+        "id": "b",
+        "text": "Lateral pons"
+      },
+      {
+        "id": "c",
+        "text": "Medial pons"
+      },
+      {
+        "id": "d",
+        "text": "Lateral medulla"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Lateral medulla",
+    "explanation": "The clinical features described— weakness and loss of pain and temperature sensation on the right side of the face , along with loss of pain and temperature sensation on the left leg —are indicative of a lateral medullary syndrome , also known as Wallenberg syndrome . In this condition, there is damage to the lateral part of the medulla . This syndrome typically involves the spinothalamic tract (for pain and temperature sensation), the descending trigeminal tract (for facial sensation), and other structures like the nucleus ambiguus (which affects the motor function of the larynx and pharynx). Wallenberg Syndrome (Lateral Medullary Syndrome) Due to stroke or infarction in the lateral part of the medulla oblongata. Mainly due to occlusion of the posterior inferior cerebellar artery (PICA), a branch of the vertebral artery. Sometimes the vertebral artery directly supplies the lateral brainstem. Affects the dorsolateral aspect of the medulla and the inferior surface of the cerebellum. Anatomical structure affected and features: Spinothalamic tract: Contralateral loss of pain and temperature sensation of the trunk. Spinal nucleus and tract of the trigeminal nerve: Ipsilateral loss of pain and temperature sensation of the face. Nucleus ambiguus: Ipsilateral paralysis of muscles of the palate, pharynx, and larynx. Inferior cerebellar peduncle and cerebellum: Ipsilateral ataxia. Vestibular nuclei: Giddiness. Medial medulla (option A): Lesions here typically affect the medial lemniscus (responsible for touch and proprioception) and corticospinal tract (which affects motor function). This would cause contralateral weakness and loss of touch/proprioception , but not facial pain/temperature loss . Lateral pons (option B): Lesions in the lateral pons often affect the spinothalamic tract and trigeminal nerve (similar to the lateral medulla), but this would typically involve contralateral body symptoms, not the contralateral leg . The face could have sensory loss on the same side , but the involvement of the left leg would point more toward the medulla . Medial pons (option C): A lesion here would primarily affect structures like the corticospinal tract , abducens nucleus , and the medial lemniscus , leading to contralateral motor deficits and sensory loss of the body. Facial pain/temperature loss would not occur with a medial pontine lesion.",
+    "source_pages": [
+      202,
+      203
+    ],
+    "id": "anatomy-pyq-202-18",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 202,
+    "difficulty": null
+  },
+  {
+    "question": "A patient presented with clinical features of ataxia and incoordination. This is due to thrombosis of which artery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Posterior cerebral artery (PCA)"
+      },
+      {
+        "id": "b",
+        "text": "Middle cerebral artery (MCA)"
+      },
+      {
+        "id": "c",
+        "text": "Internal carotid artery (ICA)"
+      },
+      {
+        "id": "d",
+        "text": "Superior cerebellar artery (SCA)"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Superior cerebellar artery (SCA)",
+    "explanation": "The SCA supplies the superior part of the cerebellum and parts of the midbrain. Thrombosis of this artery leads to cerebellar ataxia , incoordination, dysmetria, and sometimes vertigo due to cerebellar dysfunction. The symptoms primarily affect balance, limb coordination, and gait stability. Midbrain Blood Supply: Anterior-Medial Supply: branches of the Basilar artery Anterior-Lateral Supply: branches of the Posterior Choroidal arteries and Quadrigeminal artery from the Posterior Cerebral Artery Posterior Supply: Quadrigeminal Artery and Superior Cerebellar Artery Incorrect Options: Posterior cerebral artery (PCA) (option A): Incorrect because PCA infarcts primarily affect the occipital lobe , leading to visual deficits (e.g., homonymous hemianopia) rather than ataxia. Middle cerebral artery (MCA) (option B): Incorrect because MCA occlusion leads to contralateral motor and sensory deficits (especially in the face and upper limb) and aphasia (if the dominant hemisphere is involved), but not significant ataxia. Internal carotid artery (ICA) (option C): Incorrect because ICA occlusion affects multiple territories, mainly causing hemiparesis, hemisensory loss, and aphasia rather than isolated cerebellar ataxia.",
+    "source_pages": [
+      204,
+      205
+    ],
+    "id": "anatomy-pyq-204-19",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 204,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is not used for the identification of the facial nerve trunk?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retrograde dissection from distal branch"
+      },
+      {
+        "id": "b",
+        "text": "Tragal pointer"
+      },
+      {
+        "id": "c",
+        "text": "Inferior belly of omohyoid muscle"
+      },
+      {
+        "id": "d",
+        "text": "Posterior belly of digastric"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Inferior belly of omohyoid muscle",
+    "explanation": "The inferior belly of omohyoid muscle is not used for identifying the facial nerve trunk because it is located in the lower neck and does not have any anatomical relation to the facial nerve . The facial nerve exits the stylomastoid foramen and is identified in the parotid region , where it divides into its branches. Origin: The facial nerve arises from the pons, a part of the brainstem, at the pontomedullary junction. Pathway: After its origin, the facial nerve enters the internal acoustic meatus along with the vestibulocochlear nerve (CN VIII). It then travels through the facial canal within the temporal bone. Key Structures Along Its Course Geniculate Ganglion: Located within the facial canal, this is a sensory ganglion where the nerve fibers for taste (from the anterior two-thirds of the tongue) and some general sensory fibers synapse. Branches within the Facial Canal: Greater Petrosal Nerve: Arises from the geniculate ganglion, carrying parasympathetic fibers to the lacrimal gland and nasal mucosa. Chorda Tympani: This branch arises after the geniculate ganglion and carries taste fibers from the anterior two-thirds of the tongue and parasympathetic fibers to the submandibular and sublingual salivary glands. Exit from the Skull Stylomastoid Foramen: The facial nerve exits the skull here, located between the styloid and mastoid processes of the temporal bone. Extracranial part of facial nerve: Entry into Parotid Gland The main trunk enters on the posteromedial surface of the parotid gland. Division of Nerve Divides within the gland, behind and superficial to the retromandibular vein and external carotid artery (ECA). Temporofacial vs. Cervicofacial Trunks Temporofacial trunk: Contains more axons but fewer fascicles. Cervicofacial trunk: Contains more fascicles but fewer axons. Formation of Parotid Plexus The trunks branch further to form the parotid plexus (pes anserinus) from which the terminal branches arise. Terminal Branches Temporal, zygomatic, buccal, marginal mandibular, and cervical. Incorrect Options: Retrograde dissection from distal branch (option A): In cases where the main trunk is difficult to locate, tracing a distal branch backward helps in identifying the facial nerve trunk . Tragal pointer (option B): The tragal pointer (cartilaginous structure of the external auditory canal) is an important surgical landmark, located about 1 cm anterior and inferior to the stylomastoid foramen , where the facial nerve trunk emerges . Posterior belly of digastric (option D): The posterior belly of the digastric muscle is another key landmark. The facial nerve trunk is located just superior to this muscle at its attachment to the mastoid process.",
+    "source_pages": [
+      206,
+      207
+    ],
+    "id": "anatomy-pyq-206-20",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 206,
+    "difficulty": null
+  },
+  {
+    "question": "An exhausted man was brought to the casualty with minimal response. He had a progressive history of weakness in his body for 2 days with facial droop, and slurring speech. Which vessel is likely to be thrombosed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Posterior cerebral artery"
+      },
+      {
+        "id": "b",
+        "text": "Anterior cerebral artery"
+      },
+      {
+        "id": "c",
+        "text": "Middle cerebral artery"
+      },
+      {
+        "id": "d",
+        "text": "Posterior inferior cerebellar artery"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Middle cerebral artery",
+    "explanation": "MCA stroke best explains the symptoms (facial droop, weakness, slurred speech), making option C the correct choice. Blood supply to the major cortical areas: Artery Supplies Occlusion: Affected Areas and Deficits Anterior cerebral artery (Option B) Medial aspect of hemisphere - Paracentral lobule: Contralateral somatosensory loss in the lower extremity and perineum, contralateral weakness and hyperreflexia in the lower extremity, urinary incontinence Middle cerebral artery Lateral surface Frontal lobe: Contralateral facial weakness and weakness in upper limb, conjugate deviation of the eye to the affected side, Broca aphasia Temporal lobe: Deafness, Wernicke aphasia, auditory hallucinations Parietal lobe: Gerstmann syndrome (dominant hemisphere lesion), hemi neglect syndrome (nondominant hemisphere) Posterior cerebral artery (Option A) Occipital lobe, inferior aspect of temporal lobe, splenium of corpus callosum Occipital lobe: Contralateral homonymous hemianopia with macular sparing Temporal lobe: Incapacity to create and store new memory Posterior inferior cerebellar artery (PICA) thrombosis (Option D): Causes lateral medullary syndrome (Wallenberg syndrome) with dizziness, ataxia, dysphagia, and Horner's syndrome",
+    "source_pages": [
+      208,
+      209
+    ],
+    "id": "anatomy-pyq-208-21",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 208,
+    "difficulty": null
+  },
+  {
+    "question": "Which structure is not present in the floor of the inferior horn of the lateral ventricle?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hippocampus"
+      },
+      {
+        "id": "b",
+        "text": "Tail of the caudate nucleus"
+      },
+      {
+        "id": "c",
+        "text": "Fimbriae"
+      },
+      {
+        "id": "d",
+        "text": "Collateral eminence"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Tail of the caudate nucleus",
+    "explanation": "Correct Option B - Tail of the caudate nucleus: The tail of the caudate nucleus is not present in the floor of the inferior horn of the lateral ventricle. The caudate nucleus is part of the basal ganglia and its tail arches around and terminates in the roof of the inferior horn of the lateral ventricle. Incorrect Options: Option A - Hippocampus: The hippocampus is present in the floor of the inferior horn of the lateral ventricle. It is a key structure involved in memory and spatial navigation. Option C - Fimbriae: The fimbriae of the hippocampus are present in the floor of the inferior horn of the lateral ventricle. They are bundles of axons that emerge from the hippocampus and converge to form the fornix. Option D - Collateral eminence: The collateral eminence is a ridge on the floor of the inferior horn of the lateral ventricle caused by the underlying collateral sulcus. It is indeed present in the floor of the inferior horn.",
+    "source_pages": [
+      211
+    ],
+    "id": "anatomy-pyq-211-23",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Neuro Anatomy",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 211,
+    "difficulty": null
+  },
+  {
+    "question": "Inferior thyroid artery supplies which of the following structures? 1. Thyroid 2. Parathyroid 3. Esophagus 4. Thymus",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,2,3 and 4"
+      },
+      {
+        "id": "b",
+        "text": "1,2 and 3"
+      },
+      {
+        "id": "c",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "d",
+        "text": "1,2 and 4 only"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "1,2,3 and 4",
+    "explanation": "The inferior thyroid artery , a branch of the thyrocervical trunk (from the subclavian artery) , supplies multiple structures in the neck and thorax: Thyroid gland (Primary blood supply to the posterior-inferior part). Parathyroid glands (Main arterial supply). Esophagus (Via esophageal branches). Thymus (Via small branches extending into the upper thorax). Since all four structures receive blood from the inferior thyroid artery, the correct answer is Option A (1,2,3, and 4). Inferior Thyroid Artery Feature Details Origin Thyrocervical trunk (branch of subclavian artery ) Course Ascends posterior to the carotid sheath , loops medially toward the thyroid Branches Ascending cervical artery (supplies prevertebral muscles) Esophageal branches (to upper esophagus) Tracheal branches (to trachea) Inferior laryngeal artery (to larynx via recurrent laryngeal nerve) Supplies Thyroid gland (posterior part) Parathyroid glands Esophagus Thymus 1,2, and 3 (Option B): Incorrect – Excludes thymus , which receives supply from the inferior thyroid artery. 1 and 2 only (Option C): Incorrect – Excludes esophagus and thymus , both of which receive supply from the inferior thyroid artery. 1,2, and 4 only (Option D): Incorrect – Excludes esophagus , which is supplied by esophageal branches of the inferior thyroid artery .",
+    "source_pages": [
+      546,
+      547
+    ],
+    "id": "anatomy-pyq-546-1",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 546,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following muscles is involved in smiling and grimacing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lateral rectus"
+      },
+      {
+        "id": "b",
+        "text": "Superior oblique"
+      },
+      {
+        "id": "c",
+        "text": "Risorius"
+      },
+      {
+        "id": "d",
+        "text": "Levator palpebrae superioris"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Risorius",
+    "explanation": "The risorius muscle is responsible for smiling and grimacing . It is a facial muscle that pulls the corners of the mouth laterally, helping create expressions like a smile or a grimace. Lateral rectus (Option A) : The lateral rectus is an extraocular muscle responsible for lateral movement of the eye, not involved in facial expressions like smiling or grimacing. Superior oblique (Option B) : The superior oblique is another extraocular muscle that controls eye movement , specifically enabling downward and outward gaze . It has no role in facial expressions. Levator palpebrae superioris (Option D) : The levator palpebrae superioris muscle is responsible for raising the upper eyelid , not involved in smiling or grimacing.",
+    "source_pages": [
+      548
+    ],
+    "id": "anatomy-pyq-548-2",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 548,
+    "difficulty": null
+  },
+  {
+    "question": "Which is not a branch of the facial artery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lateral nasal"
+      },
+      {
+        "id": "b",
+        "text": "Mental"
+      },
+      {
+        "id": "c",
+        "text": "Superior labial"
+      },
+      {
+        "id": "d",
+        "text": "Inferior labial"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Mental",
+    "explanation": "The mental artery is a branch of the inferior alveolar artery, which is a branch of the maxillary artery, not the facial artery. Therefore, it is not a branch of the facial artery. Lateral nasal (Option A): The lateral nasal artery is a branch of the facial artery, supplying the lateral part of the nose. Superior labial (Option C): The superior labial artery is a branch of the facial artery, and it supplies the upper lip and part of the nasal septum. Inferior labial (Option D): The inferior labial artery is also a branch of the facial artery, supplying the lower lip.",
+    "source_pages": [
+      549
+    ],
+    "id": "anatomy-pyq-549-3",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 549,
+    "difficulty": null
+  },
+  {
+    "question": "Identify the incorrect statement regarding the marked structure",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is the meeting point of frontal, parietal, temporal and sphenoid bones"
+      },
+      {
+        "id": "b",
+        "text": "Blow to the lateral side of the skull injures this structure"
+      },
+      {
+        "id": "c",
+        "text": "Accessory middle meningeal artery lies under this structure"
+      },
+      {
+        "id": "d",
+        "text": "It corresponds to site of anterolateral fontanelle of the fetal skull"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Accessory middle meningeal artery lies under this structure",
+    "explanation": "The accessory middle meningeal artery (also known as the pterygomeningeal artery ) does not directly lie beneath the pterion . The main middle meningeal artery lies under the pterion, but the accessory artery originates from the maxillary artery and enters through the foramen ovale , supplying the dura mater and structures in the infratemporal fossa . Pterion is located at the anterolateral fontanelle and is formed by the union of Frontal bone Parietal bone Squamous temporal bones & Greater wing of the sphenoid. At birth, this area is filled with a membrane, which typically closes by around 2 months of age , though it can sometimes be delayed until 6 months. The anterior branch of the middle meningeal artery runs beneath the Pterion and Stem of lateral sulcus . Injury to this area can result in extradural or epidural haemorrhage . The pterion is a frequent location for trephination (creating an opening in the skull) during surgical procedures. {{caption_text}} It is the meeting point of frontal, parietal, temporal, and sphenoid bones (option A): The pterion is indeed the junction where the frontal , parietal , temporal , and sphenoid bones meet. Blow to the lateral side of the skull injures this structure (option B): The pterion is the weakest part of the skull, and it is particularly vulnerable to injury from a lateral blow , which can lead to an epidural hematoma due to the rupture of the middle meningeal artery beneath it. It corresponds to the site of the anterolateral fontanelle of the fetal skull (option D): The pterion corresponds to the location of the anterolateral fontanelle (a soft spot) in the neonatal skull , which is where the frontal, parietal, and temporal bones meet.",
+    "source_pages": [
+      550,
+      551
+    ],
+    "id": "anatomy-pyq-550-4",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 550,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following cartilage do not calcify with age?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thyroid"
+      },
+      {
+        "id": "b",
+        "text": "Arytenoid"
+      },
+      {
+        "id": "c",
+        "text": "Epiglottis"
+      },
+      {
+        "id": "d",
+        "text": "Cricoid"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Epiglottis",
+    "explanation": "The epiglottis is composed of elastic cartilage , which does not undergo calcification with age. In contrast, cartilages made of hyaline cartilage - such as the thyroid, cricoid, and parts of the arytenoid cartilage - tend to calcify and ossify over time. Laryngeal Cartilages and Aging Changes Cartilage Type Function Calcification with Age Thyroid Hyaline Protects vocal cords, supports larynx Yes, calcifies and ossifies Cricoid Hyaline Provides structural support to the airway Yes, calcifies and ossifies Arytenoid Hyaline (except vocal process, which has elastic cartilage) Controls vocal cord movement Yes, except vocal process Epiglottis Elastic Prevents food from entering airway No, remains flexible Thyroid cartilage (Option A): incorrect because it is composed of hyaline cartilage , which calcifies and ossifies with age. Arytenoid cartilage (Option B): incorrect because it has both hyaline and elastic components . The hyaline part calcifies , but the elastic part (vocal process) does not . Cricoid cartilage (Option D): incorrect because it is made of hyaline cartilage , which undergoes calcification over time.",
+    "source_pages": [
+      562
+    ],
+    "id": "anatomy-pyq-562-10",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 562,
+    "difficulty": null
+  },
+  {
+    "question": "All of the following are paired cartilages except?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arytenoid"
+      },
+      {
+        "id": "b",
+        "text": "Thyroid"
+      },
+      {
+        "id": "c",
+        "text": "Cuneiform"
+      },
+      {
+        "id": "d",
+        "text": "Corniculate"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Arytenoid",
+    "explanation": "The thyroid cartilage is an unpaired cartilage of the larynx, forming the Adam’s apple . It is the largest laryngeal cartilage and consists of two laminae fused in the midline. Unlike the other options, which exist as pairs, the thyroid cartilage is singular. Type Cartilage Paired/Unpaired Function Unpaired Thyroid Unpaired Forms the laryngeal prominence (Adam’s apple), provides structural support. Cricoid Unpaired Complete ring, supports larynx, attachment site for muscles. Epiglottis Unpaired Leaf-shaped, prevents food from entering the trachea. Paired Arytenoid Paired Controls vocal cord movement. Corniculate Paired Sits on top of arytenoids, helps with voice modulation. Cuneiform Paired Provides structural support to the laryngeal inlet. {{caption_text}} Arytenoid cartilage (Option A): Incorrect because it is paired , playing a key role in vocal cord movement. Cuneiform cartilage (Option C): Incorrect because it is paired , embedded in the aryepiglottic folds for support. Corniculate cartilage (Option D): Incorrect because it is paired , sitting atop the arytenoids to assist in voice modulation.",
+    "source_pages": [
+      563
+    ],
+    "id": "anatomy-pyq-563-11",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 563,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following muscles is an abductor of the vocal cord?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lateral cricoarytenoid"
+      },
+      {
+        "id": "b",
+        "text": "Posterior cricoarytenoid"
+      },
+      {
+        "id": "c",
+        "text": "Thyroarytenoid"
+      },
+      {
+        "id": "d",
+        "text": "Vocalis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Posterior cricoarytenoid",
+    "explanation": "The posterior cricoarytenoid muscle is the only abductor of the vocal cords. It pulls the arytenoid cartilages laterally , opening the glottis and allowing air passage during respiration. Muscles of the Larynx Muscle Action Function Posterior cricoarytenoid Abducts vocal cords Only abductor, opens airway during inspiration. Lateral cricoarytenoid Adducts vocal cords Closes glottis for phonation. Thyroarytenoid Relaxes vocal cords Lowers pitch of voice. Vocalis Tenses vocal cords Fine control of voice modulation. Lateral cricoarytenoid (Option A): Incorrect because it adducts the vocal cords, closing the glottis. Thyroarytenoid (Option C): Incorrect because it relaxes the vocal cords, reducing tension. Vocalis (Option D): Incorrect because it tenses the vocal cords, adjusting voice pitch.",
+    "source_pages": [
+      564
+    ],
+    "id": "anatomy-pyq-564-12",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 564,
+    "difficulty": null
+  },
+  {
+    "question": "A 12-year-old presented with fever and difficulty swallowing. He had swelling in the marked region and was advised to undergo surgery. Post-surgery the gauze continued to soak with blood. Which of the following vessels must have been injured?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tonsillar branch of facial artery"
+      },
+      {
+        "id": "b",
+        "text": "Ascending pharyngeal artery"
+      },
+      {
+        "id": "c",
+        "text": "Paratonsillar vein"
+      },
+      {
+        "id": "d",
+        "text": "Retromandibular vein"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Paratonsillar vein",
+    "explanation": "The paratonsillar vein is a major venous drainage pathway of the palatine tonsils and is vulnerable to injury during tonsillectomy . Profuse post-tonsillectomy hemorrhage , especially after surgery, commonly results from the rupture of this vein, leading to continuous bleeding. Vascular Supply of the Tonsils Vessel Type Clinical Relevance Tonsillar branch of the facial artery Arterial Major arterial supply to the tonsils Ascending pharyngeal artery Arterial Secondary supply to the pharynx & tonsils Paratonsillar vein Venous Major drainage vein, commonly injured in tonsillectomy Retromandibular vein Venous Drains the face, not directly involved in tonsillar bleeding Tonsillar branch of the facial artery (Option A): Incorrect because while it supplies the tonsil, arterial bleeding is less common post-tonsillectomy compared to venous bleeding. Ascending pharyngeal artery (Option B): Incorrect because it primarily supplies the pharynx but is not the major source of post-tonsillectomy hemorrhage. Retromandibular vein (Option D): Incorrect because it drains the face and has no direct relation to the tonsils.",
+    "source_pages": [
+      565,
+      566
+    ],
+    "id": "anatomy-pyq-565-13",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 565,
+    "difficulty": null
+  },
+  {
+    "question": "Identify the cranial nerve passing through the given structure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "III"
+      },
+      {
+        "id": "b",
+        "text": "V"
+      },
+      {
+        "id": "c",
+        "text": "IV"
+      },
+      {
+        "id": "d",
+        "text": "VI"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "IV",
+    "explanation": "The marked structure is the dorsal aspect of the brainstem , specifically the region of the midbrain , near the inferior colliculus . Cranial Nerve IV (Trochlear Nerve) is the only cranial nerve that emerges from the dorsal aspect of the brainstem. The trochlear nerve decussates (crosses) before exiting , meaning a lesion in one trochlear nucleus affects the contralateral superior oblique muscle. Function: It innervates the superior oblique muscle , aiding in intorsion and depression of the eye in adduction . Trochlear Nerve (CN IV) and its Unique Features Feature Details Origin Dorsal midbrain , just below the inferior colliculus Exit Point Only cranial nerve to exit dorsally Decussation Crosses completely before exiting, affecting the contralateral superior oblique muscle Function Eye movement (intorsion & depression in adduction) Lesion Effect Vertical diplopia (trouble looking down, especially while reading or descending stairs) Cranial Nerve III (Option A): Incorrect because CN III emerges from the ventral midbrain (interpeduncular fossa), not the dorsal brainstem. Cranial Nerve V (Option B): Incorrect because CN V emerges from the pons , not the dorsal aspect of the brainstem. Cranial Nerve VI (Option D): Incorrect because CN VI emerges from the pontomedullary junction (ventral side) , not dorsally.",
+    "source_pages": [
+      567,
+      568
+    ],
+    "id": "anatomy-pyq-567-14",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 567,
+    "difficulty": null
+  },
+  {
+    "question": "The posterior end of the marked structure is present at the level of which of the following? {{caption_text}}",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eustachian tube"
+      },
+      {
+        "id": "b",
+        "text": "Sphenopalatine foramen"
+      },
+      {
+        "id": "c",
+        "text": "Odontoid process"
+      },
+      {
+        "id": "d",
+        "text": "Sphenoidal sinus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Eustachian tube",
+    "explanation": "The structure in question is likely the inferior turbinate or the nasal cavity . The posterior end of the inferior nasal meatus , where the inferior turbinate terminates, is near the opening of the Eustachian tube in the nasopharynx. The Eustachian tube connects the middle ear to the nasopharynx, allowing pressure equalization. It is located at the level of the posterior end of the inferior turbinate , around the level of the soft palate . Eustachian Tube and Its Anatomical Relations Feature Description Location Connects middle ear to nasopharynx Opening Level Posterior to the inferior nasal meatus Function Equalizes middle ear pressure with the external environment Relations Posterior to the inferior turbinate, anterior to the torus tubarius Clinical Relevance Dysfunction can lead to otitis media and barotrauma Sphenopalatine foramen (Option B): Incorrect because it is located in the posterior part of the nasal cavity , transmitting the sphenopalatine artery and nerves , not related to the posterior end of the marked structure. Odontoid process (Option C): Incorrect because the odontoid process (dens) is a part of the axis (C2 vertebra) , far from the nasal cavity. Sphenoidal sinus (Option D): Incorrect because the sphenoidal sinus is located superiorly in the nasal cavity, draining into the sphenoethmoidal recess , not at the level of the posterior end of the marked structure.",
+    "source_pages": [
+      571,
+      572
+    ],
+    "id": "anatomy-pyq-571-16",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 571,
+    "difficulty": null
+  },
+  {
+    "question": "Identify the papillae from the given histological section?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fungiform"
+      },
+      {
+        "id": "b",
+        "text": "Circumvallate"
+      },
+      {
+        "id": "c",
+        "text": "Filiform"
+      },
+      {
+        "id": "d",
+        "text": "Foliate"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Circumvallate",
+    "explanation": "Correct Answer B - Circumvallate Circumvallate papillae are large, dome-shaped papillae located at the posterior part of the tongue , arranged in a V-shape anterior to the sulcus terminalis . They have deep surrounding trenches (moats) lined by taste buds , which help in taste perception. Von Ebner's glands , which secrete serous fluid to cleanse taste buds , are located at the base of the trenches. Fungiform papillae (option A): Mushroom-shaped papillae located scattered on the anterior tongue , mainly on the tip and sides . Contain taste buds on their apical surface but lack surrounding trenches . Filiform papillae (option C): Most numerous , thin, and conical papillae covering most of the tongue's dorsal surface . Do not contain taste buds ; instead, they aid in mechanical functions such as food manipulation. Foliate papillae (option D): Located on the lateral margins of the tongue as vertical folds . Contain numerous taste buds but are less developed in humans .",
+    "source_pages": [
+      577
+    ],
+    "id": "anatomy-pyq-577-19",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 577,
+    "difficulty": null
+  },
+  {
+    "question": "A patient presented with jaw swelling and weight loss. Suspecting a malignancy, the submandibular gland was resected. Which is the most likely nerve to be damaged during submandibular gland resection?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nerve to mylohyoid"
+      },
+      {
+        "id": "b",
+        "text": "Inferior alveolar nerve"
+      },
+      {
+        "id": "c",
+        "text": "Lingual nerve"
+      },
+      {
+        "id": "d",
+        "text": "Hypoglossal nerve"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Lingual nerve",
+    "explanation": "Correct Answer C - Lingual nerve The lingual nerve , a branch of the mandibular division (V3) of the trigeminal nerve , runs very close to the submandibular gland and is at high risk of injury during gland resection. Functions affected if damaged: Loss of general sensation from the anterior two-thirds of the tongue . Loss of taste from the anterior two-thirds of the tongue (as it carries fibres from the chorda tympani nerve , a branch of the facial nerve). Possible decreased salivation (as chorda tympani also carries parasympathetic fibres to the submandibular and sublingual glands). The lingual nerve originates from the posterior division of the mandibular nerve (V3) in the infratemporal fossa. It then descends and moves forward, initially positioned medially to the lateral pterygoid muscle and deep to the ramus of the mandible. As it enters the floor of the mouth, it lies superficial to the hyoglossus muscle and deep to the submandibular duct. The nerve loops under the duct, passing from lateral to medial, before ascending to supply sensory innervation to the anterior two-thirds of the tongue. This intricate course places the lingual nerve close to the submandibular gland, making it particularly susceptible to injury during surgical procedures in this area. Nerve to mylohyoid (option A): A branch of the inferior alveolar nerve (V3) , it supplies the mylohyoid muscle and anterior belly of the digastric muscle . Damage would affect floor of mouth muscle function , but not tongue sensation or taste . Inferior alveolar nerve (option B): This nerve runs inside the mandibular canal and supplies sensation to the lower teeth, chin, and lower lip . It is not closely related to the submandibular gland . Hypoglossal nerve (option D): Supplies motor function to all intrinsic and extrinsic muscles of the tongue (except palatoglossus) . Injury would cause tongue deviation towards the affected side, but not sensory or taste loss .",
+    "source_pages": [
+      578,
+      579
+    ],
+    "id": "anatomy-pyq-578-20",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 578,
+    "difficulty": null
+  },
+  {
+    "question": "During the clinical examination of the nervous system, which of the following nerves can be tested by touching the highlighted structure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "IX"
+      },
+      {
+        "id": "b",
+        "text": "X"
+      },
+      {
+        "id": "c",
+        "text": "XI"
+      },
+      {
+        "id": "d",
+        "text": "XII"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "IX",
+    "explanation": "Correct Answer A - IX The Glossopharyngeal nerve (CN IX) provides sensory innervation to the oropharynx, soft palate, and uvula . Touching the uvula stimulates the afferent limb of the gag reflex , which is mediated by CN IX . The efferent response of the gag reflex is carried by the Vagus nerve (CN X) , causing contraction of the pharyngeal muscles. Vagus nerve (Option X): Controls motor innervation of the soft palate and pharynx but does not carry sensory input from the uvula . If damaged, it causes uvula deviation to the opposite side , but it is not responsible for sensation . Accessory nerve (Option XI): Innervates the sternocleidomastoid and trapezius muscles . Has no role in sensation or movement of the uvula . Hypoglossal nerve (Option XII): Controls tongue muscles , affecting tongue movement. Does not contribute to the gag reflex or uvula sensation.",
+    "source_pages": [
+      580
+    ],
+    "id": "anatomy-pyq-580-21",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Head And Neck",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 580,
+    "difficulty": null
+  },
+  {
+    "question": "A 7-year-old boy was brought to the hospital with multiple fractures of the humerus secondary to a fall from height. On examination, there is difficulty in flexion of the elbow and supination of the forearm and associated loss of sensation over the lateral aspect of the forearm. Which is the nerve most likely to be injured?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Median nerve"
+      },
+      {
+        "id": "b",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "c",
+        "text": "Musculocutaneous nerve"
+      },
+      {
+        "id": "d",
+        "text": "Ulnar nerve"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Musculocutaneous nerve",
+    "explanation": "Answer C - Musculocutaneous nerve: The musculocutaneous nerve (C5–C7) arises from the lateral cord of the brachial plexus and primarily supplies the flexor muscles of the arm . Key functions affected in this injury: Elbow flexion → Impaired due to paralysis of biceps brachii, brachialis, and coracobrachialis . Forearm supination → Weakened because biceps brachii is affected (but supination is not completely lost as the supinator muscle is intact). Sensory loss → Over the lateral aspect of the forearm due to involvement of the lateral cutaneous nerve of the forearm , which is a branch of the musculocutaneous nerve. Coracobrachialis: Origin: Medial coracoid process ; Insertion: Medial aspect of middle humerus Nerve supply: Musculocutaneous nerve (C5-C7) Action: Flexion (+adduction) of arm at shoulder joint May not be paralyzed in Erb’s palsy, as in case of Erb’s palsy: C5,C6 are compromised but C7 remains unaffected and hence Coracobrachialis is not paralyzed . {{caption_text}} Muscles of arm: Muscle Attachments Nerve supply Action Biceps brachii Origin: Short head- Coracoid process ; Long head- Supragelnoid tubercle Insertion: Radial tuberosity Musculocutaneous nerve (C5-C6) Flexion and supination of forearm Brachialis Origin: anterior humerus Insertion: coronoid process & ulnar tuberosity Motor: Musculocutaneous nerve Proprioceptive: Radial nerve Flexion of forearm Coraco- brachialis Origin: medial coracoid process Insertion: medial aspect of middle humerus Musculocutaneous nerve (C5-C7) Flexion of arm Median nerve (option A): Motor: Controls most forearm flexors and thenar muscles , but does not significantly affect elbow flexion or supination . Sensory: Supplies the lateral palm and first three fingers , not the lateral forearm . Radial nerve (option B): Motor: Affects wrist extension (wrist drop) and elbow extension , but not elbow flexion . Sensory: Supplies the posterior arm, forearm, and dorsum of the hand , not the lateral forearm . Ulnar nerve (option D): Motor: Controls intrinsic hand muscles and some forearm flexors , but does not significantly affect elbow flexion or supination . Sensory: Involves the medial hand and little finger , not the lateral forearm .",
+    "source_pages": [
+      823,
+      824
+    ],
+    "id": "anatomy-pyq-823-4",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Upper Limb",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 823,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following branches of the anterior division of the internal iliac artery? 1. Superior gluteal artery 2. Inferior gluteal artery 3. Superior vesical artery 4. Middle rectal artery 5. Inferior vesical artery 6. Vaginal artery",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,2,3,5"
+      },
+      {
+        "id": "b",
+        "text": "2,3,4,6"
+      },
+      {
+        "id": "c",
+        "text": "2,3,4,5,6"
+      },
+      {
+        "id": "d",
+        "text": "1,4,5,6"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "2,3,4,5,6",
+    "explanation": "The anterior division of the internal iliac artery gives rise to multiple visceral and parietal branches supplying the pelvic organs, perineum, and lower limb. The correct answer includes all the relevant branches from this division. Branches of the Internal Iliac Artery: Division Branches Anterior Division (Primarily supplies pelvic organs, perineum, and medial thigh) Inferior gluteal artery, superior vesical artery, middle rectal artery, inferior vesical artery, vaginal artery, obturator artery, internal pudendal artery, uterine artery Posterior Division (Primarily supplies the pelvic wall and gluteal region) Superior gluteal artery, iliolumbar artery, lateral sacral artery 1,2,3,5- (Option A) : Incorrect because superior gluteal artery (1) belongs to the posterior division . 2,3,4,6- (Option B) : Incorrect because it excludes inferior vesical artery (5), which is an anterior division branch. 1,4,5,6- (Option D) : Incorrect because superior gluteal artery (1) belongs to the posterior division .",
+    "source_pages": [
+      1033,
+      1034
+    ],
+    "id": "anatomy-pyq-1033-3",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Lower Limb",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1033,
+    "difficulty": null
+  },
+  {
+    "question": "Which nerve is most likely to be affected in a patient who underwent a coronary bypass graft with the great saphenous vein and is now experiencing paresthesia and sensory loss over the inner side of the leg and foot?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Superficial peroneal nerve"
+      },
+      {
+        "id": "b",
+        "text": "Saphenous nerve"
+      },
+      {
+        "id": "c",
+        "text": "Femoral nerve"
+      },
+      {
+        "id": "d",
+        "text": "Sural nerve"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Saphenous nerve",
+    "explanation": "Answer B - Saphenous nerve The saphenous nerve is a purely sensory branch of the femoral nerve (L3-L4) that supplies sensation to the medial leg and foot . During coronary artery bypass grafting (CABG) , the great saphenous vein (GSV) is commonly harvested for the bypass procedure. Since the saphenous nerve runs alongside the GSV in the leg, it is highly susceptible to injury during vein harvesting, leading to paresthesia and sensory loss over the medial aspect of the leg and foot . Superficial peroneal nerve (option A): Provides sensory innervation to the anterolateral lower leg and dorsum of the foot . Unlikely to be affected in CABG as it is located in the lateral compartment of the leg. Femoral nerve (option C): Provides motor innervation to the anterior thigh muscles and sensory innervation to the anterior and medial thigh . Injury would cause weakness of quadriceps and loss of knee jerk reflex , which is not described in the question. Sural nerve (option D): Provides sensory innervation to the lateral foot and posterolateral calf . Not involved in medial leg and foot sensation, making it an unlikely option.",
+    "source_pages": [
+      1038
+    ],
+    "id": "anatomy-pyq-1038-5",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Lower Limb",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1038,
+    "difficulty": null
+  },
+  {
+    "question": "The artery that is palpated between the medial malleolus and the calcaneal tendon is?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anterior tibial artery"
+      },
+      {
+        "id": "b",
+        "text": "Posterior tibial artery"
+      },
+      {
+        "id": "c",
+        "text": "Dorsalis pedis artery"
+      },
+      {
+        "id": "d",
+        "text": "Popliteal artery"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Posterior tibial artery",
+    "explanation": "The posterior tibial artery runs posterior to the medial malleolus, between the medial malleolus and the calcaneal (Achilles) tendon. It is commonly palpated at this location to assess peripheral circulation, especially in conditions like peripheral arterial disease (PAD). Arrangement of Structures Under the Flexor Retinaculum (Medial to Lateral) Mnemonic: Tom Dick ANd Harry T: Tibialis posterior D: Flexor Digitorum longus A: Posterior tibial Artery N: Tibial Nerve H: Flexor Hallucis longus {{caption_text}} Incorrect Options: Anterior tibial artery (Option A): The anterior tibial artery is located on the anterior aspect of the leg, and it travels through the anterior compartment. It is not palpated between the medial malleolus (inner ankle) and the calcaneal tendon (Achilles tendon). Dorsalis pedis artery (Option C): The dorsalis pedis artery is located on the dorsal (top) aspect of the foot, specifically between the first and second metatarsal bones. It is not palpated between the medial malleolus and the calcaneal tendon. Popliteal artery (Option D) : The popliteal artery is located behind the knee joint in the popliteal fossa. It is not palpated between the medial malleolus and the calcaneal tendon.",
+    "source_pages": [
+      1041
+    ],
+    "id": "anatomy-pyq-1041-7",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Lower Limb",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1041,
+    "difficulty": null
+  },
+  {
+    "question": "A patient has lost sensation over the dorsum of the foot and medial four toes. There is the associated difficulty of eversion of the foot. Which nerve injury is likely to be the reason for this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deep peroneal nerve"
+      },
+      {
+        "id": "b",
+        "text": "Superficial peroneal nerve"
+      },
+      {
+        "id": "c",
+        "text": "Common peroneal nerve"
+      },
+      {
+        "id": "d",
+        "text": "Posterior tibial nerve"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Superficial peroneal nerve",
+    "explanation": "The superficial peroneal nerve provides sensory innervation to the dorsum of the foot and medial four toes, except for the web space between the first and second toes (which is supplied by the deep peroneal nerve). It also supplies the lateral compartment muscles (fibularis longus and brevis), which are responsible for foot eversion. Therefore, an injury to this nerve results in loss of sensation over the dorsum of the foot and difficulty with eversion. Fracture of the neck of fibula → Common peroneal nerve injury Features of Common Peroneal Nerve Injury: Loss of dorsiflexion → Foot drop Complete loss of eversion No loss of complete inversion (Tibialis posterior intact via tibial nerve) Loss of extension of great toe and lateral four toes Complete sensory loss on dorsum of foot (except lateral part) Injury of Tibial Nerve Injury of Superficial Peroneal Nerve Injury of Deep Peroneal Nerve Loss of plantar flexion Eversion completely affected Loss of dorsiflexion – foot drop No loss of complete inversion (because of tibialis anterior supplied by deep peroneal nerve is intact) Loss of flexion of great toe Loss of flexion of lateral four toes Paralysis of all muscles of sole Loss of sensory supply over sole Sensory loss on major part of dorsum except medial side of foot and lateral side of foot and lateral side of little finger Inversion not completely affected because tibialis posterior functional Loss of extension of great toe Loss of extension of lateral four toes Sensory loss on the area between great and second toe Incorrect Options: Deep peroneal nerve (Option A): Supplies the anterior compartment of the leg Provides sensation only to the first web space between the first and second toes. Injury would cause foot drop , not loss of eversion. Common peroneal nerve (Option C): The common peroneal nerve branches into the superficial and deep peroneal nerves . Injury would cause a wider deficit , including foot drop (due to deep peroneal involvement) and loss of eversion and sensation over the dorsum of the foot . The given symptoms are specific to superficial peroneal nerve injury only . Posterior tibial nerve (Option D): Supplies the posterior compartment of the leg . Provides sensation to the sole of the foot , not the dorsum. Injury affects plantar flexion and sensation of the sole , not eversion .",
+    "source_pages": [
+      1042
+    ],
+    "id": "anatomy-pyq-1042-8",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Lower Limb",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1042,
+    "difficulty": null
+  },
+  {
+    "question": "A patient developed the following deformity, after overhead (weight-lifting) exercises. Which of the following muscles is involved?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trapezius"
+      },
+      {
+        "id": "b",
+        "text": "Serratus anterior"
+      },
+      {
+        "id": "c",
+        "text": "Lattisimus dorsi"
+      },
+      {
+        "id": "d",
+        "text": "Supraspinatus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Serratus anterior",
+    "explanation": "The Serratus Anterior muscle is located on the lateral aspect of the thorax and attaches to the medial border of the scapula. It is primarily responsible for protracting and stabilizing the scapula against the thoracic wall. Weakness or dysfunction of the Serratus Anterior can result in winged scapula, where the medial border of the scapula protrudes away from the thoracic wall. Serratus Anterior: Origin: Upper 8 ribs (anterolaterally) Insertion: Costal surface of the scapula Nerve Supply: Long thoracic nerve (C5, C6, C7 – \"Wings to Heaven\") Function: Protracts the scapula (pulls it forward) Holds scapula against the thoracic wall (prevents winging) Rotates the scapula laterally (turning the glenoid cavity upwards for full overhead abduction) Injury to Long Thoracic Nerve: Causes Winging of Scapula Seen in post-mastectomy cases, trauma, weightlifting injuries Patient has difficulty in overhead abduction (arm cannot be fully raised) Trapezius (Option A): Dysfunction of the trapezius (innervated by the spinal accessory nerve, CN XI) causes drooping of the shoulder, but not classic scapular winging. Latissimus dorsi (Option C): This muscle helps in adduction, extension, and medial rotation of the humerus. It is innervated by the thoracodorsal nerve and does not cause scapular winging. Supraspinatus (Option D): This muscle initiates arm abduction (first 15°) and is innervated by the suprascapular nerve. It is not responsible for scapular stability. Incorrect.",
+    "source_pages": [
+      1216,
+      1217
+    ],
+    "id": "anatomy-pyq-1216-3",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Thorax",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1216,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following muscles is not involved in the overhead abduction of the arm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serratus anterior"
+      },
+      {
+        "id": "b",
+        "text": "Deltoid"
+      },
+      {
+        "id": "c",
+        "text": "Trapezius"
+      },
+      {
+        "id": "d",
+        "text": "Pectoralis major"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Pectoralis major",
+    "explanation": "Pectoralis major: The pectoralis major muscle is not directly involved in the overhead abduction of the arm. Its primary action is to adduct and internally rotate the arm, as in movements such as hugging or pressing the arms against the body. It does not play a significant role in raising the arm in an overhead position. Movement of the shoulder joint Muscle(s) Involved Other movements Adduction Pectoralis major Teres major Latissimus dorsi Coracobrachialis Short head of biceps brachii Long head of triceps brachii Medial rotation of scapula Abduction Supraspinatus (0-15) and deltoid (15-90) Serratus anterior (90°–180°) Upper and lower fibers of trapezius (90°–180°) Humerus elevation Clavicle axial rotation AC joint movement Lateral rotation of scapula Serratus anterior (Option A): The serratus anterior muscle plays an important role in stabilizing and upwardly rotating the scapula during arm abduction. Deltoid (Option B): The deltoid muscle, which is located on the shoulder, is a key muscle involved in the abduction of the arm. Trapezius (Option C): The trapezius muscle, a large muscle in the upper back and neck region, also contributes to the overhead abduction of the arm.",
+    "source_pages": [
+      1223,
+      1224
+    ],
+    "id": "anatomy-pyq-1223-6",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Thorax",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1223,
+    "difficulty": null
+  },
+  {
+    "question": "A patient presented with paradoxical respiration. Which of the following nerves is most likely to be affected?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Right Vagus Nerve"
+      },
+      {
+        "id": "b",
+        "text": "Left Vagus Nerve"
+      },
+      {
+        "id": "c",
+        "text": "Recurrent Laryngeal Nerve"
+      },
+      {
+        "id": "d",
+        "text": "Phrenic Nerve"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Phrenic Nerve",
+    "explanation": "Phrenic Nerve: The phrenic nerve is indeed the most likely nerve to be affected in a patient with paradoxical respiration. The phrenic nerve plays a critical role in controlling the contraction of the diaphragm, the primary muscle involved in breathing. Damage or dysfunction of the phrenic nerve can result in weakened or paralyzed diaphragm movement, leading to paradoxical respiration where the chest moves inward during inhalation and outward during exhalation. Feature Right Phrenic Nerve Left Phrenic Nerve Length and Course Shorter and more vertical Longer and less vertical Relation to Subclavian Artery Separated from second part by scalenus anterior Passes anterior to first part Relation to Major Vessels Passes lateral to superior vena cava Passes anterior to aortic arch Relation to Heart Passes lateral to right atrium Passes over left atrium and ventricle Diaphragm Entry Through central tendon (caval foramen or just lateral) Through muscular part, anterior to central tendon Associated Ganglion Right phrenic ganglion, sometimes with accessory ganglion Left phrenic ganglion (less common) Right Vagus Nerve (Option A): While right vagus nerve injury can lead to respiratory issues, it doesn't directly control the diaphragm, reducing its likelihood as a cause of paradoxical respiration. Left Vagus Nerve (Option B): While the left vagus nerve regulates thoracic and abdominal functions, it's not the primary nerve for diaphragmatic control. Recurrent Laryngeal Nerve (Option C): While damage to the recurrent laryngeal nerve can result in vocal cord paralysis or weakness, it is not directly related to the innervation of the diaphragm.",
+    "source_pages": [
+      1225
+    ],
+    "id": "anatomy-pyq-1225-7",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Thorax",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1225,
+    "difficulty": null
+  },
+  {
+    "question": "Reticular fibers are not present in which of the following structures?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thymus"
+      },
+      {
+        "id": "b",
+        "text": "Lymph node"
+      },
+      {
+        "id": "c",
+        "text": "Bone marrow"
+      },
+      {
+        "id": "d",
+        "text": "Spleen"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Thymus",
+    "explanation": "Reticular fibers are a type of connective tissue fibers composed of collagen type III. They form a delicate network of fibers that provide structural support to various organs and tissues. Reticular fibers are particularly abundant in lymphoid organs, where they form the framework for immune cell localization and function. Unlike other lymphoid organs, the thymus does not contain reticular fibers. Instead, it has a unique structural framework composed of epithelial cells called thymic epithelial cells. Reticular fibers: are fine, branching fibers composed of collagen, providing structural support to organs with a rich lymphoreticular or hepatocyte system. These fibers are found in: Lymph nodes Liver Spleen However, reticular fibers are absent in the thymus, despite it being part of the lymphatic system. Lymph node, Bone marrow, Spleen (Options B, C, and D): Reticular fibers are seen",
+    "source_pages": [
+      1226
+    ],
+    "id": "anatomy-pyq-1226-8",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Thorax",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1226,
+    "difficulty": null
+  },
+  {
+    "question": "What is the most common complication of the central line insertion below the marked bone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arterial puncture"
+      },
+      {
+        "id": "b",
+        "text": "Thrombophlebitis"
+      },
+      {
+        "id": "c",
+        "text": "Empyema"
+      },
+      {
+        "id": "d",
+        "text": "Chylothorax"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Arterial puncture",
+    "explanation": "The most common complication of central line insertion below the clavicle (subclavian vein approach) is arterial puncture . This occurs when the subclavian artery is inadvertently punctured during the procedure. The subclavian vein lies posterior and inferior to the clavicle, making it prone to accidental arterial injury. Complications of Central Line Insertion (Subclavian Approach): Complication Description Arterial puncture The most common complication; can cause hematoma or hemorrhage. Pneumothorax Risk due to proximity to the lung apex. Thrombophlebitis Less common, but can occur due to catheter irritation. Chylothorax Rare, occurs if the thoracic duct (left side) is injured. Infection (Empyema, Sepsis) Can occur if strict aseptic precautions are not maintained. Thrombophlebitis (Option B): Incorrect , because it is less common compared to arterial puncture. Empyema (Option C): Incorrect , as infection-related complications occur later, not acutely. Chylothorax (Option D): Incorrect , as it is rare and occurs only on the left side due to thoracic duct injury.",
+    "source_pages": [
+      1227,
+      1228
+    ],
+    "id": "anatomy-pyq-1227-9",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Thorax",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1227,
+    "difficulty": null
+  },
+  {
+    "question": "During the surgical procedure for Patent Ductus Arteriosus, the structure that is in close relation to it can be damaged. Which of the following can be the structure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Left recurrent laryngeal nerve"
+      },
+      {
+        "id": "b",
+        "text": "Right recurrent laryngeal nerve"
+      },
+      {
+        "id": "c",
+        "text": "Thoracic duct"
+      },
+      {
+        "id": "d",
+        "text": "Hemiazygos vein"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Left recurrent laryngeal nerve",
+    "explanation": "The left recurrent laryngeal nerve (a branch of the vagus nerve) loops around the arch of the aorta , near the ductus arteriosus (ligamentum arteriosum in adults) . Due to this close relationship, it is vulnerable to damage during PDA surgery. Feature Right Recurrent Laryngeal Nerve (Option B) Left Recurrent Laryngeal Nerve Pathway Loops around the right subclavian artery Loops around the arch of the aorta Relation to Inferior Thyroid Artery Lies between the branches of the inferior thyroid artery (can be anterior or posterior) Lies posterior to the inferior thyroid artery Course Shorter course in the neck Longer course in the neck Prone to Injury In Thyroid surgeries (more prone to injury than left side) Mediastinal pathologies (due to its longer course) Affected by Mediastinal Pathologies No, as it loops around the subclavian artery (outside the mediastinum) Yes, as it loops around the aortic arch (within the mediastinum) Clinical Condition Less affected by cardiac pathologies Ortner’s Syndrome (Mitral stenosis → Left atrial enlargement → Compression of left recurrent laryngeal nerve → Hoarseness of voice) Thoracic duct (Option C): Located on the left side of the thorax, but it is not closely related to the PDA. Hemiazygos vein (Option D): Lies posteriorly in the thorax and is not in direct contact with the PDA.",
+    "source_pages": [
+      1239
+    ],
+    "id": "anatomy-pyq-1239-15",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Thorax",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1239,
+    "difficulty": null
+  },
+  {
+    "question": "Which structure is located approximately 25 cm from the central incisor?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cricopharynx"
+      },
+      {
+        "id": "b",
+        "text": "Arch of Aorta"
+      },
+      {
+        "id": "c",
+        "text": "Left principal bronchus"
+      },
+      {
+        "id": "d",
+        "text": "Diaphragm"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Arch of Aorta",
+    "explanation": "The arch of the aorta is positioned around the level of the T4 vertebra, which is roughly 23 cm from the central incisor.",
+    "source_pages": [
+      1240
+    ],
+    "id": "anatomy-pyq-1240-16",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Thorax",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1240,
+    "difficulty": null
+  },
+  {
+    "question": "A 34-year-old man presented with a fever and massive splenomegaly. The spleen was 15 cm on palpation and directed obliquely when measured from the right iliac fossa. Which of the following structures prevent the vertical and downward descent of the spleen?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lienorenal ligament"
+      },
+      {
+        "id": "b",
+        "text": "Gastrosplenic ligament"
+      },
+      {
+        "id": "c",
+        "text": "Phrenicocolic ligament"
+      },
+      {
+        "id": "d",
+        "text": "Lienophrenic ligament"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Phrenicocolic ligament",
+    "explanation": "Correct Answer C - Phrenicocolic ligament: The phrenicocolic ligament is a peritoneal fold that extends from the left colic flexure to the diaphragm , supporting the spleen inferiorly . It acts as a shelf that prevents the spleen from descending vertically into the left lower quadrant , limiting downward displacement in conditions like massive splenomegaly . Lienorenal ligament (option A): Also called the splenorenal ligament , it connects the spleen to the left kidney and contains the splenic vessels and tail of the pancreas . It provides posterior support but does not prevent downward descent of the spleen. Gastrosplenic ligament (option B): This ligament connects the stomach to the spleen and contains the short gastric arteries and left gastroepiploic artery . It mainly stabilizes the spleen anteromedially but does not prevent downward movement . Lienophrenic ligament (option D): Also called the splenophrenic ligament , it attaches the spleen to the diaphragm and provides superior support . It prevents upward displacement , not downward movement.",
+    "source_pages": [
+      1449
+    ],
+    "id": "anatomy-pyq-1449-3",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Abdomen",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1449,
+    "difficulty": null
+  },
+  {
+    "question": "Where are the Ito cells in the liver located?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Space of disse"
+      },
+      {
+        "id": "b",
+        "text": "Space of moll"
+      },
+      {
+        "id": "c",
+        "text": "Sinusoids"
+      },
+      {
+        "id": "d",
+        "text": "Bile canaliculi"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Space of disse",
+    "explanation": "Ito cells, or hepatic stellate cells, reside in the space of Disse within the liver, situated between sinusoidal endothelial cells and hepatocytes in liver lobules. This space holds extracellular matrix components, growth factors, and signaling molecules, creating a crucial microenvironment. Ito cells play a vital role in liver function and pathology. Hepatic stellate cells (or Ito cells): Located in the space of Disse, between hepatocytes and sinusoidal endothelial cells in the liver. In the healthy liver, these cells store vitamin A in lipid droplets. In response to injury, they activate and contribute to fibrosis by releasing TGFβ. {{caption_text}} Space of Moll (Option B): The space of Moll is a small space located between the posterior surface of the cornea and the anterior surface of the iris. It is not related to the location of Ito cells in the liver. Sinusoids (Option C): While Ito cells are located in close proximity to the sinusoids, they are specifically found within the space of Disse, which is a distinct anatomical space within the liver Bile canaliculi (Option D): Bile canaliculi are tiny channels between adjacent hepatocytes that transport bile towards the bile ducts. Ito cells are not located within the bile canaliculi.",
+    "source_pages": [
+      1450
+    ],
+    "id": "anatomy-pyq-1450-4",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Abdomen",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1450,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following statements regarding the levator ani muscles is incorrect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Supports pelvic viscera"
+      },
+      {
+        "id": "b",
+        "text": "Converge downwards and medially"
+      },
+      {
+        "id": "c",
+        "text": "Consists of iliococcygeus and pubococcygeus"
+      },
+      {
+        "id": "d",
+        "text": "Attached to pelvic brim"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Attached to pelvic brim",
+    "explanation": "Correct Option: Option D: The wrong statement regarding the levator ani muscles is that they are attached to the pelvic brim. The levator ani muscles are not attached to the pelvic brim. Instead, they originate from various bony structures in the pelvis, including the pubis, ischial spine, and tendinous arch of the pelvic fascia. The muscles then converge and attach to the coccyx and the anococcygeal raphe. Incorrect options: Option A: The statement that the levator ani muscles support pelvic viscera is correct. The levator ani muscles form a muscular sling within the pelvis and provide support to the pelvic organs, including the bladder, uterus, and rectum. Option B: The statement that the levator ani muscles converge downwards and medially is correct. The muscle fibers of the levator ani muscles come together and run in a downward and medial direction towards the midline of the pelvis. Option C: The statement that the levator ani muscles consist of the iliococcygeus and pubococcygeus muscles is correct. The levator ani muscles are composed of three main parts: the pubococcygeus, iliococcygeus, and puborectalis muscles. The iliococcygeus and pubococcygeus muscles are two of the components of the levator ani muscle group.",
+    "source_pages": [
+      1607
+    ],
+    "id": "anatomy-pyq-1607-3",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1607,
+    "difficulty": null
+  },
+  {
+    "question": "Which lobe of the prostate is responsible for the formation of the uvula vesicae?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anterior"
+      },
+      {
+        "id": "b",
+        "text": "Posterior"
+      },
+      {
+        "id": "c",
+        "text": "Median"
+      },
+      {
+        "id": "d",
+        "text": "Lateral"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Median",
+    "explanation": "Correct Option: Option C: Median lobe: The median lobe of the prostate is the correct answer. It is a small, middle portion of the prostate that projects into the bladder and forms the uvula vesicae. The uvula vesicae is a smooth, rounded elevation located in the internal base of the bladder. Incorrect Option: Option A: Anterior lobe: The anterior lobe of the prostate does not specifically form the uvula vesicae. The anterior lobe is a small part of the prostate that lies in front of the urethra, but it does not contribute to the formation of the uvula vesicae. Option B: Posterior lobe: The posterior lobe of the prostate also does not form the uvula vesicae. The posterior lobe is the largest part of the prostate and it surrounds the ejaculatory ducts, but it is not directly involved in the formation of the uvula vesicae. Option D: Lateral lobes: The lateral lobes of the prostate do not form the uvula vesicae. They are the largest and most prominent parts of the prostate gland that are located on either side of the urethra, but they do not contribute to the formation of the uvula vesicae.",
+    "source_pages": [
+      1609
+    ],
+    "id": "anatomy-pyq-1609-5",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1609,
+    "difficulty": null
+  },
+  {
+    "question": "All of the following form the marked structure except:",
+    "options": [
+      {
+        "id": "a",
+        "text": "2 nd dorsal interossei"
+      },
+      {
+        "id": "b",
+        "text": "Lumbricals extensor digitorum"
+      },
+      {
+        "id": "c",
+        "text": "Extensor digitorum"
+      },
+      {
+        "id": "d",
+        "text": "2 nd palmar interossei"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "2 nd palmar interossei",
+    "explanation": "Correct option: Option D. This is the correct answer. The 2nd palmar interossei muscle does not form the marked structure. The palmar interossei muscles are located in the palm of the hand and are responsible for adduction of the fingers toward the midline of the hand. They do not directly contribute to the formation of the dorsal digital expansion on the dorsal side of the fingers. Incorrect Option: Option A . The 2nd dorsal interossei muscle is involved in forming the marked structure. The dorsal digital expansion is formed by the dorsal interossei muscles, which are located between the metacarpal bones of the hand. They extend from the metacarpal bones to the extensor expansions on the dorsal side of the fingers. Option B. The lumbricals extensor digitorum muscles are involved in forming the marked structure. The lumbrical muscles arise from the tendons of the flexor digitorum profundus and pass through the dorsal digital expansion. They contribute to the extension of the fingers at the metacarpophalangeal joints and flexion at the interphalangeal joints. Option C. The extensor digitorum muscle is involved in forming the marked structure. The extensor digitorum muscle is located on the dorsal side of the forearm and gives rise to the tendons that insert into the dorsal digital expansions. It is responsible for the extension of the fingers at the metacarpophalangeal joints, proximal interphalangeal joints, and distal interphalangeal joints.",
+    "source_pages": [
+      1612,
+      1613
+    ],
+    "id": "anatomy-pyq-1612-8",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1612,
+    "difficulty": null
+  },
+  {
+    "question": "The below image is of a femur bone. Which muscles are attached to \"A\"?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gluteus maximus"
+      },
+      {
+        "id": "b",
+        "text": "Iliopsoas"
+      },
+      {
+        "id": "c",
+        "text": "Quadriceps femoris"
+      },
+      {
+        "id": "d",
+        "text": "Adductor magnus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Iliopsoas",
+    "explanation": "The A point marked on the image of the femur is the lesser trochanter of the femur. The Iliopsoas muscle arises from the Iliac fossa and lumbar spine and attaches to the lesser trochanter of the femur. Iliopsoas is a large compound muscle of the inner hip composed of the iliacus and psoas major muscles. It is situated on the posterior abdominal wall. The iliopsoas muscle is the primary flexor of the hip joint. It is also responsible for external hip rotation at the hip joint. It causes flexion of the trunk at the hip, lateral flexion of the trunk (psoas major only) Incorrect Options: Gluteus maximus (Option A): is the largest and heaviest muscle in the body. It takes its origin from the dorsum of the hip bone as well as from the dorsum of the sacrum and also has ligaments. Insertion is on the gluteal tuberosity on the posterior aspect of the upper femur bone. Quadriceps femoris (Option C): are the group of muscles in front of the thigh. Quadriceps perform a variety of movements, including running, jumping, kicking, and walking. There are 4 Quadriceps: Rectus femoris. Vastus lateralis Vastus medialis Vastus intermedius. When Quadriceps muscles contract, they extend the knee joint, straightening the leg. The quadriceps femoris attaches to the patella via the quadriceps tendon and does not attach to the lesser trochanter, so this is incorrect. Adductor Magnus (Option D): is a prime mover of the femur into adduction. One portion of the adductor muscle flexes the thigh and works as a medial rotator; the other extends the thigh and is a lateral rotator. The adductor magnus attaches to the adductor tubercle on the femur, not the lesser trochanter, so this is also incorrect.",
+    "source_pages": [
+      1614,
+      1615
+    ],
+    "id": "anatomy-pyq-1614-9",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1614,
+    "difficulty": null
+  },
+  {
+    "question": "During walking, the hip bone on the side of the suspended leg is raised by the action of which muscle present in the supporting leg?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gluteus medius"
+      },
+      {
+        "id": "b",
+        "text": "Gluteus maximus"
+      },
+      {
+        "id": "c",
+        "text": "Obturator internus"
+      },
+      {
+        "id": "d",
+        "text": "Quadratus femoris"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Gluteus medius",
+    "explanation": "The gluteus medius is the primary muscle responsible for hip abduction and stabilization of the pelvis during walking . During the stance phase , when one leg is on the ground and the other is lifted, the gluteus medius of the supporting leg contracts to prevent pelvic drop on the opposite side. This mechanism is known as the Trendelenburg mechanism , and dysfunction leads to a Trendelenburg gait . Gluteus Medius and Hip Stability Feature Description Origin Ilium (between anterior and posterior gluteal lines) Insertion Greater trochanter of femur Innervation Superior gluteal nerve (L4-S1) Function Hip abduction, pelvic stabilization during gait Clinical Relevance Weakness leads to Trendelenburg sign/gait , seen in superior gluteal nerve injury Action of the Hip joint, corresponding muscles and their innervation: Action Muscles Nerve supply Flexion Psoas major (chief flexor) Anterior rami of L1, L2, L3 Iliacus (chief flexor) Sartorius Rectus femoris Pectineus Femoral nerve (L2, L3) Extension Gluteus maximus (chief extensor) Inferior gluteal nerve (L5, S1, S2) Hamstring muscles Tibial part of the sciatic nerve (L5, S1, S2) Abduction Gluteus medius and minimus (chief abductors) Tensor fasciae latae Superior gluteal nerve (L5, S1) Adduction Adductor longus Adductor brevis Adductor magnus (chief adductors) Gracilis Obturator nerve (L2, L3, L4) Pectineus Double nerve supply (Femoral nerve and obturator nerve) Medial rotation Anterior fibres of gluteus minimus and medius (chief medial rotators) Tensor fasciae latae Superior gluteal nerve (L5, S1) Lateral rotation Piriformis Ventral rami of S1, S2 Obturator externus Posterior division of obturator nerve (L2, L3, L4) Obturator internus and Associated gemelli, Quadratus femoris (These muscles are generally termed short rotators) Nerve to obturator internus (L5, S1, S2) Gluteus maximus (Option B): Incorrect because it primarily functions in hip extension (e.g., rising from a seated position) rather than stabilizing the pelvis. Obturator internus (Option C): Incorrect because it mainly functions as a lateral rotator of the hip , not in pelvic stabilization. Quadratus femoris (Option D): Incorrect because it is a lateral rotator of the hip , not involved in abduction or pelvic stability.",
+    "source_pages": [
+      1621
+    ],
+    "id": "anatomy-pyq-1621-13",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1621,
+    "difficulty": null
+  },
+  {
+    "question": "In the scenario of a man who fell into a manhole and sustained perineal injury, leading to difficulty in urination and presence of blood at the urethral tip, a diagnosis of bulbar urethral injury was determined. In this particular case, where would the urine accumulation be the least expected?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Perineum"
+      },
+      {
+        "id": "b",
+        "text": "Anterior abdominal wall"
+      },
+      {
+        "id": "c",
+        "text": "The medial portion of thigh"
+      },
+      {
+        "id": "d",
+        "text": "Root of scrotum"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "The medial portion of thigh",
+    "explanation": "In bulbar urethral injury , the spongy urethra is damaged, leading to extravasation of urine into the superficial perineal space . Urine can track into the perineum, scrotum, penis, and anterior abdominal wall due to the continuity of the Colles' fascia, Dartos fascia, and Scarpa's fascia . However, it does not spread into the thigh because Colles' fascia is firmly attached to the fascia lata of the thigh , preventing urine from tracking into the medial thigh. Urine Extravasation in Urethral Injuries Type of Urethral Injury Common Cause Urine Accumulation Areas Restricted Bulbar urethral injury (Spongy urethra rupture) Straddle injury (e.g., falling on a hard object) Perineum, scrotum, penis, anterior abdominal wall Thigh (due to attachment of Colles' fascia) Membranous urethral injury Pelvic fractures Retropubic space, perineum Scrotum and penis (if Buck’s fascia remains intact) Penile urethral injury Blunt trauma or catheterization Confined within Buck’s fascia if intact, or perineum if ruptured None if Buck’s fascia is disrupted Perineum (Option A): incorrect because urine accumulates in the superficial perineal space due to the injury. Anterior abdominal wall (Option B): incorrect because urine can track upward via Scarpa’s fascia . Root of the scrotum (Option D): incorrect because urine spreads into the scrotum via continuity with Dartos fascia .",
+    "source_pages": [
+      1622
+    ],
+    "id": "anatomy-pyq-1622-14",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1622,
+    "difficulty": null
+  },
+  {
+    "question": "The rupture of the penile urethra does not cause extravasation of blood into which of the following spaces?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Superficial perineal pouch"
+      },
+      {
+        "id": "b",
+        "text": "Anterior abdominal wall"
+      },
+      {
+        "id": "c",
+        "text": "Ischiorectal fossa"
+      },
+      {
+        "id": "d",
+        "text": "Skin around the scrotum"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Ischiorectal fossa",
+    "explanation": "The rupture of the penile urethra does NOT cause extravasation of blood into the ischiorectal fossa because this area is located deep to the perineal membrane and is separated from the superficial perineal structures by the deep perineal fascia . Pathway of Urine Extravasation in Penile Urethral Rupture: If the spongy (penile) urethra ruptures, urine and blood extravasate into the: Superficial perineal pouch → Because the Buck’s fascia (deep fascia of the penis) is torn. Skin around the scrotum → Due to continuity of the superficial perineal fascia (Colles’ fascia) . Anterior abdominal wall → Through the continuity of Scarpa’s fascia (superficial fascia of the lower abdomen) with Colles' fascia. Urethral injury causes Anterior urethra Meatus Instrumentation, iatrogenic, hypospadias, skin disorders (lichen sclerosus) Pendulous urethra Instrumentation, iatrogenic, hypospadias, skin disorders (lichen sclerosus), sexually transmitted infections, crush injury Bulbar urethra Instrumentation, iatrogenic, skin disorders (lichen sclerosus), sexually transmitted infections, crush injury, straddle-type injury Urethral injury causes Posterior urethra Membranous urethra Instrumentation, pelvic fracture with urethral distraction defects Prostatic urethra Instrumentation, radiation therapy for prostate cancer (external beam radiation therapy, brachytherapy) Bladder neck Instrumentation, radiation therapy for prostate cancer (external beam radiation therapy, brachytherapy) {{caption_text}} Superficial perineal pouch (option A): Rupture of the penile urethra with Buck’s fascia tear directly leads to urine extravasation here . Anterior abdominal wall (option B): Colles' fascia (superficial perineal fascia) is continuous with Scarpa's fascia , allowing urine and blood to spread upward into the anterior abdominal wall . Skin around the scrotum (option D): Urine spreads into the scrotal skin because the superficial perineal fascia (Colles’ fascia) extends over the scrotum .",
+    "source_pages": [
+      1624,
+      1625
+    ],
+    "id": "anatomy-pyq-1624-16",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1624,
+    "difficulty": null
+  },
+  {
+    "question": "Which muscles are responsible for constituting the pelvic diaphragm? A. Iliococcygeus B. Pubococcygeus C. Obturator internus D. Deep transverse perinei",
+    "options": [
+      {
+        "id": "a",
+        "text": "A and B"
+      },
+      {
+        "id": "b",
+        "text": "A, B, C and D"
+      },
+      {
+        "id": "c",
+        "text": "A, B and D"
+      },
+      {
+        "id": "d",
+        "text": "A and D"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "A and B",
+    "explanation": "The pelvic diaphragm is the muscular structure that forms the floor of the pelvic cavity . It is composed of the levator ani muscles and the coccygeus muscle. Iliococcygeus (Muscle A) → Part of the levator ani , helps support pelvic organs. Pubococcygeus (Muscle B) → Another part of the levator ani , important for continence and pelvic floor integrity. The pelvic diaphragm is a muscular sheet that forms the inferior border of the pelvic cavity. It consists of several muscles that work together to support the pelvic organs and assist in various functions. The components of the pelvic diaphragm are: Levator ani muscle complex, which includes: Pubococcygeus Iliococcygeus Coccygeus muscle or Ischiococcygeus Functions: Supports pelvic viscera (bladder, uterus, rectum). Maintains urinary and faecal continence. Innervation: Primarily by the pudendal nerve (S2-S4). Clinical significance: Weakness can lead to prolapse and incontinence. Kegel exercises can improve function. {{caption_text}} Obturator internus (Muscle C) – Incorrect: This muscle is part of the lateral pelvic wall , not the pelvic diaphragm. It assists in hip rotation , not pelvic floor support. Deep transverse perinei (Muscle D) – Incorrect: This muscle is part of the urogenital diaphragm , which lies inferior to the pelvic diaphragm . It supports the perineal body but does not constitute the pelvic diaphragm.",
+    "source_pages": [
+      1626,
+      1627
+    ],
+    "id": "anatomy-pyq-1626-17",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1626,
+    "difficulty": null
+  },
+  {
+    "question": "What is the volume of the prostate in healthy adult males?",
+    "options": [
+      {
+        "id": "a",
+        "text": "20cc"
+      },
+      {
+        "id": "b",
+        "text": "50cc"
+      },
+      {
+        "id": "c",
+        "text": "75cc"
+      },
+      {
+        "id": "d",
+        "text": "100cc"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "20cc",
+    "explanation": "The normal volume of the prostate in a healthy adult male is approximately 20–30 cc (cubic centimeters or mL). The prostate gland grows gradually with age, and an enlarged prostate (>30 cc) is often seen in benign prostatic hyperplasia (BPH) . Measurement of prostate volume is commonly done using transrectal ultrasound (TRUS) or MRI. The prostate gland weighs 20 gm in a normal adult male and is made up following zones: Zone Features Peripheral This zone makes up about 70% of the prostate gland and surrounds the urethra. The majority of prostate cancers (70-80%) originate in the peripheral zone, since it is rich in glandular tissue, making it susceptible. Central It is situated at the base of the prostate gland, surrounding the ejaculatory ducts. Inflammation of the prostate gland (prostatitis) commonly affects the central zone. Transitional It is located near the urethra and accounts for about 5-10% of the prostate gland. BPH primarily affects the transitional zone, leading to urinary symptoms such as frequency, urgency, weak urine flow, and difficulty initiating or stopping urination. {{caption_text}} 50cc (option B): A prostate volume of >30 cc is usually indicative of benign prostatic hyperplasia (BPH) . 75cc (option C): A prostate volume of >40–50 cc is considered moderately enlarged , often seen in symptomatic BPH. 100cc (option D): Prostates exceeding 100 cc are considered severely enlarged , often leading to significant urinary obstruction and requiring medical or surgical intervention.",
+    "source_pages": [
+      1628,
+      1629
+    ],
+    "id": "anatomy-pyq-1628-18",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1628,
+    "difficulty": null
+  },
+  {
+    "question": "A person who had a road traffic accident presented to ER with injury to bulbar urethra. What can be the location of collection of the urine due to this injury?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inguinal pouch"
+      },
+      {
+        "id": "b",
+        "text": "Peritoneal cavity"
+      },
+      {
+        "id": "c",
+        "text": "Ischiorectal fossa"
+      },
+      {
+        "id": "d",
+        "text": "Anterior abdominal wall"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Anterior abdominal wall",
+    "explanation": "The bulbar urethra is a part of the male urethra located just before the penile urethra. An injury to the bulbar urethra can lead to a urethral rupture, allowing urine to leak into the surrounding tissues. In the case of bulbar urethral rupture, the urine extravasates to Superficial perineal pouch Scrotum Penile region Anterior abdominal wall Extravasation of Urine: Due to rupture of spongy urethra below the perineal membrane causes urine to accumulate in – superficial extravasation. If Buck's fascia is intact, extravasation of blood and urine confined to penile shaft. If Buck's fascia is disrupted: Superficial perineal pouch Scrotum Around penis Lower part of anterior abdominal wall Urine cannot escape to: Deep perineal pouch (because of perineal membrane) Ischiorectal fossa (because of Colles' fascia) Thigh (fascia lata) Due to rupture of membranous urethra above the perineal membrane causes urine to accumulate in – deep extravasation. Deep perineal pouch Extraperitoneal space Space of Retzius (space around bladder and prostate) Superficial perineal space if perineal membrane also ruptured Inguinal pouch (Option A): The inguinal pouch is not a typical location for urine collection. It is an area in the groin region, and urine collection there wouldn't be directly related to a bulbar urethral injury. Peritoneal cavity (Option B): The peritoneal cavity is the abdominal cavity where various organs are located. It is not a common location for urine collection due to a bulbar urethral injury. Leakage of urine into the peritoneal cavity could result in a condition known as urinoma, but this is not the primary location of urine collection in cases of bulbar urethral injury. Ischiorectal fossa (Option C): The ischiorectal fossa is situated in the pelvic region, but it is not a usual site for urine collection due to a bulbar urethral injury. This fossa contains fat and connective tissue and is not directly connected to the urinary system.",
+    "source_pages": [
+      1630
+    ],
+    "id": "anatomy-pyq-1630-19",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1630,
+    "difficulty": null
+  },
+  {
+    "question": "A 55-year-old woman presents to the clinic complaining of blood in her stools. Physical exam reveals firm, enlarged inguinal lymph nodes. A contrast CT scan is performed and a possibly cancerous mass is visualized in the lower part of the gastrointestinal tract. In which location is the mass most likely located?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anal canal inferior to the pectinate line"
+      },
+      {
+        "id": "b",
+        "text": "Distal rectum"
+      },
+      {
+        "id": "c",
+        "text": "Sigmoid colon"
+      },
+      {
+        "id": "d",
+        "text": "Proximal rectum"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Anal canal inferior to the pectinate line",
+    "explanation": "Lymphatic drainage from this region primarily goes to the superficial inguinal lymph nodes. A cancerous mass in this location would lead to enlargement of the inguinal lymph nodes, as seen in this patient. Distal rectum (Option B): This option is incorrect as lymph from the inferior part of the anal canal drains to the superficial inguinal nodes. Sigmoid colon (Option C): This option is incorrect as sigmoid colon lymph nodes drain to the inferior mesenteric nodes. Proximal rectum (Option D): This option is incorrect as the proximal rectum drains to the sacral nodes.",
+    "source_pages": [
+      1631
+    ],
+    "id": "anatomy-pyq-1631-20",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Pelvis And Perineum",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1631,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is not a derivative of neural crest cells?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ciliary muscles"
+      },
+      {
+        "id": "b",
+        "text": "Retinal pigment epithelium"
+      },
+      {
+        "id": "c",
+        "text": "Ciliary ganglion"
+      },
+      {
+        "id": "d",
+        "text": "Melanocytes"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Retinal pigment epithelium",
+    "explanation": "Neural crest cells (NCCs) give rise to a wide variety of structures, including components of the peripheral nervous system, connective tissue, and pigment cells . The retinal pigment epithelium (RPE) , however, arises from the neural ectoderm , not from neural crest cells. The RPE is derived from the outer layer of the optic cup , which forms from the neural tube. Derivatives of Neural Crest Cells Structure Neural Crest Origin Ciliary muscles Derived from neural crest Ciliary ganglion Derived from neural crest Melanocytes Derived from neural crest Retinal pigment epithelium (RPE) Derived from neural ectoderm Ciliary muscles (Option A): incorrect because they arise from neural crest cells , forming part of the intraocular muscles. Ciliary ganglion (Option C): incorrect because it is a parasympathetic ganglion derived from neural crest cells. Melanocytes (Option D): incorrect because melanocytes originate from neural crest cells , contributing to pigmentation in various tissues.",
+    "source_pages": [
+      1727
+    ],
+    "id": "anatomy-pyq-1727-1",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1727,
+    "difficulty": null
+  },
+  {
+    "question": "Failure of closure of rostral neuropore at 25th day leads to",
+    "options": [
+      {
+        "id": "a",
+        "text": "Craniorachischisis"
+      },
+      {
+        "id": "b",
+        "text": "Spina Bifida"
+      },
+      {
+        "id": "c",
+        "text": "Anencephaly"
+      },
+      {
+        "id": "d",
+        "text": "Hydranencephaly"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Anencephaly",
+    "explanation": "Correct Option C - Anencephaly: This is a neural tube defect where the rostral (cephalic) end of the neural tube fails to close, resulting in the absence of a major portion of the brain, skull, and scalp. Sadly, it's not compatible with life. Incorrect Options: Option A - Craniorachischisis: This occurs when both the cranial and caudal ends of the neural tube fail to close. It's a severe form of neural tube defect where the brain and spinal cord are exposed. Option B - Spina Bifida: This typically results from the incomplete closure of the caudal neuropore. It's a defect in the development of the spinal cord, but in this scenario, the rostral end is affected. Option D - Hydranencephaly: This is a condition where the cerebral hemispheres are largely or completely absent, replaced by cerebrospinal fluid. It's not specifically associated with the failure of the rostral neuropore closure.",
+    "source_pages": [
+      1728
+    ],
+    "id": "anatomy-pyq-1728-2",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1728,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following arises from 6th pharyngeal arch?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medial pterygoids"
+      },
+      {
+        "id": "b",
+        "text": "Lateral pterygoids"
+      },
+      {
+        "id": "c",
+        "text": "Ductus arteriosus"
+      },
+      {
+        "id": "d",
+        "text": "Tensor veli palatini"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Ductus arteriosus",
+    "explanation": "The ductus arteriosus arises from the sixth pharyngeal arch The ductus arteriosus is a fetal blood vessel that connects the pulmonary trunk to the descending aorta, allowing a portion of oxygenated blood to bypass the developing fetal lungs. This shunt helps direct oxygenated blood towards the systemic circulation while the lungs are not yet fully functional in the prenatal period. Arch Nerve of arch Artery of arch Skeletal derivatives Muscles of arch (Options A, B, and D) First Maxillary (Sensory) and mandibular (Motor and sensory) branches of trigeminal nerve Maxillary artery Meckel's cartilage Malleus Incus Anterior ligament of malleus Sphenomandibular ligament Mandible Maxilla Zygomatic Palatine Temporal (part) Masseter Temporalis Medial pterygoid Lateral pterygoids Mylohyoid Anterior belly of digastric Tensor tympani, and Tensor palati All are migratory except T. tympani Second Facial nerve Hyoid artery Stapedial artery The cartilage of the second arch (Reichert’s) forms the Following: Stapes Styloid process Stylohyoid ligament Lesser cornu of hyoid Upper half of body of hyoid Stapedius Stylohyoid Posterior belly of digastric Epicranius Orbicularis oculi Orbicularis oris Zygomaticus Buccinator Nasal muscles Platysma Levator labii superioris, levator labii inferioris Levator anguli oris Auricular muscles All are migratory except stapedius, stylohyoid Third Glossopharyngeal nerve Common carotid artery Internal carotid artery Greater cornu of hyoid Lower half of body of hyoid Stylopharyngeus Fourth Superior laryngeal branch of vagus nerve Arch of aorta (left side) Subclavian artery (right side) Thyroid Cricoid Corniculate Cuneiform Arytenoid Thyrohyoid ligament Epiglottis—from mesodermal core of hypobranchial eminence Larynx–Cricothyroid Muscles of pharynx Intrinsic muscles of soft palate except tensor palati Sixth Recurrent laryngeal branch of vagus nerve Ductus arteriosus (left side) Pulmonary artery (right side) All intrinsic muscles of larynx except cricothyroid",
+    "source_pages": [
+      1729
+    ],
+    "id": "anatomy-pyq-1729-3",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1729,
+    "difficulty": null
+  },
+  {
+    "question": "What are the derivatives of the marked cells? 1. Odontoblasts 2. Sympathetic chain 3. Melanocytes 4. Nephrogenic cord 5. Bulbus cordis 6. Conotruncal septum",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,3,5,6"
+      },
+      {
+        "id": "b",
+        "text": "2,3,4,6"
+      },
+      {
+        "id": "c",
+        "text": "1,2,3,6"
+      },
+      {
+        "id": "d",
+        "text": "1,2,3,4"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "1,2,3,6",
+    "explanation": "Neural crest cells (NCC) are a group of cells that arise from the ectoderm during early development and give rise to a wide variety of structures in the body. The derivatives of neural crest cells include: Odontoblasts: Neural crest cells contribute to the development of odontoblasts , which are responsible for the formation of dentin in teeth. Sympathetic chain: Neural crest cells give rise to the sympathetic ganglia and the sympathetic chain , which is part of the autonomic nervous system. Melanocytes: Neural crest cells also give rise to melanocytes , which are the pigment-producing cells in the skin. Conotruncal septum: Neural crest cells contribute to the formation of the conotruncal septum , which is important in the proper separation of the pulmonary trunk and aorta during heart development. Nephrogenic cord (4): The nephrogenic cord is derived from the mesoderm , not the neural crest cells. It forms the precursors to the kidneys . Bulbus cordis (5): The bulbus cordis is part of the heart and is derived from the mesoderm . It contributes to the formation of the right ventricle and the outflow tract of the heart.",
+    "source_pages": [
+      1737
+    ],
+    "id": "anatomy-pyq-1737-7",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1737,
+    "difficulty": null
+  },
+  {
+    "question": "Absence or mutation of SRY gene results in ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agenesis of testis"
+      },
+      {
+        "id": "b",
+        "text": "Undescended testis"
+      },
+      {
+        "id": "c",
+        "text": "Hydrocele testis"
+      },
+      {
+        "id": "d",
+        "text": "None of the above"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Agenesis of testis",
+    "explanation": "The SRY gene (Sex-determining Region Y gene) is located on the Y chromosome and plays a crucial role in the development of male sex characteristics. If the SRY gene is absent or mutated, it can lead to a failure in the development of testes, resulting in agenesis of testis. Sex differentiation Male Development: SRY Gene: Located on the Y chromosome ; initiates the development of testes. Activates downstream genes like SOX9 and SF1 , which are essential for Sertoli and Leydig cell differentiation. Testosterone Effects: Testosterone, secreted by Leydig cells, stimulates the mesonephric (Wolffian) ducts to form male reproductive structures (e.g., epididymis, vas deferens, and seminal vesicles, and ejaculatory duct). Dihydrotestosterone (DHT): Promotes the development of external genitalia (penis and scrotum). Müllerian Inhibiting Substance (MIS): Known as Anti-Müllerian Hormone (AMH) Secreted by Sertoli cells; causes the regression of the paramesonephric (Müllerian) ducts , preventing the development of female reproductive structures. Female Development: Absence of SRY Gene: Without the SRY gene, the gonads develop into ovaries . Paramesonephric (Müllerian) Ducts: Develop into the fallopian tubes, uterus, and upper 1/3rd of the vagina . External Genitalia: Develop in the absence of testosterone, forming the clitoris, labia minora, and labia majora . Undescended testis (Option B): Undescended testis (cryptorchidism) is usually due to issues with testicular descent, not a lack of the SRY gene. Hydrocele testis (Option C): Hydrocele is a condition where there is fluid accumulation around the testis, which is unrelated to the SRY gene. None of the above (Option D): This is incorrect because the absence or mutation of the SRY gene does lead to agenesis of testis, as mentioned above.",
+    "source_pages": [
+      1742
+    ],
+    "id": "anatomy-pyq-1742-10",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1742,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following structures develop from the 6th pharyngeal arch artery on the left side?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arch of Aorta"
+      },
+      {
+        "id": "b",
+        "text": "Ductus arteriosus"
+      },
+      {
+        "id": "c",
+        "text": "Carotid arteries"
+      },
+      {
+        "id": "d",
+        "text": "Subclavian artery"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Subclavian artery",
+    "explanation": "The 6th pharyngeal arch artery on the left side specifically develops into the ductus arteriosus and a portion of the right and left pulmonary arteries. Pharyngeal Arch Artery of Arch First Maxillary artery Second Hyoid artery , Stapedial artery Third Common carotid artery, Internal carotid artery Fourth Arch of aorta (left side), Subclavian artery (right side) Sixth Ductus arteriosus (left side), Pulmonary artery (right side)",
+    "source_pages": [
+      1743,
+      1744
+    ],
+    "id": "anatomy-pyq-1743-11",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1743,
+    "difficulty": null
+  },
+  {
+    "question": "Implantation occurs on which day post fertilization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2"
+      },
+      {
+        "id": "b",
+        "text": "5"
+      },
+      {
+        "id": "c",
+        "text": "8"
+      },
+      {
+        "id": "d",
+        "text": "15"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "5",
+    "explanation": "Implantation begins around Day 5 post-fertilization when the blastocyst reaches the uterus and starts attaching to the endometrial lining. The process continues over the next few days, with full implantation completed by Day 9-10 . Fertilisation to Implantation: Stage Day (Post-Fertilization) Key Event Fertilization Day 0 Sperm fertilizes oocyte in ampulla of fallopian tube Zygote Formation Day 1 Single-cell zygote undergoes cleavage Morula Formation Day 3-4 16-cell stage compacted into a solid ball Blastocyst Formation Day 5 Fluid-filled cavity forms; blastocyst reaches the uterus Implantation Begins Day 5-6 Blastocyst attaches to the endometrium Trophoblast Invasion Day 6-8 Syncytiotrophoblast formation, hCG secretion begins Complete Implantation Day 9-10 Blastocyst is fully embedded in the endometrial lining",
+    "source_pages": [
+      1745
+    ],
+    "id": "anatomy-pyq-1745-12",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1745,
+    "difficulty": null
+  },
+  {
+    "question": "The covering of an omphalocele is derived from which layer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Amnion"
+      },
+      {
+        "id": "b",
+        "text": "Chorion"
+      },
+      {
+        "id": "c",
+        "text": "Mesoderm"
+      },
+      {
+        "id": "d",
+        "text": "Endoderm"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Amnion",
+    "explanation": "Correct Option A - Amnion: Amnion : The covering of an omphalocele is derived from the amnion. An omphalocele is a congenital defect where abdominal organs herniate through the umbilical ring into the base of the umbilical cord, and these herniated organs are covered by a membrane composed of amnion on the outside and peritoneum on the inside. Incorrect Options: Option B - Chorion : The chorion is another fetal membrane, but it does not contribute to the covering of an omphalocele. Option C - Mesoderm : The mesoderm is a germ layer involved in the formation of various tissues and organs but not in the direct covering of an omphalocele. Option D - Endoderm : The endoderm forms the lining of the gastrointestinal tract and other internal structures but does not contribute to the covering of an omphalocele.",
+    "source_pages": [
+      1747
+    ],
+    "id": "anatomy-pyq-1747-14",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1747,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following prevents polyspermy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acrosome reaction"
+      },
+      {
+        "id": "b",
+        "text": "Cortical reaction"
+      },
+      {
+        "id": "c",
+        "text": "Zona reaction"
+      },
+      {
+        "id": "d",
+        "text": "Capacitation"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Cortical reaction",
+    "explanation": "Correct Option B - Cortical reaction: This is a key mechanism to prevent polyspermy. Upon sperm penetration, cortical granules in the oocyte release their contents, which modify the zona pellucida (the layer surrounding the oocyte). This change creates a barrier that prevents additional sperm from binding and entering the oocyte, ensuring that only one sperm fertilizes the egg. Incorrect Options: Option A - Acrosome reaction: Incorrect: The acrosome reaction is the process by which the sperm releases enzymes to penetrate the zona pellucida of the oocyte. It is crucial for sperm to access the egg but does not prevent polyspermy. Option C - Zona reaction: Incorrect: The zona reaction involves changes in the zona pellucida but is not the primary mechanism preventing polyspermy. It refers to the structural changes in the zona pellucida that occur after the cortical reaction. Option D - Capacitation: Incorrect: Capacitation is a physiological process that sperm undergo to gain the ability to fertilize an egg. It involves changes to the sperm's membrane and is necessary for fertilization but does not prevent polyspermy.",
+    "source_pages": [
+      1748
+    ],
+    "id": "anatomy-pyq-1748-15",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1748,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is the 1st to be formed by the migration of the epiblast along the primitive streak?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Endoderm"
+      },
+      {
+        "id": "b",
+        "text": "Cardiac mesoderm"
+      },
+      {
+        "id": "c",
+        "text": "Epidermis"
+      },
+      {
+        "id": "d",
+        "text": "Neural groove"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Endoderm",
+    "explanation": "During gastrulation , epiblast cells migrate through the primitive streak to form the three germ layers. The first cells to migrate displace the hypoblast and form the endoderm . Subsequent migration leads to mesoderm formation, while non-migrating epiblast cells remain as ectoderm. Gastrulation and Germ Layer Formation Stage Description Primitive Streak Formation Forms along the midline of the epiblast, marking the site of cell migration. Endoderm Formation The first wave of migrating epiblast cells replaces the hypoblast to form the definitive endoderm , which later gives rise to the gut and associated organs. Mesoderm Formation Subsequent migration of epiblast cells forms the mesoderm, which differentiates into structures like the cardiac mesoderm and notochord. Ectoderm Formation Epiblast cells that do not migrate remain as ectoderm, which later forms the epidermis and neural structures. {{caption_text}} Cardiac mesoderm (Option B): Incorrect because it arises from the mesoderm, which forms after the endoderm. Epidermis (Option C): Incorrect as it originates from ectoderm, which forms last. Neural groove (Option D): Incorrect since it arises from the ectoderm later during neurulation, after gastrulation.",
+    "source_pages": [
+      1751,
+      1752
+    ],
+    "id": "anatomy-pyq-1751-17",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1751,
+    "difficulty": null
+  },
+  {
+    "question": "A newborn had hypoplasia of the mandibles and zygomatic bones, malformed external ears, and slanted palpebral fissures. Abnormality in the development of which of the following pharyngeal arches will most likely lead to the given condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pharyngeal arch 1"
+      },
+      {
+        "id": "b",
+        "text": "Pharyngeal arch 2"
+      },
+      {
+        "id": "c",
+        "text": "Pharyngeal arch 3"
+      },
+      {
+        "id": "d",
+        "text": "Pharyngeal arch 4"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Pharyngeal arch 1",
+    "explanation": "Correct Option A - Pharyngeal arch 1 The first pharyngeal arch, also known as the mandibular arch, is a crucial structure in embryonic development, forming part of the head and neck region. It gives rise to various structures that are essential for the formation of the face and neck. Defects in the development of this arch can result in a condition called mandibulofacial dysostosis or Treacher-Collins syndrome, which is characterized by the same features described in the scenario. Incorrect Options: Option B - Pharyngeal arch 2: . Abnormal development of this arch can result in abnormalities of the ear and hearing, but not the features described in the scenario. Option C - Pharyngeal arch 3: Abnormal development of this arch can result in problems with swallowing and speech, but not the features described in the scenario. Option D - Pharyngeal arch 4: Abnormal development of these arches can cause problems with speech and breathing, but not the features described in the scenario.",
+    "source_pages": [
+      1753
+    ],
+    "id": "anatomy-pyq-1753-18",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1753,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is false about skin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dermis is derived from ectoderm"
+      },
+      {
+        "id": "b",
+        "text": "Skin accounts for 15% of total body weight"
+      },
+      {
+        "id": "c",
+        "text": "Epidermis is derived from ectoderm"
+      },
+      {
+        "id": "d",
+        "text": "Dermis is made up of type 1 and type 3 collagen"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Dermis is derived from ectoderm",
+    "explanation": "Correct Option - A: Dermis is derived from ectoderm: This statement is false. The dermis is not derived from ectoderm but rather from mesoderm. During embryonic development, the dermis is formed from mesodermal cells that migrate into the developing skin. Incorrect Option: Option B - Skin accounts for 15% of total body weight: Skin weight varies based on age, sex, and body composition, usually constituting around 7% to 15% of total body weight in adults. Option C - Epidermis is derived from ectoderm: The epidermis, which is the outermost layer of the skin, is derived from the ectodermal germ layer during embryonic development. Option D - Dermis is made up of type 1 and type 3 collagen: The dermis contains collagen fibers, primarily type 1 and type 3, providing strength, support, and elasticity to the skin.",
+    "source_pages": [
+      1754
+    ],
+    "id": "anatomy-pyq-1754-19",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1754,
+    "difficulty": null
+  },
+  {
+    "question": "1 st pharyngeal arch gives rise to all except:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medial pterygoids"
+      },
+      {
+        "id": "b",
+        "text": "Levator veli palatin"
+      },
+      {
+        "id": "c",
+        "text": "Lateral pterygoid"
+      },
+      {
+        "id": "d",
+        "text": "Tensor veli palatini"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Levator veli palatin",
+    "explanation": "Correct Option B - Levator veli palatini: This structure is not derived from the 1st pharyngeal arch. The levator veli palatini muscle is actually derived from the 4th pharyngeal arch. It forms part of the soft palate and helps elevate the soft palate during swallowing. Incorrect Options: Option A - Medial pterygoids: The medial pterygoid muscles, from the 1st pharyngeal arch, aid in jaw movement during chewing, situated in the back of the oral cavity. Option C - Lateral pterygoids: The lateral pterygoid muscles, from the 1st pharyngeal arch, assist in jaw movement, mainly in opening the mouth, situated in the oral cavity's lateral walls. Option D - Tensor veli palatini: The tensor veli palatini muscle, from the 1st pharyngeal arch, is in the soft palate, helping control the Eustachian tube during swallowing and yawning.",
+    "source_pages": [
+      1755
+    ],
+    "id": "anatomy-pyq-1755-20",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1755,
+    "difficulty": null
+  },
+  {
+    "question": "During which developmental week does the heartbeat initiate in the cardiac region?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2 nd week"
+      },
+      {
+        "id": "b",
+        "text": "4 th week"
+      },
+      {
+        "id": "c",
+        "text": "6 th week"
+      },
+      {
+        "id": "d",
+        "text": "10 th week"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "4 th week",
+    "explanation": "Correct Option B - 4 th week The heart begins to beat in the 4th week of development. At this stage, the heart has formed and starts contracting, initiating blood circulation within the developing embryo Incorrect Options Option A - 2nd week: During the 2nd week of development, the heart is undergoing early stages of formation. However, it does not start beating during this time. Option C - 6th week: By the 6th week of development, the heart is already beating. This option is incorrect because the heart starts beating earlier, in the 4th week. Option D - 10th week: By the 10th week of development, the heart has been beating for several weeks. This option is incorrect because it suggests a later timeframe for the initiation of heartbeats.",
+    "source_pages": [
+      1757
+    ],
+    "id": "anatomy-pyq-1757-22",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1757,
+    "difficulty": null
+  },
+  {
+    "question": "The structure marked with the asterisk in the electron micrograph indicates",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mitochondria"
+      },
+      {
+        "id": "b",
+        "text": "Golgi bodies"
+      },
+      {
+        "id": "c",
+        "text": "Pre synaptic Secretory vesicles"
+      },
+      {
+        "id": "d",
+        "text": "Ribosomes"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Pre synaptic Secretory vesicles",
+    "explanation": "Correct Option C - Pre synaptic Secretory vesicles In the given image , the structure marked with an asterisk in the electron micrograph represents pre-synaptic secretory vesicles. Secretory vesicles are membrane-bound organelles found within the pre-synaptic terminal of neurons. They play a crucial role in the process of neurotransmission. Secretory vesicles store and transport neurotransmitters, which are chemical messengers that transmit signals between neurons or from neurons to target cells. Incorrect Options: Option A - Mitochondria: Mitochondria are responsible for energy production in the form of ATP and are not specifically involved in neurotransmission. Option B - Golgi bodies: Golgi bodies modify, sort, and package proteins for secretion or delivery within cells. Although crucial for cellular transport, they aren't directly linked to neurotransmission. Option C - Ribosomes: Ribosomes are cellular structures involved in protein synthesis and are not directly related to neurotransmission.",
+    "source_pages": [
+      1760
+    ],
+    "id": "anatomy-pyq-1760-25",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "General Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1760,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following structures develops from the structure marked?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medial umbilical ligament"
+      },
+      {
+        "id": "b",
+        "text": "Median umbilical ligament"
+      },
+      {
+        "id": "c",
+        "text": "Meckel's diverticulum"
+      },
+      {
+        "id": "d",
+        "text": "Ligamentum teres"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Median umbilical ligament",
+    "explanation": "The marked structure is the allantois, a hindgut diverticulum. It forms the urachus during fetal development, connecting the bladder apex to the umbilicus, which later degenerates into the median umbilical ligament. This ligament runs along the midline of abdominal wall. {{caption_text}} Fetal Structure Postnatal derivative Notes Ductus arteriosus Ligamentum arteriosum Near the left recurrent laryngeal nerve Ductus venosus Ligamentum venosum - Foramen ovale Fossa ovalis - Allantois → urachus Median umbilical ligament Urachus is part of allantois between bladder and umbilicus Umbilical arteries Medial umbilical ligaments (Option A) - Umbilical vein Ligamentum teres hepatis (round ligament) (Option D) Contained in falciform ligament Meckel's diverticulum (Option C): This arises from the vitelline duct, not the urachus.",
+    "source_pages": [
+      1761,
+      1762
+    ],
+    "id": "anatomy-pyq-1761-1",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Systemic Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1761,
+    "difficulty": null
+  },
+  {
+    "question": "A newborn presented to the NICU with respiratory distress and meconium discharge from the umbilicus. The condition occurs due to the patency of which structure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesonephric duct"
+      },
+      {
+        "id": "b",
+        "text": "Allantois"
+      },
+      {
+        "id": "c",
+        "text": "Urachus"
+      },
+      {
+        "id": "d",
+        "text": "Vitelline Fistula"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Vitelline Fistula",
+    "explanation": "A vitelline fistula occurs due to the failure of the vitelline duct (omphalomesenteric duct) to obliterate , leading to meconium discharge from the umbilicus . It connects the midgut to the yolk sac during fetal development, and its persistence results in fecal or intestinal content drainage from the umbilicus . Embryological Remnants of Umbilical Structures Structure Embryological Origin Failure of Obliteration Leads to Clinical Presentation Vitelline Duct Connects midgut to yolk sac Vitelline fistula Meconium discharge from the umbilicus Urachus Remnant of allantois (connects bladder to umbilicus) Patent urachus Urine discharge from umbilicus Allantois Contributes to bladder development Urachal cyst, urachal sinus Cystic swelling or umbilical urine leakage Mesonephric Duct Wolffian duct (forms male reproductive structures) No relation to umbilical anomalies Affects male genital development Mesonephric duct (Option A): Incorrect because it forms the male reproductive system (vas deferens, epididymis, seminal vesicles) and does not contribute to umbilical structures. Allantois (Option B): Incorrect because it contributes to bladder development , and its failure results in urachal anomalies (urine leakage, not meconium discharge). Urachus (Option C): Incorrect because a patent urachus leads to urinary discharge from the umbilicus , not meconium .",
+    "source_pages": [
+      1765
+    ],
+    "id": "anatomy-pyq-1765-3",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Systemic Embryology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1765,
+    "difficulty": null
+  },
+  {
+    "question": "The subcostal line corresponds to which vertebrae level?",
+    "options": [
+      {
+        "id": "a",
+        "text": "T12"
+      },
+      {
+        "id": "b",
+        "text": "L1"
+      },
+      {
+        "id": "c",
+        "text": "L2"
+      },
+      {
+        "id": "d",
+        "text": "L3"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "L3",
+    "explanation": "The subcostal line corresponds to the L3 vertebrae. The subcostal plane refers to a horizontal (or transverse) plane which lies just below the level of the costal margin, i.e., connecting the 10th costal cartilages of right and left sides with each other. Posteriorly, the position of subcostal plane equates to the body of the third lumbar (L3) vertebrae.",
+    "source_pages": [
+      1923
+    ],
+    "id": "anatomy-pyq-1923-1",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Introduction",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1923,
+    "difficulty": null
+  },
+  {
+    "question": "The marked structure serves as a surface landmark for which anatomical structure? {{caption_text}}",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pineal gland"
+      },
+      {
+        "id": "b",
+        "text": "Wernicke's area"
+      },
+      {
+        "id": "c",
+        "text": "Stem of lateral sulcus"
+      },
+      {
+        "id": "d",
+        "text": "Internal carotid artery siphon"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Stem of lateral sulcus",
+    "explanation": "The stem of the lateral sulcus (Sylvian fissure) serves as a key surface landmark in the brain. It separates the frontal and temporal lobes and extends posteriorly towards the insular cortex . It is an important landmark for neurosurgical approaches and neurovascular structures. The middle cerebral artery (MCA) runs within the lateral sulcus, supplying a major portion of the cerebral cortex. Lateral Sulcus (Sylvian Fissure) and Its Anatomical Importance Feature Description Location Separates the frontal and temporal lobes Extends to Insular cortex and parietal lobe Contains Middle cerebral artery (MCA) Functions Landmark for neurosurgery, cortical mapping Related Clinical Importance MCA strokes affect motor, sensory, and language functions {{caption_text}} {{caption_text}} Pineal gland (Option A): Incorrect because the pineal gland is located near the posterior midline of the brain , not associated with the lateral sulcus. Wernicke’s area (Option B): Incorrect because Wernicke’s area is found in the posterior superior temporal gyrus , although related to the lateral sulcus, it is not its direct landmark. Internal carotid artery siphon (Option D): Incorrect because the ICA siphon is an S-shaped bend in the cavernous segment of the internal carotid artery , located near the base of the skull, not directly related to the lateral sulcus.",
+    "source_pages": [
+      1924,
+      1925,
+      1926
+    ],
+    "id": "anatomy-pyq-1924-1",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Osteology And Arthrology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1924,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is the type of joint between epiphysis and diaphysis of a long bone?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Symphysis"
+      },
+      {
+        "id": "b",
+        "text": "Synchondrosis"
+      },
+      {
+        "id": "c",
+        "text": "Synostosis"
+      },
+      {
+        "id": "d",
+        "text": "Syndesmosis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Synchondrosis",
+    "explanation": "Synchondrosis is a type of joint that is a primary cartilaginous joint where the epiphysis and diaphysis of a long bone are connected by a growth plate made of hyaline cartilage. Primary Cartilaginous Joints (Synchondrosis) Secondary Cartilaginous Joints (Symphysis) (Option A) Immobile Occur where ossification centres remain separated by hyaline cartilage. Found in bones that form from more than one ossification centre. Hyaline cartilage here can ossify with age, leading to fusion when growth is completed. Temporary and mainly for growth. Mostly associated with growth plates. The joint between the first rib and the manubrium is a permanent synchondrosis. Slightly mobile Defined by a pad or disc of fibrocartilage between articulating bones, e.g., intervertebral discs. Built to handle a variety of stresses (compression, tension, etc.). Permanent and provide limited movement. Found along the midline (e.g., pubic symphysis, intervertebral joints). Strong ligaments reinforce the joints and are key to stability and movement. Symphyses are built for durability and movement, but they also allow growth in areas like the intervertebral discs. Synostosis (Option C): Synostosis refers to the fusion of bones where the original cartilage is replaced entirely by bone. Syndesmosis (Option D): A syndesmosis is a fibrous joint where bones are connected by a ligament or an interosseous membrane, allowing for limited movement.",
+    "source_pages": [
+      1929,
+      1930
+    ],
+    "id": "anatomy-pyq-1929-3",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Osteology And Arthrology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1929,
+    "difficulty": null
+  },
+  {
+    "question": "What type of joint is seen in the labeled structure?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Syndesmosis"
+      },
+      {
+        "id": "b",
+        "text": "Primary cartilaginous joints"
+      },
+      {
+        "id": "c",
+        "text": "Fibrous joint"
+      },
+      {
+        "id": "d",
+        "text": "Secondary cartilaginous joint"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Secondary cartilaginous joint",
+    "explanation": "The pubic symphysis is a joint sandwiched between your left pelvic bone and right pelvic bone. It is a secondary cartilaginous joint. The secondary cartilaginous joints are permanent joints, which are slightly movable and their movements depend upon the sufficient amount of white-fibro cartilage tissues. Primary Cartilaginous Joint (Option B) Secondary Cartilaginous Joint Sutures Syndesmoses (Option A) Gomphosis Joint between epiphysis and diaphysis Between basiocciput and basisphenoid Symphysis menti Symphysis pubis Manubrio sternal Joint between vertebral bodies, xiphisternal joint, midline intervertebral joint Serrate : Sagittal Denticulate : Lambdoid Squamous :Temporoparietal Plane : Between palatine process of maxillae Schindylesis : Between rostrum of sphenoid and upper margin of vomer Inferior tibiofibular joint Tooth fit in the socket Fibrous joints are classified into: (Option C) Sutures, Syndesmoses Gomphosis",
+    "source_pages": [
+      1932
+    ],
+    "id": "anatomy-pyq-1932-5",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Osteology And Arthrology",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1932,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following nerves supplies the muscle that is involved in the moment given below?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spinal accessory nerve"
+      },
+      {
+        "id": "b",
+        "text": "Long thoracic nerve"
+      },
+      {
+        "id": "c",
+        "text": "Spinal branch of axillary nerve"
+      },
+      {
+        "id": "d",
+        "text": "Radial nerve"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Spinal accessory nerve",
+    "explanation": "The movement shown in the image is shrugging, which is carried out by the trapezius muscles and supplied by the spinal accessory nerve. Lesion of the accessory nerve or paralysis of the trapezius leads to drooping of shoulders and difficulty in shrugging and weakness of overhead abduction. Trapezius Origin: Occipital bone and cervicothoracic spine Insertion: Scapula Bone and Clavicle Three sets of fiber: Upper: Insertion on clavicle (lateral 1/3posterior side) Middle: Insertion on acromion process anteriorly Lower: Insertion on the spine of the scapula Nerve Supply: Accessory nerve (CN XI) Action: Elevation (upper fiber) and depression (lower fiber) Retractor (Midline) Rotates the Glenoid cavity superiorly. Long thoracic nerve (Option B): Supplies serratus anterior, which is responsible for scapular protraction (not related to the given movement). Spinal branch of axillary nerve (Option C): Supplies deltoid and teres minor, involved in shoulder abduction and lateral rotation. Radial nerve (Option D): Innervates triceps, wrist extensors, and is involved in elbow extension and wrist extension.",
+    "source_pages": [
+      1981,
+      1982
+    ],
+    "id": "anatomy-pyq-1981-1",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Back Region",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1981,
+    "difficulty": null
+  },
+  {
+    "question": "Match the following: Muscle Action a. Pectoralis major 1. Extension at shoulder b. Supraspinatus 2. Flexion at shoulder c. Infraspinatus 3. Lateral rotation of shoulder d. Latissimus dorsi 4. Abduction at shoulder",
+    "options": [
+      {
+        "id": "a",
+        "text": "a-4, b-3, c-2, d-1"
+      },
+      {
+        "id": "b",
+        "text": "a-4, b-2, c-3, d-1"
+      },
+      {
+        "id": "c",
+        "text": "a-2, b-4, c-1, d-3"
+      },
+      {
+        "id": "d",
+        "text": "a-2, b-4, c-3, d-1"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "a-2, b-4, c-3, d-1",
+    "explanation": "Correct Option: a-2, b-4, c-3, d-1 Muscle Action a. Pectoralis major 2. Flexion at shoulder b. Supraspinatus 4. Abduction at shoulder c. Infraspinatus 3. Lateral rotation of shoulder d. Latissimus dorsi 1. Extension at shoulder Muscles of the Anterior Axioappendicular Region Muscle Origin Insertion Nerve Supply Actions Pectoralis Major Anterior surface of the medial two-thirds of the clavicle Front of the manubrium and sternum up to the 6th costal cartilages Second to sixth costal cartilages and sternal end of the 6th rib Aponeurosis of the external oblique muscle Lateral lip of the bicipital groove of the humerus (via bilaminar tendon) Medial and lateral pectoral nerves Adducts and medially rotates the arm Flexes the arm (clavicular part) Extends the flexed arm against resistance (sternocostal part) Pectoralis Minor 3rd, 4th, and 5th ribs near the costochondral junction Medial border and upper surface of the coracoid process Medial and lateral pectoral nerves Protracts the scapula Lowers the point of the shoulder Subclavius First rib at the costochondral junction Subclavian groove on the middle third of the clavicle Nerve to subclavius (from upper trunk of brachial plexus) Stabilizes the clavicle during shoulder movements Protects axillary vessels and brachial plexus Serratus Anterior Eight digitations from the upper 8 ribs and fascia over the intercostal muscles Costal surface of the medial border of the scapula Long thoracic nerve (C5, C6, C7) Protracts scapula Rotates scapula upward for arm abduction beyond 90 degrees Stabilizes the scapula during weight-bearing activities Assists in forced inspiration {{caption_text}} Muscles of the posterior Axioappendicular Region Muscle Origin Insertion Nerve Supply Actions Trapezius Medial one-third of the superior nuchal line of the skull External occipital protuberance Ligamentum nuchae Spinous processes of C7 to T12 vertebrae Corresponding supraspinous ligaments Upper fibers: Posterior border of the lateral one-third of the clavicle Middle fibers: Medial margin of the acromion and upper lip of the spine of the scapula Lower fibers: Apex of a triangular area at the medial end of the spine of the scapula (intervening bursa) Spinal accessory nerve (CN XI) and proprioceptive fibers from C3 and C4. Upper fibers: Elevate the scapula (shoulder shrugging), extend the neck (bilaterally) Middle fibers: Retract the scapula Lower fibers: Rotate the scapula upward, aiding arm abduction beyond 90 degrees Trapezius with rhomboids: Retract scapula and tilt glenoid inferiorly. Trapezius with serratus anterior: Overhead abduction and tilt glenoid superiorly. All fibers together: Stabilize the scapula during arm movements Latissimus Dorsi Posterior one-third of the outer lip of the iliac crest Posterior layer of lumbar fascia (connecting to lumbar and sacral spines) Spinous processes of T7 to T12 Lower four ribs Inferior angle of the scapula Fibers twist to insert into the floor of the intertubercular sulcus of the humerus, wrapping around the lower border of the teres major. Thoracodorsal nerve (C6, C7, C8). Extends, adducts, and medially rotates the arm (e.g., swimming, climbing) Assists in forceful expiration (e.g., coughing, sneezing Levator Scapulae Transverse processes of C1 to C4 vertebrae Superior angle and upper part of the medial border of the scapula Dorsal scapular nerve (C5) and branches from C3 and C4 Elevates and stabilizes the scapula during arm movements. Rhomboid Minor Lower part of ligamentum nuchae and spinous processes of C7 and T1 Medial border of the scapula at the base of the triangular area at the root of the spine. Dorsal scapular nerve (C5) Retracts and stabilizes the scapula. Rhomboid Major Spinous processes of T2 to T5 and supraspinous ligaments Medial border of the scapula, below the root of the spine Dorsal scapular nerve (C5) Retracts and stabilizes the scapula.",
+    "source_pages": [
+      1985,
+      1986,
+      1987
+    ],
+    "id": "anatomy-pyq-1985-3",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Back Region",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1985,
+    "difficulty": null
+  },
+  {
+    "question": "The movements at the _______ joint permit a person to look to the right and left",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atlanto-occipital"
+      },
+      {
+        "id": "b",
+        "text": "Atlanto -axial"
+      },
+      {
+        "id": "c",
+        "text": "C2-C3"
+      },
+      {
+        "id": "d",
+        "text": "C3-C4"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Atlanto -axial",
+    "explanation": "Correct Option B - Atlanto-axial joint: The Atlanto-axial joint is formed between the atlas (C1 vertebra) and the axis (C2 vertebra) in the spine. This joint is responsible for rotational movements of the head. The axis (C2) has a peg-like structure called the dens or odontoid process, which fits into the atlas (C1), allowing for rotation. Therefore, the Atlanto-axial joint permits the specific movements required for looking to the right and left. Incorrect Options: Option A - Atlanto-occipital joint The Atlanto-occipital joint permits flexion and extension movements of the head, like nodding. It's mainly for tilting the head forward and backward, rather than side-to-side rotation. Option C - C2-C3 intervertebral joint The C2-C3 intervertebral joint permits flexion, extension, lateral bending, and some degree of rotation, but sideways rotation is mainly handled by the Atlanto-axial joint, not C2-C3. Option D - C3-C4 intervertebral joint The C3-C4 joint, similar to C2-C3, allows neck movements like flexion, extension, lateral bending, and some degree of rotation. However, it's not directly involved in sideways rotational movements.",
+    "source_pages": [
+      1988
+    ],
+    "id": "anatomy-pyq-1988-4",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Back Region",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1988,
+    "difficulty": null
+  },
+  {
+    "question": "Retraction of the scapula is primarily done by?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serratus anterior"
+      },
+      {
+        "id": "b",
+        "text": "Trapezius"
+      },
+      {
+        "id": "c",
+        "text": "Subscapularis"
+      },
+      {
+        "id": "d",
+        "text": "Supraspinatus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Trapezius",
+    "explanation": "Correct Option B - Trapezius Trapezius: The trapezius muscle is a large muscle that covers the upper back and neck. It plays a key role in the movement and stabilization of the scapula. The middle and lower fibers of the trapezius muscle primarily perform scapular retraction, which involves pulling the scapula backward toward the spine. Incorrect Options: Option A - Serratus anterior: The serratus anterior muscle protracts and rotates the scapula, stabilizing it against the rib cage. However, it doesn't directly retract the scapula at the sternoclavicular joint. Option C - Subscapularis: The subscapularis muscle, part of the rotator cuff, sits on the front of the scapula. It internally rotates the humerus and stabilizes the shoulder joint but doesn't aid in scapular retraction. Option D - Supraspinatus: The supraspinatus muscle, part of the rotator cuff, is located on the back of the scapula. It helps initiate shoulder abduction but isn't mainly responsible for scapular retraction.",
+    "source_pages": [
+      1989
+    ],
+    "id": "anatomy-pyq-1989-5",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Back Region",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1989,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is normally seen in lumbar spine?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scoliosis"
+      },
+      {
+        "id": "b",
+        "text": "Kyphosis"
+      },
+      {
+        "id": "c",
+        "text": "Lordosis"
+      },
+      {
+        "id": "d",
+        "text": "Recurvatum"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Lordosis",
+    "explanation": "Correct Option C - Lordosis: Lordosis: Lordosis refers to the inward curvature of the spine, creating a concave shape. In the lumbar spine, lordosis is considered a normal anatomical feature. It helps to maintain the balance and proper alignment of the spine, allowing for efficient weight distribution and movement. Incorrect Options: Option A - Scoliosis: Scoliosis is an abnormal sideways curvature of the spine, typically found in the thoracic or thoracolumbar regions, not the lumbar spine. Option B - Kyphosis: Kyphosis is an excessive forward curvature of the spine, often causing a rounded or hunched-back appearance. While normal in the thoracic spine, it's uncommon in the lumbar spine. Option D - Recurvatum: Recurvatum is hyperextension of a joint, seen notably in the knee but not typically in the lumbar spine.",
+    "source_pages": [
+      1992
+    ],
+    "id": "anatomy-pyq-1992-8",
+    "subject": "Anatomy PYQ (Notes)",
+    "topic": "Back Region",
+    "exam": null,
+    "source": "Anatomy (Full Notes)",
+    "source_page": 1992,
+    "difficulty": null
+  }
+]

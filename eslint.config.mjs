@@ -10,6 +10,14 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Capacitor native projects and generated mobile assets are not web app code.
+    "ios/**",
+    "android/**",
+    "mobile/**",
+    "assets/**",
+    "capacitor.config.ts",
+    "public/sw.js",
+    "scripts/**",
   ]),
 ]);
 

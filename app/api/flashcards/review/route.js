@@ -1,6 +1,5 @@
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
-import { calculateNextReview } from '@/lib/srs/algorithm'
 import { apiLimiter } from '@/lib/security/rate-limit'
 import { validateNumber, validateUUID } from '@/lib/security/validation'
 
@@ -23,15 +22,16 @@ export async function GET(request) {
     }
   }
   
-  let query = supabase.from('flashcards').select('*,documents(title)')
-    .eq('user_id', user.id).lte('next_review_at', new Date().toISOString())
+  let query = supabase.from('flashcards').select('id,document_id,front_text,back_text,card_type,ease_factor,interval_days,repetitions,next_review_at,documents(title)')
+    .eq('user_id', user.id)
   
   if (docId) {
     query = query.eq('document_id', docId)
   }
   
-  const { data } = await query.order('next_review_at').limit(50)
-  return Response.json({ cards: data || [] })
+  const { data, error } = await query.order('next_review_at').limit(50)
+  if (error) return Response.json({ error: 'Could not load your flashcards' }, { status: 500 })
+  return Response.json({ cards: data || [] }, { headers: { 'Cache-Control': 'private, no-store' } })
 }
 
 export async function POST(request) {
@@ -42,8 +42,14 @@ export async function POST(request) {
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
   
-  const body = await request.json()
-  const { card_id, rating } = body
+  let body
+  try {
+    body = await request.json()
+  } catch {
+    return Response.json({ error: 'Invalid review request' }, { status: 400 })
+  }
+  const { card_id, rating } = body || {}
+  const requestId = request.headers.get('Idempotency-Key')
   
   // Validate card_id
   if (!card_id) {
@@ -55,28 +61,37 @@ export async function POST(request) {
     return Response.json({ error: 'Invalid card ID' }, { status: 400 })
   }
   
+  if (!validateUUID(requestId).valid) {
+    return Response.json({ error: 'A valid Idempotency-Key UUID is required' }, { status: 400 })
+  }
+
   // Validate rating
   if (rating === undefined || rating === null) {
     return Response.json({ error: 'Rating is required' }, { status: 400 })
   }
   
   const ratingValidation = validateNumber(rating, { min: 1, max: 4, name: 'Rating' })
-  if (!ratingValidation.valid) {
+  if (!ratingValidation.valid || !Number.isInteger(Number(rating))) {
     return Response.json({ error: ratingValidation.error }, { status: 400 })
   }
   
   const admin = createAdminClient()
-  
-  // Verify card belongs to user before updating (prevent IDOR)
-  const { data: card } = await admin.from('flashcards').select('*').eq('id', card_id).eq('user_id', user.id).single()
-  if (!card) return Response.json({ error: 'Card not found' }, { status: 404 })
-  
-  const updates = calculateNextReview(card, rating)
-  await admin.from('flashcards').update(updates).eq('id', card_id)
-  await admin.from('flashcard_reviews').insert({ flashcard_id: card_id, user_id: user.id, rating })
-  
-  // Award XP for reviews
-  if (rating >= 3) await admin.rpc('increment_xp', { uid: user.id, amount: 2 })
-  
-  return Response.json({ success: true, next_review: updates.next_review_at })
+  const { data: result, error: reviewError } = await admin.rpc('record_flashcard_review', {
+    uid: user.id,
+    target_card_id: card_id,
+    target_request_id: requestId,
+    target_rating: ratingValidation.sanitized,
+  })
+  if (reviewError) {
+    if (reviewError.message?.includes('Card not found')) return Response.json({ error: 'Card not found' }, { status: 404 })
+    console.error('[Flashcards] Could not record review:', reviewError.message)
+    return Response.json({ error: 'Could not save this review. Please try again.' }, { status: 500 })
+  }
+
+  return Response.json({
+    success: true,
+    already_recorded: result.already_recorded,
+    xp_awarded: result.xp_awarded,
+    next_review: result.next_review_at,
+  }, { headers: { 'Cache-Control': 'private, no-store' } })
 }

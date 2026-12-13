@@ -1,23 +1,34 @@
 'use client'
-import { Suspense, useState, useEffect, useRef } from 'react'
+import { Suspense, useState, useEffect, useRef, useMemo } from 'react'
 import Sidebar from '@/components/layout/Sidebar'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import Celebration, { NotificationToast, Hearts } from '@/components/Celebration'
 import { QBANK_QUESTIONS } from '@/lib/data/qbank'
-
-const EXAM_SOURCES = [
-  { id: 'usmle', name: 'USMLE', icon: '🇺🇸', desc: 'USMLE Step 1 & 2 questions' },
-  { id: 'plab', name: 'PLAB', icon: '🇬🇧', desc: 'PLAB 1 & 2 questions' },
-  { id: 'neet', name: 'NEET PG', icon: '🇮🇳', desc: 'NEET PG questions' },
-  { id: 'amc', name: 'AMC', icon: '🇦🇺', desc: 'AMC MCQ questions' },
-]
+import { hapticNotify } from '@/lib/native/haptics'
+import { shareContent } from '@/lib/native/share'
 
 function QBankContent() {
   const searchParams = useSearchParams()
   const source = searchParams.get('source') || 'select'
   const exam = searchParams.get('exam')
   const docId = searchParams.get('doc')
+  const curatedSubject = searchParams.get('subject')
+  // The coach deep-links a single weak topic here: /qbank?source=general&topic=…
+  const topicFilter = searchParams.get('topic')
+  const searchQuery = searchParams.toString()
+  const materialFilters = useMemo(() => {
+    const params = new URLSearchParams(searchQuery)
+    const filters = ['exam', 'year', 'topic'].reduce((values, key) => {
+      const value = params.get(key)
+      if (value) values[key] = value
+      return values
+    }, {})
+    const questionSource = params.get('question_source')
+    if (questionSource) filters.source = questionSource
+    return filters
+  }, [searchQuery])
+  const hasMaterialFilters = Object.keys(materialFilters).length > 0
   
   const [questions, setQuestions] = useState([])
   const [current, setCurrent] = useState(0)
@@ -28,30 +39,42 @@ function QBankContent() {
   const [done, setDone] = useState(false)
   const [hearts, setHearts] = useState(5)
   const [xp, setXp] = useState(0)
+  const [xpEarned, setXpEarned] = useState(0)
   const [toast, setToast] = useState(null)
   const [celebration, setCelebration] = useState(null)
   const [streak, setStreak] = useState(0)
   const [documents, setDocuments] = useState([])
   const startTimeRef = useRef(0)
   const [streakBonus, setStreakBonus] = useState(false)
+  const [focusMode, setFocusMode] = useState(false)
+  const [focusPaused, setFocusPaused] = useState(false)
+  const [focusSeconds, setFocusSeconds] = useState(0)
+  const [focusComplete, setFocusComplete] = useState(false)
+  const focusEndsAtRef = useRef(null)
 
   useEffect(() => {
-    if (source === 'select') {
-      setLoading(false)
-      return
-    }
+    if (!focusMode || focusPaused || focusComplete) return
+
+    const timer = setInterval(() => {
+      const remaining = Math.max(0, Math.ceil((focusEndsAtRef.current - Date.now()) / 1000))
+      setFocusSeconds(remaining)
+      if (remaining === 0) setFocusComplete(true)
+    }, 1000)
+
+    return () => clearInterval(timer)
+  }, [focusMode, focusPaused, focusComplete])
+
+  useEffect(() => {
+    if (source === 'select') return
     if (source === 'materials') {
-      fetch('/api/documents/list').then(r => r.json()).then(d => {
-        setDocuments(d.documents || [])
+      fetch('/api/documents/list', { cache: 'no-store' }).then(r => r.json()).then(d => {
+        if (Array.isArray(d.documents)) setDocuments(d.documents.filter(doc => doc.status === 'ready' && doc.generated_assets?.questions > 0))
       }).catch(() => {})
     }
   }, [source])
 
   useEffect(() => {
-    if (source === 'select' || (source === 'materials' && !exam && !docId)) {
-      setLoading(false)
-      return
-    }
+    if (source === 'select' || (source === 'materials' && !docId && !hasMaterialFilters)) return
     
     async function load() {
       setLoading(true)
@@ -59,23 +82,56 @@ function QBankContent() {
       if (source === 'general') {
         let filtered = [...QBANK_QUESTIONS]
         if (exam) {
-          filtered = filtered.filter(q => (q.exam || '').toLowerCase().includes(exam.toLowerCase()))
+          const examCode = exam.toLowerCase()
+          filtered = filtered.filter(q => (q.exam || '').toLowerCase() === examCode)
+        }
+        if (topicFilter) {
+          const wanted = topicFilter.trim().toLowerCase()
+          filtered = filtered.filter(q => (q.topic || '').trim().toLowerCase() === wanted)
         }
         filtered = filtered.sort(() => Math.random() - 0.5).slice(0, 20)
-        console.log('[QBank] Loaded', filtered.length, 'questions from', exam || 'general')
-        setQuestions(filtered)
-      } else if (source === 'materials' && docId) {
-        try {
-          const res = await fetch(`/api/qbank/generate?doc=${docId}`)
-          const data = await res.json()
-          if (data.questions && data.questions.length > 0) {
-            console.log('[QBank] Loaded', data.questions.length, 'questions from doc', docId)
-            setQuestions(data.questions)
-          } else {
-            setQuestions([])
+        const normalizedQuestions = filtered.map(question => {
+          const correctOptionId = question.correct ?? question.correct_answer
+          return {
+            ...question,
+            correct_option_id: correctOptionId,
+            options: Array.isArray(question.options)
+              ? question.options.map(option => ({
+                  id: option.id,
+                  text: option.text,
+                  is_correct: option.is_correct ?? option.correct ?? option.id === correctOptionId,
+                }))
+              : question.options,
           }
+        })
+        console.log('[QBank] Loaded', normalizedQuestions.length, 'questions from', exam || 'general')
+        setQuestions(normalizedQuestions)
+      } else if (source === 'curated') {
+        try {
+          const params = new URLSearchParams({ type: 'questions', subject: curatedSubject || '' })
+          const response = await fetch(`/api/curated-text?${params.toString()}`, { cache: 'no-store' })
+          const data = await response.json()
+          if (!response.ok) throw new Error(data.error || 'Could not load this question bank.')
+          setQuestions((data.questions || []).map(question => ({
+            ...question,
+            options: question.options.map(option => ({ ...option, is_correct: false })),
+          })))
+        } catch (error) {
+          setToast({ message: error.message || 'Could not load this question bank.', type: 'streak' })
+          setQuestions([])
+        }
+      } else if (source === 'materials') {
+        try {
+          const params = new URLSearchParams({ limit: '100' })
+          if (docId) params.set('doc', docId)
+          for (const [key, value] of Object.entries(materialFilters)) params.set(key, value)
+          const res = await fetch(`/api/qbank/generate?${params.toString()}`, { cache: 'no-store' })
+          const data = await res.json()
+          if (!res.ok) throw new Error(data.error || 'Could not load these questions.')
+          setQuestions(data.questions || [])
         } catch (e) {
           console.error('[QBank] API error:', e)
+          setToast({ message: e.message || 'Could not load questions.', type: 'streak' })
           setQuestions([])
         }
       }
@@ -84,48 +140,176 @@ function QBankContent() {
       startTimeRef.current = new Date().getTime()
     }
     load()
-  }, [source, exam, docId])
+  }, [source, exam, docId, curatedSubject, topicFilter, materialFilters, hasMaterialFilters])
 
   const q = questions[current]
 
   async function handleSelect(opt) {
-    if (answered || !q) return
+    if (answered || !q || focusComplete) return
     const timeTaken = new Date().getTime() - startTimeRef.current
-    const isCorrect = opt.is_correct
-    setSelected(opt.id); setAnswered(true)
+    let isCorrect = opt.is_correct === true
+    let alreadyAnswered = false
+    let selectedOptionId = opt.id
+
+    if (source === 'curated') {
+      try {
+        const response = await fetch('/api/curated-text', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ subject: curatedSubject, question_id: q.id, selected_option_id: opt.id, time_taken_ms: timeTaken }),
+        })
+        const result = await response.json().catch(() => ({}))
+        if (!response.ok) {
+          setToast({ message: result.error || 'Your answer could not be checked.', type: 'streak' })
+          return
+        }
+        isCorrect = result.is_correct
+        setQuestions(existing => existing.map(question => question.id === q.id
+          ? {
+              ...question,
+              explanation: result.explanation,
+              answer_text: result.answer_text,
+              options: question.options.map(option => ({ ...option, is_correct: option.id === result.correct_option_id })),
+            }
+          : question))
+      } catch {
+        setToast({ message: 'Your answer could not be checked. Check your connection and try again.', type: 'streak' })
+        return
+      }
+    } else if (source === 'general') {
+      // Grade through the server so the attempt Drilly remembers is the one the
+      // answer key actually supports, not the browser's opinion.
+      try {
+        const response = await fetch('/api/qbank/general', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ question_id: q.id, selected_option_id: opt.id, time_taken_ms: timeTaken }),
+        })
+        const result = await response.json().catch(() => ({}))
+        if (!response.ok) {
+          setToast({ message: result.error || 'Your answer could not be checked.', type: 'streak' })
+          return
+        }
+        isCorrect = result.is_correct === true
+        setQuestions(existing => existing.map(question => question.id === q.id
+          ? {
+              ...question,
+              explanation: result.explanation || question.explanation,
+              options: (Array.isArray(question.options) ? question.options : []).map(option => ({
+                ...option,
+                is_correct: option.id === result.correct_option_id,
+              })),
+            }
+          : question))
+      } catch {
+        setToast({ message: 'Your answer could not be checked. Check your connection and try again.', type: 'streak' })
+        return
+      }
+    } else if (source === 'materials') {
+      try {
+        const response = await fetch('/api/qbank/generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ question_id: q.id, selected_option_id: opt.id, time_taken_ms: timeTaken }),
+        })
+        const result = await response.json().catch(() => ({}))
+        if (!response.ok) {
+          setToast({ message: result.error || 'Your answer could not be saved. Please try again.', type: 'streak' })
+          return
+        }
+        isCorrect = result.is_correct
+        alreadyAnswered = result.already_answered === true
+        selectedOptionId = result.selected_option_id || opt.id
+        const awarded = Number(result.xp_awarded) || 0
+        setXp(value => value + awarded)
+        setXpEarned(value => value + awarded)
+        if (awarded > 0) {
+          setCelebration('xp')
+          setToast({ message: `+${awarded} XP`, type: 'xp' })
+        }
+        setQuestions(existing => existing.map(question => question.id === q.id
+          ? {
+              ...question,
+              correct_option_id: result.correct_option_id,
+              explanation_brief: result.explanation_brief,
+              selected_option_id: result.selected_option_id,
+              already_answered: result.already_answered,
+              options: (Array.isArray(question.options) ? question.options : JSON.parse(question.options)).map(option => ({
+                id: option.id,
+                text: option.text,
+                is_correct: option.id === result.correct_option_id,
+              })),
+            }
+          : question))
+      } catch {
+        setToast({ message: 'Your answer could not be saved. Check your connection and try again.', type: 'streak' })
+        return
+      }
+    }
+    setSelected(selectedOptionId)
+    setAnswered(true)
+    hapticNotify(isCorrect ? 'success' : 'error')
     
     if (isCorrect) {
       setScore(s => ({ correct: s.correct + 1, total: s.total + 1 }))
-      const gained = 15 + (streakBonus ? 5 : 0)
-      setXp(x => x + gained)
-      setStreak(s => s + 1)
-      setStreakBonus(s >= 4)
-      setCelebration('xp')
-      setToast({ message: `+${gained} XP ${streakBonus ? '🔥 STREAK BONUS!' : ''}`, type: 'xp' })
-      if (gained > 0) {
+      const gained = source === 'materials' ? 0 : 15 + (streakBonus ? 5 : 0)
+      if (gained) {
+        setXp(x => x + gained)
+        setXpEarned(value => value + gained)
+        setCelebration('xp')
+        setToast({ message: `+${gained} XP ${streakBonus ? '🔥 STREAK BONUS!' : ''}`, type: 'xp' })
+      }
+      if (!alreadyAnswered) {
+        setStreak(s => s + 1)
+        setStreakBonus(s >= 4)
+      }
+      if (source === 'materials' && !alreadyAnswered) {
         await fetch('/api/profile/streak', { method: 'POST' }).catch(() => {})
       }
-      setTimeout(() => setCelebration(null), 800)
+      if (source !== 'materials') setTimeout(() => setCelebration(null), 800)
     } else {
       setScore(s => ({ ...s, total: s.total + 1 }))
-      setHearts(h => Math.max(0, h - 1))
-      setStreak(0)
-      setStreakBonus(false)
-      setCelebration('wrong')
-      setToast({ message: 'Wrong answer — lose a heart!', type: 'streak' })
-      setTimeout(() => setCelebration(null), 600)
+      if (source !== 'materials' || !alreadyAnswered) setHearts(h => Math.max(0, h - 1))
+      if (!alreadyAnswered) {
+        setStreak(0)
+        setStreakBonus(false)
+        setCelebration('wrong')
+        setToast({ message: 'Wrong answer — lose a heart!', type: 'streak' })
+        setTimeout(() => setCelebration(null), 600)
+      }
     }
 
-    if (source === 'materials') {
-      fetch('/api/qbank/generate', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ question_id: q.id, selected_option_id: opt.id, is_correct: isCorrect, time_taken_ms: timeTaken })
-      }).catch(() => {})
-    }
+  }
+
+  function startFocusSession(minutes) {
+    const seconds = minutes * 60
+    setFocusSeconds(seconds)
+    setFocusComplete(false)
+    setFocusPaused(false)
+    focusEndsAtRef.current = Date.now() + seconds * 1000
+    setFocusMode(true)
+  }
+
+  function pauseFocusSession() {
+    if (!focusEndsAtRef.current) return
+    setFocusSeconds(Math.max(0, Math.ceil((focusEndsAtRef.current - Date.now()) / 1000)))
+    setFocusPaused(true)
+  }
+
+  function resumeFocusSession() {
+    focusEndsAtRef.current = Date.now() + focusSeconds * 1000
+    setFocusPaused(false)
+  }
+
+  function endFocusSession() {
+    setFocusMode(false)
+    setFocusPaused(false)
+    setFocusComplete(false)
+    focusEndsAtRef.current = null
   }
 
   function next() {
+    if (focusComplete) return
     setSelected(null); setAnswered(false)
     if (current + 1 >= questions.length) {
       setDone(true)
@@ -140,12 +324,12 @@ function QBankContent() {
     return <QBankSelector />
   }
 
-  if (source === 'materials' && !exam && !docId) {
+  if (source === 'materials' && !docId && !hasMaterialFilters) {
     return <MaterialDocsSelector documents={documents} />
   }
 
   if (loading) return (
-    <div style={{ minHeight: '100vh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC', flexDirection: 'column', gap: 16 }}>
+    <div style={{ minHeight: '100dvh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC', flexDirection: 'column', gap: 16 }}>
       <div style={{ fontSize: '3rem', animation: 'bounce 2s infinite' }}>🎯</div>
       <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700, fontSize: '1.2rem' }}>Loading your drill...</div>
     </div>
@@ -154,7 +338,7 @@ function QBankContent() {
   if (!questions.length) return (
     <div style={{ display: 'flex' }}>
       <Sidebar />
-      <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100vh', padding: '32px' }}>
+      <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100dvh', padding: '32px' }}>
         <div style={{ textAlign: 'center', maxWidth: 400 }}>
           <div style={{ fontSize: '4rem', marginBottom: 16 }}>📭</div>
           <h2 style={{ marginBottom: 12 }}>No questions available</h2>
@@ -166,7 +350,7 @@ function QBankContent() {
   )
 
   if (done) return (
-    <div style={{ minHeight: '100vh', background: '#0F0A1A', color: '#F8F7FF', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 24 }}>
+    <div style={{ minHeight: '100dvh', background: '#0F0A1A', color: '#F8F7FF', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 24 }}>
       <div className="card animate-zoom" style={{ textAlign: 'center', padding: 48, maxWidth: 480 }}>
         <div style={{ fontSize: '5rem', marginBottom: 16 }}>{score.correct / questions.length >= 0.8 ? '🎉' : score.correct / questions.length >= 0.6 ? '📈' : '📚'}</div>
         <h2 style={{ marginBottom: 8 }}>Session Complete!</h2>
@@ -175,14 +359,18 @@ function QBankContent() {
         </div>
         <p style={{ color: '#A29BCC', marginBottom: 20 }}>{Math.round(score.correct / questions.length * 100)}% accuracy</p>
         <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <span style={{ padding: '8px 16px', borderRadius: 999, background: 'rgba(0,210,160,0.1)', border: '1px solid rgba(0,210,160,0.3)', color: '#00D2A0', fontWeight: 700 }}>⭐ {xp} XP earned</span>
+          <span style={{ padding: '8px 16px', borderRadius: 999, background: 'rgba(0,210,160,0.1)', border: '1px solid rgba(0,210,160,0.3)', color: '#00D2A0', fontWeight: 700 }}>⭐ {xpEarned} XP earned</span>
           <span style={{ padding: '8px 16px', borderRadius: 999, background: 'rgba(255,107,107,0.1)', border: '1px solid rgba(255,107,107,0.3)', color: '#FF6B6B', fontWeight: 700 }}>❤️ {hearts} hearts left</span>
         </div>
         <div style={{ display: 'flex', gap: 12, justifyContent: 'center', marginTop: 24, flexWrap: 'wrap' }}>
-          <button className="btn btn-primary" onClick={() => { setCurrent(0); setScore({ correct: 0, total: 0 }); setDone(false); setSelected(null); setAnswered(false); setHearts(5); setXp(0); setStreak(0) }}>
+          <button className="btn btn-primary" onClick={() => { setCurrent(0); setScore({ correct: 0, total: 0 }); setDone(false); setSelected(null); setAnswered(false); setHearts(5); setXp(0); setXpEarned(0); setStreak(0) }}>
             🔄 Try Again
           </button>
           <Link href="/qbank" className="btn btn-ghost">Choose Source</Link>
+          <button className="btn btn-ghost" onClick={() => shareContent({
+            title: 'MedDrill QBank',
+            text: `I scored ${score.correct}/${questions.length} (${Math.round(score.correct / questions.length * 100)}%) on a MedDrill QBank drill.`,
+          })}>📤 Share</button>
         </div>
       </div>
     </div>
@@ -190,33 +378,65 @@ function QBankContent() {
 
   if (!q) return null
   const opts = typeof q.options === 'string' ? JSON.parse(q.options) : q.options
+  const focusTimerLabel = `${Math.floor(focusSeconds / 60)}:${String(focusSeconds % 60).padStart(2, '0')}`
+  const focusPalette = focusMode ? { background: '#07111F', color: '#E6F0FF' } : {}
 
   return (
-    <div style={{ display: 'flex' }}>
-      <Sidebar />
-      <main className="main-content" style={{ padding: '16px', paddingTop: '76px' }}>
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 16, flexWrap: 'wrap', gap: 8 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-            <Hearts count={hearts} max={5} />
-            <div style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '6px 12px', borderRadius: 999, background: 'rgba(253,203,110,0.1)', border: '1px solid rgba(253,203,110,0.2)' }}>
-              <span style={{ fontSize: '1.1rem', animation: streak >= 3 ? 'pulse 1s infinite' : 'none' }}>🔥</span>
-              <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 800, color: '#FDCB6E', fontSize: '1.1rem' }}>{streak}</span>
+    <div data-focus-mode={focusMode ? 'active' : undefined} style={{ display: 'flex', minHeight: '100dvh', ...focusPalette }}>
+
+      {!focusMode && <Sidebar />}
+      <main className="main-content" style={{ padding: '16px', paddingTop: focusMode ? '24px' : '76px', marginLeft: focusMode ? 0 : undefined, width: focusMode ? '100%' : undefined, minHeight: '100dvh' }}>
+        <div style={{ maxWidth: 720, margin: '0 auto 16px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
+          <div>
+            <h1 style={{ margin: 0, fontSize: focusMode ? '1.2rem' : '1rem' }}>{focusMode ? 'ADHD-friendly focus session' : 'Study mode'}</h1>
+            <p style={{ color: '#A29BCC', margin: '4px 0 0', fontSize: '0.82rem' }}>{focusMode ? 'A quieter study layout with a short timer. This is a focus aid, not treatment.' : 'One question at a time. You can pause or leave whenever you need.'}</p>
+          </div>
+          {focusMode ? (
+            <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+              <span role="timer" aria-live="off" style={{ fontVariantNumeric: 'tabular-nums', color: '#93C5FD', fontWeight: 700 }}>{focusComplete ? 'Block complete' : `${focusTimerLabel} left`}</span>
+              {!focusComplete && (focusPaused
+                ? <button type="button" onClick={resumeFocusSession} className="btn btn-ghost btn-sm">Resume</button>
+                : <button type="button" onClick={pauseFocusSession} className="btn btn-ghost btn-sm">Pause</button>)}
+              <button type="button" onClick={endFocusSession} className="btn btn-ghost btn-sm">Exit focus</button>
+            </div>
+          ) : (
+            <div style={{ display: 'flex', gap: 8 }}>
+              <button type="button" onClick={() => startFocusSession(5)} className="btn btn-ghost btn-sm">🧠 ADHD-friendly focus · 5 min</button>
+              <button type="button" onClick={() => startFocusSession(10)} className="btn btn-ghost btn-sm">Focus · 10 min</button>
+            </div>
+          )}
+        </div>
+        {focusComplete && (
+          <div role="status" style={{ maxWidth: 720, margin: '0 auto 16px', padding: 14, borderRadius: 12, background: 'rgba(59,130,246,0.12)', border: '1px solid rgba(96,165,250,0.35)', color: '#BFDBFE' }}>
+            Focus block complete. Take a break, or start another short block when you’re ready.
+            <button type="button" onClick={() => startFocusSession(5)} style={{ marginLeft: 12 }}>Start 5 min</button>
+            <button type="button" onClick={endFocusSession} style={{ marginLeft: 8 }}>Exit focus</button>
+          </div>
+        )}
+        {!focusMode && (
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 16, flexWrap: 'wrap', gap: 8 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+              <Hearts count={hearts} max={5} />
+              <div style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '6px 12px', borderRadius: 999, background: 'rgba(253,203,110,0.1)', border: '1px solid rgba(253,203,110,0.2)' }}>
+                <span style={{ fontSize: '1.1rem', animation: streak >= 3 ? 'pulse 1s infinite' : 'none' }}>🔥</span>
+                <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 800, color: '#FDCB6E', fontSize: '1.1rem' }}>{streak}</span>
+              </div>
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <span style={{ color: '#FDCB6E', fontWeight: 700, fontSize: '0.9rem' }}>⭐ {xp} XP</span>
+              <Link href="/qbank" style={{ padding: '8px 14px', borderRadius: 999, background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: '#A29BCC', fontSize: '0.82rem', fontWeight: 600 }}>Exit</Link>
             </div>
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-            <span style={{ color: '#FDCB6E', fontWeight: 700, fontSize: '0.9rem' }}>⭐ {xp} XP</span>
-            <Link href="/qbank" style={{ padding: '8px 14px', borderRadius: 999, background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: '#A29BCC', fontSize: '0.82rem', fontWeight: 600 }}>Exit</Link>
-          </div>
-        </div>
+        )}
 
         <div style={{ maxWidth: 720, margin: '0 auto' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 20 }}>
             <span style={{ color: '#A29BCC', fontSize: '0.85rem', flexShrink: 0, minWidth: 40 }}>{current + 1}/{questions.length}</span>
             <div style={{ flex: 1 }}><div className="progress-bar"><div className="progress-fill" style={{ width: `${(current / questions.length) * 100}%` }} /></div></div>
-            <span style={{ color: '#00D2A0', fontSize: '0.82rem', flexShrink: 0 }}>✓{score.correct} ✗{score.total - score.correct}</span>
+            {!focusMode && <span style={{ color: '#00D2A0', fontSize: '0.82rem', flexShrink: 0 }}>✓{score.correct} ✗{score.total - score.correct}</span>}
           </div>
 
-          <div style={{ display: 'flex', gap: 6, overflowX: 'auto', paddingBottom: 12, marginBottom: 16, WebkitOverflowScrolling: 'touch' }}>
+          {!focusMode && <div style={{ display: 'flex', gap: 6, overflowX: 'auto', paddingBottom: 12, marginBottom: 16, WebkitOverflowScrolling: 'touch' }}>
             {questions.map((_, i) => (
               <div key={i} style={{
                 width: 28, height: 28, borderRadius: 8, flexShrink: 0, fontSize: '0.75rem', fontWeight: 700,
@@ -226,16 +446,18 @@ function QBankContent() {
                 color: i === current ? 'white' : i < current ? '#00D2A0' : '#6B6490'
               }}>{i + 1}</div>
             ))}
-          </div>
+          </div>}
 
-          <div className="card" style={{ marginBottom: 16, padding: 20 }}>
+          <div className="card" style={{ marginBottom: 16, padding: 20, background: focusMode ? '#0B1A2B' : undefined }}>
             <div style={{ display: 'flex', gap: 8, marginBottom: 14, flexWrap: 'wrap' }}>
-              <span className="badge badge-primary">{source === 'general' ? `📚 ${exam?.toUpperCase() || 'General'}` : '📄 My Materials'}</span>
-              <span className={`badge ${q.difficulty === 'hard' ? 'badge-error' : q.difficulty === 'easy' ? 'badge-success' : 'badge-warning'}`}>{q.difficulty?.toUpperCase() || 'MEDIUM'}</span>
-              {streakBonus && <span className="badge" style={{ background: 'rgba(253,203,110,0.15)', color: '#FDCB6E', border: '1px solid rgba(253,203,110,0.3)' }}>🔥 BONUS</span>}
+              <span className="badge badge-primary">{source === 'curated' ? `📚 ${curatedSubject} QBank` : source === 'general' ? `📚 ${topicFilter || exam?.toUpperCase() || 'General'}` : '📄 My Materials'}</span>
+              {q.topic && source !== 'curated' && <span className="badge" style={{ background: 'rgba(139,124,246,0.12)', color: '#B7ACE8', border: '1px solid rgba(139,124,246,0.25)' }}>{q.topic}</span>}
+              {q.difficulty && <span className={`badge ${q.difficulty === 'hard' ? 'badge-error' : q.difficulty === 'easy' ? 'badge-success' : 'badge-warning'}`}>{q.difficulty.toUpperCase()}</span>}
+              {!focusMode && streakBonus && <span className="badge" style={{ background: 'rgba(253,203,110,0.15)', color: '#FDCB6E', border: '1px solid rgba(253,203,110,0.3)' }}>🔥 BONUS</span>}
             </div>
-            <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: '#E0DFF8', marginBottom: 14 }}>{q.question_stem || q.vignette || q.question}</p>
-            {q.lead_in && <p style={{ fontWeight: 600, color: '#F8F7FF', fontSize: '0.95rem' }}>{q.lead_in}</p>}
+            <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: focusMode ? '#E6F0FF' : '#E0DFF8', marginBottom: 14 }}>{q.question_stem || q.vignette || q.question}</p>
+            {q.lead_in && <p style={{ fontWeight: 600, color: focusMode ? '#F8FAFC' : '#F8F7FF', fontSize: '0.95rem' }}>{q.lead_in}</p>}
+            {source === 'curated' && <p style={{ color: '#A29BCC', fontSize: '0.78rem', margin: 0 }}>{q.source}{q.source_page ? ` · source page ${q.source_page}` : ''}</p>}
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 16 }}>
@@ -246,7 +468,7 @@ function QBankContent() {
                 else if (selected === opt.id) cls += ' incorrect'
               } else if (selected === opt.id) cls += ' selected'
               return (
-                <button key={opt.id} className={cls} onClick={() => handleSelect(opt)} disabled={answered} style={{ padding: '14px 16px', minHeight: 52 }}>
+                <button key={opt.id} className={cls} onClick={() => handleSelect(opt)} disabled={answered || focusComplete} style={{ padding: '14px 16px', minHeight: 52, background: focusMode && !answered ? (selected === opt.id ? 'rgba(59,130,246,0.2)' : '#0B1A2B') : undefined, color: focusMode ? '#E6F0FF' : undefined }}>
                   <span className="option-label">{String.fromCharCode(65 + i)}</span>
                   <span style={{ flex: 1 }}>{opt.text}</span>
                   {answered && opt.is_correct && <span style={{ color: '#00D2A0', fontSize: '1.1rem' }}>✓</span>}
@@ -267,14 +489,14 @@ function QBankContent() {
           )}
 
           {answered && (
-            <button className="btn btn-primary" style={{ width: '100%', padding: '16px' }} onClick={next}>
+            <button className="btn btn-primary" style={{ width: '100%', padding: '16px' }} onClick={next} disabled={focusComplete}>
               {current + 1 >= questions.length ? 'See Results →' : 'Next Question →'}
             </button>
           )}
         </div>
       </main>
-      {celebration && <Celebration type={celebration} onComplete={() => setCelebration(null)} />}
-      {toast && <NotificationToast message={toast.message} type={toast.type} onClose={() => setToast(null)} />}
+      {!focusMode && celebration && <Celebration type={celebration} onComplete={() => setCelebration(null)} />}
+      {!focusMode && toast && <NotificationToast message={toast.message} type={toast.type} onClose={() => setToast(null)} />}
     </div>
   )
 }
@@ -325,57 +547,18 @@ function QBankSelector() {
               </div>
             </Link>
 
-            <Link href="/qbank?source=general&exam=plab" style={{ textDecoration: 'none' }}>
-              <div className="card" style={{ padding: 24, cursor: 'pointer', transition: 'all 0.2s', border: '2px solid transparent' }}
-                onMouseOver={e => e.currentTarget.style.borderColor = '#6C5CE7'}
-                onMouseOut={e => e.currentTarget.style.borderColor = 'transparent'}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #6C5CE7, #8B7CF6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>🇬🇧</div>
-                  <div>
-                    <h3 style={{ margin: '0 0 4px', fontSize: '1.2rem', color: '#F8F7FF' }}>PLAB QBank</h3>
-                    <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.9rem' }}>PLAB 1 & 2 questions</p>
-                  </div>
-                </div>
-              </div>
-            </Link>
-
-            <Link href="/qbank?source=general&exam=neet" style={{ textDecoration: 'none' }}>
-              <div className="card" style={{ padding: 24, cursor: 'pointer', transition: 'all 0.2s', border: '2px solid transparent' }}
-                onMouseOver={e => e.currentTarget.style.borderColor = '#6C5CE7'}
-                onMouseOut={e => e.currentTarget.style.borderColor = 'transparent'}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #6C5CE7, #8B7CF6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>🇮🇳</div>
-                  <div>
-                    <h3 style={{ margin: '0 0 4px', fontSize: '1.2rem', color: '#F8F7FF' }}>NEET PG QBank</h3>
-                    <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.9rem' }}>NEET PG questions</p>
-                  </div>
-                </div>
-              </div>
-            </Link>
-
-            <Link href="/qbank?source=general&exam=amc" style={{ textDecoration: 'none' }}>
-              <div className="card" style={{ padding: 24, cursor: 'pointer', border: '2px solid transparent' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #6C5CE7, #8B7CF6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>🇦🇺</div>
-                  <div>
-                    <h3 style={{ margin: '0 0 4px', fontSize: '1.2rem', color: '#F8F7FF' }}>AMC QBank</h3>
-                    <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.9rem' }}>AMC MCQ questions</p>
-                  </div>
-                </div>
-              </div>
-            </Link>
-
             <Link href="/qbank?source=materials" style={{ textDecoration: 'none' }}>
-              <div className="card" style={{ padding: 24, cursor: 'pointer', border: '2px solid #00D2A033' }}>
+              <div className="card" style={{ padding: 24, cursor: 'pointer', border: '2px solid rgba(13,148,136,0.3)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #00D2A0, #00B894)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>📄</div>
+                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #0D9488, #1E40AF)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>📄</div>
                   <div>
                     <h3 style={{ margin: '0 0 4px', fontSize: '1.2rem', color: '#F8F7FF' }}>My Materials</h3>
-                    <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.9rem' }}>Questions from your uploaded documents</p>
+                    <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.9rem' }}>Generate questions from your uploaded study materials.</p>
                   </div>
                 </div>
               </div>
             </Link>
+
           </div>
         </div>
       </main>
@@ -389,14 +572,22 @@ function MaterialDocsSelector({ documents }) {
       <Sidebar />
       <main className="main-content" style={{ padding: '16px', paddingTop: '76px' }}>
         <div style={{ maxWidth: 600, margin: '0 auto', textAlign: 'center' }}>
-          <h1 style={{ fontSize: '2rem', marginBottom: 8, fontFamily: "'Space Grotesk', sans-serif" }}>📄 Choose Document</h1>
-          <p style={{ color: '#A29BCC', marginBottom: 32 }}>Select a document to generate questions from</p>
+          <h1 style={{ fontSize: '2rem', marginBottom: 8, fontFamily: "'Space Grotesk', sans-serif" }}>📄 Choose Study Questions</h1>
+          <p style={{ color: '#A29BCC', marginBottom: 20 }}>Practice questions from one upload, or filter your private imports by exam, year, topic, or source.</p>
+          <form action="/qbank" method="get" className="card" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(135px,100%),1fr))', gap: 10, padding: 16, marginBottom: 20, textAlign: 'left' }}>
+            <input type="hidden" name="source" value="materials" />
+            <input className="input" name="exam" placeholder="Exam (e.g. NEET PG)" aria-label="Filter by exam" />
+            <input className="input" name="year" inputMode="numeric" pattern="[0-9]{4}" placeholder="Year (e.g. 2024)" aria-label="Filter by year" />
+            <input className="input" name="topic" placeholder="Topic" aria-label="Filter by topic" />
+            <input className="input" name="question_source" placeholder="Source (for imports)" aria-label="Filter by question source" />
+            <button type="submit" className="btn btn-primary" style={{ gridColumn: '1 / -1' }}>Practice matching questions</button>
+          </form>
 
           {documents.length === 0 ? (
             <div className="card" style={{ padding: 32, textAlign: 'center' }}>
               <div style={{ fontSize: '3rem', marginBottom: 16 }}>📭</div>
               <h3 style={{ marginBottom: 8 }}>No documents uploaded</h3>
-              <p style={{ color: '#A29BCC', marginBottom: 24 }}>Upload a PDF to generate questions from your materials.</p>
+              <p style={{ color: '#A29BCC', marginBottom: 24 }}>Upload readable notes or import a CSV with the original answer key.</p>
               <Link href="/upload" className="btn btn-primary">📤 Upload Material</Link>
             </div>
           ) : (
@@ -409,8 +600,8 @@ function MaterialDocsSelector({ documents }) {
                     <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
                       <div style={{ width: 40, height: 40, borderRadius: 10, background: 'rgba(0,210,160,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.2rem' }}>📄</div>
                       <div>
-                        <h4 style={{ margin: '0 0 4px', fontSize: '1rem', color: '#F8F7FF' }}>{doc.title}</h4>
-                        <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.8rem' }}>{doc.subject}</p>
+                      <h4 style={{ margin: '0 0 4px', fontSize: '1rem', color: '#F8F7FF' }}>{doc.title}</h4>
+                      <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.8rem' }}>{doc.subject} · {doc.generated_assets?.questions || 0} questions · {doc.status}</p>
                       </div>
                     </div>
                   </div>
@@ -430,7 +621,7 @@ function MaterialDocsSelector({ documents }) {
 
 export default function QBankPage() {
   return (
-    <Suspense fallback={<div style={{ minHeight: '100vh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC' }}>Loading...</div>}>
+    <Suspense fallback={<div style={{ minHeight: '100dvh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC' }}>Loading...</div>}>
       <QBankContent />
     </Suspense>
   )

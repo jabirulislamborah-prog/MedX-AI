@@ -3,17 +3,20 @@ import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
 import { useState, useEffect } from 'react'
+import BottomNav from './BottomNav'
 
 const NAV = [
   { href:'/dashboard', icon:'🏠', label:'Dashboard' },
   { href:'/learn', icon:'📚', label:'Learn' },
   { href:'/simulate', icon:'🔬', label:'Exam Sim' },
   { href:'/qbank', icon:'🎯', label:'QBank' },
+  { href:'/curated', icon:'📖', label:'Curated Library' },
   { href:'/flashcards', icon:'🃏', label:'Flashcards' },
   { href:'/battle', icon:'⚔️', label:'Battle' },
   { href:'/squads', icon:'👥', label:'Study Squad' },
   { href:'/leaderboard', icon:'🏆', label:'Leaderboard' },
   { href:'/tutor', icon:'🧠', label:'AI Tutor' },
+  { href:'/voice', icon:'🎙️', label:'Talk to Drilly' },
   { href:'/upload', icon:'📤', label:'Upload PDF' },
   { href:'/pricing', icon:'💎', label:'Upgrade' },
 ]
@@ -24,16 +27,38 @@ export default function Sidebar({ profile }) {
   const [streakWarning, setStreakWarning] = useState(false)
   const [showStreakModal, setShowStreakModal] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [loadedProfile, setLoadedProfile] = useState(profile || null)
 
-  const xp = profile?.xp || 0
+  // Most pages render <Sidebar /> without passing the server-loaded profile.
+  // Fetch it once so the nav never falls back to placeholder stats such as
+  // "0 XP / Med Student" on those pages.
+  useEffect(() => {
+    if (profile) return
+
+    let cancelled = false
+    fetch('/api/profile', { cache: 'no-store', credentials: 'same-origin' })
+      .then(response => (response.ok ? response.json() : null))
+      .then(data => {
+        if (!cancelled && data?.profile) setLoadedProfile(data.profile)
+      })
+      .catch(() => {})
+
+    return () => { cancelled = true }
+  }, [profile])
+
+  const activeProfile = profile || loadedProfile
+  const xp = activeProfile?.xp || 0
   const levelXP = xp % 1000
   const levelProgress = (levelXP / 1000) * 100
-  const streak = profile?.streak_days || 0
+  const streak = activeProfile?.streak_days || 0
 
   // Show streak warning if streak > 0 and it's evening (after 8pm)
   useEffect(() => {
-    const hour = new Date().getHours()
-    if (streak > 0 && hour >= 20) setStreakWarning(true)
+    if (streak <= 0) return
+    const timer = setTimeout(() => {
+      if (new Date().getHours() >= 20) setStreakWarning(true)
+    }, 0)
+    return () => clearTimeout(timer)
   }, [streak])
 
   async function handleLogout() {
@@ -48,18 +73,18 @@ export default function Sidebar({ profile }) {
   return (
     <>
       {/* ── MOBILE HEADER (Visible only on <768px) ── */}
-      <div className="show-on-mobile" style={{
+      <div className="show-on-mobile mobile-header" style={{
         position:'fixed', top:0, left:0, right:0, height:60, background:'rgba(15,23,42,0.9)', backdropFilter:'blur(12px)',
         borderBottom:'1px solid #334155', zIndex:90, display:'flex', alignItems:'center',
         justifyContent:'space-between', padding:'0 16px'
       }}>
         <div style={{display:'flex', alignItems:'center', gap:12}}>
-          <button onClick={() => setMobileOpen(true)} style={{background:'transparent', border:'none', color:'#F8FAFC', fontSize:'1.5rem', cursor:'pointer', padding:4}}>
+          <button onClick={() => setMobileOpen(true)} aria-label="Open navigation menu" style={{background:'transparent', border:'none', color:'#F8FAFC', fontSize:'1.5rem', cursor:'pointer', padding:8}}>
             ☰
           </button>
           <div style={{width:28,height:28,background:'linear-gradient(135deg,#1E40AF,#0D9488)',borderRadius:8,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.9rem'}}>⚕️</div>
         </div>
-        <div onClick={() => setShowStreakModal(true)} style={{display:'flex', alignItems:'center', gap:6, background:'rgba(253,203,110,0.1)', padding:'6px 12px', borderRadius:999, border:'1px solid rgba(253,203,110,0.2)', cursor:'pointer'}}>
+        <div role="button" tabIndex={0} aria-label="Open streak details" onClick={() => setShowStreakModal(true)} onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') setShowStreakModal(true) }} style={{display:'flex', alignItems:'center', gap:6, background:'rgba(253,203,110,0.1)', padding:'6px 12px', borderRadius:999, border:'1px solid rgba(253,203,110,0.2)', cursor:'pointer'}}>
            <span style={{fontSize:'1.1rem', animation: streak > 0 ? 'pulse 2s infinite' : 'none'}}>🔥</span>
            <span style={{fontFamily:"'Space Grotesk',sans-serif", fontWeight:800, color:'#FDCB6E', letterSpacing:'-0.02em'}}>{streak}</span>
         </div>
@@ -144,13 +169,13 @@ export default function Sidebar({ profile }) {
         <div style={{padding:'12px 16px',borderBottom:'1px solid #2D2654'}}>
           <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:10}}>
             <div style={{width:34,height:34,borderRadius:'50%',background:'linear-gradient(135deg,#6C5CE7,#8B7CF6)',display:'flex',alignItems:'center',justifyContent:'center',fontWeight:700,fontSize:'0.85rem',flexShrink:0}}>
-              {profile?.full_name?.[0]?.toUpperCase() || 'M'}
+              {activeProfile?.full_name?.[0]?.toUpperCase() || 'M'}
             </div>
             <div style={{minWidth:0}}>
-              <div style={{fontWeight:600,fontSize:'0.85rem',overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>{profile?.full_name || 'Med Student'}</div>
+              <div style={{fontWeight:600,fontSize:'0.85rem',overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>{activeProfile?.full_name || 'Med Student'}</div>
               <div style={{color:'#A29BCC',fontSize:'0.7rem'}}>
-                Lv.{profile?.level||1} • {xp} XP
-                {profile?.exam_target && <span style={{color:'#8B7CF6',marginLeft:4}}>• {profile.exam_target}</span>}
+                Lv.{activeProfile?.level||1} • {xp} XP
+                {activeProfile?.exam_target && <span style={{color:'#8B7CF6',marginLeft:4}}>• {activeProfile.exam_target}</span>}
               </div>
             </div>
           </div>
@@ -169,6 +194,7 @@ export default function Sidebar({ profile }) {
                 {href==='/pricing'&&<span className="badge badge-warning" style={{marginLeft:'auto',padding:'2px 6px',fontSize:'0.65rem'}}>PRO</span>}
                 {href==='/squads'&&<span className="badge badge-success" style={{marginLeft:'auto',padding:'2px 6px',fontSize:'0.65rem'}}>NEW</span>}
                 {href==='/simulate'&&<span className="badge badge-primary" style={{marginLeft:'auto',padding:'2px 6px',fontSize:'0.65rem'}}>NEW</span>}
+                {href==='/voice'&&<span className="badge badge-success" style={{marginLeft:'auto',padding:'2px 6px',fontSize:'0.65rem'}}>NEW</span>}
               </Link>
             )
           })}
@@ -178,6 +204,8 @@ export default function Sidebar({ profile }) {
           <button onClick={handleLogout} className="btn btn-ghost btn-sm" style={{width:'100%'}}>🚪 Log Out</button>
         </div>
       </aside>
+
+      <BottomNav onMore={() => setMobileOpen(true)} />
 
       {/* ── STREAK MODAL ── */}
       {showStreakModal && (

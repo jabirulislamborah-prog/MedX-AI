@@ -1,0 +1,107 @@
+[
+  {
+    "question_number": 6,
+    "source_page": 53,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 7,
+    "source_page": 54,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 7,
+    "source_page": 71,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 3,
+    "source_page": 196,
+    "reason": "options are placeholders"
+  },
+  {
+    "question_number": 6,
+    "source_page": 200,
+    "reason": "options are placeholders"
+  },
+  {
+    "question_number": 7,
+    "source_page": 201,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 3,
+    "source_page": 297,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 5,
+    "source_page": 536,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 6,
+    "source_page": 537,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 4,
+    "source_page": 622,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 12,
+    "source_page": 635,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 16,
+    "source_page": 641,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 3,
+    "source_page": 756,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 1,
+    "source_page": 882,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 8,
+    "source_page": 898,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 9,
+    "source_page": 900,
+    "reason": "stem truncated across a page break"
+  },
+  {
+    "question_number": 10,
+    "source_page": 901,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 11,
+    "source_page": 903,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 13,
+    "source_page": 909,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 2,
+    "source_page": 1127,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 16,
+    "source_page": 1143,
+    "reason": "question depends on an omitted figure"
+  }
+]

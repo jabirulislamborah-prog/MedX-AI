@@ -1,0 +1,2317 @@
+[
+  {
+    "question": "A 5-year-old boy had painful sores in the mouth with a rash over the hands along with fever. Which of these is the causative agent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pox virus"
+      },
+      {
+        "id": "b",
+        "text": "Coxsackievirus"
+      },
+      {
+        "id": "c",
+        "text": "HHV-7"
+      },
+      {
+        "id": "d",
+        "text": "Parvovirus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Coxsackievirus",
+    "explanation": "Correct Option B - Coxsackievirus: Coxsackieviruses are known to cause hand, foot, and mouth disease (HFMD), which presents with painful sores in the mouth, rash on the hands (and feet), and fever. Therefore, it is the most likely causative agent in this case. Incorrect Options: Option A - Pox virus: Pox viruses, typically do not cause symptoms in the mouth or rash on the hands as described in the case. Option C - HHV-7: Human herpesvirus 7 (HHV-7) is a virus of the herpesvirus familyit is not commonly associated with sores in the mouth or a specific rash on the hands. Option D - Parvovirus: Parvovirus B19 typically presents with a characteristic rash on the face (\"slapped cheek\" appearance).",
+    "source_pages": [
+      56
+    ],
+    "id": "dermatology-pyq-56-3",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Cutaneous Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 56,
+    "difficulty": null
+  },
+  {
+    "question": "Which among the following drug is not used in the treatment of acne vulgaris?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Topical Benzoyl peroxide"
+      },
+      {
+        "id": "b",
+        "text": "Topical Fluocinolone"
+      },
+      {
+        "id": "c",
+        "text": "Topical Tazarotene"
+      },
+      {
+        "id": "d",
+        "text": "Topical antibiotics"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Topical Fluocinolone",
+    "explanation": "Fluocinolone is a corticosteroid, which can cause steroid-induced acne (pustular eruptions). Steroids exacerbate acne rather than treat it. Grades Lesions Treatment Grade I Non-inflammatory lesions such as open (blackheads) and closed comedones (whiteheads) Topical retinoids (Tretinoin, Adapalene) Grade II Non-inflammatory lesions (comedones) + inflammatory lesions such as papules and few pustules. Topical retinoids + Topical antibiotics Grade III Multiple inflammatory papules and pustules ± nodules (moderate) Topical retinoids + Oral antibiotics ± Benzoyl peroxide Grade IV Nodules + Cysts (Most severe form) Oral retinoids (Isotretinoin)",
+    "source_pages": [
+      57
+    ],
+    "id": "dermatology-pyq-57-4",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Cutaneous Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 57,
+    "difficulty": null
+  },
+  {
+    "question": "What is the diagnosis for a 40-year-old woman who experienced fever and joint pain, and subsequently developed a lesion on her nose a few days after taking NSAIDs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dengue"
+      },
+      {
+        "id": "b",
+        "text": "Chikungunya"
+      },
+      {
+        "id": "c",
+        "text": "Melasma"
+      },
+      {
+        "id": "d",
+        "text": "Fixed drug eruption"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Chikungunya",
+    "explanation": "Chikungunya is a viral infection transmitted by mosquitoes. It is characterized by symptoms such as high fever, joint pain, muscle pain, headache, and rash. The development of pigmentation on the nose after taking NSAIDs can occur in chikungunya. Other symptoms, such as joint pain and fever support this diagnosis. Some other dermatological features associated with chikungunya include: Maculopapular rash: small, raised bumps on the skin. The rash can appear on the trunk, limbs, and face. It is usually non-itchy and may be accompanied by redness or discoloration of the skin. Erythema multiforme-like rash: characterized by target-shaped or iris-like lesions with concentric rings of color on the skin. It typically affects the extremities, including the hands and feet. Vesiculobullous lesions: Rarely, chikungunya can cause the formation of fluid-filled blisters or bullae on the skin. Desquamation: After the initial rash subsides, some individuals with chikungunya may experience desquamation Incorrect Options: Dengue (Option A) : The rash in dengue is often described as maculopapular or petechial and can appear on the trunk, limbs, and face. The symptoms and rash pattern associated with dengue differ from the presentation described in the question, making it an incorrect option. Melasma (Option C) : Melasma is typically associated with hormonal changes, sun exposure, and genetic factors. The lesions in melasma are symmetrical and do not usually present as a single lesion on the nose as shown in the image. Therefore, melasma is an incorrect option. Fixed drug eruption (Option D) : Fixed drug eruption is a type of drug reaction characterized by recurring skin lesions at the same site each time the causative drug is taken. The lesions typically appear as well-demarcated, round or oval patches with dusky red or violaceous coloration. While fixed drug eruptions can occur after taking certain medications, they are not typically associated with the use of NSAIDs alone.",
+    "source_pages": [
+      58,
+      59
+    ],
+    "id": "dermatology-pyq-58-5",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Cutaneous Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 58,
+    "difficulty": null
+  },
+  {
+    "question": "What could be the potential cause of the following lesions in a gardener who has a history of thorn pricks?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Streptococcus pyogenes"
+      },
+      {
+        "id": "b",
+        "text": "Sporothrix schenckii"
+      },
+      {
+        "id": "c",
+        "text": "Stronglyoides stercoralis"
+      },
+      {
+        "id": "d",
+        "text": "Staphylococcus aureus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Sporothrix schenckii",
+    "explanation": "The lesions described in the question, following a thorn prick, are suggestive of a condition known as sporotrichosis or rose gardener's disease. The characteristic feature of sporotrichosis is the distribution of the lesions along the lymphatic vessels. The infection typically starts as a small, painless bump or nodule at the site of the inoculation, and it then spreads along the lymphatic vessels, forming a chain of nodules or ulcers. Sporotrichosis Sporotrichosis is a chronic fungal infection caused by Sporothrix schenckii , commonly known as “rose gardener’s disease.” It occurs through trauma-induced inoculation from soil, plants, or organic matter. Pathophysiology Sporothrix schenckii is a dimorphic fungus that exists as a mold in the environment and yeast in human tissue . The fungus spreads via lymphatics , causing characteristic nodular lymphangitis . Features Cutaneous (most common) : Painless nodules and ulcers along lymphatic channels (lymphocutaneous form). Pulmonary : Chronic cough, fever, weight loss (inhalation exposure). Disseminated (rare, immunocompromised patients) : Systemic involvement affecting bones, joints, and CNS. Investigations & Diagnosis Culture (gold standard) : Grows Sporothrix schenckii on Sabouraud’s agar . Microscopy : Shows cigar-shaped yeast on tissue samples. Histopathology : Granulomatous inflammation with fungal elements. Treatment First-line : Itraconazole (100-200 mg/day) for cutaneous cases. Severe/disseminated cases : Amphotericin B , followed by itraconazole. Potassium iodide (older treatment) : Still used in some regions. Incorrect Options: Streptococcus pyogenes (Option A) : It is not the causative agent for the described presentation of lesions following a thorn prick. Strongyloides stercoralis (Option C) : Strongyloides stercoralis does not typically present with the specific lesion distribution described in the question. Staphylococcus aureus (Option D) : Staphylococcus aureus is not the primary causative agent for the described presentation. Sporothrix schenckii is more commonly associated with the development of sporotrichosis in this context.",
+    "source_pages": [
+      60,
+      61
+    ],
+    "id": "dermatology-pyq-60-6",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Cutaneous Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 60,
+    "difficulty": null
+  },
+  {
+    "question": "A female patient presented with acne that is not resolving on oral isotretinoin and antibiotics therapy. Which of the following is the next best investigation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Look for dietary triggers"
+      },
+      {
+        "id": "b",
+        "text": "Evaluate for hyperandrogenism"
+      },
+      {
+        "id": "c",
+        "text": "Check for antibiotic resistance"
+      },
+      {
+        "id": "d",
+        "text": "Look for drug triggers"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Evaluate for hyperandrogenism",
+    "explanation": "The patient presents with acne that is not responding to oral isotretinoin and antibiotics, which suggests that a more systemic or hormonal cause could be contributing to the acne. Hyperandrogenism is commonly associated with conditions like polycystic ovary syndrome (PCOS) and congenital adrenal hyperplasia (CAH) , both of which can lead to increased sebum production and hormonal imbalances , exacerbating acne. Evaluating for hyperandrogenism through tests like testosterone levels , dehydroepiandrosterone sulfate (DHEAS) , and other hormonal markers is crucial to rule out these underlying causes. Hyperandrogenism is when the body produces too much androgen, a male hormone. This can contribute to the development of acne in women and other symptoms such as hirsutism and irregular periods. Treatment may involve medications such as oral contraceptives or anti-androgen drugs. Look for dietary triggers (Option A): Acne can be affected by diet in some people, particularly those with a high glycemic index or a diet high in dairy products. However, this is typically considered after other causes of acne have been ruled out. Additionally, dietary changes may not be sufficient to treat acne on their own, but rather they can be used in conjunction with other treatments. Check for antibiotic resistance (Option C): Antibiotics are often used to treat acne, but over time, the bacteria that causes acne can become resistant to the antibiotics. If a patient's acne is not improving with antibiotics, checking for antibiotic resistance can help determine if a different treatment approach is needed. Look for drug triggers (Option D): Certain medications can contribute to the development of acne. For example, corticosteroids, anticonvulsants, and some hormonal medications can cause acne as a side effect. If a patient takes any medications that may increase the risk of acne, it is important to evaluate their treatment plan and consider alternative medications if necessary.",
+    "source_pages": [
+      69
+    ],
+    "id": "dermatology-pyq-69-10",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Cutaneous Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 69,
+    "difficulty": null
+  },
+  {
+    "question": "What could be the potential diagnosis for a 7-year-old boy with intellectual disability who has developed extensive warty crusts on the trunk, hands, and feet, along with severe fissuring and scaling on the soles of his feet?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scabies incognito"
+      },
+      {
+        "id": "b",
+        "text": "Animal scabies"
+      },
+      {
+        "id": "c",
+        "text": "Nodular scabies"
+      },
+      {
+        "id": "d",
+        "text": "Norwegian scabies"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Norwegian scabies",
+    "explanation": "Norwegian scabies (crusted scabies) is a severe, highly contagious form of scabies, seen in immunocompromised individuals, elderly patients, or those with neurological disorders (e.g., intellectual disability). Feature Classic Scabies Crusted (Norwegian) Scabies Prevalence More common Less common Skin Lesions Small erythematous papules, \"knots on a rope\" Erythematous, scaling, crusting, and fissuring Pruritus Severe, worse at night Usually mild or absent due to nerve damage Onset 3-6 weeks after initial colonization, 1-3 days after reinfestation Gradual but progressive Risk Factors No specific immunosuppression required Occurs in immunosuppressed patients (HIV, elderly, cancer, etc.) Mite Burden Low mite burden High mite burden Transmission Direct skin-to-skin contact More commonly transmitted via fomites (objects) Common Sites Webs of fingers, axillae, areola, genitalia Hands, feet, and scalp Incorrect Options: Scabies incognito (Option A): Occurs due to misuse of topical steroids, modifying typical scabies lesions. Presents as diffuse eczema-like plaques rather than thick crusts. Animal scabies (Option B): It is usually seen in animals and is rarely transmitted to humans Nodular scabies (Option C): a less common form of scabies that causes firm, itchy, red bumps. It's often found in the groin and genital area.",
+    "source_pages": [
+      72,
+      73
+    ],
+    "id": "dermatology-pyq-72-12",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Cutaneous Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 72,
+    "difficulty": null
+  },
+  {
+    "question": "A 45 year old male patient from Bihar presented with normoanesthetic hypopigmented lesion as shown below. He had a history of fever for a long duration in his childhood. No thickened nerves were present. What is the probable diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tuberculoid leprosy"
+      },
+      {
+        "id": "b",
+        "text": "Lepromatous leprosy"
+      },
+      {
+        "id": "c",
+        "text": "Mycosis fungoides"
+      },
+      {
+        "id": "d",
+        "text": "Post kala-azar dermal leishmaniasis"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Post kala-azar dermal leishmaniasis",
+    "explanation": "The patient is from Bihar, an endemic region for visceral leishmaniasis (kala-azar) . The image shows multiple hypopigmented macules over the back, characteristic of PKDL . History of prolonged fever in childhood suggests prior kala-azar infection , which is a prerequisite for developing PKDL. No thickened nerves rule out leprosy. Post Kala-Azar Dermal Leishmaniasis (PKDL): PKDL is a chronic dermal complication of visceral leishmaniasis caused by Leishmania donovani . Endemic in India, Nepal, and Sudan , especially in Bihar, West Bengal, and Uttar Pradesh . Clinical Features: Occurs months to years after treated visceral leishmaniasis . Hypopigmented macules, erythematous papules, or nodules on the face, trunk, and extremities. No loss of sensation or thickened nerves (differentiating from leprosy). Histopathology: Presence of Leishman-Donovan (LD) bodies . Diagnosis: Slit-skin smear or skin biopsy showing Leishmania donovani bodies . PCR or rK39 serology can confirm diagnosis. Management: First-line treatment: Miltefosine for 12 weeks. Alternatives: Liposomal amphotericin B or paromomycin . Tuberculoid leprosy (Option A) is incorrect because it presents with single or few hypopigmented macules with loss of sensation . Thickened peripheral nerves are a hallmark feature, which is absent in this case. Lepromatous leprosy (Option B) is incorrect because it presents with multiple ill-defined hypopigmented macules with symmetric distribution . Thickened nerves and sensation loss are typical, but they are absent in this patient . Mycosis fungoides (Option C) is incorrect because it presents as erythematous scaly plaques rather than hypopigmented macules . It is a form of cutaneous T-cell lymphoma , which is not related to prior fever or endemic infections .",
+    "source_pages": [
+      81,
+      82
+    ],
+    "id": "dermatology-pyq-81-15",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Cutaneous Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 81,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following does not present with maculopapular rash ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zoster (shingles)"
+      },
+      {
+        "id": "b",
+        "text": "Rubella"
+      },
+      {
+        "id": "c",
+        "text": "Dengue (during febrile phase)"
+      },
+      {
+        "id": "d",
+        "text": "Measles"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Zoster (shingles)",
+    "explanation": "Correct Option A - Zoster (shingles): Zoster (shingles) - Zoster is characterized by a painful rash that typically develops into fluid-filled blisters. The rash follows a dermatomal distribution, typically appearing as a band or stripe on one side of the body. It is not typically maculopapular in nature. Incorrect Options: Option B - Rubella: Rubella, also known as German measles, presents with a maculopapular rash that starts on the face and spreads to the rest of the body. Option C - Dengue: During the febrile phase of dengue, a maculopapular rash may be present. Option D - Measles: Measles, also known as rubeola, presents with a characteristic maculopapular rash that starts on the face and spreads to the rest of the body.",
+    "source_pages": [
+      85
+    ],
+    "id": "dermatology-pyq-85-17",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Cutaneous Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 85,
+    "difficulty": null
+  },
+  {
+    "question": "What is incorrect regarding the displayed lesio n?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The lesions are infectious to seronegative individuals"
+      },
+      {
+        "id": "b",
+        "text": "Can be associated with meningoencephalitis"
+      },
+      {
+        "id": "c",
+        "text": "Bilaterally symmetrical dermatomal vesicular eruption"
+      },
+      {
+        "id": "d",
+        "text": "Geniculate ganglion is involved in Ramsay Hunt syndrome"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Bilaterally symmetrical dermatomal vesicular eruption",
+    "explanation": "Correct Option C - Bilaterally symmetrical dermatomal vesicular eruption: Bilaterally symmetrical dermatomal vesicular eruption : This statement is incorrect. The lesions shown are likely caused by a viral infection, such as herpes zoster (shingles). The lesions shown are typically unilateral (on one side of the body) and follow a dermatomal distribution. A dermatome is an area of skin supplied by a single spinal nerve. Therefore, the eruption is usually unilateral, not bilaterally symmetrical. Incorrect Options: Option A - The lesions are infectious to seronegative individuals: This statement is correct.. These viral lesions can be infectious and can spread to seronegative (non-immune) individuals. Option B - Can be associated with meningoencephalitis: This statement is correct. The lesion shown, particularly if it involves the cranial nerves, can be associated with meningoencephalitis, Option D - Geniculate ganglion is involved in Ramsay Hunt syndrome: This statement is correct.The geniculate ganglion, which is part of the facial nerve, is involved in this syndrome.",
+    "source_pages": [
+      86
+    ],
+    "id": "dermatology-pyq-86-18",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Cutaneous Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 86,
+    "difficulty": null
+  },
+  {
+    "question": "A 38-year-old patient with hypopigmented nodular lesions with anethesia over arm with ulnar nerve involvement underwent a biopsy and intradermal antigen test. Based on the image, which statement regarding the condition is most accurate?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tuberculoid leprosy with a positive antigen test"
+      },
+      {
+        "id": "b",
+        "text": "Lepromatous leprosy with a positive antigen test"
+      },
+      {
+        "id": "c",
+        "text": "Erythema nodosum leprosum with a negative antigen test"
+      },
+      {
+        "id": "d",
+        "text": "Lepromatous leprosy with a negative antigen test"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Lepromatous leprosy with a negative antigen test",
+    "explanation": "The clinical presentation of this 38-year-old patient includes: Multiple hypopigmented nodular skin lesions Loss of sensation (anaesthesia) Involvement of peripheral nerves (ulnar nerve) Biopsy and intradermal antigen test (likely the Lepromin test) These features are most consistent with lepromatous leprosy , a multibacillary form of Hansen’s disease. Feature Description Skin lesions Numerous, symmetric, poorly defined, nodular or macular Sensory loss Late, diffuse Nerve involvement Multiple nerves, symmetrically Immune response Weak or absent cell-mediated immunity (CMI) Lepromin (Mitsuda) test Negative (due to poor CMI) Bacillary load High Histopathology Numerous acid-fast bacilli, foamy macrophages Tuberculoid leprosy with a positive antigen test (Option A): Tuberculoid form presents with few well-demarcated lesions , strong CMI, positive Lepromin test — not nodular lesions or widespread nerve involvement. Lepromatous leprosy with a positive antigen test (Option B): Lepromatous type is associated with negative Lepromin test . Erythema nodosum leprosum (Option C): ENL is a type II lepra reaction , typically in patients already diagnosed with lepromatous leprosy , presenting with tender nodules, fever , systemic symptoms — not primary presentation.",
+    "source_pages": [
+      151,
+      152
+    ],
+    "id": "dermatology-pyq-151-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Mycobacterial Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 151,
+    "difficulty": null
+  },
+  {
+    "question": "What is the preferred treatment for a pregnant woman who is 12 weeks pregnant and undergoing multidrug therapy for leprosy but is now experiencing type 2 lepra reaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop MDT and start oral steroids"
+      },
+      {
+        "id": "b",
+        "text": "Antibiotics"
+      },
+      {
+        "id": "c",
+        "text": "Thalidomide Continue MDT and add oral steroids"
+      },
+      {
+        "id": "d",
+        "text": "Continue MDT and add oral steroids"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Continue MDT and add oral steroids",
+    "explanation": "Type 2 lepra reaction (erythema nodosum leprosum, ENL) is an immune complex-mediated reaction seen in multibacillary leprosy. Pregnancy does not alter the management of leprosy itself, and stopping multidrug therapy (MDT) is not recommended. The preferred treatment for type 2 reactions includes oral corticosteroids , which are safe in pregnancy. Thalidomide is strictly contraindicated due to teratogenicity. Leprosy and Its Management in Pregnancy Aspect Details Cause of Leprosy Mycobacterium leprae Types of Reactions Type 1 (Reversal), Type 2 (Erythema Nodosum Leprosum) Type 2 Lepra Reaction Immune complex-mediated (Type III hypersensitivity) Common Symptoms Painful nodules, fever, malaise, neuritis Management of Type 2 Reaction Corticosteroids (safe in pregnancy) Role of MDT in Pregnancy Must be continued to prevent relapse Drugs to Avoid Thalidomide (teratogenic) Management of Type 2 Lepra Reaction in Pregnancy Aspect Details Continue MDT Essential to prevent disease relapse Preferred drug Oral steroids (prednisolone) Avoid in pregnancy Thalidomide (teratogenic, causes phocomelia) Supportive therapy Analgesics, wound care if ulcerated lesions present Alternative options Clofazimine has mild immunomodulatory effects Stop MDT and start oral steroids (Option A) is incorrect because stopping MDT can lead to disease relapse and worsening nerve damage . MDT must be continued while managing the reaction with steroids. Antibiotics (Option B) is incorrect because type 2 lepra reaction is an inflammatory immune response , not an infectious complication. Antibiotics have no role in managing ENL itself. Thalidomide (Option C) is incorrect because thalidomide is highly teratogenic (causing phocomelia and limb defects) and is absolutely contraindicated in pregnancy. Although thalidomide is an effective treatment for ENL, it should never be used in pregnant women.",
+    "source_pages": [
+      153
+    ],
+    "id": "dermatology-pyq-153-2",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Mycobacterial Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 153,
+    "difficulty": null
+  },
+  {
+    "question": "A 30-year-old patient presents to the clinic with hypopigmented patches on the skin. On examination, there are a few well-demarcated, slightly raised lesions with a loss of sensation. Skin smears reveal no acid-fast bacilli. Which of the following is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multibacillary leprosy"
+      },
+      {
+        "id": "b",
+        "text": "Psoriasis"
+      },
+      {
+        "id": "c",
+        "text": "Tinea versicolor"
+      },
+      {
+        "id": "d",
+        "text": "Paucibacillary leprosy"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Paucibacillary leprosy",
+    "explanation": "Hypopigmented patches with sensory loss strongly suggest leprosy rather than other dermatological conditions. Well-demarcated, slightly raised lesions are characteristic of paucibacillary leprosy , which presents with five or fewer skin lesions with nerve involvement. Skin smears revealing no acid-fast bacilli indicate a low bacterial load , confirming paucibacillary leprosy rather than multibacillary leprosy . Leprosy: Leprosy (Hansen’s disease) is a chronic infectious disease caused by Mycobacterium leprae , primarily affecting the skin, peripheral nerves, and mucosa of the upper respiratory tract . It presents in a spectrum based on bacterial load and immune response. Classification of Leprosy (Ridley-Jopling & WHO Classification) Type Immune Response Skin Lesions Nerve Involvement AFB Smear WHO Classification Tuberculoid (TT) Strong (Th1) Few, well-defined, anesthetic Single nerve thickening Negative Paucibacillary (PB) Borderline Tuberculoid (BT) Moderate Multiple, asymmetric, anesthetic Multiple nerves affected Variable Paucibacillary (PB) Borderline Borderline (BB) Unstable Numerous, irregular plaques Moderate nerve involvement Positive Multibacillary (MB) Borderline Lepromatous (BL) Weak (Th2) Diffuse, infiltrative lesions Severe nerve damage Strongly Positive Multibacillary (MB) Lepromatous (LL) Absent Diffuse, nodular, leonine facies Symmetric nerve thickening Strongly Positive Multibacillary (MB) Clinical Features of Leprosy System Involved Clinical Features Skin Hypopigmented or erythematous macules, plaques, nodules, loss of sweating (anhidrosis) Nerves Thickened peripheral nerves, sensory loss (glove and stocking pattern) Eyes Lagophthalmos, keratitis, blindness Musculoskeletal Claw hand, foot drop, joint deformities Systemic Testicular atrophy, gynecomastia (LL type) Diagnosis of Leprosy Diagnostic Method Findings Clinical Diagnosis Hypopigmented/anesthetic skin lesions, nerve thickening Skin Smear (Ziehl-Neelsen Stain) AFB seen in multibacillary leprosy but not in paucibacillary leprosy Lepromin Test Positive in tuberculoid leprosy , negative in lepromatous leprosy Skin Biopsy Granulomas in tuberculoid leprosy, foam cells in lepromatous leprosy Nerve Biopsy Shows caseation necrosis in tuberculoid type Treatment of Leprosy (WHO Multidrug Therapy – MDT) Type First-Line Treatment (Duration) Paucibacillary (PB) Rifampicin + Dapsone (6 months) Multibacillary (MB) Rifampicin + Dapsone + Clofazimine (12 months) Pregnancy & lactation : MDT is safe. Children : Treated with adjusted doses based on weight. Leprosy Reactions & Management Reaction Type Features Treatment Type 1 (Reversal) Inflammatory response in existing lesions, nerve damage Steroids (Prednisolone) Type 2 (Erythema Nodosum Leprosum - ENL) Painful nodules, fever, neuritis, systemic involvement Steroids, Clofazimine , avoid Thalidomide in pregnancy Lucio Phenomenon Ulcerative necrotizing lesions Rifampicin, Clofazimine Prevention & Public Health Measures BCG vaccine offers partial protection. Early diagnosis & MDT prevents transmission. Household contacts should be screened regularly. Reconstructive surgery for deformities in chronic cases. Multibacillary leprosy (Option A) is incorrect because MB leprosy presents with multiple lesions , often widespread, with no sensory impairment in early stages and a positive skin smear for Mycobacterium leprae (acid-fast bacilli). This patient’s negative smear and limited lesion count favour paucibacillary leprosy . Psoriasis (Option B) is incorrect because psoriatic plaques are erythematous with silvery scales , not hypopigmented. Sensory loss is not a feature of psoriasis , and skin smears do not play a role in its diagnosis. Tinea versicolor (Option C) is incorrect because pityriasis (tinea) versicolor , caused by Malassezia spp., presents with hypo- or hyperpigmented macules , but there is no sensory loss . The lesions are typically scaly , and a KOH mount would reveal spaghetti and meatballs appearance (yeast and hyphae).",
+    "source_pages": [
+      154,
+      155
+    ],
+    "id": "dermatology-pyq-154-3",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Mycobacterial Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 154,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following will be the outcome of Leprosy , if left untreated.",
+    "options": [
+      {
+        "id": "a",
+        "text": "No spontaneous remission is seen"
+      },
+      {
+        "id": "b",
+        "text": "Half of the cases resolve spontaneously after bacilli exposure"
+      },
+      {
+        "id": "c",
+        "text": "Spontaneous remission is more common in children than in adults"
+      },
+      {
+        "id": "d",
+        "text": "Indeterminate leprosy have more remission than tuberculoid"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Indeterminate leprosy have more remission than tuberculoid",
+    "explanation": "Indeterminate leprosy is the earliest form of leprosy, presenting with a single or few ill-defined hypopigmented macules and minimal sensory loss. In many cases, spontaneous remission occurs , particularly in individuals with a strong cell-mediated immune (CMI) response . Tuberculoid leprosy , while having a strong immune response, tends to be chronic and persistent , with less likelihood of spontaneous remission. Indeterminate Leprosy: Early, undifferentiated form of leprosy . Few hypopigmented macules with slight sensory impairment. Histopathology : Mild inflammation, sparse acid-fast bacilli (AFB) . Fate : Can resolve spontaneously (~25–75% of cases) . May progress to tuberculoid or lepromatous forms, depending on immune response. Tuberculoid Leprosy: Well-demarcated plaques with sensory loss , few lesions. Strong CMI response , granuloma formation. Less likely to remit spontaneously , tends to persist unless treated. Outcomes if Untreated: Indeterminate leprosy has a higher chance of spontaneous remission compared to tuberculoid leprosy. If it does not resolve, it may progress toward the tuberculoid or lepromatous spectrum based on immune status. No spontaneous remission is seen (Option A) is incorrect because spontaneous remission does occur , particularly in indeterminate and early tuberculoid leprosy , especially in individuals with good immunity. Half of the cases resolve spontaneously after bacilli exposure (Option B) is incorrect because while some individuals clear the infection, the proportion is variable and not as high as 50% in all populations . Spontaneous remission is more common in children than in adults (Option C) is incorrect because although children may have a higher rate of spontaneous resolution , the likelihood of remission is more dependent on the type of leprosy (indeterminate vs tuberculoid) rather than age alone .",
+    "source_pages": [
+      158
+    ],
+    "id": "dermatology-pyq-158-5",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Mycobacterial Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 158,
+    "difficulty": null
+  },
+  {
+    "question": "What would be your next best course of action when a patient undergoing multi-drug therapy (MDT) exhibits deterioration of preexisting lesions and nerve involvement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stop MDT, start systemic corticosteroids"
+      },
+      {
+        "id": "b",
+        "text": "Continue MDT, start systemic steroids"
+      },
+      {
+        "id": "c",
+        "text": "Stop MDT thalidomide Continue MDT, start thalidomide"
+      },
+      {
+        "id": "d",
+        "text": "Continue MDT, start thalidomide"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Continue MDT, start systemic steroids",
+    "explanation": "Deterioration of preexisting lesions + nerve involvement in a patient on MDT suggests Type 1 Lepra Reaction (Reversal Reaction) . Type 1 Reaction is a delayed hypersensitivity reaction in borderline leprosy due to increased cell-mediated immunity . Management: Continue MDT : The reaction is due to immune response, not drug failure. Start systemic corticosteroids (prednisolone) to reduce inflammation and prevent permanent nerve damage. Lepra Reactions Type Mechanism Clinical Features Management Type 1 (Reversal Reaction) Increased cell-mediated immunity (CMI) Worsening of existing lesions , erythema, edema, nerve pain Continue MDT , start systemic steroids (prednisolone) Type 2 (Erythema Nodosum Leprosum - ENL) Immune complex deposition (TNF-α mediated) Painful nodules , fever, neuritis, systemic symptoms Continue MDT , start thalidomide or steroids Stop MDT, start systemic corticosteroids (Option A): Incorrect because MDT should not be stopped ; the reaction is due to immune response, not drug toxicity. Stop MDT, start thalidomide (Option C): Incorrect because thalidomide is used for Type 2 reaction (ENL), not Type 1 reaction . Continue MDT, start thalidomide (Option D): Incorrect because thalidomide is ineffective for Type 1 reactions; steroids are preferred .",
+    "source_pages": [
+      159,
+      160
+    ],
+    "id": "dermatology-pyq-159-6",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Mycobacterial Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 159,
+    "difficulty": null
+  },
+  {
+    "question": "Statement 1 - A 59-year-old patient presents with flaccid bullae. Histopathology shows a suprabasal acantholytic split. Statement 2 - The row of tombstones' appearance is diagnostic of Pemphigus vulgaris.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Statements 1 & 2 are correct, 2 is not explaining 1"
+      },
+      {
+        "id": "b",
+        "text": "Statement 1 is incorrect"
+      },
+      {
+        "id": "c",
+        "text": "Statement 1 and 2 is incorrect"
+      },
+      {
+        "id": "d",
+        "text": "Statements 1 and 2 are correct and 2 is the correct explanation for 1"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Statements 1 & 2 are correct, 2 is not explaining 1",
+    "explanation": "Correct Option A - Statements 1 & 2 are correct, 2 Is not explaining 1: In pemphigus vulgaris, both flaccid blisters and suprabasal acantholytic split, as well as rows of tombstones, are seen. The row of tombstones' appearance is seen due to the detached basal cells from the basement membrane. Incorrect Options: Statement 1 Is Incorrect (Option B): this choice is incorrect as there is the presence of flaccid blisters and suprabasal acantholytic split seen in PV Statement 1 and 2 Is Incorrect (Option C): both statements correctly describe pemphigus vulgaris. Statement 1 and 2 are correct and 2 Is the correct explanation for 1 (Option D): Statement 2 is not the correct explanation of statement 1.",
+    "source_pages": [
+      215
+    ],
+    "id": "dermatology-pyq-215-2",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Immunobullous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 215,
+    "difficulty": null
+  },
+  {
+    "question": "A 60-year-old female presents with eczematous Itching lesions. Blopsy revealed a subepidermal cleft with Direct Immunofluorescence showIng Linear C3 & IgG deposition along the basement membrane zone. What is the likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pemphigus Vulgaris"
+      },
+      {
+        "id": "b",
+        "text": "Bullous Pemphigoid"
+      },
+      {
+        "id": "c",
+        "text": "Dermatitis herpetiformis"
+      },
+      {
+        "id": "d",
+        "text": "Pemphigus foliaceus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Bullous Pemphigoid",
+    "explanation": "Bullous Pemphigoid: In prodromal phase of Bullous Pemphigoid itchy eczematous lesions can be seen. The associated antibody is IgG. Direct immunofluorescence linear deposition shows IgG and C3. Hence, this option is correct. BP is a common subepidermal immunobullous disorder mainly affecting elder people. Autoantibodies against hemidesmosomal target proteins BP230(BPAG1) and BP180(BPAG2) which finally leads to bullae formation. It is characterised by a prodromal non bullous stage with pruritis which is followed by a bullous stage. The later has intense pruritus with tense blisters and vesicles. These blisters show a negative Nikolsky sign but a positive Bulla spread sign. The rupture of blisters leads to yellow or hemorrhagic crust formation, which later heal without any scar. Oral lesions can occur sometimes. HPE shows a subepidermal split with inflammatory infiltrate, immunofluorescence shows a linear binding of immunoglobulin (IgG and C3) at the dermo-epidermal junction. Topical and systemic steroids are the mainstay of treatment. {{caption_text}} Pemphigus vulgaris (Option A) PV is characterized by intraepidermal blistering and acantholysis (loss of cell-to-cell adhesion between keratinocytes). Immunofluorescence shows intercellular IgG (not linear staining at the basement membrane zone). The presence of subepidermal blisters here excludes PV. Dermatitis herpetiformis (Option C) DH is a gluten-sensitive enteropathy associated with deposition of IgA in the dermal papillae, not linear IgG or C3 at the basement membrane. DH typically shows granular IgA deposition in immunofluorescence and not the linear patterns seen here. Pemphigus foliaceous (Option D) PF is another type of pemphigus that features intraepidermal blistering and acantholysis but lacks subepidermal blistering. Immunofluorescence in PF typically shows intercellular IgG, not the linear IgG and C3 at the basement membrane observed in this case.",
+    "source_pages": [
+      216,
+      217
+    ],
+    "id": "dermatology-pyq-216-3",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Immunobullous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 216,
+    "difficulty": null
+  },
+  {
+    "question": "What is the probable diagnosis for a 30-year-old patient who has presented with flaccid bullae on her skin that are prone to easy rupture, with the biopsy showing a suprabasal split?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pemphigus vulgaris"
+      },
+      {
+        "id": "b",
+        "text": "Pemphigus foliaceus"
+      },
+      {
+        "id": "c",
+        "text": "Pemphigus vegetans"
+      },
+      {
+        "id": "d",
+        "text": "Erythema multiforme"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Pemphigus vulgaris",
+    "explanation": "Clinical Presentation: Flaccid bullae (easily rupturing blisters). Mucosal involvement is often present. Histopathology Findings: Suprabasal split (acantholysis within the epidermis). Row of tombstones appearance (basal keratinocytes remain attached to the basement membrane). Confirmatory Test: Direct Immunofluorescence (DIF): IgG deposition in an intercellular pattern. Most Likely Diagnosis: Pemphigus vulgaris (PV) . Pemphigus and Other Blistering Disorders Condition Blister Type Histopathology Immunofluorescence Pemphigus vulgaris Flaccid bullae, oral lesions Suprabasal split, acantholysis IgG in intercellular spaces (fishnet pattern) Pemphigus foliaceus (Option B ruled out) Superficial, crusted lesions Subcorneal split Similar IgG deposits Bullous pemphigoid Tense bullae, no mucosal involvement Subepidermal split Linear IgG at BMZ Dermatitis herpetiformis Grouped vesicles, pruritic Neutrophilic abscesses in dermal papillae IgA at dermal papillae Pemphigus vegetans (Option C): Incorrect because it presents with verrucous plaques rather than flaccid bullae. Erythema multiforme (Option D): Incorrect because it presents with target lesions , not bullous formations with acantholysis.",
+    "source_pages": [
+      218
+    ],
+    "id": "dermatology-pyq-218-4",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Immunobullous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 218,
+    "difficulty": null
+  },
+  {
+    "question": "What is the diagnosis for a male baby, born to a non-consanguineous couple, who develops blisters on areas of friction, with a history of a previous child having similar complaints and dying at 2 weeks of age?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Epidermolysis bullosas"
+      },
+      {
+        "id": "b",
+        "text": "Chronic bullous disorder of childhood"
+      },
+      {
+        "id": "c",
+        "text": "Congenital syphilis"
+      },
+      {
+        "id": "d",
+        "text": "Neonatal pemphigu"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Epidermolysis bullosas",
+    "explanation": "Correct Answer A - Epidermolysis bullosa Epidermolysis bullosa is a group of inherited disorders characterized by the formation of blisters and erosions on the skin and mucous membranes in response to minor trauma or friction. It is caused by defects in the proteins that help anchor the layers of the skin together. The fact that the baby's previous sibling had similar complaints and died at a young age further supports the diagnosis of a genetic disorder like EB, as it is an inherited condition. It has four main types : EB simplex, junctional EB, dystrophic EB, and Kindler syndrome . Pathophysiology Caused by mutations in genes encoding skin structural proteins (keratins, laminins, collagen). Leads to weakened dermal-epidermal adhesion , resulting in blister formation with minor friction or trauma. Features Fragile skin with fluid-filled blisters , erosions, and scarring. Mucosal involvement (oral, esophageal, ocular, and genitourinary). Severe forms can lead to deformities, malnutrition, and infections . Dystrophic EB may cause mitten-hand deformities due to fusion of digits. Investigations & Diagnosis Skin biopsy with immunofluorescence mapping – Identifies the defective protein. Genetic testing – Confirms mutation type. Electron microscopy – Assesses ultrastructural defects. Classification and Antigen Disease Target antigens Bullous pemphigoid BP 180, BP 230 Pemphigoid gestationis BP 180, BP 230 Linear IgA bullous dermatosis (LABD) BP 180 (LAD1) Epidermolysis bullosa acquisita Collagen VII Bullous lupus erythematosus Collagen VII Cicatricial pemphigoid BP 180, laminin, α4 and β6 subunits of integrin MMP (Mucous Membrane Pemphigoid) BP 180, laminin 332 Linear IgA LAD1 DH (Dermatitis Herpetiformis) Epidermal Transglutaminase (not from basement membrane) Incorrect Options: Chronic bullous disorder of childhood (Option B): This condition is characterized by recurrent blistering and typically occurs in older children, not in infancy. Congenital syphilis (Option C): While syphilis can cause skin manifestations, it typically presents with other symptoms as well and can be confirmed through specific diagnostic tests. Neonatal pemphigus (Option D): Neonatal pemphigus is a rare autoimmune condition in which autoantibodies are transferred from the mother to the baby, resulting in blistering.",
+    "source_pages": [
+      219,
+      220
+    ],
+    "id": "dermatology-pyq-219-5",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Immunobullous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 219,
+    "difficulty": null
+  },
+  {
+    "question": "What is the preferred treatment for the condition resulting in the formation of blisters beneath the epidermis, where neutrophils are found at the tips of the dermal papillae?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rituximab"
+      },
+      {
+        "id": "b",
+        "text": "Dapsone"
+      },
+      {
+        "id": "c",
+        "text": "Cyclosporine"
+      },
+      {
+        "id": "d",
+        "text": "Azathioprine"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Dapsone",
+    "explanation": "Correct Answer B - Dapsone Dapsone is the treatment of choice for sub-epidermal blister formation with neutrophils located at the tips of the dermal papillae. This presentation is characteristic of a group of autoimmune blistering diseases known as subepidermal autoimmune bullous diseases, which include bullous pemphigoid and dermatitis herpetiformis. Mechanism of Action of Dapsone Inhibits neutrophil chemotaxis and reactive oxygen species (ROS) production , reducing blister formation. Suppresses inflammatory mediators , leading to decreased skin damage. Indications in Subepidermal Autoimmune Bullous Diseases Dermatitis Herpetiformis (DH) – First-line treatment Linear IgA Bullous Dermatosis (LABD) – Effective in most cases Bullous Systemic Lupus Erythematosus (BSLE) – Used in resistant cases Epidermolysis Bullosa Acquisita (EBA) – Occasionally used as adjunct therapy Incorrect Options: Rituximab (Option A) : Rituximab is not the treatment of choice for sub-epidermal blister formation with neutrophils located at the tips of the dermal papillae. Cyclosporine (Option C) : Cyclosporine can be effective in managing certain blistering diseases, it is not the treatment of choice Azathioprine (Option D) : Azathioprine may be beneficial in some cases of autoimmune blistering diseases, it is not the treatment of choice.",
+    "source_pages": [
+      221
+    ],
+    "id": "dermatology-pyq-221-6",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Immunobullous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 221,
+    "difficulty": null
+  },
+  {
+    "question": "A child presents to OPD with tense bullae over the torso. A biopsy of the lesion showed a subepidermal level of blistering and neutrophil infiltration. What is the drug of choice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rituximab"
+      },
+      {
+        "id": "b",
+        "text": "Dapsone"
+      },
+      {
+        "id": "c",
+        "text": "Cyclosporine"
+      },
+      {
+        "id": "d",
+        "text": "Azathioprine"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Dapsone",
+    "explanation": "Based on the given information of a child presenting with tense bullae over the torso and a biopsy showing subepidermal blistering and neutrophil infiltration, the most likely diagnosis is Bullous Pemphigoid. The primary treatment for Bullous Pemphigoid is systemic immunosuppressive therapy, and Dapsone is one of the drugs of choice for this condition. Mechanism of Action of Dapsone Inhibits neutrophil chemotaxis and reactive oxygen species (ROS) production , reducing blister formation. Suppresses inflammatory mediators , leading to decreased skin damage. Indications in Subepidermal Autoimmune Bullous Diseases Dermatitis Herpetiformis (DH) - First-line treatment Linear IgA Bullous Dermatosis (LABD) - Effective in most cases Bullous Systemic Lupus Erythematosus (BSLE) - Used in resistant cases Epidermolysis Bullosa Acquisita (EBA) - Occasionally used as adjunct therapy Incorrect Options: Rituximab (Option A) : Rituximab can be used in some cases of autoimmune blistering disorders, it is not typically the drug of choice for Bullous Pemphigoid. Cyclosporine (Option C) : Cyclosporine it is not the first-line drug of choice. Azathioprine (Option D) : Azathioprine is usually reserved for cases that are refractory to first-line treatments or as a steroid-sparing agent. It is not the initial drug of choice.",
+    "source_pages": [
+      222,
+      223
+    ],
+    "id": "dermatology-pyq-222-7",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Immunobullous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 222,
+    "difficulty": null
+  },
+  {
+    "question": "A patient presents with a flaccid bullous lesion involving the oral cavity and the skin. He has lesions as shown below. Acantholytic cells are seen on Tzanck smear . What is the most probable diagnosis ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pemphigus folliaceus"
+      },
+      {
+        "id": "b",
+        "text": "Pemphigus vulgaris"
+      },
+      {
+        "id": "c",
+        "text": "Dermatitis herpetiformis"
+      },
+      {
+        "id": "d",
+        "text": "Bullous pemphigoid"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Pemphigus vulgaris",
+    "explanation": "Correct Option B - Pemphigus vulgaris: Pemphigus vulgaris: Pemphigus vulgaris commonly presents with flaccid bullae involving both the oral cavity and the skin. The presence of acantholytic cells on Tzanck smear further supports the diagnosis. Thus, Pemphigus vulgaris is the most probable diagnosis in this case. Incorrect Options: Option A - Pemphigus foliaceus: Pemphigus foliaceus is a superficial variant of pemphigus, characterized by flaccid bullae on the skin. However, it typically spares the oral cavity. Option C - Dermatitis herpetiformis: It typically presents with intensely itchy papules and vesicles, rather than large flaccid bullae seen in the provided image. Option D - Bullous pemphigoid: Acantholytic cells are not typically seen in bullous pemphigoid. Therefore, this diagnosis is less likely in the given case.",
+    "source_pages": [
+      224
+    ],
+    "id": "dermatology-pyq-224-8",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Immunobullous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 224,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following tests is most appropriate for diagnosing this condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nikolsky Test"
+      },
+      {
+        "id": "b",
+        "text": "Asboe-Hansen test"
+      },
+      {
+        "id": "c",
+        "text": "Grattage Test"
+      },
+      {
+        "id": "d",
+        "text": "Tzanck Smear"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Grattage Test",
+    "explanation": "Grattage Test is used to diagnose psoriasis , a condition characterized by scaly plaques on the skin. In this test, gentle scraping of the lesion leads to removal of scales in a characteristic manner, revealing a shiny, thin membrane (Auspitz sign) and pinpoint bleeding. Other Options: Nikolsky Test (Option A) : Used to diagnose conditions like pemphigus vulgaris and toxic epidermal necrolysis . It involves applying lateral pressure to the skin, which causes the epidermis to slough off. Asboe-Hansen Test (Option B) : Also known as the bulla spread sign , it helps diagnose pemphigus vulgaris by checking if pressure on a blister spreads it to adjacent skin. Tzanck Smear( Option D) : Used to diagnose herpes infections by detecting multinucleated giant cells in skin lesions.",
+    "source_pages": [
+      273,
+      274
+    ],
+    "id": "dermatology-pyq-273-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Papulosquamous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 273,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following would you not advise for a patient who is already diagnosed with chronic plaque psoriasis and has over 50% of their skin affected?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral methotrexate"
+      },
+      {
+        "id": "b",
+        "text": "NB UVB"
+      },
+      {
+        "id": "c",
+        "text": "Oral steroids"
+      },
+      {
+        "id": "d",
+        "text": "Oral cyclosporine"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Oral steroids",
+    "explanation": "In the case of a patient with chronic plaque psoriasis involving more than 50% of the skin, oral steroids are generally not recommended as a long-term treatment option due to the risk of severe rebound flares and pustular psoriasis upon withdrawal. Reasons Why Oral Steroids Are Avoided Rebound Phenomenon Sudden discontinuation can cause severe exacerbation of psoriasis, leading to erythroderma or pustular psoriasis (potentially life-threatening). Risk of Pustular Psoriasis Systemic steroids can trigger generalized pustular psoriasis (GPP) , characterized by widespread sterile pustules, fever, and systemic illness. Limited Long-Term Efficacy While steroids provide short-term relief , they do not alter disease progression and often require higher doses over time , leading to dependency. Preferred Long-Term Treatment Options Biologics (e.g., IL-17, IL-23, TNF inhibitors) Methotrexate, cyclosporine, or apremilast (for systemic therapy) (Option A and C) Phototherapy ( NB-UVB- Narrowband ultraviolet B) (Option B) Topical therapies (vitamin D analogs, corticosteroids, calcineurin inhibitors) for localized disease",
+    "source_pages": [
+      281
+    ],
+    "id": "dermatology-pyq-281-5",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Papulosquamous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 281,
+    "difficulty": null
+  },
+  {
+    "question": "What is the most probable diagnosis for a 30-year-old woman who has lacy lesions in her mouth and genital area, while her proximal nail fold has extended onto the nail bed?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pityriasis rubra pilaris"
+      },
+      {
+        "id": "b",
+        "text": "Psoriasis"
+      },
+      {
+        "id": "c",
+        "text": "Pityriasis rosea"
+      },
+      {
+        "id": "d",
+        "text": "Lichen planus"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Lichen planus",
+    "explanation": "The combination of lacy lesions in the mouth and genital area, along with nail changes, strongly suggests lichen planus. Lichen Planus: Clinical Features 6 P’s → Pruritic, Purple, Polygonal, Planar Papules & Plaques Mucosal involvement → Wickham striae (reticular white lines) Koebner phenomenon : This phenomenon refers to the development of lesions at sites of trauma to uninvolved skin Histology → Sawtooth infiltrate of lymphocytes at the dermal-epidermal junction Association → Hepatitis C Treatment Topical (First-line for mild cases) Corticosteroids ( Clobetasol, Betamethasone ) Calcineurin Inhibitors ( Tacrolimus, Pimecrolimus ) – for oral/genital LP Antihistamines – for pruritus relief Local anesthetics ( Lidocaine gel ) – for painful oral lesions Intralesional (For hypertrophic LP) Intralesional corticosteroids ( Triamcinolone injections ) Systemic (For severe, widespread, or refractory cases) Oral corticosteroids ( Prednisolone ) Dapsone Hydroxychloroquine (HCQS) Azathioprine, Mycophenolate mofetil (MMF) Phototherapy (For generalized LP, especially in children) Narrow-band UVB (NBUVB) phototherapy Pityriasis Rubra Pilaris (Option A): Pityriasis Rubra Pilaris (PRP) typically presents with scaly, red follicular plaques and islands of sparing near the axilla called islands of sparing It histopathologically exhibits a distinctive checkerboard pattern marked by alternating areas of hyperkeratosis and parakeratosis. {{caption_text}} Psoriasis (Option B): Features silvery scales on erythematous plaques, commonly on extensor surfaces. Nail changes include pitting, oil-drop sign, and onycholysis, but not pterygium formation. Oral lesions are rare. Pityriasis rosea (Option C): Starts with a herald patch followed by oval, scaly lesions in a \"Christmas tree\" pattern. No oral/genital lesions or nail involvement. {{caption_text}}",
+    "source_pages": [
+      282,
+      283
+    ],
+    "id": "dermatology-pyq-282-6",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Papulosquamous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 282,
+    "difficulty": null
+  },
+  {
+    "question": "A 45-year-old male presents to the dermatology clinic with an itchy skin rash. Physical examination reveals flat-topped, polygonal, purplish papules with fine white lines on the surface. The lesions are primarily located on the inner wrists and forearms, as well as on the lower back. The patient reports that he has been experiencing oral discomfort and noticed white, lacy patches on the inside of his cheeks. There is no family history of similar conditions. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psoriasis"
+      },
+      {
+        "id": "b",
+        "text": "Eczema"
+      },
+      {
+        "id": "c",
+        "text": "Lichen planus"
+      },
+      {
+        "id": "d",
+        "text": "Tinea corporis"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Lichen planus",
+    "explanation": "Lichen planus is a chronic inflammatory skin disorder characterized by pruritic, violaceous, flat-topped papules. It frequently affects the flexor surfaces of the wrists, forearms, lower back, and mucosal surfaces. Lichen Planus: Clinical Features 6 P’s → Pruritic, Purple, Polygonal, Planar Papules & Plaques Mucosal involvement → Wickham striae (reticular white lines) Koebner phenomenon : This phenomenon refers to the development of lesions at sites of trauma to uninvolved skin Histology → Sawtooth infiltrate of lymphocytes at the dermal-epidermal junction Association → Hepatitis C Treatment Topical (First-line for mild cases) Corticosteroids ( Clobetasol, Betamethasone ) Calcineurin Inhibitors ( Tacrolimus, Pimecrolimus ) – for oral/genital LP Antihistamines – for pruritus relief Local anesthetics ( Lidocaine gel ) – for painful oral lesions Intralesional (For hypertrophic LP) Intralesional corticosteroids ( Triamcinolone injections ) Systemic (For severe, widespread, or refractory cases) Oral corticosteroids ( Prednisolone ) Dapsone Hydroxychloroquine (HCQS) Azathioprine, Mycophenolate mofetil (MMF) Phototherapy (For generalized LP, especially in children) Narrow-band UVB (NBUVB) phototherapy Incorrect Options: Psoriasis (Option A): Characterized by silvery-white scales on erythematous plaques, mostly on extensor surfaces. Nail pitting and onycholysis are common. Eczema (Atopic Dermatitis) (Option B): Poorly demarcated, erythematous, weeping lesions with crusting and lichenification. Typically affects flexural surfaces (e.g., antecubital, popliteal fossae). Tinea Corporis (Option D): Annular (ring-shaped) lesions with a central clearing and scaly border. Fungal infection, confirmed by KOH preparation showing hyphae.",
+    "source_pages": [
+      286
+    ],
+    "id": "dermatology-pyq-286-8",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Papulosquamous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 286,
+    "difficulty": null
+  },
+  {
+    "question": "A patient presented with itchy lesions, as shown below. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scabies"
+      },
+      {
+        "id": "b",
+        "text": "Lichen planus"
+      },
+      {
+        "id": "c",
+        "text": "Psoriasis"
+      },
+      {
+        "id": "d",
+        "text": "Warts"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Lichen planus",
+    "explanation": "Correct Answer B - Lichen Planus The image shows multiple violaceous, polygonal, pruritic papules predominantly on the lower extremities , which is characteristic of lichen planus . The presence of Wickham striae (fine white reticulations) supports the diagnosis. Lichen Planus Feature Lichen Planus Etiology Autoimmune, drug-induced (ACE inhibitors, NSAIDs), Hepatitis C association Clinical Features Purple, pruritic, polygonal, planar papules Common Sites Wrists, ankles, oral mucosa, nails Koebner Phenomenon Lesions at sites of trauma Wickham Striae Fine white lacy network over papules Nail Changes Longitudinal ridging, nail thinning Treatment Topical steroids, antihistamines, systemic therapy in severe cases Scabies (Option A): Incorrect because scabies presents with burrows, interdigital involvement, and nocturnal itching . Psoriasis (Option C): Incorrect because psoriasis has silvery scales on erythematous plaques, usually on extensor surfaces . Warts (Option D): Incorrect because warts are hyperkeratotic papules caused by HPV, without pruritus or Wickham striae .",
+    "source_pages": [
+      290
+    ],
+    "id": "dermatology-pyq-290-10",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Papulosquamous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 290,
+    "difficulty": null
+  },
+  {
+    "question": "A child presented with itchy plaques over the neck, the bilateral popliteal and cubital fossa. What could be the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atopic dermatitis"
+      },
+      {
+        "id": "b",
+        "text": "Dermatitis herpetiformis"
+      },
+      {
+        "id": "c",
+        "text": "Pemphigus vegetans"
+      },
+      {
+        "id": "d",
+        "text": "Psoriasis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Atopic dermatitis",
+    "explanation": "The image shows lichenified, scaly, and hyperpigmented plaques over the popliteal fossae (behind the knees) . The history of itching and involvement of flexural areas (neck, popliteal, and cubital fossae) is highly characteristic of Atopic Dermatitis (Eczema) . Atopic Dermatitis: Common in children , associated with atopy (asthma, allergic rhinitis, eczema) . Hallmark features: Chronic pruritus and inflammation . Flexural involvement in children and adults. Lichenification due to chronic scratching . Infants: More likely to have cheeks, trunk, and extensor limb involvement . Exacerbating factors: Irritants, allergens, weather changes, infections. Diagnosis: Clinical diagnosis based on chronic relapsing course and typical distribution . No specific lab test required . Elevated IgE levels may be seen but are not diagnostic . Management: Moisturisation (Emollients) – cornerstone of therapy. Topical corticosteroids – for flare-ups (mild to moderate strength). Antihistamines – for pruritus relief. Avoid triggers (harsh soaps, allergens, irritants). Severe cases: Topical calcineurin inhibitors (Tacrolimus), systemic immunosuppressants if needed. Dermatitis Herpetiformis (Option B) is incorrect because it presents as intensely itchy, grouped vesicles on extensor surfaces (elbows, knees, buttocks) , not flexural areas. Strongly associated with coeliac disease . Pemphigus Vegetans (Option C) is incorrect because a rare variant of pemphigus , characterised by moist, verrucous plaques in intertriginous areas (axilla, groin) , unlike the dry, lichenified lesions seen here. Psoriasis (Option D) is incorrect because psoriasis in children often affects extensor surfaces (knees, elbows) , not flexures. Lesions are well-demarcated, erythematous plaques with silvery scales , unlike the ill-defined, lichenified plaques seen here.",
+    "source_pages": [
+      517,
+      518
+    ],
+    "id": "dermatology-pyq-517-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Eczema",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 517,
+    "difficulty": null
+  },
+  {
+    "question": "What is the diagnostic test used to identify allergic contact dermatitis which is a delayed hypersensitivity reaction caused by external substances?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Patch test"
+      },
+      {
+        "id": "b",
+        "text": "Radioimmunosorbent"
+      },
+      {
+        "id": "c",
+        "text": "Eosin-5′-maleimide binding test"
+      },
+      {
+        "id": "d",
+        "text": "Nitroblue tetrazolium test"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Patch test",
+    "explanation": "Correct Answer A - Patch test The patch test is a commonly used diagnostic tool for identifying the causative allergens in allergic contact dermatitis. It involves applying small amounts of suspected allergens onto adhesive patches, which are then placed on the patient's skin (usually on the back). The patches remain in place for 48-72 hours. The presence of erythema, vesiculation, or induration at the site of patch application indicates a positive reaction, suggesting sensitivity to the tested allergen. Test Name Method Type of Allergy Detected Skin Prick Test (SPT) Small amounts of allergens are pricked into the skin IgE-mediated (e.g., pollen, food, dust mites) Intradermal Test Allergen injected into the dermis Drug, venom, or weak SPT allergens Patch Test Allergens applied on a patch and placed on skin Contact dermatitis (e.g., metals, chemicals) Serum IgE Test (RAST) Measures allergen-specific IgE in blood Food, environmental, drug allergies Incorrect Options: Radioimmunosorbent (RAST) (Option B) : The RAST test is a blood test used to measure specific IgE antibodies in the serum. Allergic contact dermatitis is a delayed-type hypersensitivity reaction mediated by T-cells, and it does not involve IgE antibodies. Therefore, the RAST test is not appropriate for diagnosing allergic contact dermatitis. Eosin-5′-maleimide binding test (Option C) : The eosin-5′-maleimide binding test is a laboratory test used to assess the presence of hereditary spherocytosis, a congenital hemolytic anemia. It is not relevant for diagnosing allergic contact dermatitis. Nitroblue tetrazolium (NBT) test (Option D) : It is primarily used in the diagnosis of chronic granulomatous disease, an inherited disorder characterized by defective neutrophil function. This test is not related to the diagnosis of allergic contact dermatitis.",
+    "source_pages": [
+      521
+    ],
+    "id": "dermatology-pyq-521-3",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Eczema",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 521,
+    "difficulty": null
+  },
+  {
+    "question": "A 15-year-old girl presents with itchy lesions on her arm as shown. Her family history is positive for asthma . What could be the most probable diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Seborrhoeic dermatitis"
+      },
+      {
+        "id": "b",
+        "text": "Atopic dermatitis"
+      },
+      {
+        "id": "c",
+        "text": "Allergic contact dermatitis"
+      },
+      {
+        "id": "d",
+        "text": "Erysipelas"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Atopic dermatitis",
+    "explanation": "Correct Option B: Atopic dermatitis In this case, the patient's positive family history of asthma and pruritic lesions on flexural site increases the likelihood of atopic dermatitis Atopic dermatitis, also known as eczema, is a chronic inflammatory ski n condition characterized by itchy, red, and inflamed skin lesions. It is commonly associated with a personal or family history of asthma, hay fever, or other allergic conditions. Incorrect Options Option A: Seborrhoeic dermatitis is a common, chronic, and relapsing skin condition characterized by red, scaly, and greasy patches, typically affecting areas rich in sebaceous glands such as the scalp, face, and upper trunk. It is not typically associated with a positive family history of asthma, making it less likely in this scenario. Option C: Allergic contact dermatitis is an inflammatory skin reaction that occurs when the skin comes into contact with a specific allergen or irritant. It usually presents as a localized rash with redness, swelling, and itching. While it is possible for individuals with atopic dermatitis to develop allergic contact dermatitis, the patient's symptoms and family history are more suggestive of atopic dermatitis rather than a specific contact allergen. Option D: Erysipelas is a bacterial skin infection characterized by a well-defined, raised, and erythematous rash, usually on the face or lower extremities. It is typically associated with fever and systemic symptoms. The symptoms described in the case, including itching and the positive family history of asthma, are not consistent with erysipelas.",
+    "source_pages": [
+      522,
+      523
+    ],
+    "id": "dermatology-pyq-522-4",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Eczema",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 522,
+    "difficulty": null
+  },
+  {
+    "question": "When should you schedule the removal of the patch test for an 8-year-old boy who has a previous diagnosis of allergic contact dermatitis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "24 hours"
+      },
+      {
+        "id": "b",
+        "text": "72 hours"
+      },
+      {
+        "id": "c",
+        "text": "48 hours"
+      },
+      {
+        "id": "d",
+        "text": "96 hours"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "72 hours",
+    "explanation": "Correct Option B -72 hours: 72 hours: This is the recommended timeframe for patch removal. It allows sufficient time for allergic reactions to occur and helps ensure accurate interpretation of the test results. Contact dermatitis is a delayed hypersensitivity reaction, which can take a few days to appear. Therefore, it is important that a person does a patch test for 96 hours before using new products fully. Incorrect Options: Option A - 24 hours: This is too early for patch removal. Allergic reactions may take some time to develop, and 24 hours may not be sufficient for a reaction to manifest. Option C - 48 Hours: can be correct , but 72 hours is the upper limit , so better answer. Option D - 96 hours: This is beyond the recommended timeframe for patch removal. By 96 hours, the patch may have already been on the patient's skin for too long, increasing the risk of skin irritation or adverse reactions.",
+    "source_pages": [
+      524
+    ],
+    "id": "dermatology-pyq-524-5",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Eczema",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 524,
+    "difficulty": null
+  },
+  {
+    "question": "Which type of vitiligo doesn't usually progress in the long term?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Segmental"
+      },
+      {
+        "id": "b",
+        "text": "Acrofacial"
+      },
+      {
+        "id": "c",
+        "text": "Focal"
+      },
+      {
+        "id": "d",
+        "text": "Mucosal"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Segmental",
+    "explanation": "Correct Option A - Segmental: Segmental vitiligo is present along a segment/dermatome. It develops after birth during childhood. Depigmented macules are seen in particular dermatomes and are unilateral with midline demarcation. These have relatively stable courses and are not amenable to medical treatment; hence, surgical treatment is required. Incorrect Options: Option B, C, and D: These are non-segmental types of vitiligo. They are not along the segment/dermatome but can be focal and limited to one area. These are autoimmune and have a tendency to progress long-term.",
+    "source_pages": [
+      573
+    ],
+    "id": "dermatology-pyq-573-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Pigmentary Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 573,
+    "difficulty": null
+  },
+  {
+    "question": "A 60-year-old person presented with an ulcer on the medial canthus. The ulcer has rolled-out, beaded margins. Histopathology shows nesting cells with peripheral palisading patterns. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Squamous Cell Carcinoma (SCC)"
+      },
+      {
+        "id": "b",
+        "text": "Nevus"
+      },
+      {
+        "id": "c",
+        "text": "Basal Cell Carcinoma (BCC)"
+      },
+      {
+        "id": "d",
+        "text": "Melanoma"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Basal Cell Carcinoma (BCC)",
+    "explanation": "Basal Cell Carcinoma (BCC) is the most common skin cancer and typically occurs in sun-exposed areas such as the face, particularly around the medial canthus of the eye . The classic clinical description includes: Ulceration with rolled-out, beaded margins . A pearly or translucent appearance with visible telangiectasia. Histopathology findings include: Nesting of basaloid cells . Peripheral palisading of nuclei. Clefting artifact between tumor cells and surrounding stroma. Other Options: Squamous Cell Carcinoma (SCC) (Option A) : Typically presents with a scaly, keratinized lesion that may ulcerate but lacks the rolled, pearly margins and palisading pattern seen in BCC. Nevus (Option B) : A benign lesion that does not typically ulcerate or have invasive histological features. Melanoma (Option D) : Usually presents with irregular pigmentation, asymmetry, and rapid growth , rather than a rolled-margin ulcer.",
+    "source_pages": [
+      645
+    ],
+    "id": "dermatology-pyq-645-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Skin Tumors",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 645,
+    "difficulty": null
+  },
+  {
+    "question": "A baby presents with chronic diarrhea and a rash resembling acrodermatitis on the skin. Based on the clinical picture, what is the most likely deficiency?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zinc deficiency"
+      },
+      {
+        "id": "b",
+        "text": "Selenium deficiency"
+      },
+      {
+        "id": "c",
+        "text": "Niacin deficiency"
+      },
+      {
+        "id": "d",
+        "text": "Magnesium deficiency"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Zinc deficiency",
+    "explanation": "Zinc deficiency can lead to acrodermatitis enteropathica , a rare genetic disorder that presents with: Chronic diarrhea Periorificial and acral dermatitis (rash around the mouth, hands, feet, and perineal area) Alopecia Failure to thrive and immune dysfunction It occurs due to impaired zinc absorption and can also be seen in cases of inadequate dietary intake or prolonged parenteral nutrition without zinc supplementation. Other Options: Selenium deficiency (Option B) : Causes cardiomyopathy (Keshan disease) and muscle weakness , but not chronic diarrhea or acrodermatitis. Niacin deficiency (Option C) : Leads to pellagra , which is characterized by the \"3 D’s\"— diarrhea, dermatitis, and dementia —but the rash is typically photosensitive , unlike acrodermatitis. Magnesium deficiency(Option D) : Presents with neuromuscular symptoms like tetany, seizures, and arrhythmias rather than a characteristic rash and chronic diarrhea.",
+    "source_pages": [
+      702,
+      703
+    ],
+    "id": "dermatology-pyq-702-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 702,
+    "difficulty": null
+  },
+  {
+    "question": "A 7-year-old boy is brought to the pediatric clinic by his parents with complaints of multiple soft, pedunculated masses scattered across his torso and limbs. The parents mention that the child has recently developed some difficulty in reading and learning. Upon examination, the child has hyperpigmented macules with irregular borders on his back, and the ocular exam shows the findings below. What is the most likely diagnosis for this child?",
+    "options": [
+      {
+        "id": "a",
+        "text": "NF2"
+      },
+      {
+        "id": "b",
+        "text": "TSC1"
+      },
+      {
+        "id": "c",
+        "text": "TSC2"
+      },
+      {
+        "id": "d",
+        "text": "NF1"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "NF1",
+    "explanation": "The child presents with: Multiple soft, pedunculated masses → Likely neurofibromas Hyperpigmented macules with irregular borders → Café-au-lait spots Ocular findings (likely Lisch nodules on iris examination) Learning difficulties These findings are characteristic of Neurofibromatosis Type 1 (NF1), an autosomal dominant disorder caused by a mutation in the NF1 gene on chromosome 17, which encodes neurofibromin (a tumor suppressor protein). Neurofibromatosis Type 1 (NF1) Incidence: 1 in 3,000 live births. Inheritance: 50% of cases are inherited from a parent. 50% due to spontaneous mutations. Genetics: Autosomal dominant loss-of-function mutations in the NF1 gene on chromosome 17q11.2. The gene encodes neurofibromin, which inhibits the oncogene Ras. Diagnosis Criteria (Two or more required) Feature Description Café-au-lait macules (CALMs) >5 mm in prepubertal, >15 mm in postpubertal. 6 or more needed for diagnosis Axillary/Inguinal Freckling Multiple hyperpigmented areas, 2-3 mm in diameter. Iris Lisch Nodules Hamartomas in the iris, best seen with a slit-lamp. 2 or more needed for diagnosis Neurofibromas Two or more neurofibromas or one plexiform neurofibroma. Osseous Lesion Sphenoid dysplasia or cortical thinning of long bones. Congenital pseudarthrosis of the tibia. Optic Gliomas CNS tumor affecting the optic nerve. Family History First-degree relative with an NF1 diagnosis based on these criteria. Management Regular Monitoring: Treatment Considerations: Avoid routine brain/optic tract imaging unless symptomatic. Selumetinib: Effective in children with inoperable plexiform neurofibromas . Neuropsychological and Educational Support. Genetic Counseling Inheritance: Autosomal dominant; over 50% of cases are de novo mutations. Molecular Testing: Useful in cases with unclear clinical diagnosis or severe disease. Prenatal/preimplantation diagnosis may be considered. NF2 (Neurofibromatosis Type 2) (Option A): NF2 is associated with bilateral vestibular schwannomas , hearing loss, and juvenile cataracts , rather than café-au-lait spots and Lisch nodules. It is caused by a mutation in the NF2 gene (Merlin protein) on chromosome 22 . TSC1 (Tuberous Sclerosis Complex 1) (Option B): TSC1 is associated with hamartomas, facial angiofibromas, hypopigmented “ash-leaf” macules, and cortical tubers , not café-au-lait spots and neurofibromas. It is due to a mutation in the TSC1 gene (hamartin) on chromosome 9 . TSC2 (Tuberous Sclerosis Complex 2) (Option C): Similar to TSC1, TSC2 presents with hypopigmented macules, facial angiofibromas, and neurological issues like epilepsy but is due to a mutation in the TSC2 gene (tuberin) on chromosome 16 .",
+    "source_pages": [
+      704,
+      705
+    ],
+    "id": "dermatology-pyq-704-2",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 704,
+    "difficulty": null
+  },
+  {
+    "question": "Match the Incubation periods of the following diseases: a. Syphilis 1. 16 days b. SARS 2. 90 days c. Hepatitis A 3. 6 days d. Chickenpox 4. 28 days",
+    "options": [
+      {
+        "id": "a",
+        "text": "a-3, b-4, c-2, d-1"
+      },
+      {
+        "id": "b",
+        "text": "a-2, b-3, c-1, d-4"
+      },
+      {
+        "id": "c",
+        "text": "a-4, b3-, c-1, d-2"
+      },
+      {
+        "id": "d",
+        "text": "a-2, b-3, c-4, d-1"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "a-2, b-3, c-4, d-1",
+    "explanation": "Disease Incubation period a. Syphilis 2. 90 days b. SARS 3. 6 days c. Hepatitis A 4. 28 days d. Chickenpox 1. 16 days",
+    "source_pages": [
+      706
+    ],
+    "id": "dermatology-pyq-706-3",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 706,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following mineral deficiency is associated with poor wound healing, dermatitis, diarrhoea and alopecia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Iron"
+      },
+      {
+        "id": "b",
+        "text": "Calcium"
+      },
+      {
+        "id": "c",
+        "text": "Magnesium"
+      },
+      {
+        "id": "d",
+        "text": "Zinc"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Zinc",
+    "explanation": "Correct Answer D - Zinc Zinc deficiency leads to poor wound healing, dermatitis, diarrhea, and alopecia due to its role in cell division, immune function, and tissue repair. Acrodermatitis enteropathica (a genetic disorder of zinc absorption) presents with periorificial and acral dermatitis, diarrhea, and alopecia . Zinc is crucial for collagen synthesis, immune function, and enzyme activity , making its deficiency detrimental to healing. Zinc Deficiency Feature Zinc Deficiency Causes Poor diet, malabsorption (Crohn’s, celiac), chronic diarrhea, alcoholism Clinical Features Poor wound healing, dermatitis, alopecia, diarrhea, immune dysfunction Dermatological Signs Eczematous plaques, periorificial dermatitis, nail dystrophy Diagnosis Low serum zinc, clinical presentation Treatment Zinc supplementation (oral zinc sulfate) Iron (Option A): Incorrect because iron deficiency causes anemia, fatigue, koilonychia, and glossitis , not dermatitis and diarrhea. Calcium (Option B): Incorrect because calcium deficiency leads to tetany, muscle spasms, and osteomalacia , not alopecia or poor wound healing. Magnesium (Option C): Incorrect because magnesium deficiency causes neuromuscular excitability, tremors, and cardiac arrhythmias , not dermatitis or alopecia.",
+    "source_pages": [
+      707
+    ],
+    "id": "dermatology-pyq-707-4",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 707,
+    "difficulty": null
+  },
+  {
+    "question": "A 50-year-old patient presents with the following skin lesions characterized by red and scaly patches. The patient also complains of a painful and swollen finger joint. On examination, the finger joint appears inflamed and tender to touch. What is the most likely diagnosis for this patient's condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psoriatic Arthritis"
+      },
+      {
+        "id": "b",
+        "text": "Pseudo gout"
+      },
+      {
+        "id": "c",
+        "text": "Osteoarthritis"
+      },
+      {
+        "id": "d",
+        "text": "Reactive arthritis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Psoriatic Arthritis",
+    "explanation": "Correct Answer A - Psoriatic Arthritis The image shows dactylitis (sausage digit), which is characteristic of psoriatic arthritis (PsA) . The patient has red and scaly skin lesions , suggesting psoriasis . Psoriatic arthritis is an inflammatory arthritis associated with psoriasis , affecting small and large joints, with dactylitis, enthesitis, and nail changes . Dactylitis is a hallmark feature of PsA , caused by inflammation of both tendons and joints. Psoriatic Arthritis Feature Psoriatic Arthritis Etiology Autoimmune, associated with HLA-B27 Joint Involvement Asymmetrical, affects DIP, PIP, and spine Key Features Dactylitis (sausage digit), enthesitis, nail pitting, onycholysis Skin Lesions Psoriasis (scaly plaques on extensor surfaces) Diagnosis CASPAR criteria , RF negative, elevated ESR/CRP Treatment NSAIDs, DMARDs (Methotrexate, Sulfasalazine), Biologics (TNF-α inhibitors) {{caption_text}} Pseudo gout (Option B): Incorrect because pseudo gout presents with acute monoarthritis (e.g., knee) due to calcium pyrophosphate deposition , but does not cause dactylitis or skin lesions. Osteoarthritis (Option C): Incorrect because OA affects weight-bearing joints, spares DIP, and lacks systemic inflammation like psoriasis. Reactive Arthritis (Option D): Incorrect because reactive arthritis follows an infection (e.g., GI or GU) and presents with conjunctivitis, urethritis, and arthritis (Reiter’s syndrome) , but lacks dactylitis and psoriasis.",
+    "source_pages": [
+      708,
+      709
+    ],
+    "id": "dermatology-pyq-708-5",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 708,
+    "difficulty": null
+  },
+  {
+    "question": "A child with a history of night-blindness presented to you with the following findings. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phrynoderma"
+      },
+      {
+        "id": "b",
+        "text": "Keratosis pilaris"
+      },
+      {
+        "id": "c",
+        "text": "Darier disease"
+      },
+      {
+        "id": "d",
+        "text": "Follicular eczema"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Phrynoderma",
+    "explanation": "Clinical Presentation: History of night blindness (suggests vitamin A deficiency). Follicular hyperkeratotic papules , typically on extensor surfaces. Classic Appearance: Resembles \"toad skin\" (hence, phrynoderma ). Associated with malnutrition and vitamin A deficiency . Most Likely Diagnosis: Phrynoderma (Follicular hyperkeratosis due to vitamin A deficiency) . {{caption_text}} Phrynoderma (Vitamin A Deficiency) Feature Details Definition Follicular hyperkeratosis due to Vitamin A deficiency Causes Malnutrition, fat malabsorption, chronic diarrhea Clinical Features Keratotic papules on extensor surfaces, rough skin, night blindness Diagnosis Clinical, serum Vitamin A levels Treatment Vitamin A supplementation, improved nutrition Keratosis pilaris (Option B): Incorrect because it is a benign genetic condition without a history of vitamin A deficiency . Darier disease (Option C): Incorrect because it presents with greasy crusted papules , not vitamin A-related follicular hyperkeratosis . Follicular eczema (Option D): Incorrect because eczema is associated with itching, scaling , and lichenification , not night blindness.",
+    "source_pages": [
+      710,
+      711
+    ],
+    "id": "dermatology-pyq-710-6",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 710,
+    "difficulty": null
+  },
+  {
+    "question": "The following lesion was noticed in a patient with a history of involuntary weight loss. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acanthosis nigricans"
+      },
+      {
+        "id": "b",
+        "text": "Leser-Trélat sign"
+      },
+      {
+        "id": "c",
+        "text": "Actinic keratosis"
+      },
+      {
+        "id": "d",
+        "text": "Intertriginous Candida"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Acanthosis nigricans",
+    "explanation": "Correct Option: A Acanthosis nigricans is a skin condition characterized by thickened, darkened patches of skin. These patches often have a velvety texture and can occur in various areas of the body, such as the neck, armpits, groin, and skin folds . Acanthosis nigricans is commonly associated with insulin resistance, which can be seen in conditions like type 2 diabetes or as a result of obesity. Incorrect options : Option B . Leser-Trélat sign refers to the sudden appearance of multiple seborrheic keratoses, which are benign skin growths. This sign is associated with underlying malignancies, particularly gastrointestinal cancers, but it does not specifically indicate involuntary weight loss. Option C . Actinic keratosis is a precancerous skin condition characterized by rough, scaly patches that develop due to long-term sun exposure. While it can be associated with certain types of skin cancer, it is not directly related to involuntary weight loss. Option D . Intertriginous Candida refers to a fungal infection that occurs in areas of skin-on-skin contact, such as the groin, armpits, or under the breasts. It typically presents as red, itchy, and moist lesions, but it is not typically associated with involuntary weight loss.",
+    "source_pages": [
+      715,
+      716
+    ],
+    "id": "dermatology-pyq-715-9",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 715,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following statements is false regarding scleredema?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The dermis is 3-4 times thicker than normal"
+      },
+      {
+        "id": "b",
+        "text": "Erythema and peau d’ orange appearance of the skin be seen"
+      },
+      {
+        "id": "c",
+        "text": "Can occur in association with diabetes"
+      },
+      {
+        "id": "d",
+        "text": "Associated with sclerodactyly or Raynauds phenomenon"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Associated with sclerodactyly or Raynauds phenomenon",
+    "explanation": "Correct Option D:Associated with sclerodactyly or Raynauds phenomenon \"Scleredema is associated with sclerodactyly or Raynaud's phenomenon.\" This statement is false. Scleredema is a distinct condition and should not be confused with scleroderma, which is associated with sclerodactyly (thickening and tightening of the skin on the fingers) and Raynaud's phenomenon (vasospasm of blood vessels in response to cold or stress). Incorrect Options: Option A : \"The dermis is 3-4 times thicker than normal.\" This statement is true for scleredema. Scleredema is characterized by thickening of the dermis, resulting in a firm, indurated texture of the skin. Option B : \"Erythema and peau d'orange appearance of the skin can be seen.\" This statement is also true for scleredema. Erythema (redness) and a peau d'orange (orange peel) appearance of the skin are commonly observed in scleredema. Option C : \"Scleredema can occur in association with diabetes.\" This statement is true. Scleredema can be associated with various underlying conditions, including diabetes mellitus.",
+    "source_pages": [
+      718
+    ],
+    "id": "dermatology-pyq-718-11",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 718,
+    "difficulty": null
+  },
+  {
+    "question": "A patient came with fever, body ache, and joint pain. He was given NSAIDS. A few days later, he developed brownish pigmentation over the nose. What is the diagnosis ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Melasma"
+      },
+      {
+        "id": "b",
+        "text": "Fixed drug eruption (FDE)"
+      },
+      {
+        "id": "c",
+        "text": "Dengue"
+      },
+      {
+        "id": "d",
+        "text": "Chikungunya"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Chikungunya",
+    "explanation": "Correct Option: D Chikungunya is a viral infection transmitted by mosquitoes, particularly the Aedes aegypti and Aedes albopictus species. The symptoms of Chikungunya typically include fever, body ache, and joint pain, which are similar to those described in the scenario. One characteristic feature of Chikungunya is the development of brownish pigmentation over the nose, known as \"Chikungunya pigmentation.\" This pigmentation is a specific dermatological manifestation associated with the infection and can occur during the acute or subacute phase of the disease. It is believed to be due to the deposition of hemosiderin, a pigment derived from the breakdown of red blood cells, in the skin. Incorrect Options : Option A Melasma: Melasma is a common skin condition characterized by brownish or grayish pigmentation on the face, particularly on the cheeks, forehead, and upper lip. It is typically triggered by hormonal changes, such as during pregnancy or with the use of hormonal contraceptives. Melasma is not directly related to the symptoms described in the scenario or to the use of NSAIDs. Option B Fixed drug eruption (FDE): Fixed drug eruption is a type of drug reaction characterized by the development of well-defined skin lesions after the administration of a particular medication. These lesions typically recur at the same site(s) each time the drug is taken. Brownish pigmentation may occur as part of the healing process, but the key feature of FDE is the recurrent appearance of the lesions at specific locations. The scenario does not mention any recurring skin lesions associated with drug intake, making FDE an unlikely diagnosis. Option C Dengue: Dengue is another viral infection transmitted by mosquitoes, particularly the Aedes mosquito. The symptoms of dengue include fever, body ache, and joint pain, which are similar to those described in the scenario. However, the development of brownish pigmentation over the nose is not a characteristic feature of dengue. Instead, dengue is known for causing other dermatological manifestations, such as a rash and red spots on the skin.",
+    "source_pages": [
+      719
+    ],
+    "id": "dermatology-pyq-719-12",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 719,
+    "difficulty": null
+  },
+  {
+    "question": "A mother has a pearly white papule on her forehead which her infant also develops. What is the cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HPV"
+      },
+      {
+        "id": "b",
+        "text": "Pox virus"
+      },
+      {
+        "id": "c",
+        "text": "Adenovirus"
+      },
+      {
+        "id": "d",
+        "text": "Herpes virus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Pox virus",
+    "explanation": "Correct Option : B A pearly white papule on the forehead of both the mother and her infant is suggestive of a condition called Molluscum contagiosum, which is caused by the Pox virus. Molluscum contagiosum is a common viral skin infection that primarily affects children, but it can also occur in adults. Molluscum contagiosum presents as small, flesh-colored or pearly white papules on the skin. These papules often have a central depression or \"dimple\" and can appear anywhere on the body, including the forehead. The infection is highly contagious and can be transmitted through direct skin-to-skin contact or by sharing personal items like towels or clothing. Incorrect options: Option A) HPV (Human Papillomavirus): While HPV can cause various types of skin lesions, including warts, it is not typically associated with pearly white papules on the forehead resembling Molluscum contagiosum. HPV commonly causes genital warts, plantar warts, and common warts on hands or feet, but it is not the primary cause of Molluscum contagiosum. Option C) Adenovirus: Adenovirus is a common respiratory virus that can cause a range of symptoms, including respiratory infections, conjunctivitis (pink eye), and gastroenteritis. It is not associated with pearly white papules on the skin like Molluscum contagiosum. Option D) Herpes virus: Herpes viruses, including herpes simplex virus (HSV) types 1 and 2, can cause oral and genital lesions, but they typically present as grouped vesicles (blisters) rather than pearly white papules. Herpes infections are characterized by recurrent episodes of painful blisters or sores, whereas Molluscum contagiosum appears as discrete papules.",
+    "source_pages": [
+      720,
+      721
+    ],
+    "id": "dermatology-pyq-720-13",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 720,
+    "difficulty": null
+  },
+  {
+    "question": "A child patient comes to OPD with history of black central arch rashes on his body , what is your diagnosis ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Meningococcemia"
+      },
+      {
+        "id": "b",
+        "text": "Dengue hemorrhagic fever"
+      },
+      {
+        "id": "c",
+        "text": "Leptospirosis"
+      },
+      {
+        "id": "d",
+        "text": "Scrub typhus"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Meningococcemia",
+    "explanation": "Correct option A. Meningococcemia is a bacterial infection caused by the bacterium Neisseria meningitidis. It is characterized by the presence of a petechial or purpuric rash, which appears as black central arch rashes on the body. The rash occurs due to small areas of bleeding under the skin, known as petechiae, that darken over time. Incorrect option Option B , Dengue hemorrhagic fever: Dengue fever is a viral infection transmitted by mosquitoes. While it can cause a rash, it typically presents as a maculopapular rash that is not characterized by black central arch rashes. Additionally, dengue hemorrhagic fever is a severe form of dengue that involves bleeding, but the rash pattern described in the question is not associated with dengue hemorrhagic fever. Option C , Leptospirosis: Leptospirosis is a bacterial infection caused by the spirochete bacteria of the genus Leptospira. It can cause a range of symptoms, including fever, muscle pain, and rash. However, the rash in leptospirosis is typically a maculopapular rash and does not typically present as black central arch rashes. Option D , Scrub typhus: Scrub typhus is an infectious disease caused by the bacteria Orientia tsutsugamushi. It is transmitted through the bite of infected mites. The characteristic rash in scrub typhus is an eschar, which is a dark, crusted lesion at the site of the mite bite. It does not typically present as black central arch rashes.",
+    "source_pages": [
+      722,
+      723
+    ],
+    "id": "dermatology-pyq-722-14",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Systemic Diseases And Skin",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 722,
+    "difficulty": null
+  },
+  {
+    "question": "Annular lesions are seen in all of the following conditions except?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tinea Corporis"
+      },
+      {
+        "id": "b",
+        "text": "Urticaria Pigmentosa"
+      },
+      {
+        "id": "c",
+        "text": "Pityriasis Rosea"
+      },
+      {
+        "id": "d",
+        "text": "Porokeratosis"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Urticaria Pigmentosa",
+    "explanation": "Correct Option B - Urticaria Pigmentosa: Urticaria pigmentosa is a form of mastocytosis that primarily affects the skin. It presents with urticarial lesions that heal with hyperpigmentation. Any minute trauma or stroking of lesions leads to the development of urticarial lesions. However, these lesions are not annular. Incorrect Options: Options A, C, and D: Annular lesions are seen in Tinea corporis, Pityriasis Rosea, and Porokeratosis.",
+    "source_pages": [
+      773
+    ],
+    "id": "dermatology-pyq-773-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 773,
+    "difficulty": null
+  },
+  {
+    "question": "The involvement of which of the following results in the given condition below?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Arteries"
+      },
+      {
+        "id": "b",
+        "text": "Vein"
+      },
+      {
+        "id": "c",
+        "text": "Lymphatics"
+      },
+      {
+        "id": "d",
+        "text": "DVT"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Lymphatics",
+    "explanation": "Correct Answer C - Lymphatics The image shows massive swelling of the lower limb with skin thickening and folds , characteristic of elephantiasis . Elephantiasis results from lymphatic obstruction , leading to chronic lymphedema and fibrosis . The most common cause is lymphatic filariasis due to Wuchereria bancrofti infection. Non-infectious causes include congenital lymphedema, malignancy, and post-surgical lymphatic damage . Lymphedema and Elephantiasis Feature Lymphedema (Elephantiasis) Cause Lymphatic obstruction (Filariasis, malignancy, surgery, congenital defects) Appearance Massive swelling, skin thickening, warty texture Stages 1. Pitting edema (early) 2. Non-pitting edema (late) 3. Fibrosis & skin changes (severe) Complications Skin infections, ulceration, restricted mobility Diagnosis Clinical examination, ultrasound, lymphoscintigraphy Treatment Limb elevation, compression therapy, antibiotics for infections, diethylcarbamazine (for filariasis) Arteries (Option A): Incorrect because arterial disease causes ischemia, pain, and ulceration, not massive swelling . Vein (Option B): Incorrect because venous insufficiency leads to varicose veins and stasis ulcers, not elephantiasis . DVT (Option D): Incorrect because deep vein thrombosis (DVT) presents with acute unilateral swelling, pain, and erythema, not chronic massive lymphedema .",
+    "source_pages": [
+      774,
+      775
+    ],
+    "id": "dermatology-pyq-774-2",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 774,
+    "difficulty": null
+  },
+  {
+    "question": "A school-going child who had applied henna comes to dermatology OPD with the following lesions. Her mother also complains that she has a habit of scratching her hand whenever she is studying. What is the diagnosis for this child?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contact dermatitis due to henna"
+      },
+      {
+        "id": "b",
+        "text": "Dermatitis artefacta"
+      },
+      {
+        "id": "c",
+        "text": "Polymorphous light eruption"
+      },
+      {
+        "id": "d",
+        "text": "Vitiligo"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Dermatitis artefacta",
+    "explanation": "Correct Answer B - Dermatitis artefacta Dermatitis artefacta is a condition characterized by self-inflicted skin lesions, consciously or unconsciously caused by the individual. It is considered a psychiatric disorder rather than a primary skin disease. The lesions in dermatitis artefacta often have unusual or bizarre patterns and may not follow the typical distribution or characteristics of known dermatological conditions. These lesions may appear in unusual shapes, patterns, or locations that are not consistent with typical henna reactions or allergic contact dermatitis. Treatment involves a multidisciplinary approach involving dermatologists, psychologists, and psychiatrists to address the underlying psychological issues and provide appropriate care and support to the individual. In the case of henna application, if the child deliberately scratches or traumatizes the skin in the area where henna was applied, it can result in skin lesions that resemble a dermatitis reaction. The child may create patterns or designs by scratching the skin, leading to the appearance of lesions. Incorrect Options: Contact dermatitis due to henna (Option A) : Could be a possible differential diagnosis, as henna can sometimes cause an allergic reaction in certain individuals. However, in this case, the option \"dermatitis artefacta\" suggests that the lesions are self-induced rather than a true allergic contact dermatitis. Polymorphous light eruption (Option C) : (PMLE) is a type of photodermatitis that occurs in response to exposure to sunlight or artificial ultraviolet (UV) light. However, the given information about henna application does not align with the characteristic triggers of PMLE. Vitiligo (Option D) : Vitiligo is an autoimmune disorder and does not involve the intentional or self-inflicted creation of skin lesions.",
+    "source_pages": [
+      776,
+      777
+    ],
+    "id": "dermatology-pyq-776-3",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 776,
+    "difficulty": null
+  },
+  {
+    "question": "What is the probable diagnosis of the condition affecting the hair, resulting in the following appearance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trichorrhexis nodosa"
+      },
+      {
+        "id": "b",
+        "text": "Trichorexis invaginate"
+      },
+      {
+        "id": "c",
+        "text": "Trichothiodystrophy"
+      },
+      {
+        "id": "d",
+        "text": "Monilethrix"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Trichothiodystrophy",
+    "explanation": "Correct Answer C - Trichothiodystrophy Trichothiodystrophy is a rare genetic disorder that affects the structure of the hair. One of the characteristic features of Trichothiodystrophy is the presence of \"tiger tail banding\" when the hair is examined under polarized light microscopy. This term refers to alternating light and dark bands along the hair shaft, resembling the pattern of a tiger's tail. Trichothiodystrophy is primarily characterized by brittle hair that is prone to breakage and has a characteristic appearance under the microscope. Some key features of Trichothiodystrophy include: Brittle Hair Tiger Tail Banding Variable Hair Color Intellectual and Developmental Disabilities Additional features may include dry and scaly skin, brittle nails, photosensitivity (sensitivity to sunlight), and ocular abnormalities. Incorrect Options: Trichorhexis nodosa (Option A) : Trichorhexis nodosa is a hair shaft disorder characterized by nodules or nodes along the hair shaft. It does not typically show the specific \"tiger tail banding\" pattern seen in Trichothiodystrophy. Trichorexis invaginata (Option B) : Trichorexis invaginata, also known as \"bamboo hair,\" is a condition in which the hair shaft is characterized by multiple invaginations or nodules. It does not present with the specific banding pattern seen in Trichothiodystrophy. Monilethrix (Option D) : Monilethrix is a hereditary hair disorder characterized by beaded hair shafts that resemble a necklace. It does not show the specific \"tiger tail banding\" pattern seen in Trichothiodystrophy.",
+    "source_pages": [
+      778,
+      779
+    ],
+    "id": "dermatology-pyq-778-4",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 778,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is the most probable diagnosis for a child born with membranes around the body, ectropion, and eclabium, presenting with lesions on the face, trunk, and extremities, and brought to the OPD, what is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Harlequin ichthyosis"
+      },
+      {
+        "id": "b",
+        "text": "Lamellar ichthyosis"
+      },
+      {
+        "id": "c",
+        "text": "Bathing suit ichthyosis"
+      },
+      {
+        "id": "d",
+        "text": "Ichthyosis vulgaris"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Harlequin ichthyosis",
+    "explanation": "Harlequin ichthyosis is likely a diagnosis based on the image shown. Harlequin Ichthyosis Introduction Harlequin ichthyosis is a rare, severe genetic skin disorder characterized by thick, armor-like scales covering the body at birth. It is an autosomal recessive condition caused by mutations in the ABCA12 gene, affecting lipid transport in the epidermis. Pathophysiology ABCA12 gene mutation leads to defective lipid transport, disrupting the skin barrier. This results in thickened, hyperkeratotic plates with deep fissures, severe dehydration, and increased infection risk. Features Thick, diamond-shaped scales covering the body Ectropion (everted eyelids) and eclabium (everted lips) Contracted digits (hypoplastic fingers and toes) Risk of severe dehydration, infections, and respiratory distress Delayed skin shedding , improving with time but requiring lifelong care Investigations & Diagnosis Clinical examination based on characteristic features at birth Genetic testing to confirm ABCA12 mutation Skin biopsy (rarely needed) shows massive hyperkeratosis Treatment Neonatal intensive care (hydration, temperature regulation) Emollients and keratolytics (e.g., petrolatum, urea, lactic acid) to soften scales Oral retinoids (e.g., acitretin, isotretinoin ) to reduce hyperkeratosis Antibiotics for secondary infections Lifelong skin care with moisturization and gentle exfoliation Autosomal recessive congenital ichthyosis: Subtype Clinical Features Genetic Defect Harlequin ichthyosis Thick, plate-like scales covering the entire body ABCA12 gene mutations Lamellar ichthyosis (Option B) Large thick scales, often present at birth TGM1, ALOX12B, ALOXE3, or NIPAL4 gene mutations Congenital ichthyosiform erythroderma (CIE) Generalized redness, fine white scales TGM1, ALOX12B, ALOXE3, or NIPAL4 gene mutations Self-healing collodion baby Membrane-like encasement at birth, followed by shedding TGM1, ALOX12B, ALOXE3, or NIPAL4 gene mutations Harlequin ichthyosis-like phenotypes Variations resembling harlequin ichthyosis Different genetic mutations, including PNPLA1, CYPF22, CASP14, CERS3, etc. Incorrect Options: Bathing suit ichthyosis (Option C) : A rare variant of lamellar ichthyosis where scaling predominantly affects the trunk and proximal limbs , sparing other areas, resembling a \"bathing suit\" pattern. Ichthyosis vulgaris (Option D) : A common inherited skin disorder characterized by fine, dry, scaly skin, especially on the extensor surfaces, due to filaggrin gene mutations leading to impaired skin barrier function.",
+    "source_pages": [
+      780,
+      781
+    ],
+    "id": "dermatology-pyq-780-5",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 780,
+    "difficulty": null
+  },
+  {
+    "question": "A 26-year-old male presented with a skin lesion as shown below. Biopsy shows the presence of hyperkeratosis . What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Atopic dermatitis"
+      },
+      {
+        "id": "b",
+        "text": "Psoriasis"
+      },
+      {
+        "id": "c",
+        "text": "Pemphigus vulgaris"
+      },
+      {
+        "id": "d",
+        "text": "Pemphigus foliaceus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Psoriasis",
+    "explanation": "Option b. Psoriasis is a persistent immune system skin jumble that is portrayed by the fast development and shedding of skin cells. As a result, thick, scaly skin patches are often reddish or pink in color and covered in silvery-white scales. Psoriasis can affect any part of the body, but the scalp, elbows, knees, lower back, and genitals are the most common locations Incorrect choices: Option a -Atopic dermatitis A group of conditions known as neutrophilic dermatoses (NDs) are characterized by skin lesions for which a histological examination reveals a significant inflammatory infiltrate, primarily composed of neutrophils, without evidence of infection.Red, crusty, itchy, and flaky patches, resembling oval or circular patches on the skin, are typical manifestations of atopic dermatitis. Option c. Pemphigus vulgaris is an uncommon immune system problem that influences the skin and mucous layers. Painful blisters and sores form on the skin as well as inside the mouth, nose, and genital area, indicating this condition. Option d. Pemphigus foliaceus is a skin and mucous membrane-affecting autoimmune disease. The development of crusty, scaly lesions or blisters on the skin, particularly on the face, scalp, and chest, is a sign of this condition. An autoimmune reaction in which the immune system makes antibodies that attack the proteins that hold skin cells(desmoglein-1) together is what causes pemphigus foliaceus.",
+    "source_pages": [
+      782
+    ],
+    "id": "dermatology-pyq-782-6",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 782,
+    "difficulty": null
+  },
+  {
+    "question": "What is the most suitable approach to minimize the likelihood of keloid recurrence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intralesional steroids"
+      },
+      {
+        "id": "b",
+        "text": "Surgery"
+      },
+      {
+        "id": "c",
+        "text": "Cryotherapy"
+      },
+      {
+        "id": "d",
+        "text": "Electrocoagulation"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Intralesional steroids",
+    "explanation": "Correct Option : A Intralesional steroids: This is the correct option. Intralesional steroid injections are commonly used in the management of keloids. Steroids, such as triamcinolone acetonide, are injected directly into the keloid to help reduce inflammation, shrink the scar tissue, and inhibit the overproduction of collagen. This can help prevent keloid recurrence after treatment. Incorrect Options: Option B: Surgery: This is an incorrect option. Surgical removal of a keloid can be performed, but it carries a risk of keloid recurrence, as the surgical incision itself can trigger the formation of new keloid tissue. Surgery alone is not usually sufficient to prevent keloid recurrence, and it is often combined with other treatments like steroid injections or radiation therapy. Option C: Cryotherapy: This is an incorrect option. Cryotherapy involves freezing the keloid with liquid nitrogen to destroy the abnormal tissue. While cryotherapy can be effective in reducing the size of the keloid, it may not address the underlying cause and is not considered the most reliable method for preventing keloid recurrence. Option D: Electrocoagulation: This is an incorrect option. Electrocoagulation involves using an electric current to destroy the keloid tissue. While it can be used as a treatment for keloids, it is not considered the primary method for preventing keloid recurrence.",
+    "source_pages": [
+      784
+    ],
+    "id": "dermatology-pyq-784-8",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 784,
+    "difficulty": null
+  },
+  {
+    "question": "A patient with fever and joint pain developed pigmentation on the nose after a few days of taking NSAIDs as shown below. What is the diagnosis ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Melasma"
+      },
+      {
+        "id": "b",
+        "text": "Fixed drug eruption"
+      },
+      {
+        "id": "c",
+        "text": "Lichen planus"
+      },
+      {
+        "id": "d",
+        "text": "Chikungunya"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Chikungunya",
+    "explanation": "Correct Option: Option D. Chikungunya: Chikungunya is a viral infection transmitted by mosquitoes. It is characterized by symptoms such as high fever, joint pain, muscle pain, headache, and rash. The development of pigmentation on the nose after taking NSAIDs is not a typical feature of chikungunya. Other symptoms, such as joint pain and fever, are more indicative of this diagnosis. Incorrect option: Option A. Melasma: Melasma is a common skin condition characterized by brown or gray patches on the face, particularly on the cheeks, forehead, and upper lip. It is not associated with fever or joint pain, so it is not the correct diagnosis in this case. Option B. Fixed drug eruption: Fixed drug eruption is a type of drug-induced skin reaction characterized by the development of well-defined, round or oval-shaped patches that recur in the same location each time the drug is taken. It typically presents as red or purplish lesions, but pigmentation on the nose is not a typical feature of fixed drug eruption. Option C. Lichen planus: Lichen planus is a chronic inflammatory condition that can affect the skin, mucous membranes, hair, and nails. It presents as itchy, flat-topped, purplish bumps that may have white streaks or lines on them. Pigmentation on the nose is not a characteristic feature of lichen planus.",
+    "source_pages": [
+      788,
+      789
+    ],
+    "id": "dermatology-pyq-788-11",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 788,
+    "difficulty": null
+  },
+  {
+    "question": "What is the usual cause of a condition characterized by blistering and peeling of more than 30% of the body's surface area?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Viral infection"
+      },
+      {
+        "id": "b",
+        "text": "Drugs"
+      },
+      {
+        "id": "c",
+        "text": "Fungal infection"
+      },
+      {
+        "id": "d",
+        "text": "Auto – immunity"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Drugs",
+    "explanation": "Correct Option: B A disease associated with the occurrence of blistering and peeling of over >30% of the body surface area is usually caused by drugs. This condition is known as Stevens-Johnson syndrome (SJS) or toxic epidermal necrolysis (TEN). SJS and TEN are severe skin reactions that can be life-threatening. Both SJS and TEN are typically triggered by certain medications, most commonly antibiotics, anticonvulsants, and nonsteroidal anti-inflammatory drugs (NSAIDs). When a person has an adverse reaction to these medications, it can lead to widespread blistering and peeling of the skin, affecting more than 30% of the body surface area. Incorrect Options : Option A Viral infection: While certain viral infections can cause skin rashes and blistering, they are not typically associated with the extensive blistering and peeling of over >30% of the body surface area as seen in SJS or TEN. Viral infections that can cause skin rashes include herpes simplex virus, varicella-zoster virus (chickenpox and shingles), and measles, among others. Option C Fungal infection: Fungal infections generally do not cause the extensive blistering and peeling seen in SJS or TEN. Fungal infections of the skin, such as tinea infections (ringworm), typically present as red, scaly, and itchy patches on the skin, rather than blistering and peeling. Option D Autoimmunity: Autoimmune conditions can result in various skin manifestations, but they are not specifically associated with the extensive blistering and peeling seen in SJS or TEN. Autoimmune blistering disorders, such as pemphigus and bullous pemphigoid, may cause blistering, but they do not typically lead to the widespread involvement of over >30% of the body surface area.",
+    "source_pages": [
+      790
+    ],
+    "id": "dermatology-pyq-790-12",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 790,
+    "difficulty": null
+  },
+  {
+    "question": "A 60-year-old female with a great toe infection. She had a significant discoloration with a subungual hyperkeratosis that caused surface changes. She was suspected of onychomycosis. Which is the topical drug given in toenail onychomycosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Itraconazole"
+      },
+      {
+        "id": "b",
+        "text": "Tavaborole"
+      },
+      {
+        "id": "c",
+        "text": "Griseofulvin"
+      },
+      {
+        "id": "d",
+        "text": "Caspofungin"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Tavaborole",
+    "explanation": "Tavaborole is a topical oxaborole antifungal specifically approved for onychomycosis of the toenails. It inhibits fungal leucyl-tRNA synthetase, disrupting protein synthesis. Onychomycosis is the fungal infection of the toenail (Onymychosis) or Tinea Unguium . Clinically , onychomycosis presents with various manifestations, including Discoloration of the nails (yellow, brown, or white), Thickening of the nail plate, Subungual hyperkeratosis (build-up of keratin debris under the nail), Onycholysis (separation of the nail plate from the nail bed), Nail dystrophy (deformation of the nail) Diagnosis: typically involves microscopic examination using KOH and fungal culture of nail clippings. Treatment: Oral antifungals such as terbinafine and itraconazole are often preferred. Nail lacquers such as ciclopirox (applied daily) olamine and amirolfine (applied weekly) are also used as topical agents to treat onychomycosis. The table below describes the types of onychomycosis Distal lateral subungual onychomycosis Most common Primarily affecting the distal & lateral portions of the nail Proximal subungual onychomycosis Seen in individuals with HIV The proximal portion of the nail plate Superficial white onychomycosis Characterized by the presence of white, crumbly material on the surface of the nail, which can be easily scrapped off Total dystrophic onychomycosis Characterized by extensive involvement of the nail plate, leading to complete destruction & deformity of the nail {{caption_text}} Itraconazole (Option A): Oral antifungal – Used for onychomycosis but given systemically, not topically. Griseofulvin (Option C): Oral antifungal – Primarily used for dermatophytosis; less effective for toenail infections. Caspofungin (Option D): Echinocandin antifungal – Used for systemic fungal infections like invasive candidiasis, not for onychomycosis.",
+    "source_pages": [
+      912,
+      913
+    ],
+    "id": "dermatology-pyq-912-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Fungal Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 912,
+    "difficulty": null
+  },
+  {
+    "question": "A 35-year-old patient presents to the OPD with a history of prolonged use of steroids for a skin condition. The patient complains of an expanding rash that has become less red and itchy since using the steroids. On examination, there are well-defined, slightly raised, erythematous plaques with central clearing and a scaly border on various parts of the body. What is the most likely diagnosis for this patient's condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tinea incognito"
+      },
+      {
+        "id": "b",
+        "text": "Tinea corporis"
+      },
+      {
+        "id": "c",
+        "text": "Tinea cruris"
+      },
+      {
+        "id": "d",
+        "text": "Tinea pedis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Tinea incognito",
+    "explanation": "Correct Option A - Tinea incognito Tinea incognito is a term used to describe fungal infections, specifically tinea (ringworm), that have been modified or worsened due to the inappropriate use of topical steroids. In this case, the patient's history of prolonged steroid use has likely led to the modification of the typical clinical appearance of the fungal infection. The expanding rash, reduced redness and itchiness, well-defined slightly raised plaques with central clearing, and scaly border all point to tinea incognito. The use of steroids can mask the inflammatory response and alter the clinical presentation, making it challenging to recognize the underlying fungal infection. Incorrect options: Option B - Tinea corporis: Tinea corporis, also known as ringworm, is a fungal infection of the skin characterized by red, itchy, circular, or oval lesions with an active border and central clearing. While the patient's presentation does involve some elements seen in tinea corporis (such as well-defined plaques and central clearing), the fact that the patient has been using steroids and the alteration of the typical symptoms makes tinea incognito a more appropriate diagnosis in this case. Option C - Tinea cruris: Tinea cruris, commonly referred to as jock itch, is a fungal infection that affects the groin and inner thighs. It typically presents as red, scaly, and sometimes itchy lesions with well-defined borders. The patient's symptoms are not limited to the groin area, and the modification of symptoms due to steroid use suggests a different diagnosis. Option D - Tinea pedis: Tinea pedis, also known as athlete's foot, is a fungal infection affecting the feet. It can cause redness, itching, and scaling between the toes and on the soles of the feet. The patient's presentation involves lesions on various parts of the body and the modification of symptoms due to steroid use, which makes tinea incognito a more suitable diagnosis.",
+    "source_pages": [
+      914
+    ],
+    "id": "dermatology-pyq-914-2",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Fungal Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 914,
+    "difficulty": null
+  },
+  {
+    "question": "A 10-year-old boy, presented with a mild painful swelling over the scalp since 3 months, as depicted below. Additionally, the patient confirms having a pet dog in his household. What is the most appropriate diagnosis of this condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Furuncle"
+      },
+      {
+        "id": "b",
+        "text": "Epidermoid cyst"
+      },
+      {
+        "id": "c",
+        "text": "Kerion"
+      },
+      {
+        "id": "d",
+        "text": "Folliculitis"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Kerion",
+    "explanation": "Clinical Presentation: Painful inflammatory swelling on the scalp . Chronic duration ( 3 months ). Associated with a pet dog , suggesting a zoophilic fungal infection . Classic Appearance: Boggy, pustular mass with crusting and hair loss . Purulent discharge . Seen in tinea capitis (Trichophyton species, Microsporum canis - from pets) . Most Likely Diagnosis: Kerion (inflammatory tinea capitis) {{caption_text}} Kerion and Tinea Capitis Variants Feature Kerion (Inflammatory Tinea Capitis) Non-inflammatory Tinea Capitis Cause Zoophilic fungi (Microsporum canis, Trichophyton mentagrophytes) Anthropophilic fungi (Trichophyton tonsurans) Appearance Boggy, pustular , inflammatory swelling Dry, scaly patches with black dots Hair loss Yes, scarring alopecia if untreated Yes, but non-scarring Pain/Discharge Painful , pus-filled lesions Painless, no pus Diagnosis KOH mount, Wood’s lamp (fluoresces with Microsporum) KOH mount, culture Treatment Oral griseofulvin or terbinafine , topical antifungals Oral antifungals , ketoconazole shampoo Furuncle (Option A): Incorrect because it is a bacterial infection (S. aureus) and lacks hair loss . Epidermoid cyst (Option B): Incorrect because cysts are non-inflammatory , firm, and do not drain pus. Folliculitis (Option D): Incorrect because it presents as multiple small pustules , not a boggy mass .",
+    "source_pages": [
+      915,
+      916
+    ],
+    "id": "dermatology-pyq-915-3",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Fungal Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 915,
+    "difficulty": null
+  },
+  {
+    "question": "A patient on anti-PD1 immunotherapy (nivolumab) comes with pruritis, eczema, and urticarial rashes. Histopathological examination reveals a subepidermal blister and direct immunofluorescence of the lesions showed linear C3 and IgG on basement membrane. What isthe diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dermatitis herpetiformis"
+      },
+      {
+        "id": "b",
+        "text": "Pemphigus vulgaris"
+      },
+      {
+        "id": "c",
+        "text": "Pemphigus foliaceous"
+      },
+      {
+        "id": "d",
+        "text": "Bullous Pemphigoid"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Bullous Pemphigoid",
+    "explanation": "Bullous Pemphigoid: BP is a common subepidermal immunobullous disorder mainly affecting elder people. Autoantibodies against hemidesmosomal target proteins BP230(BPAG1) and BP180(BPAG2) which finally leads to bullae formation. It is characterised by a prodromal non bullous stage with pruritis which is followed by a bullous stage. The later has intense pruritus with tense blisters and vesicles. These blisters show a negative Nikolsky sign but a positive Bulla spread sign. The rupture of blisters leads to yellow or hemorrhagic crust formation, which later heal without any scar. Oral lesions can occur sometimes. HPE shows a subepidermal split with inflammatory infiltrate, immunofluorescence shows a linear binding of immunoglobulin (IgG and C3) at the dermo-epidermal junction. Topical and systemic steroids are the mainstay of treatment. {{caption_text}} Dermatitis herpetiformis (Option A) DH is a gluten-sensitive enteropathy associated with deposition of IgA in the dermal papillae, not linear IgG or C3 at the basement membrane. DH typically shows granular IgA deposition in immunofluorescence and not the linear patterns seen here. Pemphigus vulgaris (Option B) PV is characterized by intraepidermal blistering and acantholysis (loss of cell-to-cell adhesion between keratinocytes). Immunofluorescence shows intercellular IgG (not linear staining at the basement membrane zone). The presence of subepidermal blisters here excludes PV. Pemphigus foliaceous (Option C) PF is another type of pemphigus that features intraepidermal blistering and acantholysis but lacks subepidermal blistering. Immunofluorescence in PF typically shows intercellular IgG, not the linear IgG and C3 at the basement membrane observed in this case.",
+    "source_pages": [
+      920,
+      921
+    ],
+    "id": "dermatology-pyq-920-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Blistering Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 920,
+    "difficulty": null
+  },
+  {
+    "question": "A 45-year-old male comes with recurrent blisters and oral ulcers for 3 years. The histology is as shown. What is the diagnosis of this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pemphigus vulgaris"
+      },
+      {
+        "id": "b",
+        "text": "Dermatitis herpetiformis"
+      },
+      {
+        "id": "c",
+        "text": "Bullous pemphigoid"
+      },
+      {
+        "id": "d",
+        "text": "Linear IgA disease — - — ~_ yy Se — ae SY a pe arr —<— AS ere —— = ~— >. ~ ; ™ * ~ > a ; > > = r >\" se Pd 7 t 4 \\\" \\ +\" ‘es rf it 4 : x { “ : x} ’ ¥ ~ . af ‘ ‘om wy —) 4 % > Faare"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Pemphigus vulgaris",
+    "explanation": "The above clinical features and HPE findings in this patient suggest the diagnosis of Pemphigus vulgaris (PV), which most commonly has antibodies against Desmoglein 3. Pemphigus vulgaris: PV is the most common chronic autoimmune blistering disease caused by antibodies against desmosomal adhesion proteins. They are characterized by the presence of flaccid blisters filled with clear fluid present on normal skin or an erythematous base. The blisters rupture producing painful erosion. Mucosal involvement is a very important and one of the distinguishing features of PV. Histopathology: Intraepidermal cleavage with acantholysis (detached keratinocytes) primarily localized to the suprabasal region Separation of basal keratinocytes along the basement membrane zone, resulting in an appearance that resembles a \"row of tombstones\" The target antigens for PV are most commonly Desmoglein 3 and sometimes Desmoglein 1. The image below shows the common target antigen in Intraepidermal Immunobullous Disorders. Dermatitis herpetiformis (Option B) Associated with celiac disease and characterized by intensely pruritic, grouped vesicles typically on extensor surfaces. Shows granular IgA deposits on immunofluorescence, not intercellular IgG. Bullous pemphigoid (Option C) Causes subepidermal blisters and does not commonly present with oral ulcers. Immunofluorescence shows linear IgG and C3 at the dermal-epidermal junction. Linear IgA disease (Option D) Characterized by linear IgA deposits at the basement membrane zone. Typically causes subepidermal blistering, not intraepidermal, and oral ulcers are less common.",
+    "source_pages": [
+      922,
+      923
+    ],
+    "id": "dermatology-pyq-922-2",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Blistering Disorders",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 922,
+    "difficulty": null
+  },
+  {
+    "question": "A young boy came to the OPD with complaints of severe itching at night. On examination, burrows are seen over intertriginous areas, axillae, umbilicus, and between digits. Which ofthe following transmits the condition described in the scenario?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Louse"
+      },
+      {
+        "id": "b",
+        "text": "Tick"
+      },
+      {
+        "id": "c",
+        "text": "Mite"
+      },
+      {
+        "id": "d",
+        "text": "Flea"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Mite",
+    "explanation": "The child’s symptoms of severe nocturnal itching and the presence of burrows in intertriginous areas, axillae, umbilicus, and between the fingers are characteristic of scabies, which is caused by Sarcoptes scabiei (a mite). Scabies: Parasitic infection of the skin caused by Sarcoptes scabiei (itch mite). Mode of spread: Scabies are highly contagious, and transmission is by skin-to-skin contact and fomites. Risk factors include poor personal hygiene. Clinical manifestation: The characteristic sign of scabies is the presence of burrows, Are thin, grayish-white or skin-colored, linear or wavy lines found in areas like the webbing between fingers, wrists, elbows, armpits, waistline, buttocks, genital area, and ankles, causing intense itching, especially at night. Examination typically reveals excoriated papules, typically over the web spaces of the fingers (as shown in the image). Other areas of the body that must be examined for lesions include: The medial aspect of the wrist The medial aspect of the forearm Umbilicus Axilla Nipple Genitalia/ groin- burrows (wavy, grey tunnels) This distribution is called the circle of Hebra. The face is typically spared, due to high amounts of sebum in the facial skin. Circle of Hebra demonstrating the typical location of scabies lesions Incorrect Options: Louse (Option A): Lice ( Pediculus humanus capitis, Pediculus humanus corporis, Pthirus pubis ) cause pediculosis (head/body/pubic lice) , which presents with itching and nits attached to hair shafts , not burrows in the skin. Tick (Option B): Ticks are blood-feeding arachnids that transmit diseases like Lyme disease, Rocky Mountain spotted fever, and babesiosis . They do not burrow into the skin or cause widespread itching. Flea (Option D): Fleas ( Pulex irritans ) cause pruritic papules , often in a clustered pattern (\"breakfast, lunch, and dinner\" sign) , but they do not form burrows in the skin.",
+    "source_pages": [
+      946,
+      947
+    ],
+    "id": "dermatology-pyq-946-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Parasitic Infection",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 946,
+    "difficulty": null
+  },
+  {
+    "question": "A patient presents with loss of sensation on the posterior surface of the ear along with a lesion. Which structure is most likely involved?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Greater Auricular Nerve"
+      },
+      {
+        "id": "b",
+        "text": "Internal Jugular Vein"
+      },
+      {
+        "id": "c",
+        "text": "External Jugular Vein"
+      },
+      {
+        "id": "d",
+        "text": "External Carotid Artery"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Greater Auricular Nerve",
+    "explanation": "The Greater Auricular Nerve is a branch of the cervical plexus (C2-C3) and provides sensory innervation to: The posterior surface of the ear . The skin over the angle of the mandible and parotid gland . Part of the posterior auricular region . Lesions affecting this nerve can lead to loss of sensation in these areas. Other options: Internal Jugular Vein (Option B) : A major venous structure that drains blood from the head and neck but does not contribute to sensory innervation . External Jugular Vein (Option C) : Also a venous structure , responsible for draining superficial areas of the head, but not involved in sensation. External Carotid Artery (Option D) : A major arterial supply to the face and scalp, but it does not play a role in sensory innervation .",
+    "source_pages": [
+      978
+    ],
+    "id": "dermatology-pyq-978-1",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Viral Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 978,
+    "difficulty": null
+  },
+  {
+    "question": "A female patient presents to the OPD with complaints of recurrent lesions on lips as shown below, which is associated with fever. Which of the following is the characteristic feature seen in Tzanck smear?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Handerson patterson bodies"
+      },
+      {
+        "id": "b",
+        "text": "Multinucleated giant cells"
+      },
+      {
+        "id": "c",
+        "text": "Owl eye appearance"
+      },
+      {
+        "id": "d",
+        "text": "Acantholytic cells"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Multinucleated giant cells",
+    "explanation": "The image given in the question is of Herpes labialis which is caused by Herpes simplex virus. Fever is one of the predisposing factor of Herpes labialis It is also called cold sore. It is usually present on the vermillion border of the lips. Smear is taken from the base of the vesicle Multinucleated giant cells and Acantholytic cells are present on Tzanck smear Herpes labialis/cold sore: Reactivation of latent infection in trigeminal ganglion, causing asymptomatic shedding or clinically evident recurrent disease. Causative organism: HSV-1 > HSV-2 . Features: Painful and pruritic lesions. Fever is often present, which subsides in 3-5 days. The initial vesicular lesions become pustular and then crusted before healing in 7-10 days without scarring . Can be associated with itching or burning before the development of lesions. Recurrent herpetic lesions are vesicular and ulcerative and tend to occur in the same region. Treatment : First line Acyclovir (topical/oral) Hydrocolloid dressing Topical penciclovir Second line Long-term prophylactic acyclovir Third line IV acyclovir Penciclovir Foscarnet IV cidofovir Topical imiquimod Handerson patterson bodies (Option A): Handerson patterson bodies is a histologic finding seen in Molluscum contagiosum. Owl eye appearance (Option C): refers to basophilic intranuclear inclusions surrounded by a clear halo, characteristic of Cytomegalovirus (CMV) infection. Acanthosis (Option D): Acanthosis is a histopathological finding seen in Chronic eczema.",
+    "source_pages": [
+      979,
+      980
+    ],
+    "id": "dermatology-pyq-979-2",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Viral Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 979,
+    "difficulty": null
+  },
+  {
+    "question": "A 3-year-old child is brought to the clinic with a generalized vesicular rash covering the entire body. The child's parents report that the rash started as red spots and quickly developed into fluid-filled blisters. The child also has a mild fever and is feeling irritable. What is the most likely diagnosis for this child's condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Varicella"
+      },
+      {
+        "id": "b",
+        "text": "Shingles"
+      },
+      {
+        "id": "c",
+        "text": "Smallpox"
+      },
+      {
+        "id": "d",
+        "text": "Dermatomyocytis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Varicella",
+    "explanation": "Correct Option A – Varicella This is the most likely diagnosis based on the symptoms described. Varicella is a viral infection caused by the varicella-zoster virus (VZV). It typically presents with a generalized vesicular rash that starts as red spots and quickly develops into fluid-filled blisters. The child may also have a mild fever and feel irritable. Chickenpox is common in children and is highly contagious. The vesicles eventually crust over and heal. It's important to note that a vaccine is available for varicella, which has greatly reduced the incidence of the disease. Incorrect Options: Option B - Shingles (Herpes Zoster): Shingles is also caused by the varicella-zoster virus. However, it typically occurs in adults who had chickenpox earlier in life. Shingles presents as a painful, localized vesicular rash along a specific dermatome (nerve pathway). It is less likely in a 3-year-old child and would present differently than the generalized rash described in the scenario. Option C - Smallpox: Smallpox is a highly contagious viral infection caused by the variola virus. However, smallpox has been eradicated from the general population due to successful vaccination efforts, and it hasn't been reported since the late 1970s. The symptoms and presentation of smallpox are different from the scenario described. Option D - Dermatomyositis: Dermatomyositis is a rare inflammatory disease that affects the muscles and skin. It typically presents with muscle weakness and a characteristic skin rash, but the rash pattern and symptoms are distinct from the generalized vesicular rash described in the scenario.",
+    "source_pages": [
+      984,
+      985
+    ],
+    "id": "dermatology-pyq-984-4",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Viral Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 984,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following does not exhibit the Koebner's phenomenon?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vitiligo"
+      },
+      {
+        "id": "b",
+        "text": "Psoriasis"
+      },
+      {
+        "id": "c",
+        "text": "Lichen planus"
+      },
+      {
+        "id": "d",
+        "text": "Herpes"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Herpes",
+    "explanation": "The development of skin lesions in areas of trauma or injury is referred to as Koebner's phenomenon, also known as the isomorphic response. It is a typical finding in a few skin conditions, including psoriasis, lichen planus, vitiligo, and morphea. Koebner's peculiarity isn't found in all skin conditions, nonetheless, and one condition in which it is commonly not noticed is rosacea. Incorrect choices: Option a. Vitiligo: Vitiligo is an immune system sickness. When the immune system attacks melanocyte-containing cells in the body it results in vitiligo. These are pigment-making cells. Option b. Psoriasis: Psoriasis is a skin condition that typically manifests as a rash with itchy, scaly patches on the scalp, trunk, knees, and elbows. Psoriasis is a prevalent, chronic, and long-term condition that has no cure. Option c. Lichen planus: Lichen planus is a condition of the skin, hair, nails, mouth, and genitals. On the skin, lichen planus often appears as purple, itchy, flat bumps that develop over several weeks.",
+    "source_pages": [
+      986
+    ],
+    "id": "dermatology-pyq-986-5",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Viral Infections",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 986,
+    "difficulty": null
+  },
+  {
+    "question": "What nutritional deficiency is commonly associated with a chronic alcoholic presenting with a pruritic, eczematous rash on the neck and dorsum of the hands?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vit B3"
+      },
+      {
+        "id": "b",
+        "text": "Vit B1"
+      },
+      {
+        "id": "c",
+        "text": "Vit D"
+      },
+      {
+        "id": "d",
+        "text": "Vit C"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Vit B3",
+    "explanation": "The patient is a chronic alcoholic with a pruritic, eczematous rash on the neck and dorsum of the hands, which is characteristic of pellagra—a disease caused by niacin (Vitamin B3) deficiency. Pellagra is characterized by the classic triad of symptoms: Dermatitis Bright red erythema- in sun-exposed areas (face, ankles, feet) Casal’s necklace - ↑pigmentation around the neck Diarrhoea, and Dementia. {{caption_text}} Causes of pellagra : Dietary Deficiency- Maize and Sorghum based diet Impaired Tryptophan Metabolism Factors Affecting Tryptophan to Niacin Conversion: Vitamin B6 Deficiency Medications: Isoniazid (INH), OCPs Hormonal Influences: Estrogen metabolites hinder tryptophan metabolism. Genetic Disorders: Inherited conditions like Hartnup disease can impede tryptophan absorption in the intestines and reabsorption in the kidneys Carcinoid Syndrome Other Contributing Factors: Alcoholism: Interferes with nutrient absorption, including niacin and tryptophan. Malabsorption Syndromes Incorrect Options: Vitamin B1 (Thiamine) Deficiency (Option B): Leads to Beriberi (wet/dry) and Wernicke-Korsakoff syndrome , which primarily causes neurological and cardiac symptoms rather than a rash. Vitamin D Deficiency (Option C): Causes rickets in children and osteomalacia in adults , presenting with bone pain and muscle weakness , but no skin rash. Vitamin C Deficiency (Option D): Leads to scurvy , characterized by bleeding gums, petechiae, impaired wound healing , and corkscrew hairs, but not the photosensitive rash seen in pellagra.",
+    "source_pages": [
+      990,
+      991
+    ],
+    "id": "dermatology-pyq-990-3",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 990,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following deficiencies causes follicular hyperkeratosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "b",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "c",
+        "text": "Vitamin E"
+      },
+      {
+        "id": "d",
+        "text": "Vitamin B6"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Vitamin A",
+    "explanation": "Follicular hyperkeratosis is characterized by dry, rough skin with small, keratotic papules around hair follicles, often seen in Vitamin A deficiency. This occurs due to abnormal keratinization of epithelial cells. Vitamin A Deficiency Manifestations : 1) Ocular manifestations : Vitamin A deficiency is the most significant preventable cause of blindness, especially in children below 5 in developing countries. Early Signs: Loss of sensitivity to green light. Difficulty adapting to dim light. Night blindness. Prolonged Deficiency: Xerophthalmia: Dry, thick, keratinized conjunctiva and cornea. If untreated, it leads to corneal ulceration and ultimately results in blindness due to the formation of opaque scar tissue. WHO grading of xerophthalmia: XN Night blindness. X1 X1A: Conjunctival xerosis. X1B: Bitot spots. X2 Corneal xerosis. X3 X3A: Corneal ulceration, less than one-third. X3B: Corneal ulceration, more than one-third. XS Corneal scar. XF Xerophthalmic fundus. Bitot's Spots: Grayish-white triangular plaques firmly adherent to the conjunctiva. Keratomalacia: When xerophthalmia persists for a longer time, it progresses to keratomalacia (corneal softening). 2) Immune Function: Deficiency increases susceptibility to infections. Infection reduces retinol-binding protein synthesis, lowering vitamin A levels and impairing immune responses. 3) Skin and Mucous Membrane Lesions: Follicular Hyperkeratosis (Phrynoderma): Causes rough skin due to hyperkeratinization of the follicular epithelium. Keratinizing Metaplasia: Affects respiratory, gastrointestinal, and genitourinary tracts. Epithelium is atrophied. 4) Other General Manifestation : Growth retardation due to defective synthesis of chondroitin sulfate. Decreased protein synthesis. Incorrect Options: Vitamin C Deficiency (Option B): Causes scurvy, leading to corkscrew hairs, perifollicular hemorrhages, and poor wound healing, but not follicular hyperkeratosis. Vitamin E Deficiency (Option C): Causes neurological symptoms (ataxia, peripheral neuropathy, hemolytic anemia) but does not affect keratinization. Vitamin B6 Deficiency (Option D): Leads to cheilitis, glossitis, irritability, and neuropathy, but not follicular hyperkeratosis.",
+    "source_pages": [
+      992
+    ],
+    "id": "dermatology-pyq-992-4",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 992,
+    "difficulty": null
+  },
+  {
+    "question": "The given condition is caused by which drug ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Actinomycin"
+      },
+      {
+        "id": "b",
+        "text": "Bleomycin"
+      },
+      {
+        "id": "c",
+        "text": "Mitomycin C"
+      },
+      {
+        "id": "d",
+        "text": "Doxorubicin"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Bleomycin",
+    "explanation": "Flagellate dermatitis, also known as \"flagellate erythema,\" is a distinctive skin reaction that can occur as a side effect of certain medications. Among the given options, the most commonly associated drug with flagellate dermatitis is Bleomycin, which is an antineoplastic medication used in the treatment of various cancers. Flagellate dermatitis typically appears as linear or streak-like red or brownish patches on the skin, resembling the marks left by a whip or a scratch. It usually occurs on the trunk, extremities, or face and is believed to be an idiosyncratic reaction to Bleomycin. Bleomycin-induced flagellate dermatitis is thought to be related to the drug's ability to induce the release of inflammatory mediators, resulting in the characteristic skin reaction. It typically occurs within a few days to weeks after the administration of Bleomycin and tends to resolve spontaneously once the drug is discontinued. Some common side effects associated with the use of Bleomycin: Side Effect Description Pulmonary Toxicity Bleomycin is known to cause lung damage, which can lead to pulmonary fibrosis and respiratory symptoms such as cough, shortness of breath, and decreased lung function. Skin Toxicity Bleomycin can cause skin reactions, including flagellate dermatitis (linear streaks on the skin), erythema (redness), and skin desquamation (peeling). Mucosal Toxicity Bleomycin can cause mucosal damage, resulting in mouth sores, sore throat, and inflammation of the oral and nasal mucosa. Fever Fever is a common side effect of Bleomycin treatment and can occur shortly after administration. Hematologic Toxicity Bleomycin can suppress bone marrow function, leading to decreased production of blood cells, including red blood cells, white blood cells, and platelets. Nail Changes Bleomycin can cause nail abnormalities, including nail discoloration, brittle nails, and nail bed inflammation. Allergic Reactions Allergic reactions to Bleomycin can occur, ranging from mild rash to severe hypersensitivity reactions, including anaphylaxis. Incorrrect Options: Actinomycin (Option A) : Actinomycin is an antibiotic medication used in chemotherapy. While it can cause various dermatological side effects, flagellate dermatitis is not commonly associated with Actinomycin use. Mitomycin C (Option C) : Mitomycin C is an antineoplastic medication used in the treatment of certain cancers. While it can cause skin reactions, flagellate dermatitis is not a recognized side effect commonly associated with Mitomycin C use. Doxorubicin (Option D) : Doxorubicin is an anthracycline chemotherapy drug used to treat various types of cancer. While it can cause skin-related side effects, flagellate dermatitis is not a well-known or commonly reported side effect of Doxorubicin use.",
+    "source_pages": [
+      1000,
+      1001
+    ],
+    "id": "dermatology-pyq-1000-7",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 1000,
+    "difficulty": null
+  },
+  {
+    "question": "A patient presents with the given rash after he had taken NSAIDs for his knee pain. He reported that he developed the same rash in the same location 6 months ago when he took the same drugs for back pain. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Drug hypersensitivity"
+      },
+      {
+        "id": "b",
+        "text": "Post inflammatory hyperpigmentation"
+      },
+      {
+        "id": "c",
+        "text": "Fixed drug eruption"
+      },
+      {
+        "id": "d",
+        "text": "Drug-induced hyper melanosis"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Fixed drug eruption",
+    "explanation": "The recurrent nature of the rash in the same location after taking NSAIDs strongly supports Fixed Drug Eruption (FDE). Fixed drug eruption: Fixed drug eruption is a distinctive cutaneous allergic reaction that characteristically recurs at the same sites with the same morphology on re-exposure to the medication or other chemical agent. {{caption_text}} Type 4 hypersensitivity reaction (Option B ruled out) Causative drugs: Co-trimoxazole, NSAIDs, tetracyclines, sulfonamides. Mediated by memory T-cells. Acutely, erythematous and bullous phases of fixed eruptions, followed by well-circumscribed areas of slate-brown pigmentation Site of lesions: Mucous membrane (Lips, tongues, Glans penis), face and acral areas although can occur anywhere on the skin surface. Leaves residual hyperpigmentation on healing (Option A ruled out). Upon reexposure, lesions develop within 30 minutes to 8 hours (Option C ruled out). Treatment: Stop the causative drug. Topical steroids and antibiotics combinations Incorrect Options Drug hypersensitivity (Option A): While this is a broad term for adverse drug reactions, it doesn't specify the unique characteristic of recurrence at the same site. Post-inflammatory hyperpigmentation (PIH) (Option B): PIH is a result of inflammation or injury to the skin, but it wouldn't consistently reappear in the same location with each exposure to the same drug. Drug-induced hypermelanosis (Option D): This is a general term for increased melanin production due to drugs, but it doesn't fit the specific pattern of a solitary lesion recurring at the same site with each drug exposure.",
+    "source_pages": [
+      1002,
+      1003
+    ],
+    "id": "dermatology-pyq-1002-8",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 1002,
+    "difficulty": null
+  },
+  {
+    "question": "A farmer presented to the outpatient department with a swelling over his palm as shown in the photo. A few months back he got injured with a thorn. What is the presentation given below?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ameloblastoma"
+      },
+      {
+        "id": "b",
+        "text": "Embryogenic dermoid"
+      },
+      {
+        "id": "c",
+        "text": "Sequestration dermoid"
+      },
+      {
+        "id": "d",
+        "text": "Implantation dermoid"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Implantation dermoid",
+    "explanation": "An implantation dermoid is a type of dermoid cyst that occurs due to the accidental implantation of epidermal cells into the deeper tissues following trauma, such as thorn pricks, puncture wounds, or surgical procedures. Dermoid Cyst: Pathophysiology: Formed when epithelial tissue is trapped along the lines of embryonic fusion. Common Sites: Outer canthus of the eye Post-auricular region Clinical Features: Cystic swelling (Fluctuation test positive) Skin can be pinched over the swelling Investigations: X-ray/CT must be done to rule out intracranial extension before surgery Management: Surgical excision Implantation Dermoid: Occurs due to injury Most common after ear piercing Management: Surgical excision Ameloblastoma (Option A): is a benign odontogenic tumor generally present in the jawbone. Embryogenic dermoid (Option B): A dermoid cyst is a benign cutaneous developmental anomaly that arises from the entrapment of ectodermal elements along the lines of embryonic closure. Sequestration dermoid (Option C): Dermoid cysts result from an abnormal alteration in fetal development. They occur due to the abnormal sequestration and inclusion of the surface ectoderm along the lines of skin fusion during embryologic development.",
+    "source_pages": [
+      1006,
+      1007
+    ],
+    "id": "dermatology-pyq-1006-10",
+    "subject": "Dermatology PYQ (Notes)",
+    "topic": "Miscellaneous",
+    "exam": null,
+    "source": "Dermatology (Full Notes)",
+    "source_page": 1006,
+    "difficulty": null
+  }
+]

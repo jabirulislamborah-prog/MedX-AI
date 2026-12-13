@@ -37,7 +37,7 @@ export default function SquadsPage() {
 
       // Load squad members with their XP this week
       const { data: members } = await supabase
-        .from('profiles')
+        .from('leaderboard_profiles')
         .select('id,full_name,xp,streak_days,level,weekly_xp')
         .eq('squad_id', prof.squad_id)
         .order('weekly_xp', { ascending: false })

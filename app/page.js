@@ -2,11 +2,11 @@ import Link from 'next/link'
 import Image from 'next/image'
 
 export const metadata = {
-  title: 'MedDrill — Your PDF → Board-Ready in 60 Seconds',
-  description: 'Upload any medical PDF. MedDrill instantly generates USMLE-style questions, spaced repetition flashcards, and a Socratic AI tutor from YOUR exact material. Built for med students who actually want to pass.',
+  title: 'MedDrill — Focused study tools for medical learners',
+  description: 'Turn course materials into practice questions and review cards, with an AI tutor for medical education. Check generated content against your trusted study resources.',
   openGraph: {
-    title: 'MedDrill — The AI Study Engine for Medical Students',
-    description: 'Stop building Anki cards for 10 hours. MedDrill converts your professor\'s PDF into a complete gamified study system in 60 seconds.',
+    title: 'MedDrill — Focused study tools for medical learners',
+    description: 'Create practice questions and review cards from your course materials, then study with an AI tutor.',
     url: 'https://med-x-ai-eight.vercel.app',
     siteName: 'MedDrill',
     type: 'website',
@@ -15,7 +15,7 @@ export const metadata = {
 
 export default function LandingPage() {
   return (
-    <div style={{minHeight:'100vh',background:'#050510',color:'#F0EEFF',fontFamily:"'Inter',sans-serif",overflowX:'hidden'}}>
+    <div style={{minHeight:'100dvh',background:'#050510',color:'#F0EEFF',fontFamily:"'Inter',sans-serif",overflowX:'hidden'}}>
 
       {/* ── GLOBAL BG MESH ── */}
       <div style={{
@@ -30,7 +30,7 @@ export default function LandingPage() {
       {/* ── NAVIGATION ── */}
       <nav style={{
         display:'flex',alignItems:'center',justifyContent:'space-between',
-        padding:'0 40px',height:64,
+        padding:'0 clamp(16px, 5vw, 40px)',height:'calc(64px + env(safe-area-inset-top))',paddingTop:'env(safe-area-inset-top)',
         borderBottom:'1px solid rgba(255,255,255,0.06)',
         position:'sticky',top:0,
         background:'rgba(5,5,16,0.8)',backdropFilter:'blur(24px)',
@@ -45,11 +45,11 @@ export default function LandingPage() {
           }}>⚕️</div>
           <span style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700,fontSize:'1.1rem',letterSpacing:'-0.02em'}}>MedDrill</span>
         </div>
-        <div style={{display:'flex',alignItems:'center',gap:8}}>
-          <Link href="/login" style={{padding:'8px 18px',borderRadius:999,fontSize:'0.875rem',fontWeight:500,color:'rgba(240,238,255,0.7)',transition:'color 0.2s'}}>Log In</Link>
+        <div style={{display:'flex',alignItems:'center',gap:8,flexShrink:0}}>
+          <Link href="/login" className="landing-login" style={{padding:'8px 14px',borderRadius:999,fontSize:'0.875rem',fontWeight:500,color:'rgba(240,238,255,0.7)',transition:'color 0.2s',whiteSpace:'nowrap'}}>Log In</Link>
           <Link href="/signup" style={{
-            padding:'9px 22px',borderRadius:999,fontSize:'0.875rem',fontWeight:600,
-            background:'rgba(108,92,231,1)',color:'white',
+            padding:'9px 18px',borderRadius:999,fontSize:'0.875rem',fontWeight:600,
+            background:'rgba(108,92,231,1)',color:'white',whiteSpace:'nowrap',
             boxShadow:'0 0 0 1px rgba(139,124,246,0.5), 0 4px 20px rgba(108,92,231,0.3)',
             transition:'all 0.2s',display:'inline-block'
           }}>Start Free →</Link>
@@ -71,7 +71,7 @@ export default function LandingPage() {
           textTransform:'uppercase'
         }}>
           <span style={{width:6,height:6,borderRadius:'50%',background:'#00D2A0',display:'inline-block',animation:'pulse 2s infinite'}} />
-          500+ Med Students · 12 Universities
+          A study workspace for medical learners
         </div>
 
         {/* Headline */}
@@ -82,11 +82,11 @@ export default function LandingPage() {
           fontWeight:800,lineHeight:1.05,letterSpacing:'-0.03em',
           color:'#F0EEFF'
         }}>
-          Your professor's PDF →{' '}
+          Make your study time{' '}
           <span style={{
             background:'linear-gradient(135deg,#3B82F6,#0D9488)',
             WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'
-          }}>Board-ready in 60 seconds.</span>
+          }}>more active.</span>
         </h1>
 
         {/* Sub-headline */}
@@ -95,7 +95,7 @@ export default function LandingPage() {
           fontSize:'1.2rem',lineHeight:1.7,
           color:'rgba(162,155,204,0.9)',fontWeight:400
         }}>
-          Upload any medical PDF. MedDrill instantly generates USMLE-style vignettes, spaced repetition flashcards, and a Socratic AI tutor — all from <em>your exact material</em>. No other platform does this.
+          Upload course materials to create practice questions and review cards, then ask the AI tutor to help you work through a topic. Generated content can be inaccurate, so check it against trusted sources.
         </p>
 
         {/* CTAs */}
@@ -107,7 +107,7 @@ export default function LandingPage() {
             See How It Works ↓
           </Link>
         </div>
-        <p style={{fontSize:'0.8rem',color:'rgba(107,100,144,0.8)',marginBottom:60}}>Free forever on Starter · Cancel Pro anytime</p>
+        <p style={{fontSize:'0.8rem',color:'rgba(107,100,144,0.8)',marginBottom:60}}>See the pricing page for plan details and payment availability.</p>
 
         {/* Hero Product Screenshot */}
         <div style={{
@@ -136,28 +136,26 @@ export default function LandingPage() {
       {/* ══════════════════════════════════════════════
           SECTION 2 — THE PAIN (Problem Agitation)
       ══════════════════════════════════════════════ */}
-      <section style={{position:'relative',zIndex:1,padding:'100px 24px',background:'rgba(255,255,255,0.015)',borderTop:'1px solid rgba(255,255,255,0.04)',borderBottom:'1px solid rgba(255,255,255,0.04)'}}>
-        <div style={{maxWidth:1080,margin:'0 auto'}}>
+      <section style={{position:'relative',zIndex:1,padding:'100px 24px',background:'rgba(255,255,255,0.015)',borderTop:'1px solid rgba(255,255,255,0.04)',borderBottom:'1px solid rgba(255,255,255,0.04)'}}>          <div style={{maxWidth:1080,margin:'0 auto'}}>
           <div style={{textAlign:'center',marginBottom:64}}>
+
             <div style={{
               display:'inline-block',padding:'4px 14px',borderRadius:999,marginBottom:20,
               background:'rgba(255,107,107,0.1)',border:'1px solid rgba(255,107,107,0.2)',
               fontSize:'0.75rem',fontWeight:700,color:'#FF6B6B',letterSpacing:'0.08em',textTransform:'uppercase'
-            }}>The Problem</div>
+            }}>Study workspace</div>
             <h2 style={{fontSize:'clamp(2rem,4vw,3rem)',fontWeight:800,letterSpacing:'-0.03em',marginBottom:16,fontFamily:"'Space Grotesk',sans-serif"}}>
-              You're studying 14 hours a day<br/>and <span style={{color:'#FF6B6B'}}>still not retaining.</span>
+              Turn course notes into<br/><span style={{color:'#FF6B6B'}}>practice and review.</span>
             </h2>
             <p style={{color:'rgba(162,155,204,0.8)',fontSize:'1.1rem',maxWidth:560,margin:'0 auto',lineHeight:1.7}}>
-              The med school study stack is broken. You're paying for 5 platforms, spending hours making cards, and forgetting everything by morning.
+              Medical study involves a lot of material. MedDrill gives you one place to turn course notes into practice questions and review cards.
             </p>
-          </div>
-
-          {/* Pain stats grid */}
-          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(240px,1fr))',gap:1,borderRadius:20,overflow:'hidden',border:'1px solid rgba(255,255,255,0.06)'}}>
+          </div>              {/* Study tools overview */}
+          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(240px,100%),1fr))',gap:1,borderRadius:20,overflow:'hidden',border:'1px solid rgba(255,255,255,0.06)'}}>
             {[
-              { stat:'67%', label:'of what you study is forgotten within 24 hours', source:'Ebbinghaus Forgetting Curve', color:'#FF6B6B' },
-              { stat:'10+ hrs', label:'wasted every week just building Anki cards — not studying them', source:'r/medicalschool survey', color:'#FDCB6E' },
-              { stat:'$1,200+', label:'spent per year on UWorld, BnB, Pathoma, Sketchy, Anki Pro', source:'Based on platform pricing', color:'#A855F7' },
+              { stat:'Practice', label:'Turn your own course materials into questions and review cards', source:'Study from your materials', color:'#FF6B6B' },
+              { stat:'Review', label:'Use active recall to revisit the topics you are studying', source:'Learning tools', color:'#FDCB6E' },
+              { stat:'Focus', label:'Keep your study tools together in one workspace', source:'Built for study sessions', color:'#A855F7' },
             ].map((item,i)=>(
               <div key={i} style={{
                 padding:'40px 36px',
@@ -174,7 +172,7 @@ export default function LandingPage() {
       </section>
 
       {/* ══════════════════════════════════════════════
-          SECTION 3 — HOW IT WORKS
+          SECTION 3 — STUDY FLOW
       ══════════════════════════════════════════════ */}
       <section id="how-it-works" style={{position:'relative',zIndex:1,padding:'100px 24px'}}>
         <div style={{maxWidth:1000,margin:'0 auto'}}>
@@ -183,29 +181,29 @@ export default function LandingPage() {
               display:'inline-block',padding:'4px 14px',borderRadius:999,marginBottom:20,
               background:'rgba(0,210,160,0.1)',border:'1px solid rgba(0,210,160,0.2)',
               fontSize:'0.75rem',fontWeight:700,color:'#00D2A0',letterSpacing:'0.08em',textTransform:'uppercase'
-            }}>How It Works</div>
+            }}>How it works</div>
             <h2 style={{fontSize:'clamp(2rem,4vw,3rem)',fontWeight:800,letterSpacing:'-0.03em',marginBottom:16,fontFamily:"'Space Grotesk',sans-serif"}}>
-              From PDF to <span style={{background:'linear-gradient(135deg,#8B7CF6,#00D2A0)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'}}>passing score</span> in three steps.
+              Turn course notes into <span style={{background:'linear-gradient(135deg,#8B7CF6,#00D2A0)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'}}>active study.</span>
             </h2>
-            <p style={{color:'rgba(162,155,204,0.8)',fontSize:'1.1rem'}}>No setup. No card creation. No wasted hours.</p>
+            <p style={{color:'rgba(162,155,204,0.8)',fontSize:'1.1rem'}}>Upload a document, review the generated practice material, then study at your own pace.</p>
           </div>
 
-          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(280px,1fr))',gap:24,position:'relative'}}>
+          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(280px,100%),1fr))',gap:24,position:'relative'}}>
             {/* Connecting lines (decorative) */}
             {[
               {
                 num:'01',icon:'📄',title:'Upload Your PDF',
-                desc:'Drop your professor\'s slides, a First Aid chapter, or any medical PDF. We accept anything.',
+                desc:'Drop your course slides, notes, or other educational material you have permission to use.',
                 accent:'#6C5CE7'
               },
               {
-                num:'02',icon:'⚡',title:'AI Generates Everything',
-                desc:'In 60 seconds: USMLE-style vignettes, concept flashcards, and a Socratic AI tutor — tuned to YOUR material.',
+                num:'02',icon:'⚡',title:'Review generated practice',
+                desc:'Create practice questions and review cards from your study material, then ask the tutor about concepts.',
                 accent:'#00D2A0'
               },
               {
-                num:'03',icon:'🎮',title:'Play & Master',
-                desc:'5-minute gamified drills with spaced repetition push information into long-term memory. Study 5× faster than passive reading.',
+                num:'03',icon:'🎮',title:'Study at your own pace',
+                desc:'Use short practice sessions and spaced-repetition reviews to revisit course topics.',
                 accent:'#FDCB6E'
               },
             ].map((step,i)=>(
@@ -239,20 +237,20 @@ export default function LandingPage() {
       {/* ══════════════════════════════════════════════
           SECTION 4 — FEATURES BENTO GRID
       ══════════════════════════════════════════════ */}
-      <section style={{position:'relative',zIndex:1,padding:'0 24px 100px'}}>
-        <div style={{maxWidth:1080,margin:'0 auto'}}>
+      <section style={{position:'relative',zIndex:1,padding:'0 24px 100px'}}>          <div style={{maxWidth:1080,margin:'0 auto'}}>
           <div style={{textAlign:'center',marginBottom:64}}>
+
             <div style={{
               display:'inline-block',padding:'4px 14px',borderRadius:999,marginBottom:20,
               background:'rgba(108,92,231,0.1)',border:'1px solid rgba(108,92,231,0.2)',
               fontSize:'0.75rem',fontWeight:700,color:'#8B7CF6',letterSpacing:'0.08em',textTransform:'uppercase'
-            }}>The Engine</div>
+            }}>Study tools</div>
             <h2 style={{fontSize:'clamp(2rem,4vw,3rem)',fontWeight:800,letterSpacing:'-0.03em',marginBottom:16,fontFamily:"'Space Grotesk',sans-serif"}}>
-              One platform. Your entire study stack — <span style={{color:'#8B7CF6'}}>replaced.</span>
+              Practice from your own <span style={{color:'#8B7CF6'}}>course materials.</span>
             </h2>
           </div>
 
-          <div className="responsive-grid" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(280px,1fr))',gap:16}}>
+          <div className="responsive-grid" style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(280px,100%),1fr))',gap:16}}>
             {/* BIG card — AI QBank */}
             <div style={{
               gridColumn:'1 / -1',padding:'44px 40px',borderRadius:20,
@@ -265,10 +263,10 @@ export default function LandingPage() {
                 background:'rgba(108,92,231,0.2)',border:'1px solid rgba(108,92,231,0.3)',
                 fontSize:'0.72rem',fontWeight:700,color:'#8B7CF6',letterSpacing:'0.06em',
                 textTransform:'uppercase',marginBottom:24
-              }}>Instant AI Generation</div>
-              <h3 style={{fontSize:'clamp(1.5rem,3vw,2rem)',fontWeight:800,marginBottom:16,lineHeight:1.2,letterSpacing:'-0.03em',fontFamily:"'Space Grotesk',sans-serif"}}>Save 10+ hours<br/>every week.</h3>
+              }}>From your study material</div>
+              <h3 style={{fontSize:'clamp(1.5rem,3vw,2rem)',fontWeight:800,marginBottom:16,lineHeight:1.2,letterSpacing:'-0.03em',fontFamily:"'Space Grotesk',sans-serif"}}>Practice from<br/>your course materials.</h3>
               <p style={{color:'rgba(162,155,204,0.85)',lineHeight:1.75,fontSize:'1rem',maxWidth:400}}>
-                Making quality Anki cards takes longer than actually studying them. Our AI reads your PDF, extracts highest-yield facts, and builds USMLE-style vignettes and flashcards — while you sleep.
+                Upload educational notes to generate questions and review cards. Check AI-generated answers against your course materials before relying on them.
               </p>
             </div>
 
@@ -280,7 +278,7 @@ export default function LandingPage() {
               <div style={{fontSize:'2.5rem',marginBottom:20}}>⚔️</div>
               <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>PvP Medical Duels</h3>
               <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>
-                Challenge classmates in real-time 10-question medical battles. Competition forces recall. Recall forces retention.
+                Practice with classmates using available medical study questions.
               </p>
             </div>
 
@@ -290,21 +288,32 @@ export default function LandingPage() {
               background:'rgba(0,210,160,0.06)',border:'1px solid rgba(0,210,160,0.15)',
             }}>
               <div style={{fontSize:'2.5rem',marginBottom:20}}>🧠</div>
-              <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>Socratic AI Tutor</h3>
+              <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>AI study tutor</h3>
               <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>
-                Stuck on a concept? The AI tutor questions you back, guiding you to the answer using your own reasoning — not just giving the answer.
+                Ask study questions and use the tutor to work through difficult concepts. Check explanations against trusted educational sources.
               </p>
             </div>
             
+            {/* Voice revision */}
+            <div style={{
+              padding:'36px 32px',borderRadius:20,
+              background:'rgba(0,210,160,0.05)',border:'1px solid rgba(0,210,160,0.18)',
+            }}>
+              <div style={{fontSize:'2.5rem',marginBottom:20}}>🎙️</div>
+              <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>Talk to Drilly</h3>
+              <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>
+                Too tired to read? Drilly speaks your weak-spot questions, you answer out loud, hands free. Educational only — check answers against trusted sources.
+              </p>
+            </div>
+
             {/* Daily Streaks */}
             <div style={{
               padding:'36px 32px',borderRadius:20,
               background:'rgba(255,107,107,0.06)',border:'1px solid rgba(255,107,107,0.15)',
             }}>
-              <div style={{fontSize:'2.5rem',marginBottom:4}}>🔥</div>
-              <div style={{fontFamily:"'Space Grotesk',sans-serif",fontSize:'2.5rem',fontWeight:800,color:'#FF6B6B',marginBottom:4,letterSpacing:'-0.04em'}}>47</div>
-              <div style={{fontSize:'0.75rem',fontWeight:700,color:'rgba(107,100,144,0.8)',letterSpacing:'0.06em',textTransform:'uppercase',marginBottom:12}}>Day Streak 🔥</div>
-              <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>Daily streaks + loss aversion keep you showing up. Students hate losing streaks.</p>
+              <div style={{fontSize:'2.5rem',marginBottom:20}}>🔥</div>
+              <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>Keep a study streak</h3>
+              <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>Track study sessions and build a routine at a pace that works for you.</p>
             </div>
 
             {/* IMG Track */}
@@ -319,8 +328,8 @@ export default function LandingPage() {
                   background:'rgba(0,210,160,0.1)',border:'1px solid rgba(0,210,160,0.2)',
                   fontSize:'0.72rem',fontWeight:700,color:'#00D2A0',letterSpacing:'0.06em',textTransform:'uppercase'
                 }}>Pre-Built Tracks</div>
-                <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>Zero-upload Quick Start</h3>
-                <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>Don't have a PDF? We've pre-mapped First Aid, Pathoma, and Robbins Pathology into ready-to-play gamified USMLE tracks. Hit play in 30 seconds.</p>
+                <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>Study tracks</h3>
+                <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>Explore available study topics, or bring your own educational notes. Check each track&apos;s content against your trusted course material.</p>
               </div>
               <div style={{display:'flex',flexDirection:'column',gap:10,flexShrink:0}}>
                 {[
@@ -353,11 +362,11 @@ export default function LandingPage() {
               display:'inline-block',padding:'4px 14px',borderRadius:999,marginBottom:20,
               background:'rgba(255,107,107,0.1)',border:'1px solid rgba(255,107,107,0.2)',
               fontSize:'0.75rem',fontWeight:700,color:'#FF6B6B',letterSpacing:'0.08em',textTransform:'uppercase'
-            }}>The Honest Comparison</div>
+            }}>Use MedDrill alongside your curriculum</div>
             <h2 style={{fontSize:'clamp(2rem,4vw,3rem)',fontWeight:800,letterSpacing:'-0.03em',marginBottom:16,fontFamily:"'Space Grotesk',sans-serif"}}>
-              Why med students are leaving<br/><span style={{color:'#FF6B6B'}}>UWorld, BnB & Anki</span> for MedDrill.
+              A study workspace built around<br/><span style={{color:'#FF6B6B'}}>your course materials.</span>
             </h2>
-            <p style={{color:'rgba(162,155,204,0.8)',fontSize:'1.05rem',maxWidth:520,margin:'0 auto'}}>Not a fair fight. But it's an honest one.</p>
+            <p style={{color:'rgba(162,155,204,0.8)',fontSize:'1.05rem',maxWidth:520,margin:'0 auto'}}>Use MedDrill alongside your official curriculum and trusted learning resources.</p>
           </div>
 
           <div style={{borderRadius:20,border:'1px solid rgba(255,255,255,0.07)',boxShadow:'0 40px 100px rgba(0,0,0,0.4)',overflowX:'auto'}}>
@@ -371,16 +380,14 @@ export default function LandingPage() {
               </thead>
               <tbody>
                 {[
-                  ['Personalized to YOUR syllabus', '❌  Generic content for everyone', '✅  Upload YOUR professor\'s exact PDF'],
-                  ['Card creation time', '❌  10+ hrs/week on Anki alone', '✅  0 hours. AI builds them for you.'],
-                  ['Learning method', '❌  Passive video watching', '✅  Active recall + AI Socratic drills'],
-                  ['Exam interface simulation', '❌  Nothing like the real USMLE UI', '✅  Mirrors the 2026 NBME layout'],
-                  ['Time to master a module', '❌  15–20 hours', '✅  2–3 hours (active recall method)'],
-                  ['Platform count needed', '❌  4–6 separate platforms', '✅  One platform. Everything included.'],
-                  ['Daily accountability', '❌  None. You decide (and usually don\'t)', '✅  Streaks, XP, leaderboards, PvP'],
+                  ['Study material', 'Use each resource’s provided content', 'Upload educational notes you have the right to use'],
+                  ['Review cards', 'Create or source your own cards', 'Generate review cards from uploaded study materials'],
+                  ['Practice', 'Use the exercises provided by each resource', 'Practice with generated questions; verify answers with trusted sources'],
+                  ['Exam interface simulation', 'Depends on the platform', 'Practice in a study interface; not an official exam simulator'],
+                  ['Time to study a module', 'Varies by learner and material', 'Study at your own pace'],
                 ].map(([feature, them, us], i)=>(
                   <tr key={i} style={{
-                    borderBottom: i<6 ? '1px solid rgba(255,255,255,0.03)' : 'none',
+                    borderBottom: i<4 ? '1px solid rgba(255,255,255,0.03)' : 'none',
                     background: i%2===0 ? 'transparent' : 'rgba(255,255,255,0.01)',
                   }}>
                     <td style={{padding:'18px 28px',fontSize:'0.95rem',fontWeight:600,color:'rgba(240,238,255,0.85)'}}>{feature}</td>
@@ -395,32 +402,32 @@ export default function LandingPage() {
       </section>
 
       {/* ══════════════════════════════════════════════
-          SECTION 6 — SOCIAL PROOF / TESTIMONIALS
+          SECTION 6 — STUDY WORKFLOW
       ══════════════════════════════════════════════ */}
-      <section style={{position:'relative',zIndex:1,padding:'100px 24px'}}>
-        <div style={{maxWidth:1080,margin:'0 auto'}}>
+      <section style={{position:'relative',zIndex:1,padding:'100px 24px'}}>          <div style={{maxWidth:1080,margin:'0 auto'}}>
           <div style={{textAlign:'center',marginBottom:64}}>
+
             <div style={{
               display:'inline-block',padding:'4px 14px',borderRadius:999,marginBottom:20,
               background:'rgba(253,203,110,0.1)',border:'1px solid rgba(253,203,110,0.2)',
               fontSize:'0.75rem',fontWeight:700,color:'#FDCB6E',letterSpacing:'0.08em',textTransform:'uppercase'
-            }}>What Students Say</div>
+            }}>How it works</div>
             <h2 style={{fontSize:'clamp(2rem,4vw,3rem)',fontWeight:800,letterSpacing:'-0.03em',fontFamily:"'Space Grotesk',sans-serif"}}>
-              Built by med students.<br/>Trusted by med students.
+              Study with your own material.<br/>Check answers with trusted sources.
             </h2>
           </div>
 
           {/* Stats bar */}
           <div style={{
-            display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(160px,1fr))',gap:1,
+            display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(160px,100%),1fr))',gap:1,
             border:'1px solid rgba(255,255,255,0.06)',borderRadius:16,overflow:'hidden',
             marginBottom:48
           }}>
             {[
-              {val:'2,400+',label:'Drills Completed'},
-              {val:'500+',label:'PDFs Processed'},
-              {val:'12',label:'Universities'},
-              {val:'5×',label:'Faster Retention'},
+              {val:'PDFs',label:'Upload course materials'},
+              {val:'QBank',label:'Practice generated questions'},
+              {val:'Cards',label:'Review study cards'},
+              {val:'Tutor',label:'Ask about topics'},
             ].map((s,i)=>(
               <div key={i} style={{
                 padding:'28px 24px',textAlign:'center',
@@ -431,61 +438,19 @@ export default function LandingPage() {
                 <div style={{fontSize:'0.8rem',color:'rgba(107,100,144,0.8)',fontWeight:600,letterSpacing:'0.04em',textTransform:'uppercase'}}>{s.label}</div>
               </div>
             ))}
-          </div>
-
-          {/* Testimonials */}
-          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(300px,1fr))',gap:20}}>
-            {[
-              {
-                quote:'I used to spend 3 hours every Sunday just making Anki cards for one lecture. Now I upload the PDF and start drilling in 60 seconds. It\'s genuinely insane.',
-                name:'S. Rehman', role:'MS2 · Tbilisi State Medical University',
-                accent:'#8B7CF6'
-              },
-              {
-                quote:'As an IMG, I had zero study group. MedDrill became my tutor, my flashcard system, and my QBank. Passed Step 1 with a 234. Nothing else comes close for personalized prep.',
-                name:'A. Hassan', role:'IMG · USMLE Step 1 Candidate',
-                accent:'#00D2A0'
-              },
-              {
-                quote:'The PvP battles are genuinely addictive. I competed with my roommate on Nephrology and we both scored in the 90th percentile on that NBME block. Peak accountability.',
-                name:'M. Khoury', role:'MS3 · Preparing for Step 2 CK',
-                accent:'#FDCB6E'
-              },
-            ].map((t,i)=>(
-              <div key={i} style={{
-                padding:'32px',borderRadius:20,
-                background:'rgba(255,255,255,0.025)',
-                border:'1px solid rgba(255,255,255,0.07)',
-                transition:'all 0.2s',position:'relative',overflow:'hidden'
-              }}>
-                <div style={{position:'absolute',top:0,left:0,right:0,height:2,background:`linear-gradient(90deg,${t.accent},transparent)`}} />
-                <div style={{fontSize:'1.5rem',fontFamily:'Georgia,serif',color:`${t.accent}`,marginBottom:16,opacity:0.8}}>❝</div>
-                <p style={{color:'rgba(240,238,255,0.85)',lineHeight:1.75,fontSize:'0.97rem',marginBottom:24,fontStyle:'italic'}}>
-                  {t.quote}
-                </p>
-                <div style={{display:'flex',alignItems:'center',gap:12}}>
-                  <div style={{
-                    width:38,height:38,borderRadius:'50%',
-                    background:`linear-gradient(135deg,${t.accent}40,${t.accent}20)`,
-                    border:`1px solid ${t.accent}40`,
-                    display:'flex',alignItems:'center',justifyContent:'center',
-                    fontSize:'0.9rem',fontWeight:700,color:t.accent
-                  }}>
-                    {t.name.charAt(0)}
-                  </div>
-                  <div>
-                    <div style={{fontSize:'0.9rem',fontWeight:700,color:'rgba(240,238,255,0.9)'}}>{t.name}</div>
-                    <div style={{fontSize:'0.78rem',color:'rgba(107,100,144,0.7)',marginTop:2}}>{t.role}</div>
-                  </div>
-                </div>
-              </div>
-            ))}
+          </div>              {/* Study workflow overview */}            <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(300px,100%),1fr))',gap:20}}>
+            <div style={{gridColumn:'1 / -1',padding:'32px',borderRadius:20,background:'rgba(255,255,255,0.025)',border:'1px solid rgba(255,255,255,0.07)'}}>
+              <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:12,fontFamily:"'Space Grotesk',sans-serif"}}>Study with your own material</h3>
+              <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.75,fontSize:'0.97rem',maxWidth:700}}>
+                Upload course notes to create practice questions and review cards, then use the tutor to work through concepts. Generated study content can be wrong, so check it against your trusted course materials.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
       {/* ══════════════════════════════════════════════
-          SECTION 7 — PRICING TEASER
+          SECTION 7 — PLAN INFORMATION
       ══════════════════════════════════════════════ */}
       <section style={{position:'relative',zIndex:1,padding:'0 24px 100px'}}>
         <div style={{maxWidth:900,margin:'0 auto'}}>
@@ -505,26 +470,26 @@ export default function LandingPage() {
                   display:'inline-block',padding:'4px 14px',borderRadius:999,marginBottom:20,
                   background:'rgba(108,92,231,0.2)',border:'1px solid rgba(108,92,231,0.3)',
                   fontSize:'0.75rem',fontWeight:700,color:'#8B7CF6',letterSpacing:'0.08em',textTransform:'uppercase'
-                }}>The Math</div>
+                }}>Study tools</div>
                 <h2 style={{fontSize:'clamp(1.8rem,3.5vw,2.5rem)',fontWeight:800,letterSpacing:'-0.03em',fontFamily:"'Space Grotesk',sans-serif",marginBottom:16,lineHeight:1.2}}>
-                  Replace your entire<br/><span style={{color:'#8B7CF6'}}>$1,200/yr study stack.</span>
+                  Add a focused<br/><span style={{color:'#8B7CF6'}}>study workspace.</span>
                 </h2>
                 <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.7,fontSize:'1rem'}}>
-                  Your current stack: UWorld ($399) + BnB ($249) + Sketchy ($300) + Pathoma ($100) + Anki Pro ($25) = <strong style={{color:'#FF6B6B'}}>$1,073/yr</strong> — and you still need to make the cards yourself.
+                  Create practice questions and review cards from your course materials, then revisit concepts with the AI tutor. Check the pricing page for current plan prices and whether checkout is available.
                 </p>
               </div>
               <div style={{flexShrink:0,textAlign:'center'}}>
-                <div style={{fontSize:'0.85rem',color:'rgba(107,100,144,0.7)',fontWeight:600,letterSpacing:'0.04em',textTransform:'uppercase',marginBottom:8}}>MedDrill Pro</div>
-                <div style={{fontFamily:"'Space Grotesk',sans-serif",fontSize:'4rem',fontWeight:800,color:'#F0EEFF',letterSpacing:'-0.05em',lineHeight:1}}>$19<span style={{fontSize:'1.2rem',color:'rgba(162,155,204,0.7)',fontWeight:500}}>/mo</span></div>
-                <div style={{fontSize:'0.85rem',color:'rgba(107,100,144,0.7)',marginBottom:24}}>or $149/yr · Save 35%</div>
-                <Link href="/signup" style={{
+                <div style={{fontSize:'0.85rem',color:'rgba(107,100,144,0.7)',fontWeight:600,letterSpacing:'0.04em',textTransform:'uppercase',marginBottom:8}}>Study tools</div>
+                <div style={{fontFamily:"'Space Grotesk',sans-serif",fontSize:'2.4rem',fontWeight:800,color:'#F0EEFF',letterSpacing:'-0.05em',lineHeight:1}}>QBank + cards</div>
+                <div style={{fontSize:'0.85rem',color:'rgba(107,100,144,0.7)',marginBottom:24}}>From your own study material</div>
+                <Link href="/pricing" style={{
                   display:'inline-flex',alignItems:'center',gap:8,
                   padding:'14px 28px',borderRadius:999,
                   background:'linear-gradient(135deg,#6C5CE7,#5A4BD1)',
                   color:'white',fontWeight:700,fontSize:'0.95rem',
                   boxShadow:'0 0 0 1px rgba(139,124,246,0.4), 0 6px 30px rgba(108,92,231,0.4)',
                 }}>
-                  See All Plans →
+                  View plan availability →
                 </Link>
               </div>
             </div>
@@ -533,7 +498,7 @@ export default function LandingPage() {
       </section>
 
       {/* ══════════════════════════════════════════════
-          SECTION 8 — FINAL CTA + FAQ
+          SECTION 8 — SIGNUP + FAQ
       ══════════════════════════════════════════════ */}
       <section style={{position:'relative',zIndex:1,padding:'100px 24px 80px',textAlign:'center',borderTop:'1px solid rgba(255,255,255,0.04)'}}>
         <div style={{position:'absolute',inset:0,background:'radial-gradient(ellipse 70% 50% at 50% 100%, rgba(108,92,231,0.1) 0%, transparent 60%)',pointerEvents:'none'}} />
@@ -551,10 +516,10 @@ export default function LandingPage() {
             }}
           />
           <h2 style={{fontSize:'clamp(2.2rem,5vw,3.5rem)',fontWeight:800,letterSpacing:'-0.04em',marginBottom:16,fontFamily:"'Space Grotesk',sans-serif",lineHeight:1.1}}>
-            Your classmates are<br/><span style={{background:'linear-gradient(135deg,#8B7CF6,#00D2A0)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'}}>already using this.</span>
+            Make your next study<br/><span style={{background:'linear-gradient(135deg,#8B7CF6,#00D2A0)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'}}>session more active.</span>
           </h2>
           <p style={{color:'rgba(162,155,204,0.8)',marginBottom:40,fontSize:'1.15rem',lineHeight:1.7}}>
-            Set up your first gamified study track in 30 seconds. No credit card required. The starter plan is free forever.
+            Create an account to explore the study tools. Check the pricing page for current plan and availability details.
           </p>
 
           <Link href="/signup" className="btn btn-primary btn-lg animate-fade-up" style={{
@@ -564,7 +529,7 @@ export default function LandingPage() {
             🎓 Start Your Free Track →
           </Link>
           <div style={{display:'flex',alignItems:'center',justifyContent:'center',gap:20,flexWrap:'wrap',marginBottom:72}}>
-            {['✓ No Credit Card','✓ Cancel Anytime','✓ Instant Access','✓ Free Tier Forever'].map(item=>(
+            {['Study from your course materials','Review with generated cards','Check AI responses against trusted sources'].map(item=>(
               <span key={item} style={{fontSize:'0.85rem',fontWeight:600,color:'rgba(0,210,160,0.8)'}}>{item}</span>
             ))}
           </div>
@@ -575,20 +540,20 @@ export default function LandingPage() {
             <div style={{display:'flex',flexDirection:'column',gap:0}}>
               {[
                 {
-                  q:'Is this HIPAA compliant? Can I upload patient cases?',
-                  a:'Do NOT upload real patient data. MedDrill is a study tool for educational materials only — textbook chapters, lecture slides, and study guides. Your educational PDFs are processed and not shared with third parties.'
+                  q:'Can I upload patient cases or identifiable information?',
+                  a:'No. Do not upload patient cases, identifiable health information, or confidential material. Use educational notes and materials you have permission to process.'
                 },
                 {
-                  q:'What if UWorld is still the "gold standard" for USMLE?',
-                  a:'UWorld is excellent for its question quality. MedDrill is not a replacement for doing UWorld — it\'s what replaces Anki, Boards & Beyond, and your manual card creation workflow. Use both. But spend your prep time drilling, not making cards.'
+                  q:'Does MedDrill replace my official course or exam resources?',
+                  a:'No. MedDrill is a supplementary study tool, not an official exam resource. Use your course materials and trusted references to check generated questions and explanations.'
                 },
                 {
                   q:'Can I use this for PLAB, NEET-PG, or other exams?',
                   a:'Yes. Because you upload YOUR OWN material, MedDrill works for any medical exam. The AI generates questions based on your specific PDF content, not a fixed curriculum.'
                 },
                 {
-                  q:'How accurate are the AI-generated questions?',
-                  a:'Questions are generated by Gemini 2.0, trained on the content of your PDF. They are high-yield and follow USMLE-style vignette format. Always cross-reference with your source material for clinical accuracy.'
+                  q:'Are AI-generated questions always correct?',
+                  a:'No. AI-generated questions and explanations may contain errors or omissions. Check answers against your educational materials and trusted sources. They are not clinical advice.'
                 },
               ].map((faq,i)=>(
                 <div key={i} style={{borderBottom:'1px solid rgba(255,255,255,0.05)',padding:'24px 0'}}>
@@ -613,12 +578,15 @@ export default function LandingPage() {
           <div style={{width:24,height:24,background:'linear-gradient(135deg,#6C5CE7,#00D2A0)',borderRadius:7,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.7rem'}}>⚕️</div>
           <span style={{fontWeight:600,color:'rgba(162,155,204,0.6)'}}>MedDrill</span>
         </div>
-        <div>© 2026 · Not for clinical use · Built for medical students, by medical students.</div>
-        <div style={{display:'flex',gap:20}}>
+        <div>© 2026 · Educational use only · Not for diagnosis or treatment.</div>
+        <nav aria-label="Legal and account" style={{display:'flex',gap:20,flexWrap:'wrap'}}>
           <Link href="/pricing" style={{color:'rgba(107,100,144,0.7)',transition:'color 0.2s'}}>Pricing</Link>
+          <Link href="/privacy" style={{color:'rgba(107,100,144,0.7)',transition:'color 0.2s'}}>Privacy</Link>
+          <Link href="/terms" style={{color:'rgba(107,100,144,0.7)',transition:'color 0.2s'}}>Terms</Link>
+          <Link href="/support" style={{color:'rgba(107,100,144,0.7)',transition:'color 0.2s'}}>Support</Link>
           <Link href="/login" style={{color:'rgba(107,100,144,0.7)',transition:'color 0.2s'}}>Log In</Link>
           <Link href="/signup" style={{color:'rgba(107,100,144,0.7)',transition:'color 0.2s'}}>Sign Up</Link>
-        </div>
+        </nav>
       </footer>
 
     </div>

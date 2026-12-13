@@ -12,6 +12,7 @@ export default function CuratedLibraryPage() {
   const [selectedNote, setSelectedNote] = useState(null)
   const [notePage, setNotePage] = useState(null)
   const [noteLoading, setNoteLoading] = useState(false)
+  const [requiresPlan, setRequiresPlan] = useState(false)
   const [searchQuery, setSearchQuery] = useState('')
   const [searchResult, setSearchResult] = useState(null)
   const [searching, setSearching] = useState(false)
@@ -73,8 +74,37 @@ export default function CuratedLibraryPage() {
   }, [])
 
   useEffect(() => {
-    loadAssets()
-    loadExtractedCatalog()
+    let cancelled = false
+    ;(async () => {
+      // The curated routes refuse free accounts with a 403. Check the plan
+      // first so the gate is stated once, instead of logging failed requests
+      // on a page the account cannot open.
+      let allAccess = true
+      try {
+        const response = await fetch('/api/profile', { cache: 'no-store' })
+        if (response.ok) {
+          const data = await response.json()
+          const plan = data?.profile?.plan
+          if (plan && !['pro', 'annual', 'all_access'].includes(plan)) {
+            if (!cancelled) {
+              setRequiresPlan(true)
+              setLoading(false)
+            }
+            return
+          }
+          allAccess = plan === 'all_access'
+        }
+      } catch {
+        // Fall through to the library requests, which surface real failures.
+      }
+      if (cancelled) return
+      loadExtractedCatalog()
+      // Reviewed assets are the narrower All-Access surface; pro and annual
+      // plans can still read the text catalog without requesting this route.
+      if (allAccess) loadAssets()
+      else setLoading(false)
+    })()
+    return () => { cancelled = true }
   }, [loadAssets, loadExtractedCatalog])
 
   // Contents belong to the source, so they are fetched when the source changes
@@ -204,7 +234,7 @@ export default function CuratedLibraryPage() {
           return (
             <button
               type="button"
-              className="btn btn-ghost btn-sm"
+              className="btn btn-ghost btn-sm btn-wrap"
               key={note.subject}
               disabled={(note.held && !note.releasedReason) || !catalog.published}
               title={reasons.join(' ') || undefined}
@@ -266,7 +296,7 @@ export default function CuratedLibraryPage() {
                         <li key={`${hit.subject}:${hit.page}`}>
                           <button
                             type="button"
-                            className="btn btn-ghost btn-sm"
+                            className="btn btn-ghost btn-sm btn-wrap"
                             style={{ display: 'block', width: '100%', textAlign: 'left' }}
                             onClick={() => loadNotePage(hit.subject, hit.page)}
                           >
@@ -326,7 +356,7 @@ export default function CuratedLibraryPage() {
                             <li key={`${entry.page}:${entry.title}`}>
                               <button
                                 type="button"
-                                className="btn btn-ghost btn-sm"
+                                className="btn btn-ghost btn-sm btn-wrap"
                                 style={{ display: 'flex', width: '100%', justifyContent: 'space-between', gap: 12, textAlign: 'left' }}
                                 onClick={() => loadNotePage(selectedNote, entry.page)}
                               >
@@ -371,7 +401,7 @@ export default function CuratedLibraryPage() {
               {!catalog.published && <p style={{ color: '#FDCB6E' }}>Question sets open once the text library is published.</p>}
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
                 {catalog.questionBanks.map(bank => (
-                  <Link key={bank.subject} className="btn btn-ghost btn-sm" aria-disabled={!catalog.published} href={catalog.published ? `/qbank?source=curated&subject=${encodeURIComponent(bank.subject)}` : '#'} onClick={event => { if (!catalog.published) event.preventDefault() }}>
+                  <Link key={bank.subject} className="btn btn-ghost btn-sm btn-wrap" aria-disabled={!catalog.published} href={catalog.published ? `/qbank?source=curated&subject=${encodeURIComponent(bank.subject)}` : '#'} onClick={event => { if (!catalog.published) event.preventDefault() }}>
                     Practice {bank.subject} · {bank.questions} questions
                   </Link>
                 ))}
@@ -379,6 +409,12 @@ export default function CuratedLibraryPage() {
             </section>
           )}
           {loading && <p role="status" style={{ color: '#A29BCC' }}>Loading library…</p>}
+          {requiresPlan && (
+            <div className="card" style={{ padding: 24 }}>
+              <h2 style={{ fontSize: '1.15rem', marginTop: 0 }}>Curated All-Access required</h2>
+              <p style={{ color: '#A29BCC', marginBottom: 0 }}>Curated All-Access is not enabled for this account. Pricing and purchase are not available yet.</p>
+            </div>
+          )}
           {error && (
             <div className="card" style={{ padding: 24 }}>
               <p role="alert" style={{ color: '#FCA5A5' }}>{error}</p>
@@ -386,11 +422,11 @@ export default function CuratedLibraryPage() {
               <button type="button" className="btn btn-ghost" onClick={loadAssets}>Try again</button>
             </div>
           )}
-          {!loading && !error && assets.length === 0 && catalog.notes.length === 0 && catalog.questionBanks.length === 0 && (
+          {!loading && !error && !requiresPlan && assets.length === 0 && catalog.notes.length === 0 && catalog.questionBanks.length === 0 && (
             <div className="card" style={{ padding: 24, color: '#A29BCC' }}>No materials are published yet.</div>
           )}
           {!loading && !error && assets.length > 0 && (
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(260px,1fr))', gap: 16 }}>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill,minmax(min(260px,100%),1fr))', gap: 16 }}>
               {assets.map(asset => (
                 <article className="card" key={asset.id} style={{ padding: 20 }}>
                   <span className="badge badge-primary">{asset.asset_type.replaceAll('_', ' ')}</span>

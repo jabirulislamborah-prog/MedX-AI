@@ -42,3 +42,31 @@ next-env.d.ts
 
 # local OCR scratch work (backups, re-OCR results)
 .ocr-work/
+
+# Capacitor native build output and signing material
+/ios/App/Pods/
+/ios/App/build/
+/ios/DerivedData/
+/ios/App/App/public/
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+/android/keystore.properties
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+
+# Cloud-sync conflict artifacts and local backup archives (never commit these)
+*-2026*T*-001.zip
+*.zip
+npmrc
+gitignore
+env.example
+* 2.*
+* (1).*
+*.bak-*
+
+# Agent worktrees (nested repos)
+.claude/worktrees/

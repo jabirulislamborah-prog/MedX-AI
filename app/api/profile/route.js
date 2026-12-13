@@ -9,8 +9,8 @@ export async function GET(request) {
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
-  const { data } = await supabase.from('profiles').select('*').eq('id', user.id).single()
-  return Response.json({ profile: data })
+  const { data } = await supabase.from('profiles').select('id,full_name,bio,medical_school,exam_target,avatar_url,avatar_config,email,onboarding_complete,hearts,xp,level,streak_days,last_active_date,plan,created_at,updated_at').eq('id', user.id).single()
+  return Response.json({ profile: data }, { headers: { 'Cache-Control': 'private, no-store' } })
 }
 
 export async function PATCH(request) {
@@ -21,7 +21,15 @@ export async function PATCH(request) {
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
   
-  const body = await request.json()
+  let body
+  try {
+    body = await request.json()
+  } catch {
+    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+  }
+  if (!body || typeof body !== 'object' || Array.isArray(body)) {
+    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+  }
   
   // Validate and sanitize all inputs
   const allowedFields = ['full_name', 'bio', 'medical_school', 'exam_target', 'avatar_url']
@@ -49,7 +57,7 @@ export async function PATCH(request) {
       
       updates[key] = sanitizeInput(validation.sanitized)
     } else if (key === 'exam_target') {
-      if (value && !['USMLE', 'NEET PG', 'PLAB', 'AMC', 'OTHER'].includes(value)) {
+      if (value && !['USMLE', 'NEET PG', 'NEET-PG', 'FMGE', 'PLAB', 'AMC', 'AMC CAT', 'USMLE Step 1', 'USMLE Step 2 CK', 'PLAB 1', 'PLAB 2', 'OTHER'].includes(value)) {
         return Response.json({ error: 'Invalid exam target' }, { status: 400 })
       }
       updates[key] = value
@@ -62,8 +70,14 @@ export async function PATCH(request) {
     }
   }
   
+  if (Object.keys(updates).length === 0) {
+    return Response.json({ error: 'No valid profile fields provided' }, { status: 400 })
+  }
+
   const { createAdminClient } = await import('@/lib/supabase/admin')
   const admin = createAdminClient()
-  const { data } = await admin.from('profiles').update(updates).eq('id', user.id).select().single()
-  return Response.json({ profile: data })
+  const { data, error } = await admin.from('profiles').update(updates).eq('id', user.id)
+    .select('id,full_name,bio,medical_school,exam_target,avatar_url,avatar_config,email,onboarding_complete,hearts,xp,level,streak_days,last_active_date,plan,created_at,updated_at').single()
+  if (error) return Response.json({ error: 'Could not update your profile' }, { status: 500 })
+  return Response.json({ profile: data }, { headers: { 'Cache-Control': 'private, no-store' } })
 }

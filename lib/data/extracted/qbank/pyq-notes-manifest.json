@@ -1,0 +1,292 @@
+[
+  {
+    "subject": "Anatomy PYQ (Notes)",
+    "source_file": "anatomy_full_notes.txt",
+    "source_subject": "Anatomy (Full Notes)",
+    "pages": 1992,
+    "sections": 14,
+    "blocks_found": 154,
+    "emitted": 80,
+    "excluded": 74,
+    "reasons": {
+      "options are placeholders": 9,
+      "text came from OCR": 4,
+      "stem too short": 20,
+      "question depends on an omitted figure": 22,
+      "no answer key in the source": 15,
+      "stem truncated across a page break": 2,
+      "answer key does not match its option": 2
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Biochemistry PYQ (Notes)",
+    "source_file": "biochemistry.txt",
+    "source_subject": "Biochemistry (Full Notes)",
+    "pages": 959,
+    "sections": 17,
+    "blocks_found": 276,
+    "emitted": 229,
+    "excluded": 47,
+    "reasons": {
+      "stem too short": 22,
+      "no answer key in the source": 5,
+      "text came from OCR": 4,
+      "options are placeholders": 1,
+      "duplicate of question": 9,
+      "question depends on an omitted figure": 3,
+      "option boundaries ambiguous": 1,
+      "stem truncated across a page break": 2
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Dermatology PYQ (Notes)",
+    "source_file": "dermatology.txt",
+    "source_subject": "Dermatology (Full Notes)",
+    "pages": 1011,
+    "sections": 17,
+    "blocks_found": 113,
+    "emitted": 67,
+    "excluded": 46,
+    "reasons": {
+      "question depends on an omitted figure": 25,
+      "stem too short": 5,
+      "option boundaries ambiguous": 1,
+      "no answer key in the source": 7,
+      "text came from OCR": 4,
+      "duplicate of question": 3,
+      "answer key does not match its option": 1
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "ENT PYQ (Notes)",
+    "source_file": "ent.txt",
+    "source_subject": "ENT (Full Notes)",
+    "pages": 1171,
+    "sections": 9,
+    "blocks_found": 58,
+    "emitted": 37,
+    "excluded": 21,
+    "reasons": {
+      "no answer key in the source": 4,
+      "text came from OCR": 1,
+      "question depends on an omitted figure": 10,
+      "stem too short": 6
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Medicine PYQ (Notes)",
+    "source_file": "medicine.txt",
+    "source_subject": "Medicine (Full Notes)",
+    "pages": 2800,
+    "sections": 16,
+    "blocks_found": 154,
+    "emitted": 132,
+    "excluded": 22,
+    "reasons": {
+      "no answer key in the source": 10,
+      "answer key does not match its option": 1,
+      "duplicate of question": 1,
+      "stem too short": 2,
+      "question depends on an omitted figure": 4,
+      "options are placeholders": 1,
+      "text came from OCR": 3
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Orthopaedics PYQ (Notes)",
+    "source_file": "orthopaedics_full_notes.txt",
+    "source_subject": "Orthopaedics (Full Notes)",
+    "pages": 1397,
+    "sections": 16,
+    "blocks_found": 84,
+    "emitted": 48,
+    "excluded": 36,
+    "reasons": {
+      "stem too short": 7,
+      "question depends on an omitted figure": 7,
+      "no answer key in the source": 11,
+      "text came from OCR": 8,
+      "duplicate of question": 2,
+      "option boundaries ambiguous": 1
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Pediatrics PYQ (Notes)",
+    "source_file": "pediatrics_full_notes.txt",
+    "source_subject": "Pediatrics (Full Notes)",
+    "pages": 1313,
+    "sections": 19,
+    "blocks_found": 151,
+    "emitted": 130,
+    "excluded": 21,
+    "reasons": {
+      "stem too short": 5,
+      "question depends on an omitted figure": 8,
+      "options are placeholders": 2,
+      "no answer key in the source": 1,
+      "text came from OCR": 4,
+      "stem truncated across a page break": 1
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Pharmacology PYQ (Notes)",
+    "source_file": "pharmacology_full_notes.txt",
+    "source_subject": "Pharmacology (Full Notes)",
+    "pages": 1455,
+    "sections": 14,
+    "blocks_found": 433,
+    "emitted": 391,
+    "excluded": 42,
+    "reasons": {
+      "no answer key in the source": 5,
+      "text came from OCR": 4,
+      "stem too short": 21,
+      "question depends on an omitted figure": 4,
+      "answer key does not match its option": 3,
+      "options are placeholders": 2,
+      "duplicate of question": 3
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Physiology PYQ (Notes)",
+    "source_file": "physiology_full_notes.txt",
+    "source_subject": "Physiology (Full Notes)",
+    "pages": 1165,
+    "sections": 20,
+    "blocks_found": 234,
+    "emitted": 190,
+    "excluded": 44,
+    "reasons": {
+      "no answer key in the source": 5,
+      "stem too short": 23,
+      "text came from OCR": 2,
+      "options are placeholders": 2,
+      "question depends on an omitted figure": 6,
+      "duplicate of question": 5,
+      "answer key does not match its option": 1
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Psychiatry PYQ (Notes)",
+    "source_file": "psychiatry_full_notes.txt",
+    "source_subject": "Psychiatry (Full Notes)",
+    "pages": 522,
+    "sections": 11,
+    "blocks_found": 90,
+    "emitted": 76,
+    "excluded": 14,
+    "reasons": {
+      "options are placeholders": 1,
+      "stem too short": 4,
+      "duplicate of question": 7,
+      "no answer key in the source": 1,
+      "question depends on an omitted figure": 1
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "PSM PYQ (Notes)",
+    "source_file": "psm.txt",
+    "source_subject": "PSM (Full Notes)",
+    "pages": 1598,
+    "sections": 15,
+    "blocks_found": 262,
+    "emitted": 221,
+    "excluded": 41,
+    "reasons": {
+      "stem too short": 24,
+      "question depends on an omitted figure": 3,
+      "no answer key in the source": 7,
+      "text came from OCR": 4,
+      "stem truncated across a page break": 3
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Radiology PYQ (Notes)",
+    "source_file": "radiology.txt",
+    "source_subject": "Radiology (Full Notes)",
+    "pages": 1257,
+    "sections": 14,
+    "blocks_found": 55,
+    "emitted": 27,
+    "excluded": 28,
+    "reasons": {
+      "no answer key in the source": 9,
+      "question depends on an omitted figure": 7,
+      "text came from OCR": 5,
+      "stem too short": 5,
+      "options are placeholders": 1,
+      "answer key does not match its option": 1
+    },
+    "audit": {
+      "sampled": 27,
+      "failures": []
+    }
+  },
+  {
+    "subject": "Surgery PYQ (Notes)",
+    "source_file": "surgery.txt",
+    "source_subject": "Surgery (Full Notes)",
+    "pages": 2841,
+    "sections": 16,
+    "blocks_found": 151,
+    "emitted": 124,
+    "excluded": 27,
+    "reasons": {
+      "options are placeholders": 1,
+      "duplicate of question": 2,
+      "question depends on an omitted figure": 9,
+      "stem too short": 4,
+      "no answer key in the source": 6,
+      "answer key does not match its option": 1,
+      "text came from OCR": 4
+    },
+    "audit": {
+      "sampled": 30,
+      "failures": []
+    }
+  }
+]

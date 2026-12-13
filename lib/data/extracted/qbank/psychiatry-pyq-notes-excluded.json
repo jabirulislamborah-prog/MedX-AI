@@ -1,0 +1,72 @@
+[
+  {
+    "question_number": 7,
+    "source_page": 36,
+    "reason": "options are placeholders"
+  },
+  {
+    "question_number": 4,
+    "source_page": 139,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 8,
+    "source_page": 143,
+    "reason": "duplicate of question"
+  },
+  {
+    "question_number": 21,
+    "source_page": 156,
+    "reason": "duplicate of question"
+  },
+  {
+    "question_number": 2,
+    "source_page": 401,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 2,
+    "source_page": 401,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 6,
+    "source_page": 406,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 4,
+    "source_page": 441,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 7,
+    "source_page": 460,
+    "reason": "duplicate of question"
+  },
+  {
+    "question_number": 2,
+    "source_page": 471,
+    "reason": "duplicate of question"
+  },
+  {
+    "question_number": 4,
+    "source_page": 473,
+    "reason": "duplicate of question"
+  },
+  {
+    "question_number": 7,
+    "source_page": 476,
+    "reason": "duplicate of question"
+  },
+  {
+    "question_number": 2,
+    "source_page": 493,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 5,
+    "source_page": 496,
+    "reason": "duplicate of question"
+  }
+]

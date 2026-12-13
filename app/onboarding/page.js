@@ -40,7 +40,15 @@ const EXAM_OPTIONS = [
     icon: '🇮🇳',
     title: 'NEET-PG',
     desc: 'India\'s national post-graduate medical entrance exam.',
-    tag: 'IMG Pathway',
+    tag: 'India pathway',
+    tagColor: '#0D9488'
+  },
+  {
+    id: 'FMGE',
+    icon: '🌏',
+    title: 'FMGE',
+    desc: 'India’s screening exam for foreign medical graduates.',
+    tag: 'IMG pathway',
     tagColor: '#0D9488'
   },
   {
@@ -68,14 +76,17 @@ export default function OnboardingPage() {
   const [goal, setGoal] = useState('')
   const [examDate, setExamDate] = useState('')
   const [loading, setLoading] = useState(false)
+  const [error, setError] = useState('')
 
-  async function handleComplete() {
+  async function handleComplete(options = {}) {
+    const withSample = options?.withSample === true
     setLoading(true)
+    setError('')
     const supabase = createClient()
     const { data: { user } } = await supabase.auth.getUser()
     if (!user) { router.push('/login'); return }
 
-    await supabase.from('profiles').update({
+    const { error } = await supabase.from('profiles').update({
       exam_target: exam,
       study_year: year,
       study_goal: goal,
@@ -83,14 +94,35 @@ export default function OnboardingPage() {
       onboarding_complete: true,
     }).eq('id', user.id)
 
+    if (error) {
+      setLoading(false)
+      setError('We could not save your study profile. Please try again.')
+      return
+    }
+
+    // The sample pack is the fastest first session, but a seeding failure must
+    // never trap a new account in onboarding: fall back to the dashboard,
+    // where the same starter is one tap away.
+    if (withSample) {
+      try {
+        const response = await fetch('/api/sample-pack', { method: 'POST' })
+        const data = await response.json().catch(() => ({}))
+        if (response.ok && data.lesson_id) {
+          router.push(`/learn/lesson/${data.lesson_id}`)
+          return
+        }
+      } catch {}
+    }
+
+    setLoading(false)
     router.push('/dashboard')
   }
 
   const TOTAL = 4
 
   return (
-    <div style={{
-      minHeight:'100vh',background:'#050510',color:'#F0EEFF',
+    <div className="auth-page" style={{
+      minHeight:'100dvh',background:'#050510',color:'#F0EEFF',
       display:'flex',alignItems:'center',justifyContent:'center',padding:24,
       fontFamily:"'Inter',sans-serif",position:'relative',overflow:'hidden'
     }}>
@@ -132,7 +164,7 @@ export default function OnboardingPage() {
                 Which exam are you<br/>preparing for?
               </h1>
               <p style={{color:'rgba(162,155,204,0.8)',fontSize:'0.95rem'}}>
-                We'll personalize your entire study track for your specific exam.
+                We&apos;ll personalize your entire study track for your specific exam.
               </p>
             </div>
             <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:12,marginBottom:32}}>
@@ -213,7 +245,7 @@ export default function OnboardingPage() {
           <div style={{animation:'fadeInUp 0.4s ease both'}}>
             <div style={{textAlign:'center',marginBottom:32}}>
               <h1 style={{fontFamily:"'Space Grotesk',sans-serif",fontSize:'1.9rem',fontWeight:800,marginBottom:10,letterSpacing:'-0.03em'}}>
-                What's your goal for<br/>{exam}?
+                What&apos;s your goal for<br/>{exam}?
               </h1>
               <p style={{color:'rgba(162,155,204,0.8)',fontSize:'0.95rem'}}>No judgment — we just calibrate your study intensity.</p>
             </div>
@@ -249,7 +281,7 @@ export default function OnboardingPage() {
               When is your exam? <span style={{color:'rgba(162,155,204,0.5)',fontSize:'1.1rem',fontWeight:500}}>(optional)</span>
             </h1>
             <p style={{color:'rgba(162,155,204,0.8)',fontSize:'0.95rem',marginBottom:32}}>
-              We'll create a smart countdown and pace your study plan accordingly.
+              We&apos;ll create a smart countdown and pace your study plan accordingly.
             </p>
             <input
               type="date"
@@ -283,10 +315,11 @@ export default function OnboardingPage() {
               ))}
             </div>
 
+            {error && <p role="alert" style={{ color: '#FCA5A5', marginBottom: 16 }}>{error}</p>}
             <div style={{display:'flex',gap:10}}>
               <button onClick={()=>setStep(3)} style={{padding:'14px',borderRadius:999,background:'rgba(255,255,255,0.05)',border:'1px solid rgba(255,255,255,0.1)',color:'#A29BCC',fontWeight:600,cursor:'pointer',flex:1}}>← Back</button>
               <button
-                onClick={handleComplete}
+                onClick={() => handleComplete()}
                 disabled={loading}
                 style={{
                   flex:2,padding:'15px',borderRadius:999,
@@ -297,6 +330,19 @@ export default function OnboardingPage() {
                 {loading ? '⟳ Setting up...' : '🚀 Launch My Study Track'}
               </button>
             </div>
+            <button
+              type="button"
+              onClick={() => handleComplete({ withSample: true })}
+              disabled={loading}
+              style={{
+                width:'100%',marginTop:12,padding:'13px',borderRadius:999,
+                background:'rgba(0,210,160,0.08)',border:'1px solid rgba(0,210,160,0.3)',
+                color:'#00D2A0',fontWeight:700,fontSize:'0.92rem',cursor:loading?'wait':'pointer',
+                opacity:loading?0.7:1
+              }}
+            >
+              🧪 Try the sample lesson first — no upload needed
+            </button>
           </div>
         )}
       </div>

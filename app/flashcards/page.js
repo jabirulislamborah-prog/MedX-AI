@@ -1,9 +1,10 @@
 'use client'
-import { Suspense, useState, useEffect } from 'react'
+import { Suspense, useState, useEffect, useRef } from 'react'
 import Sidebar from '@/components/layout/Sidebar'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { FLASHCARDS } from '@/lib/data/qbank'
+import { hapticImpact } from '@/lib/native/haptics'
 
 const EXAM_SOURCES = [
   { id: 'usmle', name: 'USMLE', icon: '🇺🇸', desc: 'USMLE flashcards' },
@@ -24,7 +25,11 @@ function FlashcardsContent() {
   const [done, setDone] = useState(false)
   const [loading, setLoading] = useState(true)
   const [reviewed, setReviewed] = useState(0)
+  const [xpEarned, setXpEarned] = useState(0)
+  const [savingRating, setSavingRating] = useState(false)
+  const [error, setError] = useState('')
   const [documents, setDocuments] = useState([])
+  const reviewRequestIds = useRef(new Map())
 
   useEffect(() => {
     if (source === 'select') {
@@ -32,14 +37,14 @@ function FlashcardsContent() {
       return
     }
     if (source === 'materials') {
-      fetch('/api/documents/list').then(r => r.json()).then(d => {
-        setDocuments(d.documents || [])
+      fetch('/api/documents/list', { cache: 'no-store' }).then(r => r.json()).then(d => {
+        if (Array.isArray(d.documents)) setDocuments(d.documents.filter(doc => doc.status === 'ready' && doc.generated_assets?.flashcards > 0))
       }).catch(() => {})
     }
   }, [source])
 
   useEffect(() => {
-    if (source === 'select' || (source === 'materials' && !exam && !docId)) {
+    if (source === 'select' || (source === 'materials' && !docId)) {
       setLoading(false)
       return
     }
@@ -59,14 +64,10 @@ function FlashcardsContent() {
         setCards(filtered)
       } else if (source === 'materials' && docId) {
         try {
-          const res = await fetch(`/api/flashcards/review?doc=${docId}`)
+          const res = await fetch(`/api/flashcards/review?doc=${encodeURIComponent(docId)}`, { cache: 'no-store' })
           const data = await res.json()
-          if (data.cards && data.cards.length > 0) {
-            console.log('[Flashcards] Loaded', data.cards.length, 'cards from doc', docId)
-            setCards(data.cards.sort(() => Math.random() - 0.5).slice(0, 20))
-          } else {
-            setCards([])
-          }
+          if (!res.ok) throw new Error(data.error || 'Could not load flashcards.')
+          setCards(data.cards || [])
         } catch (e) {
           console.error('[Flashcards] API error:', e)
           setCards([])
@@ -79,26 +80,59 @@ function FlashcardsContent() {
   }, [source, exam, docId])
 
   async function rate(rating) {
+    if (savingRating) return
+    hapticImpact('light')
     const card = cards[idx]
-    if (source === 'materials') {
-      await fetch('/api/flashcards/review', { method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({ card_id: card.id, rating }) }).catch(() => {})
+    setSavingRating(true)
+    setError('')
+    try {
+      if (source === 'materials') {
+        let requestId = reviewRequestIds.current.get(card.id)
+        if (!requestId) {
+          requestId = crypto.randomUUID()
+          reviewRequestIds.current.set(card.id, requestId)
+        }
+        const response = await fetch('/api/flashcards/review', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Idempotency-Key': requestId },
+          body: JSON.stringify({ card_id: card.id, rating }),
+        })
+        const result = await response.json().catch(() => ({}))
+        if (!response.ok) throw new Error(result.error || 'Could not save this review. Please try again.')
+        reviewRequestIds.current.delete(card.id)
+        if (result.already_recorded) {
+          const response = await fetch(`/api/flashcards/review?doc=${encodeURIComponent(docId)}`, { cache: 'no-store' })
+          const refreshed = await response.json().catch(() => ({}))
+          if (!response.ok) throw new Error(refreshed.error || 'Could not refresh your study cards.')
+          setCards(refreshed.cards || [])
+          setIdx(0)
+          setDone(false)
+          setFlipped(false)
+          return
+        }
+        setXpEarned(value => value + (Number(result.xp_awarded) || 0))
+      }
+      setReviewed(r => r + 1)
+      setFlipped(false)
+      if (idx + 1 >= cards.length) setDone(true)
+      else setIdx(i => i + 1)
+    } catch (reviewError) {
+      setError(reviewError.message || 'Could not save this review. Please try again.')
+    } finally {
+      setSavingRating(false)
     }
-    setReviewed(r => r + 1)
-    setFlipped(false)
-    if (idx + 1 >= cards.length) setDone(true)
-    else { setTimeout(() => setIdx(i => i + 1), 200) }
   }
 
   if (source === 'select') {
     return <FlashcardsSelector />
   }
 
-  if (source === 'materials' && !exam && !docId) {
+  if (source === 'materials' && !docId) {
     return <MaterialDocsSelector documents={documents} />
   }
 
   if (loading) return (
-    <div style={{ minHeight: '100vh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC', flexDirection: 'column', gap: 16 }}>
+    <div style={{ minHeight: '100dvh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC', flexDirection: 'column', gap: 16 }}>
       <div style={{ fontSize: '3rem', animation: 'bounce 2s infinite' }}>🃏</div>
       <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700, fontSize: '1.2rem' }}>Loading cards...</div>
     </div>
@@ -107,7 +141,7 @@ function FlashcardsContent() {
   if (cards.length === 0) return (
     <div style={{ display: 'flex' }}>
       <Sidebar />
-      <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100vh', padding: '32px' }}>
+      <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100dvh', padding: '32px' }}>
         <div style={{ textAlign: 'center', maxWidth: 400 }}>
           <div style={{ fontSize: '4rem', marginBottom: 16 }}>📭</div>
           <h2 style={{ marginBottom: 12 }}>No flashcards available</h2>
@@ -121,13 +155,13 @@ function FlashcardsContent() {
   if (done) return (
     <div style={{ display: 'flex' }}>
       <Sidebar />
-      <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100vh', padding: '32px' }}>
+      <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100dvh', padding: '32px' }}>
         <div className="card animate-zoom" style={{ textAlign: 'center', padding: 48, maxWidth: 480 }}>
           <div style={{ fontSize: '4rem', marginBottom: 16 }}>🎉</div>
           <h2 style={{ marginBottom: 8 }}>Session Complete!</h2>
-          <p style={{ color: '#A29BCC', marginBottom: 24 }}>Reviewed {reviewed} cards • +{reviewed * 2} XP earned</p>
+          <p style={{ color: '#A29BCC', marginBottom: 24 }}>Reviewed {reviewed} cards • +{xpEarned} XP earned</p>
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
-            <button className="btn btn-primary" onClick={() => { setIdx(0); setDone(false); setReviewed(0); setFlipped(false) }}>Review Again</button>
+            <button className="btn btn-primary" onClick={() => { setIdx(0); setDone(false); setReviewed(0); setXpEarned(0); setFlipped(false) }}>Review Again</button>
             <Link href="/flashcards" className="btn btn-ghost">Choose Source</Link>
           </div>
         </div>
@@ -158,7 +192,7 @@ function FlashcardsContent() {
             <span style={{ color: '#A29BCC', fontSize: '0.85rem', flexShrink: 0 }}>{idx}/{cards.length}</span>
           </div>
 
-          <div className="flashcard-scene" onClick={() => setFlipped(f => !f)}>
+          <div className="flashcard-scene" onClick={() => { hapticImpact('light'); setFlipped(f => !f) }}>
             <div className={`flashcard-inner${flipped ? ' flipped' : ''}`}>
               <div className="flashcard-face flashcard-front">
                 <div>
@@ -181,9 +215,10 @@ function FlashcardsContent() {
           {flipped && (
             <div className="animate-fade-up" style={{ marginTop: 24 }}>
               <p style={{ textAlign: 'center', color: '#A29BCC', fontSize: '0.85rem', marginBottom: 14 }}>How well did you know this?</p>
+              {error && <p role="alert" style={{ textAlign: 'center', color: '#FCA5A5', marginBottom: 12 }}>{error}</p>}
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 10 }}>
                 {RATINGS.map(({ r, label, color, desc }) => (
-                  <button key={r} onClick={() => rate(r)} style={{ padding: '12px 8px', borderRadius: 10, border: `1.5px solid ${color}33`, background: `${color}11`, color, fontWeight: 700, fontSize: '0.85rem', cursor: 'pointer', transition: 'all 0.2s' }}>
+                  <button key={r} onClick={() => rate(r)} disabled={savingRating} style={{ padding: '12px 8px', borderRadius: 10, border: `1.5px solid ${color}33`, background: `${color}11`, color, fontWeight: 700, fontSize: '0.85rem', cursor: savingRating ? 'wait' : 'pointer', opacity: savingRating ? 0.6 : 1, transition: 'all 0.2s' }}>
                     <div>{label}</div>
                     <div style={{ fontSize: '0.7rem', opacity: 0.7, marginTop: 2 }}>{desc}</div>
                   </button>
@@ -290,13 +325,12 @@ function MaterialDocsSelector({ documents }) {
       <main className="main-content" style={{ padding: '16px', paddingTop: '76px' }}>
         <div style={{ maxWidth: 600, margin: '0 auto', textAlign: 'center' }}>
           <h1 style={{ fontSize: '2rem', marginBottom: 8, fontFamily: "'Space Grotesk', sans-serif" }}>📄 Choose Document</h1>
-          <p style={{ color: '#A29BCC', marginBottom: 32 }}>Select a document to generate flashcards from</p>
+          <p style={{ color: '#A29BCC', marginBottom: 32 }}>Choose one of your uploads that has generated flashcards.</p>
 
           {documents.length === 0 ? (
             <div className="card" style={{ padding: 32, textAlign: 'center' }}>
               <div style={{ fontSize: '3rem', marginBottom: 16 }}>📭</div>
-              <h3 style={{ marginBottom: 8 }}>No documents uploaded</h3>
-              <p style={{ color: '#A29BCC', marginBottom: 24 }}>Upload a PDF to generate flashcards from your materials.</p>
+              <h3 style={{ marginBottom: 8 }}>No documents uploaded</h3>                <p style={{ color: '#A29BCC', marginBottom: 24 }}>Upload a readable document and generate flashcards first.</p>
               <Link href="/upload" className="btn btn-primary">📤 Upload Material</Link>
             </div>
           ) : (
@@ -310,7 +344,7 @@ function MaterialDocsSelector({ documents }) {
                       <div style={{ width: 40, height: 40, borderRadius: 10, background: 'rgba(0,210,160,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.2rem' }}>📄</div>
                       <div>
                         <h4 style={{ margin: '0 0 4px', fontSize: '1rem', color: '#F8F7FF' }}>{doc.title}</h4>
-                        <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.8rem' }}>{doc.subject}</p>
+                        <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.8rem' }}>{doc.subject} · {doc.generated_assets?.flashcards || 0} cards</p>
                       </div>
                     </div>
                   </div>
@@ -330,7 +364,7 @@ function MaterialDocsSelector({ documents }) {
 
 export default function FlashcardsPage() {
   return (
-    <Suspense fallback={<div style={{ minHeight: '100vh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC' }}>Loading...</div>}>
+    <Suspense fallback={<div style={{ minHeight: '100dvh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC' }}>Loading...</div>}>
       <FlashcardsContent />
     </Suspense>
   )

@@ -1,0 +1,207 @@
+[
+  {
+    "question_number": 1,
+    "source_page": 254,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 7,
+    "source_page": 260,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 18,
+    "source_page": 271,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 18,
+    "source_page": 271,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 19,
+    "source_page": 273,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 33,
+    "source_page": 287,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 36,
+    "source_page": 290,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 38,
+    "source_page": 293,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 3,
+    "source_page": 326,
+    "reason": "stem truncated across a page break"
+  },
+  {
+    "question_number": 1,
+    "source_page": 372,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 8,
+    "source_page": 379,
+    "reason": "stem truncated across a page break"
+  },
+  {
+    "question_number": 9,
+    "source_page": 380,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 18,
+    "source_page": 615,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 42,
+    "source_page": 640,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 44,
+    "source_page": 642,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 50,
+    "source_page": 648,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 57,
+    "source_page": 655,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 1,
+    "source_page": 669,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 9,
+    "source_page": 677,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 10,
+    "source_page": 678,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 11,
+    "source_page": 679,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 4,
+    "source_page": 749,
+    "reason": "stem truncated across a page break"
+  },
+  {
+    "question_number": 6,
+    "source_page": 751,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 3,
+    "source_page": 1158,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 4,
+    "source_page": 1352,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 6,
+    "source_page": 1354,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 2,
+    "source_page": 1394,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 11,
+    "source_page": 1404,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 15,
+    "source_page": 1408,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 23,
+    "source_page": 1417,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 29,
+    "source_page": 1424,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 31,
+    "source_page": 1426,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 41,
+    "source_page": 1436,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 43,
+    "source_page": 1438,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 45,
+    "source_page": 1440,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 2,
+    "source_page": 1480,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 6,
+    "source_page": 1487,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 16,
+    "source_page": 1499,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 17,
+    "source_page": 1502,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 17,
+    "source_page": 1502,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 8,
+    "source_page": 1596,
+    "reason": "stem too short"
+  }
+]

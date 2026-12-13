@@ -2,6 +2,8 @@
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
+import MobileSettings from '@/components/MobileSettings'
+import DeleteAccount from '@/components/DeleteAccount'
 
 const FACE_SHAPES = ['oval', 'round', 'square', 'heart']
 const SKIN_TONES = ['#FFDFC4', '#F0C8A0', '#D4A574', '#A67B5B', '#8D5524', '#5C3317']
@@ -9,6 +11,7 @@ const HAIR_STYLES = ['short', 'medium', 'long', 'bald', 'curly', 'wavy']
 const HAIR_COLORS = ['#1A1A1A', '#4A3728', '#8B4513', '#D4A574', '#B8860B', '#808080', '#FFD700', '#FF4500']
 const ACCESSORIES = ['none', 'glasses', 'sunglasses', 'stethoscope', 'labcoat', 'headphones']
 const BACKGROUNDS = ['#1E40AF', '#059669', '#7C3AED', '#DC2626', '#EA580C', '#0891B2', '#4F46E5', '#BE185D']
+const PLAN_LABELS = { free: 'Free', pro: 'Pro', annual: 'Annual', all_access: 'Curated All-Access' }
 
 export default function ProfilePage() {
   const router = useRouter()
@@ -124,7 +127,7 @@ export default function ProfilePage() {
 
   if (loading) return (
     <div style={{ 
-      minHeight: '100vh', background: '#0F172A', 
+      minHeight: '100dvh', background: '#0F172A', 
       display: 'flex', alignItems: 'center', justifyContent: 'center' 
     }}>
       <div style={{ color: '#94A3B8' }}>Loading profile...</div>
@@ -132,9 +135,9 @@ export default function ProfilePage() {
   )
 
   return (
-    <div style={{ minHeight: '100vh', background: '#0F172A' }}>
+    <div style={{ minHeight: '100dvh', background: '#0F172A' }}>
       {/* Header */}
-      <header style={{
+      <header className="profile-header" style={{
         position: 'sticky', top: 0, zIndex: 100,
         background: 'rgba(15,23,42,0.95)', backdropFilter: 'blur(12px)',
         borderBottom: '1px solid #334155', padding: '12px 16px',
@@ -160,10 +163,10 @@ export default function ProfilePage() {
             </div>
           </div>
           
-          <h2 style={{ fontSize: '1.4rem', fontWeight: 700, color: '#F8FAFC', marginBottom: 4 }}>
+          <h2 style={{ fontSize: '1.4rem', fontWeight: 700, color: '#F8FAFC', marginBottom: 4, maxWidth: '100%', overflowWrap: 'anywhere', textAlign: 'center' }}>
             {profile?.full_name || 'Medical Student'}
           </h2>
-          <p style={{ color: '#94A3B8', fontSize: '0.9rem', marginBottom: 12 }}>
+          <p style={{ color: '#94A3B8', fontSize: '0.9rem', marginBottom: 12, maxWidth: '100%', overflowWrap: 'anywhere', textAlign: 'center' }}>
             {profile?.email || 'doctor@example.com'}
           </p>
           
@@ -210,6 +213,8 @@ export default function ProfilePage() {
           <StatItem value={profile?.level || 1} label="Level" />
         </div>
 
+        <MobileSettings />
+
         {/* Academic Info Card */}
         <div style={{
           background: '#1E293B', borderRadius: 16, padding: 20, marginBottom: 24
@@ -249,7 +254,7 @@ export default function ProfilePage() {
             <div style={{ flex: 1 }}>
               <div style={{ fontSize: '0.75rem', color: '#64748B' }}>Current Plan</div>
               <div style={{ fontSize: '0.95rem', fontWeight: 500, color: '#10B981', textTransform: 'capitalize' }}>
-                {profile?.plan || 'Free'}
+                {PLAN_LABELS[profile?.plan] || 'Free'}
               </div>
             </div>
           </div>
@@ -265,7 +270,7 @@ export default function ProfilePage() {
               key={tab}
               onClick={() => setActiveTab(tab)}
               style={{
-                flex: 1, padding: '12px 16px', borderRadius: 10, border: 'none',
+                flex: 1, padding: '12px 10px', borderRadius: 10, border: 'none',
                 background: activeTab === tab ? '#334155' : 'transparent',
                 color: activeTab === tab ? '#F8FAFC' : '#64748B',
                 fontWeight: 600, fontSize: '0.85rem', cursor: 'pointer',
@@ -297,6 +302,7 @@ export default function ProfilePage() {
             await supabase.auth.signOut()
             router.push('/login')
           }} />
+          <DeleteAccount />
         </div>
 
         <div style={{ textAlign: 'center', marginTop: 24, color: '#64748B', fontSize: '0.8rem' }}>

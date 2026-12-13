@@ -3,6 +3,8 @@ import path from 'node:path'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { createClient } from '@/lib/supabase/server'
 import { apiLimiter } from '@/lib/security/rate-limit'
+import { validateNumber } from '@/lib/security/validation'
+import { recordStudyAttempt } from '@/lib/coach/record'
 
 export const runtime = 'nodejs'
 
@@ -52,7 +54,20 @@ const NOTES = {
   'Surgery Rapid Revision': { file: 'surgery_rapid_revision.txt', pages: 424, kind: 'rapid' },
 }
 const QBANKS = {
+  'Anatomy PYQ (Notes)': { file: 'anatomy-pyq-notes.json', count: 80 },
+  'Biochemistry PYQ (Notes)': { file: 'biochemistry-pyq-notes.json', count: 229 },
+  'Dermatology PYQ (Notes)': { file: 'dermatology-pyq-notes.json', count: 67 },
   'ENT PYQ': { file: 'ent-pyq.json', count: 125 },
+  'ENT PYQ (Notes)': { file: 'ent-pyq-notes.json', count: 37 },
+  'Medicine PYQ (Notes)': { file: 'medicine-pyq-notes.json', count: 132 },
+  'Orthopaedics PYQ (Notes)': { file: 'orthopaedics-pyq-notes.json', count: 48 },
+  'Pediatrics PYQ (Notes)': { file: 'pediatrics-pyq-notes.json', count: 130 },
+  'Pharmacology PYQ (Notes)': { file: 'pharmacology-pyq-notes.json', count: 391 },
+  'Physiology PYQ (Notes)': { file: 'physiology-pyq-notes.json', count: 190 },
+  'Psychiatry PYQ (Notes)': { file: 'psychiatry-pyq-notes.json', count: 76 },
+  'PSM PYQ (Notes)': { file: 'psm-pyq-notes.json', count: 221 },
+  'Radiology PYQ (Notes)': { file: 'radiology-pyq-notes.json', count: 27 },
+  'Surgery PYQ (Notes)': { file: 'surgery-pyq-notes.json', count: 124 },
   'Microbiology PYQ': { file: 'microbiology-pyq.json', count: 138 },
   'Pathology PYQ': { file: 'pathology-pyq.json', count: 114 },
   Psychiatry: { file: 'psychiatry.json', count: 428 },
@@ -378,7 +393,7 @@ export async function GET(request) {
 export async function POST(request) {
   const limited = await apiLimiter(request)
   if (limited) return limited
-  const { response } = await authorize()
+  const { user, response } = await authorize()
   if (response) return response
 
   let body
@@ -388,9 +403,15 @@ export async function POST(request) {
     return json({ error: 'Invalid request body.' }, 400)
   }
 
-  const { subject, question_id: questionId, selected_option_id: selectedOptionId } = body || {}
+  const { subject, question_id: questionId, selected_option_id: selectedOptionId, time_taken_ms: timeTakenMs } = body || {}
   if (!Object.hasOwn(QBANKS, subject) || typeof questionId !== 'string' || typeof selectedOptionId !== 'string') {
     return json({ error: 'Choose a valid question and answer.' }, 400)
+  }
+  let timeTaken = 0
+  if (timeTakenMs !== undefined) {
+    const timeCheck = validateNumber(timeTakenMs, { min: 0, max: 600000, name: 'Time' })
+    if (!timeCheck.valid) return json({ error: timeCheck.error }, 400)
+    timeTaken = timeCheck.sanitized
   }
   if (!isPublished) return json({ error: 'These extracted questions are not published yet.' }, 403)
   const questions = await loadJson(subject)
@@ -398,8 +419,25 @@ export async function POST(request) {
   if (!question) return json({ error: 'Question not found.' }, 404)
   if (!question.options.some(option => option.id === selectedOptionId)) return json({ error: 'Invalid answer option.' }, 400)
 
+  const isCorrect = selectedOptionId === question.correct
+
+  // Remember the attempt for the coach. PYQ banks are high-yield material, so
+  // they weigh slightly more when ranking what to study first. A memory write
+  // must never fail the answer itself.
+  await recordStudyAttempt(createAdminClient(), {
+    userId: user.id,
+    source: 'curated',
+    subject,
+    topic: question.topic || subject,
+    exam: question.exam || null,
+    questionKey: question.id,
+    isCorrect,
+    highYield: true,
+    timeTakenMs: timeTaken,
+  })
+
   return json({
-    is_correct: selectedOptionId === question.correct,
+    is_correct: isCorrect,
     correct_option_id: question.correct,
     explanation: question.explanation,
     answer_text: question.answer_text,

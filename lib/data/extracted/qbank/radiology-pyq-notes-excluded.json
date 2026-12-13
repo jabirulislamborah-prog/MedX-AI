@@ -1,0 +1,142 @@
+[
+  {
+    "question_number": 4,
+    "source_page": 88,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 1,
+    "source_page": 207,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 1,
+    "source_page": 399,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 3,
+    "source_page": 403,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 4,
+    "source_page": 405,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 5,
+    "source_page": 407,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 6,
+    "source_page": 409,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 7,
+    "source_page": 411,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 3,
+    "source_page": 516,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 1,
+    "source_page": 668,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 1,
+    "source_page": 745,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 3,
+    "source_page": 748,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 2,
+    "source_page": 819,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 2,
+    "source_page": 819,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 2,
+    "source_page": 835,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 2,
+    "source_page": 835,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 2,
+    "source_page": 950,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 3,
+    "source_page": 951,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 5,
+    "source_page": 955,
+    "reason": "options are placeholders"
+  },
+  {
+    "question_number": 6,
+    "source_page": 958,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 10,
+    "source_page": 967,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 2,
+    "source_page": 1019,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 5,
+    "source_page": 1025,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 1,
+    "source_page": 1030,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 1,
+    "source_page": 1073,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 1,
+    "source_page": 1245,
+    "reason": "answer key does not match its option"
+  },
+  {
+    "question_number": 2,
+    "source_page": 1249,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 4,
+    "source_page": 1255,
+    "reason": "no answer key in the source"
+  }
+]

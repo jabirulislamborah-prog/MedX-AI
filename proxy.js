@@ -1,9 +1,10 @@
 import { createServerClient } from '@supabase/ssr'
 import { NextResponse } from 'next/server'
 
-export async function middleware(request) {
+export async function proxy(request) {
   const pathname = request.nextUrl.pathname
 
+  // Start with a passthrough response — we will mutate cookies onto this
   let supabaseResponse = NextResponse.next({ request })
 
   const supabase = createServerClient(
@@ -15,10 +16,11 @@ export async function middleware(request) {
           return request.cookies.getAll()
         },
         setAll(cookiesToSet) {
+          // Write to the incoming request object so server components can read them
           cookiesToSet.forEach(({ name, value }) =>
             request.cookies.set(name, value)
           )
-          supabaseResponse = NextResponse.next({ request })
+          // Also write to the outgoing response so the browser gets the cookies
           cookiesToSet.forEach(({ name, value, options }) =>
             supabaseResponse.cookies.set(name, value, options)
           )
@@ -39,14 +41,24 @@ export async function middleware(request) {
     '/login',
     '/signup',
     '/',
-    '/simulate',
     '/onboarding',
     '/auth/callback',
     '/api/auth',
+    '/api/health',
     '/api/paypal',
     '/api/razorpay',
     '/pricing',
     '/forgot-password',
+    '/reset-password',
+    '/account-deletion',
+    '/manifest.webmanifest',
+    '/sw.js',
+    '/offline.html',
+    '/icons',
+    '/api/account/delete',
+    '/privacy',
+    '/terms',
+    '/support',
   ]
 
   const isPublic = publicPaths.some(
@@ -57,18 +69,29 @@ export async function middleware(request) {
   if (!user && !isPublic) {
     const url = request.nextUrl.clone()
     url.pathname = '/login'
-    return NextResponse.redirect(url)
+    // Pass the original URL as ?next= so we can redirect back after login
+    url.searchParams.set('next', pathname)
+    const redirectResponse = NextResponse.redirect(url)
+    // Forward any Supabase session cookies onto the redirect response
+    supabaseResponse.cookies.getAll().forEach(({ name, value }) => {
+      redirectResponse.cookies.set(name, value)
+    })
+    return redirectResponse
   }
 
   // Redirect authenticated users away from auth pages
   if (user && (pathname === '/login' || pathname === '/signup')) {
     const url = request.nextUrl.clone()
     url.pathname = '/dashboard'
-    return NextResponse.redirect(url)
+    const redirectResponse = NextResponse.redirect(url)
+    supabaseResponse.cookies.getAll().forEach(({ name, value }) => {
+      redirectResponse.cookies.set(name, value)
+    })
+    return redirectResponse
   }
 
-  // IMPORTANT: Return supabaseResponse (not a new NextResponse) so that
-  // the session cookie is properly forwarded.
+  // IMPORTANT: Return the original supabaseResponse (not a new NextResponse)
+  // so that session cookies are properly forwarded to server components.
   return supabaseResponse
 }
 

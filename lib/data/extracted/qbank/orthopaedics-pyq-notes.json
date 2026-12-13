@@ -1,0 +1,1648 @@
+[
+  {
+    "question": "What is the type of fracture healing you can expect in a fracture treated in a manner shown in the x ray?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Primary healing"
+      },
+      {
+        "id": "b",
+        "text": "Secondary healing"
+      },
+      {
+        "id": "c",
+        "text": "Creeping substitution"
+      },
+      {
+        "id": "d",
+        "text": "Intramembranous ossification"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Primary healing",
+    "explanation": "Correct Option A - Primary Healing: The type of fracture healing you can expect in a fracture treated with rigid internal fixation, as shown in the X-ray, is primary healing. This type of healing is characterized by the direct formation of bone across the fracture site with minimal callus formation, due to the stable and precise alignment of the fracture fragments provided by rigid internal fixation. Incorret Options: Option B - Secondary Healing : This process involves the formation of a callus and is associated with more motion at the fracture site compared to primary healing. Secondary healing occurs in two stages: the formation of a soft callus followed by a hard callus, and finally, remodeling of the callus into mature bone. This type of healing is more common with fractures treated with casts or less stable fixation. Option C - Creeping Substitution : This term refers to the gradual replacement of fibrocartilage or woven bone with lamellar bone during the healing process, often observed in secondary healing. It is not a distinct type of fracture healing on its own but rather a part of the secondary healing process. Option D - Intramembranous Ossification : This type of bone formation occurs directly within a membrane-like layer of connective tissue and is commonly seen in flat bones of the skull and the clavicle. It is not typically associated with fracture healing but rather with the development of bone during embryonic growth and the healing of certain types of fractures like those involving the skull.",
+    "source_pages": [
+      44,
+      45
+    ],
+    "id": "orthopaedics-pyq-44-1",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 44,
+    "difficulty": null
+  },
+  {
+    "question": "A 25 year old Volleyball player presents to your OPD with injury to thumb ,along with pain, swelling, and tenderness at the base of thumb. On examination the thumb is in the position of abduction. Which of the following is the diagnosis of the presenting condition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Game keepers thumb"
+      },
+      {
+        "id": "b",
+        "text": "Bowler's thumb"
+      },
+      {
+        "id": "c",
+        "text": "Kaplan injury"
+      },
+      {
+        "id": "d",
+        "text": "Mallet finger"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Game keepers thumb",
+    "explanation": "Correct Option A - Game Keepers Thumb: Gamekeeper's thumb, also known as skier's thumb, is an injury to the ulnar collateral ligament (UCL) of the thumb. It typically occurs due to a forceful abduction of the thumb, such as during a fall or sports-related injury. Gamekeeper's thumb can lead to instability and laxity of the thumb joint, affecting grip strength and causing pain. Incorrect Options: Option B - Bowler's Thumb: Bowler's thumb, also known as thumb pad swelling or bowler's thumb callus, is a localized thickening and callus formation on the thumb pad of professional bowlers. Option C - Kaplan Injury: Kaplan injury is not a recognized medical condition or injury. Option D - Mallet Finger: Mallet finger refers to the deformity caused by the disruption or avulsion of the extensor tendon insertion at the base of the distal phalanx, leading to the inability to extend the distal joint of the finger.",
+    "source_pages": [
+      46
+    ],
+    "id": "orthopaedics-pyq-46-2",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 46,
+    "difficulty": null
+  },
+  {
+    "question": "A 35-year-old male patient presents with a past medical record of discomfort in the musculoskeletal system. Which of the subsequent options indicates that the pain is not related to the joints?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Swelling"
+      },
+      {
+        "id": "b",
+        "text": "Pain in both movement and at rest"
+      },
+      {
+        "id": "c",
+        "text": "Painless on passive movement"
+      },
+      {
+        "id": "d",
+        "text": "Presence of crepitation"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Painless on passive movement",
+    "explanation": "Correct Option C - Painless on passive movement: When pain is absent during passive movement, it suggests that the pain is non-articular. Passive movement refers to movement of a joint that is performed by another person or with the assistance of an external force, rather than through voluntary muscle contraction. If the pain is non-articular, it is likely originating from structures outside the joint, such as muscles, tendons, ligaments, or nerves. Incorrect Options: Option A - Swelling: Swelling is typically associated with joint involvement and is commonly seen in articular or joint-related conditions. In articular pain, such as arthritis, the joint may become inflamed, leading to swelling. Therefore, the presence of swelling suggests that the pain may be articular rather than non-articular. Option B - Pain in both movement and at rest: Pain experienced during both movement and at rest does not provide a definitive indication of whether the pain is articular or non-articular. This symptom alone does not differentiate between the two types of pain. Option D - Presence of crepitation: Crepitation refers to a crackling or grating sensation or sound that may occur during joint movement. It is commonly associated with articular conditions such as osteoarthritis or joint degeneration. Therefore, the presence of crepitation.",
+    "source_pages": [
+      47
+    ],
+    "id": "orthopaedics-pyq-47-3",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 47,
+    "difficulty": null
+  },
+  {
+    "question": "Match the following Column A Column B Madelung deformity Haglund deformity Button hole deformity Gun stock deformity A. Cubitus varus B. Cubitus valgus C. Rheumatoid arthritis D. Volar ulnar deviation E. Calcaneum enlargement on back of heel",
+    "options": [
+      {
+        "id": "a",
+        "text": "1-E, 2-D, 3-C; 4-A"
+      },
+      {
+        "id": "b",
+        "text": "1-D, 2-E, 3-C; 4-A"
+      },
+      {
+        "id": "c",
+        "text": "1-D, 2-E, 3-A; 4-B"
+      },
+      {
+        "id": "d",
+        "text": "1-D, 2-E, 3-B; 4-A"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "1-D, 2-E, 3-C; 4-A",
+    "explanation": "Correct Option B - 1-D, 2-E, 3-C; 4-A: Madelung deformity: Matched with D. Volar ulnar deviation. Madelung deformity is a wrist deformity characterized by a volar (palmar) and ulnar deviation of the wrist joint. This results in a noticeable prominence of the ulna and a tilted wrist. Haglund deformity: Matched with E. Calcaneum enlargement on the back of the heel. Haglund deformity is a condition where there is a bony enlargement at the back of the heel bone (calcaneus), causing pain and discomfort. Buttonhole deformity: Matched with C. Rheumatoid arthritis. Buttonhole deformity is a finger deformity commonly seen in patients with rheumatoid arthritis. It involves flexion contracture of the proximal interphalangeal (PIP) joint with hyperextension of the distal interphalangeal (DIP) joint, resembling a buttonhole. Gunstock deformity: Matched with A. Cubitus varus. Gunstock deformity refers to the angular deformity of the elbow joint where the forearm deviates inward towards the midline of the body. This results in a varus alignment of the elbow joint. Incorrect Options: Option A - 1-E, 2-D, 3-C; 4-A: This option incorrectly matches Madelung deformity with E instead of D. Option C - 1-D, 2-E, 3-A; 4-B: This option incorrectly matches Madelung deformity with D instead of A, and matches Haglund deformity with E instead of D. Option D - 1-D, 2-E, 3-B; 4-A: This option incorrectly matches Buttonhole deformity with B instead of C.",
+    "source_pages": [
+      49
+    ],
+    "id": "orthopaedics-pyq-49-5",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 49,
+    "difficulty": null
+  },
+  {
+    "question": "Avascular necrosis of the femur head is due to which of the following artery?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medial circumflex femoral artery"
+      },
+      {
+        "id": "b",
+        "text": "Lateral circumflex femoral artery"
+      },
+      {
+        "id": "c",
+        "text": "Obturator artery"
+      },
+      {
+        "id": "d",
+        "text": "None of the above"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Medial circumflex femoral artery",
+    "explanation": "Medial Circumflex Femoral Artery (MCFA): The MCFA is a branch of the deep femoral artery and provides the primary blood supply to the femoral head. Disruption or occlusion of this artery can lead to compromised blood flow to the femoral head, resulting in avascular necrosis. The diagnosis and management of avascular necrosis of the femoral head typically involve a combination of clinical evaluation, imaging studies (such as X-rays, MRI, or bone scans), Treatment options ranging from conservative measures to surgical interventions, depending on the severity and stage of the condition.",
+    "source_pages": [
+      50
+    ],
+    "id": "orthopaedics-pyq-50-6",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 50,
+    "difficulty": null
+  },
+  {
+    "question": "A 39-year-old male presents to the clinic for a routine checkup. Except for the mild generalized weakness, he does not have any symptoms. On assessment following findings are noted. Which of the following is the most likely cause of the above findings? Parameters Values ALP Normal Calcium High Phosphate High PTH Normal",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vitamin D toxicity"
+      },
+      {
+        "id": "b",
+        "text": "Hyperparathyroidism"
+      },
+      {
+        "id": "c",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "d",
+        "text": "Osteomalacia"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Vitamin D toxicity",
+    "explanation": "The combination of high calcium, high phosphate, and normal parathyroid hormone (PTH) levels in this patient suggests an excessive intake or production of vitamin D leading to vitamin D toxicity. Excessive intake or production of vitamin D can lead to increased absorption of calcium from the intestines, resulting in elevated levels of both calcium and phosphate. The normal PTH level indicates that the parathyroid glands are functioning properly and not contributing to the elevated calcium and phosphate levels. Aspect Vitamin D Toxicity Hyperparathyroidism Cause Excessive intake or production of Vitamin D. Overactivity or enlargement of parathyroid glands. Vitamin D Levels Elevated Normal or decreased (primary) / variable (secondary) Parathyroid Hormone (PTH) Levels Normal or suppressed Increased Calcium Levels Elevated (hypercalcemia) Increased (primary) / Normal or slightly increased (secondary) Phosphate Levels Elevated (hyperphosphatemia) Normal or decreased Clinical Features Generalized weakness, fatigue, nausea, vomiting, constipation, confusion, excessive thirst, frequent urination. Fatigue, weakness, bone pain, kidney stones, abdominal discomfort, psychiatric symptoms.",
+    "source_pages": [
+      51
+    ],
+    "id": "orthopaedics-pyq-51-7",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 51,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following tests are not commonly used in osteoporosis: 1. DEXA 2. Bone scan 3. Quantitative CT 4. Chemical analysis 5. X-ray",
+    "options": [
+      {
+        "id": "a",
+        "text": "1,2 & 3"
+      },
+      {
+        "id": "b",
+        "text": "2&3"
+      },
+      {
+        "id": "c",
+        "text": "2&4"
+      },
+      {
+        "id": "d",
+        "text": "1, 3, 4& 5"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "2&3",
+    "explanation": "The tests that are not commonly used in osteoporosis are bone scan (option 2) and quantitative CT (option 3). While DEXA (Dual-Energy X-ray Absorptiometry) is the gold standard for diagnosing osteoporosis, bone scan and quantitative CT are not as commonly employed in routine clinical practice for this purpose. Chemical analysis (option 4) and X-ray (option 5) can provide useful information but may not be as sensitive or specific for assessing bone density and diagnosing osteoporosis as DEXA. Dual-energy X-ray absorptiometry (DXA or DEXA): Measures bone mineral density (BMD) at various sites, typically the hip and spine. Findings : T-score and Z-score values are reported, indicating the deviation of the patient's BMD from the average for their age and sex. Lower T-score values indicate lower bone density. Chemical analysis: Involves analysis of bone tissue obtained through biopsy or autopsy. Findings : Provides direct measurement of mineral content and bone quality. X-ray: Commonly used for diagnosing fractures and assessing bone density. Findings : X-rays may show signs of osteoporosis such as vertebral compression fractures or decreased bone density. Blood tests: Measure various markers of bone turnover and metabolism, such as serum calcium, phosphorus, alkaline phosphatase, and vitamin D levels. Findings : Abnormal levels of these markers may suggest underlying bone disorders.",
+    "source_pages": [
+      55
+    ],
+    "id": "orthopaedics-pyq-55-9",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 55,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following substances is used for bone formation in patient with non-union?",
+    "options": [
+      {
+        "id": "a",
+        "text": "PMMA"
+      },
+      {
+        "id": "b",
+        "text": "BMP"
+      },
+      {
+        "id": "c",
+        "text": "CaPO4"
+      },
+      {
+        "id": "d",
+        "text": "CaSO4"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "BMP",
+    "explanation": "BMP (Bone Morphogenetic Protein) is a substance that promotes bone formation and is used in the treatment of non-union. BMP is a naturally occurring protein that stimulates the differentiation of mesenchymal stem cells into osteoblasts, the cells responsible for bone formation. It helps in initiating the bone healing process and promoting the growth of new bone tissue. PMMA (Option A): It is a type of bone cement that is used in orthopedic surgeries for fixation, such as in joint replacements or vertebral augmentation procedures. CaPO4 (Option C): It is not specifically used for bone formation in non-union. Calcium phosphate compounds may be used in bone grafting procedures to provide a scaffold for new bone growth. CaSO4 (Option D): It is sometimes used as a bone graft substitute or filler in orthopedic procedures, but it is not the primary substance used for bone formation in non-union.",
+    "source_pages": [
+      56
+    ],
+    "id": "orthopaedics-pyq-56-10",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 56,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following statements are true about open fractures? 1. Tibia and phalanges are most commonly involved 2. Usually no co-existing injuries 3. Compartment syndrome does not occur in open fractures 4. Early debridement should be done",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 and 2"
+      },
+      {
+        "id": "b",
+        "text": "1 and 4"
+      },
+      {
+        "id": "c",
+        "text": "2 and 4"
+      },
+      {
+        "id": "d",
+        "text": "2 and 3"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "1 and 4",
+    "explanation": "Open Fracture: Open fractures (compound fractures) occur when a bone breaks and pierces through the skin, creating an open wound. These fractures are more likely to cause infection and complications from exposure of bone and soft tissues to the external environment. Features Open Fractures: Commonly Affected Bones: Tibia and phalanges Higher Risk of Infection. Co-existing Injuries such as soft tissue damage, nerve or vascular injury, and other fractures. Management of Open Fractures: Initial Assessment and Stabilization: Assessment of the ABCs (Airway, Breathing, Circulation) Pain management Tetanus prophylaxis Antibiotics: Broad-spectrum antibiotics are administered early to prevent infection (usually within the first hour of injury). Wound Care and Debridement: Early debridement. Sterile dressing. Tissue coverage. Fracture Stabilization: External fixation. Internal fixation. 4. Complications: Infection Compartment syndrome 2 and 3 (Option D) As open fractures have external wounds, they can result in soft tissue swelling and subsequent compression of the surrounding nerves and vessels, resulting in compartment syndrome.",
+    "source_pages": [
+      57
+    ],
+    "id": "orthopaedics-pyq-57-11",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 57,
+    "difficulty": null
+  },
+  {
+    "question": "Utilizing the provided X-ray, identify the type of fracture using the Salter-Harris classification?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Type 1"
+      },
+      {
+        "id": "b",
+        "text": "Type 2"
+      },
+      {
+        "id": "c",
+        "text": "Type 3"
+      },
+      {
+        "id": "d",
+        "text": "Type 4"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Type 2",
+    "explanation": "The epiphysis is separated, carrying a small triangular fragment of metaphysis(Thurston Holland Sign). This is the type 2 epiphyseal injury according to Salter and Haris classification. Salter-Harris Classification of growth plate fractures: Type Description Treatment and Prognosis Type I (Option A) Separation of the physis (growth plate), without involvement of the metaphysis or epiphysis. Excellent prognosis if treated promptly Treated with immobilization and observation. Type II (Option B) Fracture through the physis and part of the metaphysis. The metaphyseal fragment is displaced, forming a triangle (known as the Thurston-Holland sign). Good prognosis with proper treatment. Treated with reduction and casting. Rarely affects future growth. Type III (Option C) Fracture through the physis and epiphysis, with the epiphysis displaced. May result in joint deformity or growth disturbance if not managed well. Surgical intervention required for proper alignment and fixation. Type IV Fracture through the physis, metaphysis, and epiphysis. Involves all three areas. Can lead to growth disturbances or joint deformity. Treatment typically involves surgical fixation. Type V (Option D) Crushing injury of the physis (growth plate), resulting in compression and loss of the growth plate. No fracture line visible. Risk of growth arrest and long-term deformities. Surgical intervention required.",
+    "source_pages": [
+      60,
+      61
+    ],
+    "id": "orthopaedics-pyq-60-13",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 60,
+    "difficulty": null
+  },
+  {
+    "question": "A patient experienced a fall onto an outstretched hand, and an X-ray revealed a fracture of the first metacarpophalangeal (MCP) joint with accompanying subluxation. Define this type of fracture.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bennett’s fracture"
+      },
+      {
+        "id": "b",
+        "text": "Scaphoid fracture"
+      },
+      {
+        "id": "c",
+        "text": "Reverse Colle’s fracture"
+      },
+      {
+        "id": "d",
+        "text": "Colle’s fracture"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Bennett’s fracture",
+    "explanation": "Bennett’s fracture is an oblique intra-articular fracture dislocation at the base of the first metacarpal bone (the thumb). Bennett fracture: Oblique intra-articular fracture (2 part) of the base of the first metacarpal with subluxation of the metacarpal. It is caused by a longitudinal force applied to the thumb. Treatment: Closed reduction and percutaneous K-wire fixation Open reduction and internal fixation {{caption_text}} {{caption_text}} Scaphoid (Options B) occurs from a fall on a dorsiflexed hand, typically affecting the waist of the scaphoid, and is characterised by pain and tenderness in the anatomical snuff box (the scaphoid fossa). Reverse Colle’s fracture (Options C) involves a fracture at the distal end of the radius . Colle’s fracture (Options D) is due to fracture of radius and presents with Dinner-fork deformity",
+    "source_pages": [
+      62,
+      63
+    ],
+    "id": "orthopaedics-pyq-62-14",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 62,
+    "difficulty": null
+  },
+  {
+    "question": "A 42-year-old woman laborer presented with visible, soft, and fluctuating swelling in front of the knee, over the patella and some discomfort or difficulty with knee movement, MRI findings are given below. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Housemaid's knee"
+      },
+      {
+        "id": "b",
+        "text": "Subdermal abscess"
+      },
+      {
+        "id": "c",
+        "text": "Gout"
+      },
+      {
+        "id": "d",
+        "text": "Rheumatoid arthritis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Housemaid's knee",
+    "explanation": "Housemaid's knee refers to prepatellar bursitis, which is the inflammation of the prepatellar bursa, a fluid-filled sac in front of the knee. This condition is often seen in people who kneel frequently, such as laborers, leading to repetitive trauma or pressure over the knee. The soft, fluctuating swelling over the patella is a classic sign of this condition, and discomfort or difficulty with knee movement is common. The MRI findings would likely show fluid accumulation in the prepatellar bursa, supporting this diagnosis. Bursa Around Knee: Suprapatellar bursa: Deep to quadriceps femoris. Communicates with knee joint. Prepatellar bursa: Lies over the superficial surface of patella. Housemaid’s knee – Prepatellar bursitis. Infrapatellar bursa: Lies over patellar ligament. Clergyman’s knee – Infrapatellar bursitis. Anserine bursa: Lies between tibial collateral ligament and tendons of sartorius, gracilis, and semitendinosus. Subdermal abscess (Option B): A subdermal abscess would present as a localized, tender, and often red swelling, with a more pronounced risk of infection and pus accumulation. It would not present with a fluctuating swelling without infection. Gout (Option C): Gout typically affects the big toe (podagra), and the knee joint involvement would present with intense pain, redness, and swelling, not a fluctuating swelling over the patella. Rheumatoid arthritis (Option D): Rheumatoid arthritis affects the joints symmetrically and is associated with systemic symptoms like fatigue and morning stiffness. It would typically cause joint deformities and stiffness rather than a localized swelling in front of the knee.",
+    "source_pages": [
+      64,
+      65
+    ],
+    "id": "orthopaedics-pyq-64-15",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "General",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 64,
+    "difficulty": null
+  },
+  {
+    "question": "A 6-year-old child complaining of pain and swelling is suspected with supracondylar fracture of right hand (Undisplaced). X-ray of right elbow was not significant. What is the next best step in this case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compare with X-ray of left hand"
+      },
+      {
+        "id": "b",
+        "text": "Immobilisation and above the elbow plaster slab (90 degree flexion)"
+      },
+      {
+        "id": "c",
+        "text": "Closed reduction with K wire fixation Cast"
+      },
+      {
+        "id": "d",
+        "text": "Cast"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Immobilisation and above the elbow plaster slab (90 degree flexion)",
+    "explanation": "Supracondylar fractures of the humerus are common injuries in pediatric patients. These fractures occur just above the elbow joint and can result in pain, swelling, and deformity of the affected arm. The initial evaluation typically involves an X-ray of the elbow to assess the fracture. In this case, if the X-ray of the right elbow is not significant(undisplaced). Therefore, the next best step would be Immobilisation and above the elbow plaster slab(90 degree flexion). Supracondylar fractures: Mechanism of injury: Supracondylar fractures typically occur due to a fall onto an outstretched hand with an extended arm, causing a significant force to be transmitted to the distal humerus. Common in children: Supracondylar fractures are more common in children, particularly between the ages of 5 and 7 years. Presentation : Patients with a supracondylar fracture often present with pain, swelling, and deformity in the elbow region. There may also be limited range of motion and tenderness upon palpation. Types : Supracondylar fractures can be classified into different types based on the degree of displacement and the involvement of surrounding structures. The most commonly used classification system is the Gartland classification , which includes three types: Type I: Non-displaced or minimally displaced fracture. Type II: Fracture with significant displacement but with intact posterior cortex. Type III: Fracture with complete displacement and loss of alignment.",
+    "source_pages": [
+      215
+    ],
+    "id": "orthopaedics-pyq-215-1",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Upper Limb Traumatology",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 215,
+    "difficulty": null
+  },
+  {
+    "question": "What type of displacement is most likely observed in a 60-year-old female patient who presents with pain and swelling in her left wrist after falling on an outstretched hand, and exhibits a dinner fork deformity upon examination?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Proximal and ventral displacement of radius"
+      },
+      {
+        "id": "b",
+        "text": "Supination and dorsal displacement of radius"
+      },
+      {
+        "id": "c",
+        "text": "Proximal and dorsal displacement of ulna"
+      },
+      {
+        "id": "d",
+        "text": "Proximal and ventral displacement of ulna"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Supination and dorsal displacement of radius",
+    "explanation": ". In a Colles' fracture, the distal fragment of the radius is displaced dorsally. At the same time, the wrist is tilted towards the palm of the hand, resulting in the characteristic dinner fork deformity.. Displacement of Radius that may be seen in Colles’ fracture: Dorsal shift Dorsal tilt Lateral shift Lateral tilt Supination Proximal shift Diagnosis is done by X-ray. The most common is Dorsal tilt. Best test to identify colles fracture - styloid process test. Styloid Process Test: Normally the radial styloid process is distal to the ulnar styloid process. In Colles fracture - both radial and ulnar styloid processes are at the same level. Most reliable clinical sign. Management of a Colles' fracture: Closed reduction and below elbow POP cast- “Handshake cast” : Palmar flexion,pronation and ulnar deviation (prevent dorsal displacement). Complications Stiffness of fingers - most common Malunion - next common complication Median nerve - most common nerve injured. One of the very common causes of Carpal tunnel syndrome. Extensor pollicis longus - most common tendon injured. Proximal and ventral displacement of radius (Option A) is reverse colle’s fracture, this would result in a deformity that appears opposite to the dinner fork deformity, with the wrist being angled downwards. Proximal and dorsal displacement of ulna (Option C) distal radius fracture would not typically result in displacement of the ulna. Proximal and ventral displacement of ulna (Option D) is also incorrect as this would result in a deformity that appears opposite to the dinner fork deformity, with the wrist angled upwards.",
+    "source_pages": [
+      216,
+      217
+    ],
+    "id": "orthopaedics-pyq-216-2",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Upper Limb Traumatology",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 216,
+    "difficulty": null
+  },
+  {
+    "question": "Which nerve is most likely to be damaged in cases of anterior shoulder dislocation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Axillary nerve"
+      },
+      {
+        "id": "b",
+        "text": "Median nerve"
+      },
+      {
+        "id": "c",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "d",
+        "text": "Suprascapular nerve"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Axillary nerve",
+    "explanation": "Anterior dislocation of the shoulder can result in damage to the axillary nerve. The axillary nerve is a nerve that arises from the brachial plexus and runs along the surgical neck of the humerus. It innervates the deltoid muscle and the teres minor muscle, as well as provides sensory innervation to the skin over the lateral aspect of the shoulder. When the shoulder is dislocated anteriorly, the head of the humerus moves forward and can compress or stretch the axillary nerve, resulting in damage to the nerve. This can cause weakness or paralysis of the deltoid muscle and sensory loss over the lateral aspect of the shoulder. The severity of the axillary nerve injury depends on the degree of stretching or compression that occurs during the dislocation. Median nerve (Option B): is most commonly injured in the posterior dislocation of the elbow. It innervates the muscles of the forearm and provides sensory innervation to the skin of the hand. Anterior dislocation of the shoulder is unlikely to directly affect the median nerve. Radial and suprascapular nerves (Options C and D): are unlikely to be damaged in anterior shoulder dislocation.",
+    "source_pages": [
+      218
+    ],
+    "id": "orthopaedics-pyq-218-3",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Upper Limb Traumatology",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 218,
+    "difficulty": null
+  },
+  {
+    "question": "A motorcyclist met with a road traffic accident and had a metacarpal fracture. Hypothenar atrophy is observed. Identify the nerve involved.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Radial nerve"
+      },
+      {
+        "id": "b",
+        "text": "Ulnar nerve"
+      },
+      {
+        "id": "c",
+        "text": "Musculocutaneous nerve"
+      },
+      {
+        "id": "d",
+        "text": "Median nerve"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Ulnar nerve",
+    "explanation": "The ulnar nerve supplies the hypothenar muscles. Any damage to the ulnar nerve in case of a metacarpal fracture can lead to hypothenar atrophy. Ulnar nerve supply in the hand: The ulnar nerve travels alongside the ulnar artery and gives off a palmar cutaneous branch before reaching the flexor retinaculum, supplying the ulnar side of the palm & enters Guyon’s canal & divides into: Superficial Branch: Supplies the skin of the medial 1½ fingers & Palmaris brevis. Deep Branch: Supplies all intrinsic muscles of the hand except muscles of thenar eminence & 1st two lumbricals and terminates supplying Adductor pollicis, aka Graveyard of Ulnar nerve. Guyon’s Canal (Ulnar Tunnel Syndrome): Compression of the ulnar nerve within Guyon’s canal at the wrist. Clinical Features: Claw-Hand Deformity: The ring and little fingers exhibit pronounced ulnar claw hand when compared to injury of the ulnar nerve at the elbow (ulnar paradox) due to preserved function of the FDP, resulting in marked flexion of DIP joints. Atrophy of the Hypothenar Eminence (Option B) Loss of Finger Abduction and Adduction Positive Froment’s Sign: Unable to hold the book between thumb and index indicates weakness in the adductor pollicis. DIP Of thumb compensates for adductor pollicis weakness and thumb flexion occurs. Radial nerve (Options A) Damage to the radial nerve leads to wrist drop (inability to extend the wrist) and loss of elbow extension. Musculocutaneous nerve (Options C) injury causes weakness in elbow flexion, forearm supination and shoulder flexion. Sensory loss on the lateral aspect of the forearm is also seen Median nerve (Options D) lesion causes difficulty flexing the index and middle fingers and loss of thumb opposition, but it does not affect hypothenar eminence.",
+    "source_pages": [
+      620,
+      621
+    ],
+    "id": "orthopaedics-pyq-620-2",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Complications Of Fractures",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 620,
+    "difficulty": null
+  },
+  {
+    "question": "A 60-year-old patient presents with limping gait and left hip pain. What is the likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tuberculosis of the hip"
+      },
+      {
+        "id": "b",
+        "text": "Rheumatoid arthritis"
+      },
+      {
+        "id": "c",
+        "text": "Ankylosing spondylitis"
+      },
+      {
+        "id": "d",
+        "text": "Avascular necrosis"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Avascular necrosis",
+    "explanation": "This patient likely has avascular necrosis (AVN) , a condition where bone cells die due to a lack of blood supply. It often affects weight-bearing joints like the hip, knee, talus, and humeral head, with the hip being most common. The X-ray shows flattening of the top and side of the femoral head, a typical sign. However, MRI is the best for diagnosing and staging AVN. Initial investigation for avascular necrosis (AVN) is typically an X-ray, but it may not show signs until at least 3 months after onset. X-ray findings include increased bone density and a crescent sign, indicating a tangential fracture line below the joint surface. Radio scintigraphy with mTc-sulphur colloid or CT scan can be used. MRI is the preferred choice due to its ability to detect early marrow changes and bone ischemia. Intramedullary pressure measurement and biopsy are other options for diagnosis. Biopsy, though invasive, offers early detection and intervention possibilities with medical treatment. Tuberculosis of the hip (Option A): Irregular and hazy joint margins, destruction of bone on either side of the joint, erosions, and reduced joint space are classical plain X-ray findings. Rheumatoid arthritis (Option B): It primarily affects small joints of the hands. Hallmark radiographic findings include marginal erosions, soft tissue swelling, osteoporosis, and joint space narrowing. Ankylosing spondylitis (Option C): Spine and sacroiliac joints are involved. Plain X-ray of the spine shows erosions at the corners of vertebral bodies with reactive sclerosis, vertebral body squaring, and a characteristic bamboo spine appearance.",
+    "source_pages": [
+      622,
+      623
+    ],
+    "id": "orthopaedics-pyq-622-3",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Complications Of Fractures",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 622,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the subsequent observations manifest itself later in compartment syndrome?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pallor"
+      },
+      {
+        "id": "b",
+        "text": "Paralysis"
+      },
+      {
+        "id": "c",
+        "text": "Pulselessness"
+      },
+      {
+        "id": "d",
+        "text": "Pain on passive stretch"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Paralysis",
+    "explanation": "Paralysis is a late finding in compartment syndrome, indicating severe and advanced muscle and nerve damage. It is crucial to recognize and treat compartment syndrome promptly to prevent irreversible tissue damage and complications. Compartment syndrome: Compartment syndrome is a condition where increased pressure within a closed muscle compartment compromises the circulation and function of the tissues within that space. The classic symptoms and signs include the \"5 Ps\": pain, pallor, paresthesia (tingling or numbness), paralysis, and pulselessness. Clinical Features: Initial Symptoms of Compartment Syndrome (in chronological order) Pain (Option D) : The earliest symptom , worsened by passive extension of fingers - Stretch pain Pallor (Option A) : Skin may appear pale due to reduced blood supply. Pulselessness (Option C) : Diminished or absent radial pulse. Paresthesia : Numbness or tingling due to nerve compression. Paralysis : Weakness or inability to move fingers, indicating nerve ischemia. Causes include: Tight bandages and dressings Animal bites Burns Intensive and excessive exercises Muscle hypertrophy Neoplasms Bleeding into a closed compartment (injury to a vessel, congenital or acquired disorder) Injections in the forearm Surgery on the forearm Common sites: Most common: Flexor compartment of the forearm. 2nd Most common: Anterior and deep posterior compartments of the legs. Rare sites: Buttocks, shoulder, hand, foot, arm, and lumbar paraspinal muscles.",
+    "source_pages": [
+      624
+    ],
+    "id": "orthopaedics-pyq-624-4",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Complications Of Fractures",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 624,
+    "difficulty": null
+  },
+  {
+    "question": "As the intern on duty, your responsibility includes attending to patients involved in a road traffic accident. Identify the patient from the options below for whom you would promptly contact the orthopaedic resident on call.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Patient with recurrent shoulder dislocation"
+      },
+      {
+        "id": "b",
+        "text": "Patient with a fractured arm with capillary refill time of less than 3 seconds in his fingers"
+      },
+      {
+        "id": "c",
+        "text": "Patient with a fractured arm with a 10 cm long incision over the arm"
+      },
+      {
+        "id": "d",
+        "text": "Patient with a fractured arm with capillary refill time of 5 seconds in his fingers"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Patient with a fractured arm with capillary refill time of 5 seconds in his fingers",
+    "explanation": "Correct Answer: D) Patient with a fractured arm with capillary refill time of 5 seconds in his fingers Explanation: Patient with a fractured arm with capillary refill time of 5 seconds in his fingers is a critical choice because a capillary refill time of 5 seconds indicates potential circulatory compromise, which is a medical emergency. Such a delay in capillary refill suggests that the blood flow to the fingers is inadequate, possibly due to vascular injury or severe swelling, necessitating immediate orthopaedic evaluation and intervention to prevent further complications, such as limb ischemia Orthopedic Emergencies: Open fractures and dislocations Hip dislocations (risk of AVN) Neural compromise, especially with spinal injury Symptoms or signs of neurovascular injury (numbness, paresis, poor perfusion) Acute septic arthritis and osteomyelitis Compartment syndrome (eg, pain out of proportion to injuries, pallor, paresthesias, coolness, pulselessness) Vascular injuries (e.g., knee dislocation) Exsanguinating pelvic fractures Incorrect Options: The patient with recurrent shoulder dislocation (Option A) may require follow-up but does not represent an acute emergency. The patient with a fractured arm and capillary refill time of less than 3 seconds (Option B) indicates adequate perfusion and does not require immediate intervention. The patient with a fractured arm and a 10 cm long incision (Option C) may need attention but does not exhibit signs of circulatory compromise as severe as the fourth option.",
+    "source_pages": [
+      625
+    ],
+    "id": "orthopaedics-pyq-625-5",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Complications Of Fractures",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 625,
+    "difficulty": null
+  },
+  {
+    "question": "A football player had a twist in the ankle and knee. Clinically, no bony injury was appreciated. The examiner is performing a test to assess the knee joint. Which test is this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Posterior drawer for PCL"
+      },
+      {
+        "id": "b",
+        "text": "Mc Murray"
+      },
+      {
+        "id": "c",
+        "text": "Lachman"
+      },
+      {
+        "id": "d",
+        "text": "Anterior drawer for ACL"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Lachman",
+    "explanation": "Correct Option C - Lachman Test : This test evaluates the anterior cruciate ligament (ACL) by assessing the stability of the knee. With the knee flexed at approximately 20-30 degrees, the examiner stabilizes the femur with one hand and pulls the tibia forward with the other. Increased forward movement of the tibia relative to the femur indicates ACL injury. Incorrect OptionS: Option A - Posterior Drawer for PCL : This test assesses the integrity of the posterior cruciate ligament (PCL). The examiner applies a posterior force to the tibia while the patient is in a supine position with the knee flexed. A positive test shows excessive posterior movement of the tibia relative to the femur, indicating PCL injury. Option B - McMurray Test : This test is used to assess meniscal tears. The examiner rotates the tibia while the knee is flexed and extended. Pain or a \"click\" during this maneuver suggests a meniscal tear, but it is not specific for ligament injuries. Option D - Anterior Drawer for ACL : This test is also used to assess the ACL. The patient lies supine with the knee flexed at 90 degrees. The examiner pulls the tibia forward while stabilizing the femur. Increased anterior movement of the tibia relative to the femur indicates ACL injury.",
+    "source_pages": [
+      672,
+      673
+    ],
+    "id": "orthopaedics-pyq-672-1",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Sports Injuries",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 672,
+    "difficulty": null
+  },
+  {
+    "question": "What is the medical condition of a tennis player who is able to repeatedly and independently reduce a shoulder dislocation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Acute shoulder dislocation"
+      },
+      {
+        "id": "b",
+        "text": "Recurrent shoulder dislocation"
+      },
+      {
+        "id": "c",
+        "text": "Inferior shoulder dislocation"
+      },
+      {
+        "id": "d",
+        "text": "Fracture upper end humerus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Recurrent shoulder dislocation",
+    "explanation": "Recurrent Shoulder Dislocation occurs due to repeated dislocations, often with joint instability or capsular laxity . This patient can reduce the dislocation independently due to muscle memory or prior experience. It is common in athletes, especially those involved in overhead sports like tennis. Recurrent shoulder dislocation is the most common complication following an initial dislocation. It occurs due to repeated trauma, capsular laxity, bone changes, muscle weakness, inadequate rehabilitation, or high-risk activities. Hill-Sachs and Bankart lesions , associated with shoulder dislocations, contribute to joint instability and increase the risk of recurrence. Complications of Shoulder Dislocation: Early Complications Delayed Complications Rotator cuff tear - Common in the elderly due to degenerative changes in the tendons and less common in younger patients. Axillary artery injury - Rare; Occurs with severe trauma Nerve injury - The axillary nerve is most commonly affected; other nerve injuries and complete brachial plexus palsy are rare. Recurrence - Most common, due to instability. Joint stiffness - Results from prolonged immobility. Unreduced dislocation - Due to missed or undiagnosed dislocation. Acute Shoulder Dislocation (Option A) refers to a single episode of dislocation, typically requiring immediate reduction. The patient would not be able to repeatedly reduce it independently, making this option incorrect. Inferior Shoulder Dislocation (Option C) : Rare and occurs when the humeral head is displaced downward . It typically results from significant trauma and would not be easily reduced independently. Fracture of Upper End Humerus (Option D) involves a fracture of the humeral head or neck, which may mimic dislocation but wouldn't allow the patient to repeatedly reduce the dislocation independently. Fractures require different management and do not typically present with recurrent dislocations.",
+    "source_pages": [
+      678
+    ],
+    "id": "orthopaedics-pyq-678-4",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Sports Injuries",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 678,
+    "difficulty": null
+  },
+  {
+    "question": "Football player gets blow to the outer knee during match.Which structure is most commonly associated with this type of injury? Lateral lemniscus",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anterior cruciate ligament"
+      },
+      {
+        "id": "b",
+        "text": "Medial collateral ligament"
+      },
+      {
+        "id": "c",
+        "text": "Posterior Cruciate ligament"
+      },
+      {
+        "id": "d",
+        "text": "Lateral lemniscus"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Medial collateral ligament",
+    "explanation": "The MCL is a ligament located on the inner side of the knee joint that helps stabilize the knee against excessive sideways or valgus stress. It connects the femur (thigh bone) to the tibia (shin bone) and plays a crucial role in maintaining the integrity of the knee joint. Anterior cruciate ligament (ACL) (Option A): While the ACL is another important ligament in the knee, it is not directly associated with MCL injuries. The ACL is located inside the knee joint and is responsible for controlling rotational and anterior translation of the tibia in relation to the femur. Posterior cruciate ligament (PCL) (Option C): The PCL is also an internal ligament of the knee, but it is not commonly associated with MCL injuries. The PCL helps stabilize the knee against posterior translation of the tibia in relation to the femur. Lateral meniscus (Option D): The lateral meniscus is the counterpart of the medial meniscus and is located on the outer side of the knee joint. It is not directly associated with MCL injuries. However, it can be injured independently or in conjunction with other knee injuries.",
+    "source_pages": [
+      680
+    ],
+    "id": "orthopaedics-pyq-680-6",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Sports Injuries",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 680,
+    "difficulty": null
+  },
+  {
+    "question": "What is the likely diagnosis for a 28-year-old man who has completed a half-marathon and is now experiencing pain on the front and inner side of his shin that worsens with prolonged jogging and walking? The X-ray results for his leg were normal.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jones fracture"
+      },
+      {
+        "id": "b",
+        "text": "Shin splint"
+      },
+      {
+        "id": "c",
+        "text": "Lisfranc fracture"
+      },
+      {
+        "id": "d",
+        "text": "Nutcracker fracture"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Shin splint",
+    "explanation": "Correct option is B: Shin splint: Shin splints commonly present with pain along the anterior and medial aspect of the tibia. The pain is often described as a dull, aching sensation and is aggravated by activities such as running or walking for a long time. X-ray findings are usually normal in shin splints. Incorrect Options: Option A: Jones fracture: Jones fracture refers to a fracture of the fifth metatarsal bone in the foot, typically involving the metaphyseal-diaphyseal junction. It is not related to the symptoms described in the case. Option C: Lisfranc fracture: Lisfranc fracture involves the injury to the tarsometatarsal joint complex in the midfoot. It is not related to the symptoms described in the case. Option D: Nutcracker fracture: Nutcracker fracture refers to a fracture of the scaphoid bone in the wrist. It is not related to the symptoms described in the case.",
+    "source_pages": [
+      685
+    ],
+    "id": "orthopaedics-pyq-685-9",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Sports Injuries",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 685,
+    "difficulty": null
+  },
+  {
+    "question": "In the orthopedics outpatient department, a female patient is presenting with difficulty sleeping at night due to experiencing numbness and tingling in the outer three digits of their hand. The symptoms improve when the patient hangs their arms from the bed. Which of the following choices accurately identifies the patient's condition and the test employed to evaluate it?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Guyon's canal syndrome, Froment's test"
+      },
+      {
+        "id": "b",
+        "text": "Carpal tunnel syndrome, Froment's test"
+      },
+      {
+        "id": "c",
+        "text": "Guyon's canal syndrome, Durkan's test"
+      },
+      {
+        "id": "d",
+        "text": "Carpal tunnel syndrome, Durkan's test"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Carpal tunnel syndrome, Durkan's test",
+    "explanation": "Tingling and numbness of fingers, with symptoms worsening at night is suggestive of Carpal tunnel syndrome (CTS) . The most reliable clinical test to diagnose CTS is the Durkan test . {{caption_text}} Carpal tunnel syndrome: Definition Compression of the median nerve as it passes through the carpal tunnel in the wrist Symptoms Numbness, tingling in thumb, index, and middle fingers Pain in hand and wrist, Weakness in grip Symptoms often worse at night and improve during the day. Advanced cases may lead to hand weakness, clumsiness, and muscle atrophy. Structures Affected Median Nerve : Compressed within the carpal tunnel, leading to symptoms and signs. Flexor Tendons : The nine flexor tendons passing through the carpal tunnel can become inflamed, further compressing the median nerve. Structures Spared Thenar Eminence : Sensory loss generally spares this area because its nerve (palmar sensory cutaneous nerve) bypasses the carpal tunnel. Clinical Signs Weakness: Notable weakness in thumb abduction and opposition. Atrophy : Possible atrophy of the thenar eminence in advanced cases. Sensory Loss : Loss typically affects the median nerve distribution (thumb, index, middle, and radial half of the fourth digit). Causes Idiopathic- commonest cause Inflammatory causes- Rheumatoid arthritis, wrist osteoarthritis Post-traumatic causes- Bone thickening after a Colles' fracture Endocrine causes- Myxoedema, Acromegaly Diagnostic Tests Nerve Conduction Studies (NCS) - primary diagnostic test Electromyography (EMG) Phalen Test: Positive if pain/paresthesias arise during wrist flexion. {{caption_text}} Tinel Test: Positive if tapping over the carpal tunnel elicits symptoms. Durkan test: Direct compression on Median nerve for 30 seconds. More specific than the Phalen/Tinel test. Treatment Conservative: Wrist splinting, NSAIDs, activity modification Corticosteroid injections Surgical: Carpal tunnel release (for severe or refractory cases) Guyon’s canal syndrome and Froment’s test (Option A): Refers to involvement of the Ulnar side of the wrist leading to compression of Ulnar nerve. Froment’s test: Used to test adductor pollicis muscle (supplied by Ulnar nerve).",
+    "source_pages": [
+      730,
+      731
+    ],
+    "id": "orthopaedics-pyq-730-3",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Nerve Injuries",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 730,
+    "difficulty": null
+  },
+  {
+    "question": "Amongst the following, which is the most suitable combination of foot deformities typical to CTEV?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Equinus, eversion, forefoot adduction, cavus."
+      },
+      {
+        "id": "b",
+        "text": "Equinus, eversion, forefoot abduction, cavus."
+      },
+      {
+        "id": "c",
+        "text": "Equinus, inversion, forefoot adduction, cavus."
+      },
+      {
+        "id": "d",
+        "text": "Equinus, inversion, forefoot adduction, planus."
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Equinus, inversion, forefoot adduction, cavus.",
+    "explanation": "Correct answer (B)Equinus, inversion, forefoot adduction, cavus. This combination of foot deformities is typical of CTEV. Equinus refers to a condition where the foot is in a plantarflexed position, pointing downward. Inversion refers to a position where the foot points inward. Forefoot adduction refers to a position where the forefoot turns inward. Cavus refers to high arch in foot. Congenital Talipes EquinoVarus (CTEV) or club foot Most common congenital malformations characterised by varying degrees and severity of predictable contractures. Four components: Midfoot cavus Forefoot adductus Heel/Hindfoot varus Hindfoot equinus Etiology: Maternal smoking and maternal diabetes have strong association. Maternal alcohol consumption. Strongly associated with congenital myotonic dystrophy, myelomeningocele, distal arthrogryposis, trisomy 18 and chromosome 22q11 deletion syndrome. Pathophysiology: The deformity predominantly exists in the tarsal bones which are in the position of maximum flexion and adduction. The talus is characteristically medially deviated while the calcaneus is in varus and rotated medially around the talus. The navicular and cuboid are displaced medially. Clubfoot can be associated with: Arthrogryposis Myelomeningocele Amniotic band syndrome Spina bifida Radiography is the most important investigation {{caption_text}}",
+    "source_pages": [
+      791
+    ],
+    "id": "orthopaedics-pyq-791-2",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Pediatric Orthopedics",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 791,
+    "difficulty": null
+  },
+  {
+    "question": "An 8-year-old male child presents with fever and tenderness in the left lower limb. The limb is warm to the touch, and ESR is raised. An X-ray reveals periosteal elevation. What is the most likely diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ewing sarcoma"
+      },
+      {
+        "id": "b",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "c",
+        "text": "Osteomyelitis"
+      },
+      {
+        "id": "d",
+        "text": "Giant Cell Tumor (GCT)"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Osteomyelitis",
+    "explanation": "Osteomyelitis is an infection of the bone, which typically presents with fever, localized pain, warmth, and tenderness. Raised ESR and periosteal elevation on X-ray are classic findings. The history of fever along with these findings makes osteomyelitis the most likely diagnosis in this case. Investigations of Acute Osteomyelitis X-ray Normal during the 1st week. z (periosteal reaction) by 7-10 days. Classical X-ray sign of acute pyogenic osteomyelitis. Later signs Periosteal thickening becomes more obvious. Patchy rarefaction of the metaphysis is observed. Ragged features of bone destruction appear. Important late sign Regional Osteoporosis -metabolically active living bone. The segment that does not become osteoporotic is metabolically inactive and may be dead. Osteomyelitis of the Tibia MRI Most sensitive even in the early phase. Detects bone marrow oedema in osteomyelitis within 24 hours The best method of demonstrating bone marrow inflammation. Radio scintigraphy with Gallium citrate - highly sensitive but less specific. SPECT/CT imaging Offers better anatomical localization and a more accurate definition of infection extent compared to conventional planar studies and SPECT alone. It effectively differentiates between soft tissue and bone infections, assesses suspected infected sites with structural bone changes, and clearly defines infective foci in complex anatomical areas. Aspiration of pus - Confirmation of the diagnosis. Aspirate from the metaphyseal subperiosteal abscess, extraosseous soft tissues, or an adjacent joint using a 16- or 18-gauge trocar needle. Even if no pus is present, send a smear of the aspirate for microbiological examination and antibiotic sensitivity testing. Ewing Sarcoma (Option A) is a malignant bone tumor common in children and adolescents. It often presents with pain and swelling, sometimes accompanied by fever Osteosarcoma (Option B) is a malignant bone tumor that occurs primarily in adolescents. It presents with localized pain and swelling, and X-rays often show a \"sunburst\" pattern and Codman's triangle. Giant Cell Tumor (GCT) (Option D) is a benign but locally aggressive bone tumor that typically occurs near the ends of long bones in young adults. It is rare in children and usually does not present with systemic symptoms like fever and periosteal elevation.",
+    "source_pages": [
+      864,
+      865
+    ],
+    "id": "orthopaedics-pyq-864-1",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone Infections",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 864,
+    "difficulty": null
+  },
+  {
+    "question": "What is the most frequent pattern of involvement observed in Pott’s spine?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Paradiscal"
+      },
+      {
+        "id": "b",
+        "text": "Central"
+      },
+      {
+        "id": "c",
+        "text": "Anterior"
+      },
+      {
+        "id": "d",
+        "text": "Posterior"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Paradiscal",
+    "explanation": "Pott's spine, caused by Mycobacterium tuberculosis , affects the spine, leading to granulomatous lesions. Paradiscal involvement, the most common pattern, begins at the intervertebral disc, spreading to adjacent vertebrae, potentially causing neurological deficits. Thoraco-lumbar region (D12, L1) is mostly affected , typically in the first three decades of life. Manifestations include bone destruction, cold abscess, and Pott's paraplegia. Spinal TB is usually secondary to pulmonary TB via hematogenous spread. Hematogenous spread occurs through arterial or venous routes, facilitated by subchondral arterial arcade and Batson's venous plexus. Clinical manifestations include a stiff, painful back, rare systemic symptoms, and classical night cries. Deformities include loss of lordosis, followed by gibbus formation, primarily in the thoracic spine. Paraplegia tends to be spastic, especially in the thoracic spine. Imaging modalities include X-ray (loss of plate margins, radiolucency), CT scan (preferred for degeneration assessment), and MRI (best for early diagnosis)",
+    "source_pages": [
+      869
+    ],
+    "id": "orthopaedics-pyq-869-3",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone Infections",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 869,
+    "difficulty": null
+  },
+  {
+    "question": "A 12-year-old boy presents with a gradually progressing swelling and dull aching pain since 6 months in his lower leg .He is otherwise healthy. The radiographic image of his leg is shown below. The most likely diagnosis is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "b",
+        "text": "Osteoblastoma"
+      },
+      {
+        "id": "c",
+        "text": "Brodie's abscess"
+      },
+      {
+        "id": "d",
+        "text": "Ewing's sarcoma"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Brodie's abscess",
+    "explanation": "Correct Option C - Brodie's Abscess: Brodie's abscess is a subacute or chronic bone abscess typically caused by Staphylococcus aureus infection. It often presents with localized pain and swelling. Radiographic findings may reveal a well-defined lytic lesion with a sclerotic border. In children Brodie's abscess is most common in the metaphyseal area. Occurs before epiphyseal closure in a child. In adults - more common in epiphysio-metaphyseal junction Occurs after epiphyseal closure in adults. Most common sites - upper tibia, lower femur. Most common organism - Staphylococcus aureus. Most common age - 2nd decade. Pathophysiology - Low virulence of the organism and good host resistance leads to confirming the infection. Cavity is formed. On aspiration sterile pus is seen - due to good host resistance. Incorrect Options: Option A - Osteosarcoma: Osteosarcoma is a type of malignant bone tumor that commonly affects children and adolescents. It typically presents with pain and swelling, often in the long bones, such as the tibia. Radiographic features may include bone destruction, irregular bone formation, and sunburst appearance. Option B - Osteoblastoma: Osteoblastoma is a rare benign bone tumor that can cause pain and swelling. It commonly affects the spine and long bones. Radiographic features may show a well-defined, eccentric lytic lesion with variable calcification. Option D - Ewing's sarcoma: Ewing's sarcoma is a highly malignant bone tumor that primarily affects children and adolescents. It commonly presents with pain, swelling, and a palpable mass. Radiographic features may show a permeative bone destruction, onion skin appearance, and soft tissue involvement.",
+    "source_pages": [
+      873,
+      874
+    ],
+    "id": "orthopaedics-pyq-873-5",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone Infections",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 873,
+    "difficulty": null
+  },
+  {
+    "question": "De Quervain's tenosynovitis involves the tendons of which muscles ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Extensor pollicis longus and abductor pollicis longus"
+      },
+      {
+        "id": "b",
+        "text": "Extensor pollicis longus and abductor pollicis brevis"
+      },
+      {
+        "id": "c",
+        "text": "Extensor pollicis brevis and abductor pollicis brevis"
+      },
+      {
+        "id": "d",
+        "text": "Extensor pollicis brevis and abductor pollicis longus"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Extensor pollicis brevis and abductor pollicis longus",
+    "explanation": "Correct Option D - Extensor pollicis brevis and abductor pollicis longus: De Quervain's disease: Inflammation of abductor pollicis longus and extensor pollicis brevis. Incorrect Options: Option A - Extensor pollicis longus and abductor pollicis longus: This option is incorrect Option B - Extensor pollicis longus and abductor pollicis brevis: This option is incorrect Option C - Extensor pollicis brevis and abductor pollicis brevis: This option is incorrect",
+    "source_pages": [
+      877
+    ],
+    "id": "orthopaedics-pyq-877-7",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone Infections",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 877,
+    "difficulty": null
+  },
+  {
+    "question": "A child presents with growth failure. Biochemical analysis shows normal ca2+, normal PTH, reduced phosphate, and increased ALP. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nutritional rickets"
+      },
+      {
+        "id": "b",
+        "text": "Hypophosphatemic rickets"
+      },
+      {
+        "id": "c",
+        "text": "Type 1 VDDR"
+      },
+      {
+        "id": "d",
+        "text": "Type 2 VDDR"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Hypophosphatemic rickets",
+    "explanation": "Correct Option B - Hypophosphatemic Rickets: The biochemical findings of reduced phosphate and increased ALP with normal calcium and normal PTH are characteristic of hypophosphatemic rickets. This condition results from a defect in renal phosphate reabsorption, leading to low phosphate levels despite normal calcium and parathyroid hormone levels Incorrect Options Option A - Nutritional Rickets: Cause : Typically due to a deficiency in vitamin D, calcium, or phosphate. Biochemical Profile : Often presents with low calcium, high phosphate, and elevated ALP. Option C - Type 1 Vitamin D Dependent Rickets (VDDR Type 1): Cause : Due to a deficiency in 1-alpha-hydroxylase enzyme, which converts vitamin D to its active form. Biochemical Profile : Typically presents with low calcium, low phosphate, and elevated PTH, along with increased ALP. Option D -Type 2 Vitamin D Dependent Rickets (VDDR Type 2): Cause : Due to a receptor defect that impairs the action of active vitamin D on bone. Biochemical Profile : May show normal or high calcium, low phosphate, elevated PTH, and high ALP.",
+    "source_pages": [
+      1084
+    ],
+    "id": "orthopaedics-pyq-1084-3",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1084,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following vitamin deficiencies is seen in rickets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vitamin A"
+      },
+      {
+        "id": "b",
+        "text": "Vitamin B"
+      },
+      {
+        "id": "c",
+        "text": "Vitamin C"
+      },
+      {
+        "id": "d",
+        "text": "Vitamin D"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Vitamin D",
+    "explanation": "Vitamin D deficiency is associated with Rickets Feature Calcipenic Rickets Cause Inadequate calcium intake (often vitamin D deficiency) Calcium Status Low calcium absorption leads to hypocalcemia Phosphate Status Hypophosphatemia due to a decrease in tubular phosphate resorption. Pathophysiological Mechanism Activation of the parathyroid–bone axis for calcium preservation Associated Conditions Primarily linked to vitamin D deficiency Effect on Growth Plate Reduced apoptosis of hypertrophic chondrocytes due to hypophosphatemia Options A, B & C: Vitamin A, Vitamin B & Vitamin C are not associated with Rickets.",
+    "source_pages": [
+      1090
+    ],
+    "id": "orthopaedics-pyq-1090-5",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1090,
+    "difficulty": null
+  },
+  {
+    "question": "What treatment would you provide to a 60-year-old female patient who had a Colles' fracture 8 months ago, has a T score of -2.5, attained menopause at 52 years, and is currently not experiencing any symptoms, when she visits the orthopedics outpatient department?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hormone replacement therapy"
+      },
+      {
+        "id": "b",
+        "text": "Alendronate"
+      },
+      {
+        "id": "c",
+        "text": "Calcium and vitamin D"
+      },
+      {
+        "id": "d",
+        "text": "Repeat DEXA scan after 3 months"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Alendronate",
+    "explanation": "The woman is likely to be suffering from osteoporosis. T score of -2.5 indicates osteoporosis. In postmenopausal women, bisphosphonates like Alendronate are the first management line. Osteoporosis: Disorder with low bone mass and structural defects, increasing fracture risk. Cancellous regions: More porous; cortices: Thinner. Loss of bone strength is mainly due to decreased bone mass and structural connectivity in trabecular bone. Plain radiographs: Not sufficient for diagnosis, though signs like trabecular loss and vertebral compression fractures can suggest osteopenia. DEXA (Dual-Energy X-ray Absorptiometry): T-score: Standard deviations below the young adult mean. Z-score: Standard deviations below the age-matched mean. WHO T-score interpretation: Osteoporosis: Below -2.5 Osteopenia: Between -1.0 and -2.5 Normal bone mass: Above -1.0 Drugs used in Osteoporosis: Pharmacological Agent Mechanism of Action Bisphosphonates (Alendronate, Risedronate, Ibandronate) Interfere with osteoclast activity, leading to decreased bone resorption. Calcitonin Inhibits osteoclast activity, reducing bone resorption. Denosumab It inhibits the RANK ligand, essential for osteoclast formation and function. Estrogen/Raloxifene Inhibit osteoclast activity and slow bone loss. Cinacalcet Indirectly reduces bone resorption by lowering PTH levels. Teriparatide A recombinant form of PTH stimulates osteoblast activity. Strontium Ranelate Dual action: It promotes bone formation by stimulating osteoblasts and decreases bone resorption by inhibiting osteoclast activity. Hormone Replacement Therapy (Option A) Estrogen has been proven to halt the loss of bone mass in postmenopausal women with osteoporosis; however, due to side effects, it is not the first line of management of osteoporosis. Calcium and Vitamin D (Option C) alone is not found to be beneficial for the treatment of osteoporosis. They can be used along with osteoporosis treatments. Repeat DEXA scan after 3 Months (Option D) Since there is a clear-cut diagnosis of osteoporosis in this case scenario, along with a history of college fracture 8 months back, alendronate can be started immediately instead of waiting for a repeat DEXA scan after 3 months.",
+    "source_pages": [
+      1091
+    ],
+    "id": "orthopaedics-pyq-1091-6",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1091,
+    "difficulty": null
+  },
+  {
+    "question": "What is a characteristic feature observed in osteoporosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Normal calcium and increased ALP"
+      },
+      {
+        "id": "b",
+        "text": "Normal calcium and normal ALP"
+      },
+      {
+        "id": "c",
+        "text": "Decreased calcium and normal ALP"
+      },
+      {
+        "id": "d",
+        "text": "Increased calcium and increased ALP"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Normal calcium and normal ALP",
+    "explanation": "Osteoporosis occurs due to excessive bone resorption compared to bone formation resulting in reduced bone density. Osteoporosis: Disorder with low bone mass and structural defects, increasing fracture risk. Cancellous regions: More porous; cortices: Thinner. Loss of bone strength is mainly due to decreased bone mass and structural connectivity in trabecular bone. Plain radiographs: Not sufficient for diagnosis, though signs like trabecular loss and vertebral compression fractures can suggest osteopenia. Bones affected in osteoporosis: Vertebrae (Spine) (Most common) Hip (Proximal Femur) Wrist (Distal Radius) (First fracture) Ribs Pelvis Humerus (Upper Arm) Tibia and Fibula (Lower Leg) DEXA (Dual-Energy X-ray Absorptiometry): T-score: Standard deviations below the young adult mean. Z-score: Standard deviations below the age-matched mean. WHO T-score interpretation: Osteoporosis: Below -2.5 Osteopenia: Between -1.0 and -2.5 Normal bone mass: Above -1.0 Additional DEXA Tools: Vertebral Fracture Assessment (VFA): Assesses for vertebral fractures using a low-resolution lateral spine image. Trabecular Bone Score (TBS): Measures bone microarchitecture based on lumbar spine texture. Fracture Risk Assessment: Bone density is one risk factor; other tools (FRAX, QFracture) assess fracture risk based on clinical factors and bone density. Normal calcium and increased ALP (Option A) It is observed in Paget’s disease and Rickets or osteomalacia. Decreased calcium and normal ALP (Option C) This is seen in hypoparathyroidism, renal failure, and vitamin D deficiency. Increased calcium and increased ALP (Option D) This is seen in primary hyperparathyroidism. In addition to this, they have high PTH levels.",
+    "source_pages": [
+      1092
+    ],
+    "id": "orthopaedics-pyq-1092-7",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1092,
+    "difficulty": null
+  },
+  {
+    "question": "What is the probable diagnosis for a 5-year-old child who visited the pediatrician due to bilateral knee joint pain, normal bone mineral density, and the provided X-ray image of the joints?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scurvy"
+      },
+      {
+        "id": "b",
+        "text": "Rickets"
+      },
+      {
+        "id": "c",
+        "text": "Metaphyseal dysplasia"
+      },
+      {
+        "id": "d",
+        "text": "Pycnodysostosis"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Scurvy",
+    "explanation": "The child's symptoms of leg pain with normal bone mineral density and x-ray showing White line of frenkel involving metaphysis, suggest a diagnosis of scurvy . X-ray Findings of Scurvy Characteristic Lines: Specific radiological lines indicative of scurvy are observed. White Line of Frankel: Dense line between epiphysis and metaphysis. Due to calcification. Scurvy Line: Dense line within the metaphysis. Weinberger’s Ring Line: Dense line within the epiphysis. Trümmerfeld zone: Lucent metaphyseal band underlying Frankel line Pelkan Spurs: Bone spurs from the lateral border of the metaphysis. Ground Glass Appearance of the bones. Subperiosteal Fractures: Fractures may occur beneath the periosteum. Epiphyseal Fracture Separation. {{caption_text}} Incorrect options: Rickets (Option B): Rickets is a disorder caused by vitamin D deficiency or impaired metabolism, leading to impaired mineralization of growing bones. It typically presents with skeletal deformities, including bowing of the long bones, widening of the wrist and ankle joints, and rachitic rosary (enlargement of the costochondral junction). The X-ray findings in rickets include cupping and fraying of the metaphyses, known as \" cupping and fraying \" or \"squared-off\" appearance. Metaphyseal dysplasia (Option C): Metaphyseal dysplasia is a group of rare genetic disorders that primarily affect the metaphyseal regions of long bones. The X-ray findings in metaphyseal dysplasia show characteristic metaphyseal changes, including irregularity, sclerosis, and fragmentation. Pycnodysostosis (Option D): Pycnodysostosis is a rare genetic disorder characterized by impaired osteoclast function, leading to increased bone density and brittle bones. The X-ray findings in pycnodysostosis include increased bone density , thickened cortices, and shortened, stubby fingers.",
+    "source_pages": [
+      1093,
+      1094
+    ],
+    "id": "orthopaedics-pyq-1093-8",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1093,
+    "difficulty": null
+  },
+  {
+    "question": "Diagnosis of Gout is confirmed by which test?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serum uric acid level"
+      },
+      {
+        "id": "b",
+        "text": "Synovial fluid analysis"
+      },
+      {
+        "id": "c",
+        "text": "Urine uric acid levels"
+      },
+      {
+        "id": "d",
+        "text": "X-ray changes"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Synovial fluid analysis",
+    "explanation": "Gout Inflammatory arthritis caused by the deposition of monosodium urate crystals in joints and tissues due to hyperuricemia Clinical Presentation: Acute Gouty Attack - Sudden onset of intense joint pain, typically affecting the big toe, but can also involve other joints such as the ankle, knee, wrist, or elbow Chronic Gout- Recurrent attacks of joint inflammation, development of tophi (deposits of urate crystals) in joints and soft tissues Diagnosis: Medical History- History of recurrent joint pain, sudden onset, and self-limiting nature of attacks. Physical Examination- Joint examination revealing signs of inflammation (redness, swelling, warmth) Synovial Fluid Analysis -Detection of monosodium urate crystals in synovial fluid aspirated from an affected joint Serum Uric Acid Level - Elevated serum uric acid levels (>6.8 mg/dL) may support the diagnosis, but levels can be normal during an acute attack. Treatment: Acute Attack - Nonsteroidal anti-inflammatory drugs (NSAIDs), colchicine, corticosteroids for pain relief and inflammation control Long-term Management - Lifestyle modifications (dietary changes, weight loss), medications to lower uric acid levels (allopurinol, febuxostat) to prevent further attacks. Serum Uric Acid Level (Option A): While elevated serum uric acid levels are often seen in individuals with gout, they are not sufficient to confirm the diagnosis on their own. Urine Uric Acid Levels (Option C): Urine uric acid levels are not typically used as a diagnostic test for gout. Although increased urinary excretion of uric acid may be observed in some cases of gout, it is not a specific or reliable marker for diagnosing the condition. X-Ray Changes (Option D): X-ray changes, such as the presence of joint erosions or bone damage, may occur in advanced stages of gout or if there have been recurrent episodes of inflammation over time.",
+    "source_pages": [
+      1095
+    ],
+    "id": "orthopaedics-pyq-1095-9",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1095,
+    "difficulty": null
+  },
+  {
+    "question": "Which tumor does not cause osteomalacia and phosphaturia?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "b",
+        "text": "Hemangiopericytoma"
+      },
+      {
+        "id": "c",
+        "text": "Fibrosarcoma"
+      },
+      {
+        "id": "d",
+        "text": "Breast carcinoma"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Breast carcinoma",
+    "explanation": "Correct Option D - Breast Carcinoma: Breast carcinoma, or breast cancer, is a malignant tumor that originates in the breast tissue. Unlike the other options, breast carcinoma is not commonly associated with osteomalacia and phosphaturia. Breast carcinoma primarily affects the breast tissue and can metastasize to bones, causing bone-related complications such as bone pain or fractures. However, it does not typically produce FGF23 or directly leads to tumor-induced osteomalacia and phosphaturia. Incorrect Options: Option A - Osteosarcoma: Osteosarcoma is a type of bone cancer that primarily affects the osteoblasts, which are the cells responsible for forming new bone tissue. While osteosarcoma itself does not directly cause osteomalacia and phosphaturia, there have been rare cases where osteosarcoma has been associated with tumor-induced osteomalacia. In these rare cases, the tumor can produce excessive levels of fibroblast growth factor 23 (FGF23), leading to the development of osteomalacia and phosphaturia. Option B - Hemangiopericytoma: Hemangiopericytoma is a rare type of tumor that arises from the pericytes, which are specialized cells found around blood vessels. Similar to osteosarcoma, hemangiopericytoma itself does not commonly cause osteomalacia and phosphaturia. However, there have been reported cases where hemangiopericytoma has been associated with tumor-induced osteomalacia. The tumor can produce elevated levels of FGF23, leading to the development of osteomalacia and phosphaturia. Option C - Fibrosarcoma: Fibrosarcoma is a malignant tumor that originates from fibrous connective tissue. Like osteosarcoma and hemangiopericytoma, fibrosarcoma itself does not typically cause osteomalacia and phosphaturia. However, there have been rare cases where fibrosarcoma has been associated with tumor-induced osteomalacia. The tumor can produce excessive FGF23, resulting in the development of osteomalacia and phosphaturia.",
+    "source_pages": [
+      1096
+    ],
+    "id": "orthopaedics-pyq-1096-10",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1096,
+    "difficulty": null
+  },
+  {
+    "question": "What is the most likely cause of the noted findings in a 39-year-old male who presents to the clinic for a routine checkup and only exhibits mild generalized weakness without any other symptoms? Parameters Values ALP Normal Calcium High Phosphate High PTH Normal",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vitamin D toxicity"
+      },
+      {
+        "id": "b",
+        "text": "Hyperparathyroidism"
+      },
+      {
+        "id": "c",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "d",
+        "text": "Osteomalacia"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Vitamin D toxicity",
+    "explanation": "Correct Option A - Vitamin D Toxicity: The combination of high calcium, high phosphate, and normal parathyroid hormone (PTH) levels in this patient suggests an excessive intake or production of vitamin D leading to vitamin D toxicity. Excessive intake or production of vitamin D can lead to increased absorption of calcium from the intestines, resulting in elevated levels of both calcium and phosphate. The normal PTH level indicates that the parathyroid glands are functioning properly and not contributing to the elevated calcium and phosphate levels. Incorrect Options: Option B - Hyperparathyroidism: Hyperparathyroidism is characterized by increased secretion of parathyroid hormone (PTH), leading to elevated levels of calcium and decreased levels of phosphate. In this case, the PTH level is normal, making hyperparathyroidism an incorrect option. Option C - Osteoporosis: Osteoporosis is a condition characterized by decreased bone density and increased risk of fractures. It does not directly cause elevated calcium and phosphate levels, making it an incorrect option in this case. Option D - Osteomalacia: Osteomalacia is a condition characterized by softening of the bones due to vitamin D deficiency. It typically presents with low levels of calcium and phosphate, as well as increased PTH levels, which are not consistent with the findings in this patient.",
+    "source_pages": [
+      1097
+    ],
+    "id": "orthopaedics-pyq-1097-11",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1097,
+    "difficulty": null
+  },
+  {
+    "question": "A 60 year old woman presents with low backache and on a lumbar CT the following is seen. What is your diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spondylolisthesis"
+      },
+      {
+        "id": "b",
+        "text": "Discitis"
+      },
+      {
+        "id": "c",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "d",
+        "text": "Pott's spine"
+      }
+    ],
+    "correct": "c",
+    "answer_text": "Osteoporosis",
+    "explanation": "Correct Option C - Osteoporosis: Osteoporosis is a condition characterized by the loss of bone density, leading to weakened and brittle bones. The CT image showing biconcave vertebrae is consistent with the compression fractures commonly seen in osteoporosis. The cod fish appearance refers to the vertebral bodies appearing like the skeletal structure of a fish due to the compression fractures. Osteoporosis is more prevalent in postmenopausal women, making it a likely diagnosis in a 60-year-old woman . Incorrect Options: Options A - Spondylolisthesis : Spondylolisthesis is a condition characterized by the forward displacement of one vertebra over the vertebra below it. It typically presents with symptoms such as low back pain, but the CT image described in the question does not show the characteristic findings associated with spondylolisthesis, such as vertebral slippage. Options B - Discitis : Discitis refers to the inflammation or infection of the intervertebral discs. While discitis can cause low back pain, the CT image showing biconcave vertebrae is not indicative of this condition. Discitis is often associated with other findings on imaging, such as disc space narrowing or endplate erosion, which are not mentioned in the question. Options D - Pott's spine : Pott's spine, also known as spinal tuberculosis. Additional findings, such as paraspinal abscess or destruction of the vertebral body, are typically seen in Pott's spine, which are not mentioned in the question.",
+    "source_pages": [
+      1098,
+      1099
+    ],
+    "id": "orthopaedics-pyq-1098-12",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1098,
+    "difficulty": null
+  },
+  {
+    "question": "A 4-year-old child was brought to the OPD with a painless deformity . A radiograph of the child's legs is shown below. The most common cause of this deformity is____.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Skeletal dysplasia"
+      },
+      {
+        "id": "b",
+        "text": "Rickets"
+      },
+      {
+        "id": "c",
+        "text": "Scurvy"
+      },
+      {
+        "id": "d",
+        "text": "Blount disease"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Rickets",
+    "explanation": "Correct Option B - Rickets: Rickets is a condition that primarily affects growing children and is caused by a deficiency in vitamin D, calcium, or phosphate. It leads to impaired bone mineralization , resulting in weakened and softened bones. The deformities commonly associated with rickets include bowed legs (genu varum) or knock knees (genu valgum). Rickets-related genu varum (bowed legs) typically presents as a deformity where the legs curve outward, causing a distinct bowing appearance. This deformity is often painless but can affect a child's gait and overall physical development. Incorrect Options: Option A - Skeletal Dysplasia: Skeletal dysplasia refers to a group of disorders characterized by abnormal bone development and growth. While skeletal dysplasia can cause various types of deformities, it is a broad term encompassing multiple specific conditions. Without further details or specific indications from the radiograph, it is difficult to determine if skeletal dysplasia is the most common cause of the deformity in this case. Option C - Scurvy: Scurvy is a condition caused by vitamin C deficiency and primarily affects collagen synthesis. It can lead to various symptoms, including weakness, fatigue, gum disease, and impaired wound healing. While scurvy can cause musculoskeletal symptoms, such as joint pain and muscle weakness, it is not typically associated with painless deformities of the legs. Option D - Blount Disease: Blount disease, also known as tibia vara, is a growth disorder that affects the tibia (shinbone). It primarily occurs in young children and is characterized by inward bowing of the lower leg, leading to a \"knock-knee\" appearance. Blount disease can cause painless deformities in the legs, but it is less common than rickets in the given age group",
+    "source_pages": [
+      1101,
+      1102
+    ],
+    "id": "orthopaedics-pyq-1101-14",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Metabolic Bone Diseases",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1101,
+    "difficulty": null
+  },
+  {
+    "question": "In the outpatient department, a female patient presents with arthritis that symmetrically affects multiple joints, including the wrists, hands, and feet. The patient reports morning stiffness lasting for more than 1 hour, and examination reveals swollen and tender joints.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rheumatoid arthritis"
+      },
+      {
+        "id": "b",
+        "text": "Psoriatic arthritis"
+      },
+      {
+        "id": "c",
+        "text": "Osteoarthritis"
+      },
+      {
+        "id": "d",
+        "text": "Gout"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Rheumatoid arthritis",
+    "explanation": "A female patient with symmetrical involvement of joints with morning stiffness is suggestive of Rheumatoid arthritis. Joint involvement in Arthritic diseases: Disease Joint involved & characteristics Joint spared Osteoarthritis (Option C) Proximal and Distal interphalangeal joints (PIP and DIP), 1st Carpometacarpal joint, Hip and knee Asymmetrical involvement Wrist and Metacarpophalangeal (MCP) joints Rheumatoid arthritis (Option A) Metacarpophalangeal joint (MCP) - most commonly involved Symmetrical involvement seen Morning stiffness present Distal interphalangeal joints (DIP) and 1st carpometacarpal (CMP) joint Psoriatic arthritis (Option B) Proximal and Distal interphalangeal joints (PIP and DIP) Pencil-in-cup, telescoping of digits, arthritis mutilans Skin and nail involvement + Ray pattern distribution of joints seen Gout (Option D): First metatarsophalangeal joint is first affected followed by ankle, knee, elbow and wrist joints. Acute gout attacks are characterized by painful swollen joints with fever and malaise.",
+    "source_pages": [
+      1148
+    ],
+    "id": "orthopaedics-pyq-1148-1",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Arthritis",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1148,
+    "difficulty": null
+  },
+  {
+    "question": "All of the following are indications of surgery in a patient of Potts' spine except?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Doubtful diagnosis"
+      },
+      {
+        "id": "b",
+        "text": "Cold abscess without neurological complication"
+      },
+      {
+        "id": "c",
+        "text": "Drug resistant TB"
+      },
+      {
+        "id": "d",
+        "text": "Progressive cauda equina syndrome/conus medullaris syndrome"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "Cold abscess without neurological complication",
+    "explanation": "Cold abscess without neurological complication in a patient with Pott's spine can be managed conservatively with anti-tuberculosis medication. Surgery is typically not indicated in such cases, as long as there are no neurological complications. Surgical procedures: Costo-transversectomy Anterolateral decompression HONGKONG procedure: Anterior decompression and spinal fusion Laminectomy Indications for surgery in patients without neurological complications Indications for surgery in patients with neurological complications Progressive bone destruction despite ATT Failure to respond to conservative therapy Paravertebral abscess when it has increased in size despite medical treatment Spinal instability caused by destruction or collapse, destruction of two or more vertebrae, kyphosis Prevention of severe kyphosis in young children with extensive dorsal lesions Large paraspinal abscess New or worsening neural complications or lack of improvement with conservative treatment Paraplegia of rapid onset or severe paraplegia Late-onset paraplegia Neural arch disease Painful paraplegia in elderly patients Spinal tumor syndrome (epidural spinal tuberculoma without osseous involvement) Middle path regimen in managing Pott’s spine: Regimen: Medical management in all patients + surgical management in the following situations: Lack of response to chemotherapy Recurrent disease Severe neurological weakness Static or progressive neuro deficit despite a course of ATT Deformity Debilitating pain Instability",
+    "source_pages": [
+      1175
+    ],
+    "id": "orthopaedics-pyq-1175-1",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Spine",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1175,
+    "difficulty": null
+  },
+  {
+    "question": "A patient was diagnosed with supraspinatus tendinitis. What degree of movement of the shoulder would present with pain in this patient?",
+    "options": [
+      {
+        "id": "a",
+        "text": "0-60 degrees"
+      },
+      {
+        "id": "b",
+        "text": "60-120 degrees"
+      },
+      {
+        "id": "c",
+        "text": "More than 120 degrees"
+      },
+      {
+        "id": "d",
+        "text": "None of the above"
+      }
+    ],
+    "correct": "b",
+    "answer_text": "60-120 degrees",
+    "explanation": "Supraspinatus tendinitis is a cause of Painful arc syndrome , also known as \"subacromial impingement,\" is characterized by pain during a specific range of motion, usually between 60 and 120 degrees of shoulder abduction . Painful Arc Syndrome: Description Pain in the shoulder and upper arm during the mid-range (60-120 degrees) of gleno-humeral abduction. (Option B) Causes Minor tears of the supraspinatus tendon Supraspinatus tendinitis Calcification of supraspinatus tendon Subacromial bursitis Fracture of the greater tuberosity Pathogenesis The space between the upper end of the humerus and the acromion gets compromised, leading to the rotator cuff tendon being pinched between the greater tuberosity and the acromion during mid-abduction. Clinical Features Pain during mid-range of gleno-humeral abduction Tenderness at the supraspinatus tendon or subacromial space Restriction of shoulder movements Treatment Ultrasound therapy to the tender point Anti-inflammatory drugs Injection of hydrocortisone into the subacromial space Excision of the anterior part of the acromion",
+    "source_pages": [
+      1190
+    ],
+    "id": "orthopaedics-pyq-1190-1",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Regional Conditions",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1190,
+    "difficulty": null
+  },
+  {
+    "question": "Which among the following is pressure epiphysis",
+    "options": [
+      {
+        "id": "a",
+        "text": "Head of Humerus"
+      },
+      {
+        "id": "b",
+        "text": "Elbow joint"
+      },
+      {
+        "id": "c",
+        "text": "Wrist joint"
+      },
+      {
+        "id": "d",
+        "text": "Sternum"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Head of Humerus",
+    "explanation": "Pressure epiphysis takes part in joint formation and transmits weight. The head of the humerus is a pressure epiphysis as it forms the shoulder joint and bears load during movements. Types of Epiphysis: Pressure Epiphysis – Participates in joint formation and weight transmission (e.g., head of humerus, lower end of radius). Traction Epiphysis – Non-articular, does not transmit weight (e.g., greater/lesser trochanter of femur, greater/lesser tubercle of humerus, mastoid process). Atavistic Epiphysis – Once independent but fused for nutrition (e.g., coracoid process of scapula, os trigonum). Aberrant Epiphysis – Not always present (e.g., head of the first metacarpal, base of other metacarpals). The other options (elbow joint, wrist joint, and sternum) are not classified as pressure epiphyses.",
+    "source_pages": [
+      1301
+    ],
+    "id": "orthopaedics-pyq-1301-1",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone And Imaging",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1301,
+    "difficulty": null
+  },
+  {
+    "question": "Which of the following is the most common site of an osteoporotic fracture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vertebrae fracture"
+      },
+      {
+        "id": "b",
+        "text": "Subtrochanteric fracture"
+      },
+      {
+        "id": "c",
+        "text": "Glenoid fracture"
+      },
+      {
+        "id": "d",
+        "text": "Midshaft of humerus fracture"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Vertebrae fracture",
+    "explanation": "Correct Option A – Vertebrae: Osteoporotic or pathologic fractures commonly occur in the vertebrae, known as wedge compression fractures, typically resulting from a flexion force. These fractures usually maintain stability as the posterior elements remain intact. Incorrect Options: Options B, C & D: Fractures in osteoporosis typically result from low-trauma incidents, such as falls from standing height or less. However, fractures in locations like the subtrochanteric region, glenoid, and midshaft of the humerus often require higher forces. The initial fracture in osteoporosis often involves the distal radius (Colles’ fracture), followed by vertebral and hip fractures if not treated promptly.",
+    "source_pages": [
+      1302
+    ],
+    "id": "orthopaedics-pyq-1302-2",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone And Imaging",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1302,
+    "difficulty": null
+  },
+  {
+    "question": "A 23 year old male reports severe pain, swelling, and an inability to extend his knee after a fall. What is the diagnosis?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Patellar fracture"
+      },
+      {
+        "id": "b",
+        "text": "Rheumatoid arthritis"
+      },
+      {
+        "id": "c",
+        "text": "Hemarthrosis of knee"
+      },
+      {
+        "id": "d",
+        "text": "Tibial condylar fracture"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Patellar fracture",
+    "explanation": "Correct Option A - Patellar fracture: The X-ray is an anteroposterior view of the knee showing a fracture of the patella. Radiographs revealed a comminuted patellar fracture. There is moderate knee joint effusion. Incorrect Options: Option B - Rheumatoid arthritis: The given X-ray does not exhibit symmetrical joint space narrowing, a classical radiological feature of rheumatoid arthritis. Option C - Hemarthrosis: The X-ray does not display widening of the intercondylar notch, a radiological feature commonly associated with hemarthrosis. Option D - Tibial condylar fracture: The provided X-ray does not reveal any fracture of the tibial condyle.",
+    "source_pages": [
+      1303
+    ],
+    "id": "orthopaedics-pyq-1303-3",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone And Imaging",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1303,
+    "difficulty": null
+  },
+  {
+    "question": "A 22-year-old male presents with thigh pain. A CT scan was done as given below. Identify the condition.?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Osteomalacia Option 1*"
+      },
+      {
+        "id": "b",
+        "text": "Osteosarcoma"
+      },
+      {
+        "id": "c",
+        "text": "Ewings sarcoma"
+      },
+      {
+        "id": "d",
+        "text": "Chronic Osteomyelitis"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "Chronic Osteomyelitis",
+    "explanation": "Correct Option D - Chronic Osteomyelitis: The CT scan provided reveals chronic osteomyelitis, with its primary role being the detection of sequestrum, a characteristic feature best visualized using this imaging technique. CT and MRI scans collectively demonstrate the extent of bone destruction, reactive edema, concealed abscesses, and sequestra within the affected area. Incorrect Options: Option A :Osteomalacia: Looser's zones or milkman fracture or pseudofracture is seen on the radiograph. Option B:Osteosarcoma: Sunburst or sunray pattern of periosteal reaction is seen on x-ray. Option C: Ewings sarcoma: Shows Bone outgrowth continuous with the cortex/ Mushroom appearance",
+    "source_pages": [
+      1306
+    ],
+    "id": "orthopaedics-pyq-1306-5",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone And Imaging",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1306,
+    "difficulty": null
+  },
+  {
+    "question": "At what age in women DEXA scan is done routinely ?",
+    "options": [
+      {
+        "id": "a",
+        "text": "At 50 years"
+      },
+      {
+        "id": "b",
+        "text": "At 55 years"
+      },
+      {
+        "id": "c",
+        "text": "At 60 years"
+      },
+      {
+        "id": "d",
+        "text": "At 65 years"
+      }
+    ],
+    "correct": "d",
+    "answer_text": "At 65 years",
+    "explanation": "Correct Option D - At 65 years: Routine DEXA scan, which is used to measure bone mineral density, is typically recommended for women at the age of 65 years. This age is chosen because it is considered the threshold age for increased risk of osteoporosis and fractures in women. Incorrect Options: Option A, B,C - routine DEXA scan is not typically recommended at this age unless there are specific risk factors present.",
+    "source_pages": [
+      1308
+    ],
+    "id": "orthopaedics-pyq-1308-7",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone And Imaging",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1308,
+    "difficulty": null
+  },
+  {
+    "question": "Following a fall in the bathroom , an elderly lady is diagnosed with fractured neck of the femur . Which of the following coexisting conditions most likely predisposed to this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Osteoporosis"
+      },
+      {
+        "id": "b",
+        "text": "Osteopetrosis"
+      },
+      {
+        "id": "c",
+        "text": "Osteoarthritis"
+      },
+      {
+        "id": "d",
+        "text": "Osteomalacia"
+      }
+    ],
+    "correct": "a",
+    "answer_text": "Osteoporosis",
+    "explanation": "Correct Option A - Osteoporosis: Osteoporosis is a condition characterized by decreased bone density and increased bone fragility, making individuals more susceptible to fractures, especially in the hip, spine, and wrist. In the case of an elderly lady who experienced a fall and was diagnosed with a fractured neck of the femur (hip fracture), osteoporosis is a likely contributing factor. Incorrect Options: Option B - Osteopetrosis: Osteopetrosis is a rare genetic disorder characterized by increased bone density and abnormal bone growth. While it can lead to brittle bones and increased risk of fractures, it is a rare condition and not commonly the underlying cause of fractures in elderly individuals following falls. Option C - Osteoarthritis: Osteoarthritis is a degenerative joint disease characterized by the breakdown of cartilage in the joints, it does not directly affect bone density or increase the risk of fractures. Option D - Osteomalacia: Osteomalacia is a condition characterized by softening of the bones due to vitamin D deficiency or problems with vitamin D metabolism. Osteomalacia is more commonly associated with generalized bone pain, muscle weakness, and fractures in weight-bearing bones.",
+    "source_pages": [
+      1309
+    ],
+    "id": "orthopaedics-pyq-1309-8",
+    "subject": "Orthopaedics PYQ (Notes)",
+    "topic": "Bone And Imaging",
+    "exam": null,
+    "source": "Orthopaedics (Full Notes)",
+    "source_page": 1309,
+    "difficulty": null
+  }
+]

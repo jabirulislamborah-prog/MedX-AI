@@ -1,5 +1,5 @@
 'use client'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { createClient } from '@/lib/supabase/client'
@@ -10,6 +10,16 @@ export default function LoginPage() {
   const [password, setPassword] = useState('')
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
+  const [notice, setNotice] = useState('')
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      if (new URLSearchParams(window.location.search).get('deleted') === '1') {
+        setNotice('Your account and all of its data have been deleted.')
+      }
+    }, 0)
+    return () => clearTimeout(timer)
+  }, [])
 
   async function handleLogin(e) {
     e.preventDefault()
@@ -24,13 +34,24 @@ export default function LoginPage() {
       })
       
       if (error) {
-        setError(error.message)
+        const message = String(error.message || '')
+        if (/rate limit|too many/i.test(message)) {
+          setError('Too many sign-in attempts right now. Please wait a few minutes and try again.')
+        } else if (/email not confirmed/i.test(message)) {
+          setError('This email is not confirmed yet. Contact support from the Help page and we will finish setting up your account.')
+        } else if (/invalid login credentials/i.test(message)) {
+          setError('Wrong email or password. If you just signed up, use the exact password you chose.')
+        } else {
+          setError(message || 'Unable to sign in. Please try again.')
+        }
         setLoading(false)
         return
       }
       
       if (data?.session) {
-        window.location.href = '/dashboard'
+        // Use window.location.href to ensure middleware sees the fresh session cookie
+        const nextPath = new URLSearchParams(window.location.search).get('next') || '/dashboard'
+        window.location.href = nextPath.startsWith('/') && !nextPath.startsWith('//') ? nextPath : '/dashboard'
       } else {
         setError('Please check your email to verify your account')
         setLoading(false)
@@ -42,8 +63,8 @@ export default function LoginPage() {
   }
 
   return (
-    <div style={{ 
-      minHeight: '100vh', 
+    <div className="auth-page" style={{ 
+      minHeight: '100dvh', 
       background: '#0F172A', 
       display: 'flex', 
       alignItems: 'center', 
@@ -137,6 +158,17 @@ export default function LoginPage() {
               />
             </div>
             
+            {notice && (
+              <div style={{
+                background: 'rgba(16,185,129,0.1)',
+                border: '1px solid rgba(16,185,129,0.3)',
+                borderRadius: 12, padding: '14px 16px',
+                color: '#10B981', fontSize: '0.88rem'
+              }}>
+                {notice}
+              </div>
+            )}
+
             {error && (
               <div style={{ 
                 background: 'rgba(239,68,68,0.1)', 

@@ -16,9 +16,9 @@ export default function Celebration({ type = 'confetti', duration = 3000, onComp
         size: Math.random() * 8 + 6,
         duration: Math.random() * 2 + 2,
       }))
-      setPieces(newPieces)
+      const start = setTimeout(() => setPieces(newPieces), 0)
       const timer = setTimeout(() => { setPieces([]); onComplete?.() }, duration)
-      return () => clearTimeout(timer)
+      return () => { clearTimeout(start); clearTimeout(timer) }
     }
     if (type === 'xp') {
       const timer = setTimeout(() => onComplete?.(), duration)
@@ -64,7 +64,7 @@ export default function Celebration({ type = 'confetti', duration = 3000, onComp
             WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',
             textShadow:'none',filter:'drop-shadow(0 0 20px rgba(0,210,160,0.6))'
           }}>
-            +{Math.floor(Math.random()*50+10)} XP
+            XP earned!
           </div>
         </div>
       )}
@@ -106,7 +106,7 @@ export default function Celebration({ type = 'confetti', duration = 3000, onComp
               fontFamily:"'Space Grotesk',sans-serif",fontSize:'2rem',fontWeight:800,
               color:'#FDCB6E'
             }}>STREAK!</div>
-            <div style={{color:'#A29BCC',fontSize:'1rem',marginTop:4}}>Day {Math.floor(Math.random()*30+1)}</div>
+            <div style={{color:'#A29BCC',fontSize:'1rem',marginTop:4}}>Keep the chain going!</div>
           </div>
         </div>
       )}

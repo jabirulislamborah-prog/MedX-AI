@@ -1,22 +1,31 @@
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
 import Link from 'next/link'
+import Image from 'next/image'
 import Sidebar from '@/components/layout/Sidebar'
-import Hearts from '@/components/Celebration'
+import { Hearts } from '@/components/Celebration'
+import SprintWidget from '@/components/coach/SprintWidget'
+import { createAdminClient } from '@/lib/supabase/admin'
+import { loadCoachSnapshot } from '@/lib/coach/snapshot'
+import { QBANK_QUESTIONS } from '@/lib/data/qbank'
+import SamplePackCard from '@/components/SamplePackCard'
+import EmailVerificationBanner from '@/components/EmailVerificationBanner'
+import { loadSamplePack } from '@/lib/samples/load'
 
 const DAILY_GOALS = [
   { icon: '📝', label: 'Answer 20 Qs', target: 20, type: 'questions' },
-  { icon: '⏱️', label: '10 min study', target: 600, type: 'time' },
+  { icon: '🃏', label: 'Review 10 cards', target: 10, type: 'reviews' },
   { icon: '🔥', label: '3 day streak', target: 3, type: 'streak' },
 ]
 
 const ACTIONS = [
-  { href: '/qbank', icon: '🎯', label: 'QBank Drill', xp: 15, color: '#1E40AF', bg: 'rgba(30,64,175,0.15)', desc: 'Board-style questions' },
-  { href: '/simulate', icon: '🔬', label: 'Exam Sim', xp: 25, color: '#3B82F6', bg: 'rgba(59,130,246,0.15)', desc: 'Timed blocks' },
-  { href: '/flashcards', icon: '🃏', label: 'Flashcards', xp: 10, color: '#0D9488', bg: 'rgba(13,148,136,0.15)', desc: 'Spaced repetition' },
-  { href: '/battle', icon: '⚔️', label: 'Battle', xp: 20, color: '#F59E0B', bg: 'rgba(245,158,11,0.15)', desc: 'PvP duels' },
-  { href: '/tutor', icon: '🧠', label: 'AI Tutor', xp: 10, color: '#7C3AED', bg: 'rgba(124,58,237,0.15)', desc: 'Ask anything' },
-  { href: '/upload', icon: '📤', label: 'Upload', xp: 5, color: '#EF4444', bg: 'rgba(239,68,68,0.15)', desc: 'New material' },
+  { href: '/qbank', icon: '🎯', label: 'QBank Drill', xp: 0, color: '#1E40AF', bg: 'rgba(30,64,175,0.15)', desc: 'Board-style questions' },
+  { href: '/simulate', icon: '🔬', label: 'Exam Sim', xp: 0, color: '#3B82F6', bg: 'rgba(59,130,246,0.15)', desc: 'Timed blocks' },
+  { href: '/flashcards', icon: '🃏', label: 'Flashcards', xp: 0, color: '#0D9488', bg: 'rgba(13,148,136,0.15)', desc: 'Spaced repetition' },
+  { href: '/battle', icon: '⚔️', label: 'Battle', xp: 0, color: '#F59E0B', bg: 'rgba(245,158,11,0.15)', desc: 'PvP duels' },
+  { href: '/tutor', icon: '🧠', label: 'AI Tutor', xp: 0, color: '#7C3AED', bg: 'rgba(124,58,237,0.15)', desc: 'Ask anything' },
+  { href: '/voice', icon: '🎙️', label: 'Talk to Drilly', xp: 0, color: '#0D9488', bg: 'rgba(0,210,160,0.15)', desc: 'Hands-free revision' },
+  { href: '/upload', icon: '📤', label: 'Upload', xp: 0, color: '#EF4444', bg: 'rgba(239,68,68,0.15)', desc: 'New material' },
 ]
 
 export default async function DashboardPage() {
@@ -26,9 +35,20 @@ export default async function DashboardPage() {
 
   const { data: profile } = await supabase.from('profiles').select('*').eq('id', user.id).single()
   const { data: documents } = await supabase.from('documents').select('*').eq('user_id', user.id).order('created_at', { ascending: false }).limit(3)
+  const samplePack = await loadSamplePack(supabase, user.id)
   const { data: recentLessons } = await supabase.from('lessons').select('*,documents(title)').eq('user_id', user.id).order('created_at', { ascending: false }).limit(3)
   const { data: dueFlashcards } = await supabase.from('flashcards').select('id').eq('user_id', user.id).lte('next_review_at', new Date().toISOString())
-  const { data: leaderboard } = await supabase.from('profiles').select('id,full_name,xp,streak_days,level').order('xp', { ascending: false }).limit(3)
+  const { data: leaderboard } = await supabase.from('leaderboard_profiles').select('id,full_name,xp,streak_days,level').order('xp', { ascending: false }).limit(3)
+
+  // Count completed questions and card reviews since the start of today (UTC).
+  const todayStart = new Date()
+  todayStart.setUTCHours(0, 0, 0, 0)
+  const [{ count: todayQuestionsAnswered }, { count: todayReviews }] = await Promise.all([
+    supabase.from('qbank_attempts').select('id', { count: 'exact', head: true })
+      .eq('user_id', user.id).gte('created_at', todayStart.toISOString()),
+    supabase.from('flashcard_reviews').select('id', { count: 'exact', head: true })
+      .eq('user_id', user.id).gte('created_at', todayStart.toISOString()),
+  ])
 
   const dueCount = dueFlashcards?.length || 0
   const xp = profile?.xp || 0
@@ -36,13 +56,24 @@ export default async function DashboardPage() {
   const nextLevel = Math.floor(xp / 1000) + 1
   const currentLevel = profile?.level || 1
   const streak = profile?.streak_days || 0
-  const hearts = 5 // TODO: fetch from profile.hearts or use default
+  const hearts = profile?.hearts ?? 5 // real value from DB, defaults to 5
 
   const safeProfile = {
     full_name: profile?.full_name || null,
+    email: profile?.email || null,
     xp,
     level: currentLevel,
     streak_days: streak,
+  }
+
+  // Drilly's ranked weak spots. study_attempts is service-role only, so this
+  // read uses the admin client scoped to the session user. Before migration
+  // 010 is applied the snapshot still works from the older attempt tables.
+  let coach = null
+  try {
+    coach = await loadCoachSnapshot(createAdminClient(), user.id, { qbankQuestions: QBANK_QUESTIONS })
+  } catch (e) {
+    console.error('[Dashboard] Coach snapshot unavailable:', e.message)
   }
 
   const hour = new Date().getHours()
@@ -67,6 +98,11 @@ export default async function DashboardPage() {
           <Hearts count={hearts} max={5} />
         </div>
 
+        {/* ── EMAIL VERIFICATION NUDGE ── */}
+        {user.user_metadata?.email_verification_pending && user.email && (
+          <EmailVerificationBanner email={user.email} />
+        )}
+
         {/* ── LEVEL PROGRESS BAR (Duolingo style) ── */}
         <div className="card" style={{marginBottom:24,padding:'20px 24px',border:'1px solid rgba(108,92,231,0.3)'}}>
           <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:12,flexWrap:'wrap',gap:8}}>
@@ -74,7 +110,7 @@ export default async function DashboardPage() {
               <div className="level-badge">{currentLevel}</div>
               <div>
                 <div style={{fontWeight:700,fontSize:'1rem',fontFamily:"'Space Grotesk',sans-serif"}}>Level {currentLevel}</div>
-                <div style={{color:'#A29BCC',fontSize:'0.78rem'}}>{nextLevel} XP to Level {currentLevel + 1}</div>
+                <div style={{color:'#A29BCC',fontSize:'0.78rem'}}>{1000 - levelXP} XP to Level {currentLevel + 1}</div>
               </div>
             </div>
             <div style={{display:'flex',alignItems:'center',gap:16}}>
@@ -86,10 +122,64 @@ export default async function DashboardPage() {
           </div>
         </div>
 
+        {/* ── FIRST-RUN SAMPLE PACK ── */}
+        {samplePack ? (
+          <SamplePackCard sample={samplePack} style={{ marginBottom: 24 }} />
+        ) : !documents?.length ? (
+          <SamplePackCard style={{ marginBottom: 24 }} />
+        ) : null}
+
+        {/* ── DRILLY COACH: study this first + sprint ── */}
+        {coach && (
+          <div style={{marginBottom:24}}>
+            <div style={{display:'flex',alignItems:'center',gap:10,marginBottom:12,flexWrap:'wrap'}}>
+              <Image src="/mascots/master.png" alt="Drilly" width={34} height={34} style={{borderRadius:'50%',background:'rgba(0,210,160,0.12)'}} />
+              <h2 style={{fontSize:'1.1rem',margin:0,fontFamily:"'Space Grotesk',sans-serif"}}>Drilly&apos;s coach</h2>
+              {typeof coach.accuracy7d === 'number' && (
+                <span className="badge" style={{background:'rgba(139,124,246,0.15)',color:'#B7ACE8',border:'1px solid rgba(139,124,246,0.3)'}}>
+                  Last 7 days · {coach.accuracy7d}%
+                </span>
+              )}
+            </div>
+            <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(300px,100%),1fr))',gap:16}}>
+              <div className="card" style={{padding:20,border:'1.5px solid rgba(0,210,160,0.35)',background:'rgba(0,210,160,0.06)'}}>
+                <div style={{fontSize:'0.7rem',letterSpacing:'0.08em',textTransform:'uppercase',color:'#00D2A0',fontWeight:700,marginBottom:6}}>
+                  Study this first
+                </div>
+                <strong style={{display:'block',fontSize:'1rem',marginBottom:6}}>
+                  {coach.nextAction?.label || 'Start with a short drill'}
+                </strong>
+                <p style={{margin:'0 0 12px',color:'#A29BCC',fontSize:'0.85rem',lineHeight:1.55}}>
+                  {coach.nextAction?.detail || 'Answer a short QBank set so Drilly can find your weak spots.'}
+                </p>
+                {(coach.topics || []).filter(topic => topic.attempts >= 3).slice(0,3).map(topic => {
+                  const mastery = topic.mastery ?? topic.accuracy
+                  const colour = mastery < 60 ? '#FF6B6B' : mastery < 80 ? '#FDCB6E' : '#00D2A0'
+                  return (
+                    <div key={`${topic.subject}-${topic.topic}-${topic.exam || ''}`} style={{marginBottom:8}}>
+                      <div style={{display:'flex',justifyContent:'space-between',gap:8,fontSize:'0.78rem',color:'#C9C4E6'}}>
+                        <span style={{overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>{topic.topic}</span>
+                        <strong style={{color:colour,flexShrink:0}}>{mastery}%</strong>
+                      </div>
+                      <div style={{height:6,borderRadius:999,background:'rgba(255,255,255,0.07)',marginTop:4}}>
+                        <div style={{width:`${Math.max(2, Math.min(100, mastery))}%`,height:'100%',borderRadius:999,background:colour}} />
+                      </div>
+                    </div>
+                  )
+                })}
+                <Link href={coach.nextAction?.href || '/qbank'} className="btn btn-primary btn-sm" style={{marginTop:12,width:'100%',textAlign:'center'}}>
+                  Start now →
+                </Link>
+              </div>
+              <SprintWidget />
+            </div>
+          </div>
+        )}
+
         {/* ── QUICK ACTION GRID (Home Screen Cards) ── */}
         <div style={{marginBottom:24}}>
           <h2 style={{fontSize:'1.1rem',marginBottom:16,fontFamily:"'Space Grotesk',sans-serif"}}>What do you want to do?</h2>
-          <div className="grid-3" style={{gridTemplateColumns:'repeat(auto-fill,minmax(160px,1fr))'}}>
+          <div className="grid-3" style={{gridTemplateColumns:'repeat(auto-fill,minmax(min(160px,100%),1fr))'}}>
             {ACTIONS.map(action => (
               <Link key={action.href} href={action.href} className="card card-glow" style={{
                 display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',
@@ -101,10 +191,30 @@ export default async function DashboardPage() {
               }}>
                 <div style={{fontSize:'2rem'}}>{action.icon}</div>
                 <div style={{fontWeight:700,fontSize:'0.92rem',color:action.color}}>{action.label}</div>
-                <div style={{fontSize:'0.72rem',color:'#6B6490',marginTop:2}}>+{action.xp} XP · {action.desc}</div>
+                <div style={{fontSize:'0.72rem',color:'#6B6490',marginTop:2}}>{action.desc}</div>
               </Link>
             ))}
           </div>
+        </div>
+
+        {/* ── TALK TO DRILLY (voice weak-spot revision) ── */}
+        <div className="card" style={{
+          marginBottom: 24, padding: '20px 24px',
+          display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 16, flexWrap: 'wrap',
+          background: 'rgba(0,210,160,0.06)', border: '1px solid rgba(0,210,160,0.25)'
+        }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 14, minWidth: 240 }}>
+            <div style={{ fontSize: '2rem', animation: 'float 4s ease-in-out infinite' }}>🎙️</div>
+            <div>
+              <div style={{ fontFamily: "'Space Grotesk',sans-serif", fontWeight: 700, fontSize: '1rem' }}>Too tired to read?</div>
+              <div style={{ color: '#A29BCC', fontSize: '0.82rem', lineHeight: 1.5 }}>
+                Talk to Drilly out loud — the mascot quizzes your weak spots hands free.
+              </div>
+            </div>
+          </div>
+          <Link href="/voice" className="btn btn-secondary" style={{ flexShrink: 0 }}>
+            Start voice mode
+          </Link>
         </div>
 
         {/* ── DAILY GOAL PROGRESS ── */}
@@ -114,28 +224,37 @@ export default async function DashboardPage() {
             <h3 style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700}}>Daily Goals</h3>
             <span className="badge badge-warning" style={{marginLeft:'auto'}}>RESETS AT MIDNIGHT</span>
           </div>
-          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(140px,1fr))',gap:12}}>
+          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(140px,100%),1fr))',gap:12}}>
             {DAILY_GOALS.map(goal => {
-              const progress = Math.min(Math.random() * 100, 100)
+              // Compute real progress from DB
+              let current = 0
+              if (goal.type === 'questions') current = todayQuestionsAnswered || 0
+              else if (goal.type === 'reviews') current = todayReviews || 0
+              else if (goal.type === 'streak') current = streak
+              const progress = Math.min((current / goal.target) * 100, 100)
+              const isDone = progress >= 100
               return (
                 <div key={goal.label} style={{
                   padding:'16px',borderRadius:14,
-                  background:'rgba(255,255,255,0.03)',border:'1px solid rgba(255,255,255,0.07)',
-                  textAlign:'center'
+                  background: isDone ? 'rgba(0,210,160,0.06)' : 'rgba(255,255,255,0.03)',
+                  border: isDone ? '1px solid rgba(0,210,160,0.3)' : '1px solid rgba(255,255,255,0.07)',
+                  textAlign:'center',transition:'all 0.3s'
                 }}>
-                  <div style={{fontSize:'1.8rem',marginBottom:8}}>{goal.icon}</div>
+                  <div style={{fontSize:'1.8rem',marginBottom:8}}>{isDone ? '✅' : goal.icon}</div>
                   <div style={{fontWeight:700,fontSize:'0.85rem',marginBottom:6}}>{goal.label}</div>
                   <div className="progress-bar" style={{marginBottom:6}}>
-                    <div className="progress-fill" style={{width:`${progress}%`}} />
+                    <div className="progress-fill" style={{width:`${progress}%`, background: isDone ? '#00D2A0' : undefined}} />
                   </div>
-                  <div style={{color:'#6B6490',fontSize:'0.72rem'}}>{Math.round(progress)}% done</div>
+                  <div style={{color: isDone ? '#00D2A0' : '#6B6490',fontSize:'0.72rem'}}>
+                    {isDone ? 'Done! 🎉' : `${Math.round(progress)}% done`}
+                  </div>
                 </div>
               )
             })}
           </div>
         </div>
 
-        <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(340px,1fr))',gap:24}}>
+        <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(min(340px,100%),1fr))',gap:24}}>
           
           {/* ── FLASHCARDS DUE ── */}
           {dueCount > 0 && (
@@ -222,25 +341,9 @@ export default async function DashboardPage() {
           </div>
         </div>
 
-        {/* ── SOCIAL PROOF FOMO WIDGET ── */}
-        <div className="social-proof" style={{marginTop:24}}>
-          <div style={{fontSize:'1.2rem',animation:'pulse 2s infinite'}}>💬</div>
-          <div style={{flex:1}}>
-            <div style={{fontSize:'0.85rem',fontWeight:600}}>
-              <span style={{color:'#00D2A0'}}>47 students</span>
-              <span style={{color:'#A29BCC'}}> studied in the last 10 minutes</span>
-            </div>
-          </div>
-          <div style={{display:'flex',gap:-4}}>
-            {['🧑‍⚕️','👩‍⚕️','🧑‍⚕️','👨‍⚕️'].map((emoji, i) => (
-              <div key={i} style={{
-                width:28,height:28,borderRadius:'50%',
-                background:'linear-gradient(135deg,#6C5CE7,#8B7CF6)',
-                display:'flex',alignItems:'center',justifyContent:'center',
-                fontSize:'0.9rem',marginLeft: i > 0 ? -8 : 0,border:'2px solid var(--surface)'
-              }}>{emoji}</div>
-            ))}
-          </div>
+        {/* ── STUDY ENCOURAGEMENT ── */}
+        <div style={{marginTop:24,padding:'16px 20px',borderRadius:14,background:'rgba(255,255,255,0.03)',border:'1px solid rgba(255,255,255,0.07)',color:'#A29BCC',fontSize:'0.85rem'}}>
+          Small, steady sessions count. Pick one task and start when you’re ready.
         </div>
       </main>
     </div>

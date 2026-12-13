@@ -2,6 +2,8 @@
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
+import { hapticNotify } from '@/lib/native/haptics'
+import { shareContent } from '@/lib/native/share'
 
 export default function LessonPage({ params }) {
   const router = useRouter()
@@ -19,16 +21,29 @@ export default function LessonPage({ params }) {
   const [shake, setShake] = useState(false)
 
   useEffect(() => {
-    params.then(p => setLessonId(p.lessonId))
+    Promise.resolve(params).then(p => setLessonId(p.lessonId))
   }, [params])
 
   useEffect(() => {
     if (!lessonId) return
     async function load() {
-      const supabase = createClient()
-      const { data: l } = await supabase.from('lessons').select('*').eq('id', lessonId).single()
-      const { data: q } = await supabase.from('lesson_questions').select('*').eq('lesson_id', lessonId).order('question_order')
-      setLesson(l); setQuestions(q || []); setLoading(false)
+      try {
+        const response = await fetch(`/api/lessons/${lessonId}`)
+        const data = await response.json().catch(() => ({}))
+        if (!response.ok) {
+          setLesson(null)
+          setQuestions([])
+          setLoading(false)
+          return
+        }
+        setLesson(data.lesson)
+        setQuestions(data.questions || [])
+      } catch {
+        setLesson(null)
+        setQuestions([])
+      } finally {
+        setLoading(false)
+      }
     }
     load()
   }, [lessonId])
@@ -36,78 +51,122 @@ export default function LessonPage({ params }) {
   const q = questions[current]
   const progress = questions.length > 0 ? ((current) / questions.length) * 100 : 0
 
-  function handleSelect(opt) {
-    if (answered) return
-    setSelected(opt.id)
+  async function submitAnswer(answer) {
+    if (answered || !q) return
+    setSelected(answer)
     setAnswered(true)
-    const isCorrect = opt.is_correct
-    if (isCorrect) setXpGained(x => x + 10)
-    else {
+    let response
+    let result
+    try {
+      response = await fetch(`/api/lessons/${lessonId}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ question_id: q.id, selected_answer: answer }),
+      })
+      result = await response.json().catch(() => ({}))
+    } catch {
+      setAnswered(false)
+      setSelected(null)
+      return
+    }
+    if (!response.ok) {
+      setAnswered(false)
+      setSelected(null)
+      return
+    }
+
+    const isCorrect = result.is_correct
+    hapticNotify(isCorrect ? 'success' : 'error')
+    const recordedAnswer = result.selected_answer || answer
+    setSelected(recordedAnswer)
+    if (q.type === 'cloze') setTextInput(recordedAnswer)
+    setQuestions(currentQuestions => currentQuestions.map(question => question.id === q.id
+      ? {
+          ...question,
+          correct_answer: result.correct_answer,
+          correct_option_id: result.correct_option_id,
+          explanation: result.explanation,
+          submitted_answer: recordedAnswer,
+          submitted_is_correct: result.is_correct,
+          already_recorded: result.already_recorded,
+        }
+      : question))
+    if (result.already_recorded) {
+      if (result.lesson_completed) setDone(true)
+      else setTimeout(() => advance(false, isCorrect, true), 1500)
+    } else if (isCorrect) {
+      setXpGained(x => x + (Number(result.xp_awarded) || 0))
+    } else {
       setHearts(h => h - 1)
       setShake(true)
       setTimeout(() => setShake(false), 600)
     }
-    // Auto-advance after 1.5s
-    setTimeout(() => advance(isCorrect), 1500)
+    if (!result.already_recorded) setTimeout(() => advance(result.lesson_completed, isCorrect), 1500)
   }
 
-  function handleTrueFalse(ans) {
-    if (answered) return
-    setSelected(ans)
-    setAnswered(true)
-    const isCorrect = ans === q.correct_answer
-    if (isCorrect) setXpGained(x => x + 10)
-    else { setHearts(h => h - 1); setShake(true); setTimeout(() => setShake(false), 600) }
-    setTimeout(() => advance(isCorrect), 1500)
+  function handleSelect(opt) {
+    submitAnswer(opt.id)
+  }
+
+  function handleTrueFalse(answer) {
+    submitAnswer(answer)
   }
 
   function handleCloze() {
-    if (answered) return
-    const isCorrect = textInput.trim().toLowerCase() === q.correct_answer?.trim().toLowerCase()
-    setSelected(isCorrect ? 'correct' : 'wrong')
-    setAnswered(true)
-    if (isCorrect) setXpGained(x => x + 10)
-    else { setHearts(h => h - 1); setShake(true); setTimeout(() => setShake(false), 600) }
-    setTimeout(() => advance(isCorrect), 1500)
+    submitAnswer(textInput)
   }
 
-  async function advance(wasCorrect) {
-    const supabase = createClient()
-    const { data: { user } } = await supabase.auth.getUser()
-    if (user) {
-      await supabase.from('lesson_progress').insert({ user_id: user.id, lesson_id: lessonId, question_id: q.id, is_correct: wasCorrect, selected_answer: selected })
-    }
-
-    if (hearts <= 1 && !wasCorrect) { setDone(true); return }
-    if (current + 1 >= questions.length) {
-      // Mark complete, award XP
-      if (user) {
-        await supabase.from('lessons').update({ is_completed: true }).eq('id', lessonId)
-        await supabase.rpc('increment_xp', { uid: user.id, amount: xpGained + (lesson?.xp_reward || 20) })
-      }
+  function advance(lessonCompleted, wasCorrect, alreadyRecorded = false) {
+    if (hearts - (wasCorrect || alreadyRecorded ? 0 : 1) <= 0 && !lessonCompleted && current + 1 < questions.length) { setDone(true); return }
+    if (lessonCompleted || current + 1 >= questions.length) {
       setDone(true)
     } else {
-      setCurrent(c => c + 1); setSelected(null); setAnswered(false); setTextInput('')
+      setCurrent(c => c + 1)
+      setSelected(null)
+      setAnswered(false)
+      setTextInput('')
     }
   }
 
   if (loading) return (
-    <div style={{minHeight:'100vh',display:'flex',alignItems:'center',justifyContent:'center',background:'#0F0A1A',color:'#F8F7FF'}}>
+    <div style={{minHeight:'100dvh',display:'flex',alignItems:'center',justifyContent:'center',background:'#0F0A1A',color:'#F8F7FF'}}>
       <div className="animate-spin" style={{fontSize:'2rem'}}>⟳</div>
     </div>
   )
 
   if (done) return (
-    <div style={{minHeight:'100vh',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',background:'#0F0A1A',color:'#F8F7FF',gap:24,padding:24}}>
+    <div style={{minHeight:'100dvh',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',background:'#0F0A1A',color:'#F8F7FF',gap:24,padding:24}}>
       <div className="animate-zoom" style={{textAlign:'center'}}>
         <div style={{fontSize:'5rem',marginBottom:16}}>{hearts > 0 ? '🎉' : '💔'}</div>
         <h1 style={{marginBottom:8}}>{hearts > 0 ? 'Lesson Complete!' : 'Out of Hearts'}</h1>
         <p style={{color:'#A29BCC',marginBottom:24}}>{hearts > 0 ? `You earned ${xpGained} XP!` : 'Better luck next time!'}</p>
         {hearts > 0 && <div style={{fontSize:'2rem',fontWeight:700,color:'#FDCB6E',marginBottom:32}}>+{xpGained} XP ⭐</div>}
         <div style={{display:'flex',gap:12,justifyContent:'center',flexWrap:'wrap'}}>
-          <button className="btn btn-primary" onClick={() => router.push('/learn')}>Continue Learning →</button>
-          <button className="btn btn-ghost" onClick={() => { setCurrent(0); setSelected(null); setAnswered(false); setHearts(5); setXpGained(0); setDone(false) }}>Try Again</button>
+        <button className="btn btn-primary" onClick={() => router.push('/learn')}>Continue Learning →</button>
+        {hearts > 0 && <button className="btn btn-ghost" onClick={() => shareContent({
+          title: 'MedDrill lesson',
+          text: `I just earned ${xpGained} XP in a MedDrill lesson.`,
+        })}>📤 Share</button>}
         </div>
+        {lesson?.is_sample && (
+          <div className="card" style={{marginTop:8,padding:20,width:'100%',maxWidth:520,textAlign:'left',background:'rgba(0,210,160,0.06)',border:'1px solid rgba(0,210,160,0.25)'}}>
+            <div style={{color:'#00D2A0',fontSize:'0.7rem',fontWeight:800,letterSpacing:'0.06em',textTransform:'uppercase',marginBottom:6}}>
+              Next in the sample pack
+            </div>
+            <p style={{color:'#A29BCC',fontSize:'0.86rem',lineHeight:1.6,margin:'0 0 14px'}}>
+              Keep the loop going: review the cards, then try the board-style questions.
+            </p>
+            <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
+              <button className="btn btn-secondary btn-sm" onClick={() => router.push(`/flashcards?source=materials&doc=${lesson.document_id}`)}>
+                🃏 Review flashcards
+              </button>
+              <button className="btn btn-ghost btn-sm" onClick={() => router.push(`/qbank?source=materials&doc=${lesson.document_id}`)}>
+                🎯 Practice questions
+              </button>
+            </div>
+            <p style={{color:'#6B6490',fontSize:'0.72rem',margin:'12px 0 0'}}>Original MedDrill content · CC BY 4.0</p>
+          </div>
+        )}
       </div>
     </div>
   )
@@ -115,7 +174,7 @@ export default function LessonPage({ params }) {
   if (!q) return null
 
   return (
-    <div style={{minHeight:'100vh',background:'#0F0A1A',color:'#F8F7FF',padding:'24px'}}>
+    <div style={{minHeight:'100dvh',background:'#0F0A1A',color:'#F8F7FF',padding:'24px'}}>
       {/* Header */}
       <div style={{maxWidth:680,margin:'0 auto'}}>
         <div style={{display:'flex',alignItems:'center',gap:16,marginBottom:24}}>
@@ -130,8 +189,8 @@ export default function LessonPage({ params }) {
 
         {/* Question */}
         <div className={`question-card animate-fade-up${shake?' animate-shake':''}`}>
-          <div style={{marginBottom:8}}>
-            <span className="badge badge-primary">{q.type.toUpperCase()}</span>
+          <div style={{ marginBottom: 8 }}>
+            <span className="badge badge-primary">{(q.type || q.question_type || 'question').replaceAll('_', ' ').toUpperCase()}</span>
           </div>
           <h2 style={{fontSize:'1.3rem',marginBottom:28,lineHeight:1.5}}>{q.question_text}</h2>
 
@@ -141,15 +200,15 @@ export default function LessonPage({ params }) {
               {(typeof q.options==='string'?JSON.parse(q.options):q.options).map(opt=>{
                 let cls='option-btn'
                 if(answered){
-                  if(opt.is_correct) cls+=' correct'
+                  if(opt.id===q.correct_option_id) cls+=' correct'
                   else if(selected===opt.id) cls+=' incorrect'
                 } else if(selected===opt.id) cls+=' selected'
                 return (
                   <button key={opt.id} className={cls} onClick={()=>handleSelect(opt)} disabled={answered}>
                     <span className="option-label">{opt.id.toUpperCase()}</span>
                     <span>{opt.text}</span>
-                    {answered&&opt.is_correct&&<span style={{marginLeft:'auto'}}>✓</span>}
-                    {answered&&selected===opt.id&&!opt.is_correct&&<span style={{marginLeft:'auto'}}>✗</span>}
+                    {answered&&opt.id===q.correct_option_id&&<span style={{marginLeft:'auto'}}>✓</span>}
+                    {answered&&selected===opt.id&&opt.id!==q.correct_option_id&&<span style={{marginLeft:'auto'}}>✗</span>}
                   </button>
                 )
               })}
@@ -162,7 +221,7 @@ export default function LessonPage({ params }) {
               {['true','false'].map(val=>{
                 let style={flex:1,padding:'20px',fontSize:'1.1rem',fontWeight:700,border:'1.5px solid',borderRadius:12,cursor:'pointer',transition:'all 0.2s'}
                 if(answered){
-                  if(val===q.correct_answer) style={...style,borderColor:'#00D2A0',background:'rgba(0,210,160,0.15)',color:'#00D2A0'}
+                  if(val.toLowerCase()===String(q.correct_answer).toLowerCase()) style={...style,borderColor:'#00D2A0',background:'rgba(0,210,160,0.15)',color:'#00D2A0'}
                   else if(val===selected) style={...style,borderColor:'#FF6B6B',background:'rgba(255,107,107,0.15)',color:'#FF6B6B'}
                   else style={...style,borderColor:'#2D2654',color:'#6B6490'}
                 } else {
@@ -183,12 +242,12 @@ export default function LessonPage({ params }) {
                 onChange={e=>setTextInput(e.target.value)}
                 onKeyDown={e=>e.key==='Enter'&&!answered&&handleCloze()}
                 disabled={answered}
-                style={{marginBottom:12,borderColor: answered?(selected==='correct'?'#00D2A0':'#FF6B6B'):'#2D2654'}}
+                style={{marginBottom:12,borderColor: answered?(selected===q.correct_answer?'#00D2A0':'#FF6B6B'):'#2D2654'}}
                 autoFocus
               />
               {!answered && <button className="btn btn-primary" style={{width:'100%'}} onClick={handleCloze} disabled={!textInput.trim()}>Check Answer</button>}
-              {answered && <div style={{padding:'12px 16px',borderRadius:8,background:selected==='correct'?'rgba(0,210,160,0.15)':'rgba(255,107,107,0.15)',color:selected==='correct'?'#00D2A0':'#FF6B6B',fontWeight:600}}>
-                {selected==='correct'?'✓ Correct!':'✗ Answer: '+q.correct_answer}
+              {answered && <div style={{padding:'12px 16px',borderRadius:8,background:q.submitted_is_correct?'rgba(0,210,160,0.15)':'rgba(255,107,107,0.15)',color:q.submitted_is_correct?'#00D2A0':'#FF6B6B',fontWeight:600}}>
+                {q.submitted_is_correct?'✓ Correct!':'✗ Answer: '+q.correct_answer}
               </div>}
             </div>
           )}
@@ -203,6 +262,11 @@ export default function LessonPage({ params }) {
 
         <div style={{textAlign:'center',marginTop:24,color:'#6B6490',fontSize:'0.85rem'}}>
           {current + 1} / {questions.length}
+          {answered && q.submitted_answer !== undefined && (
+            <div role="status" style={{ marginTop: 12, color: '#A29BCC' }}>
+              {q.submitted_is_correct ? 'Correct answer' : 'Your answer'}: {q.submitted_answer}
+            </div>
+          )}
         </div>
       </div>
     </div>

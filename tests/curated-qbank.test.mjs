@@ -61,10 +61,12 @@ test('every PYQ question has four options, a valid key and an explanation', () =
   }
 })
 
-test('the catalog offers every PYQ bank beside the existing three', async () => {
+test('the catalog offers every FMGE PYQ bank beside the subject banks', async () => {
   const { status, body } = await get('type=catalog')
   assert.equal(status, 200)
-  assert.equal(body.questionBanks.length, 6)
+  // Six earlier banks plus the thirteen notes-derived PYQ banks, which have
+  // their own catalog test.
+  assert.equal(body.questionBanks.length, 19)
   for (const { subject } of BANKS) {
     const listed = body.questionBanks.find(item => item.subject === subject)
     assert.deepEqual(listed, { subject, questions: stored.get(subject).length })

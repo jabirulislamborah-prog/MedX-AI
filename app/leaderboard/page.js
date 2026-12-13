@@ -1,6 +1,7 @@
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
 import Sidebar from '@/components/layout/Sidebar'
+import ShareButton from '@/components/ShareButton'
 
 export default async function LeaderboardPage() {
   const supabase = await createClient()
@@ -8,8 +9,8 @@ export default async function LeaderboardPage() {
   if (!user) redirect('/login')
 
   const { data: profile } = await supabase.from('profiles').select('*').eq('id', user.id).single()
-  const { data: weekly } = await supabase.from('profiles').select('id,full_name,xp,streak_days,level').order('xp', { ascending: false }).limit(50)
-  const { data: streaks } = await supabase.from('profiles').select('id,full_name,streak_days,xp,level').order('streak_days', { ascending: false }).limit(20)
+  const { data: weekly } = await supabase.from('leaderboard_profiles').select('id,full_name,xp,streak_days,level').order('xp', { ascending: false }).limit(50)
+  const { data: streaks } = await supabase.from('leaderboard_profiles').select('id,full_name,streak_days,xp,level').order('streak_days', { ascending: false }).limit(20)
 
   const medals = ['🥇','🥈','🥉']
   const myRank = weekly?.findIndex(p=>p.id===user.id) + 1
@@ -36,12 +37,19 @@ export default async function LeaderboardPage() {
                 <div style={{textAlign:'right'}}>
                   <div style={{color:'#FDCB6E',fontWeight:700}}>⭐ {profile?.xp?.toLocaleString() || 0} XP</div>
                   <div style={{color:'#A29BCC',fontSize:'0.78rem'}}>🔥 {profile?.streak_days||0} day streak</div>
+                  <ShareButton
+                    title="MedDrill leaderboard"
+                    text={`I'm #${myRank} on the MedDrill leaderboard with ${profile?.xp?.toLocaleString() || 0} XP.`}
+                    className="btn btn-ghost btn-sm"
+                  >
+                    Share rank
+                  </ShareButton>
                 </div>
               </div>
             </div>
           )}
 
-          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(300px,1fr))',gap:20}}>
+          <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(300px,100%),1fr))',gap:20}}>
             {/* XP Leaderboard */}
             <div className="card">
                 <h2 style={{fontSize:'1rem',marginBottom:16,fontFamily:"'Space Grotesk', sans-serif"}}>XP Rankings</h2>

@@ -1,11 +1,8 @@
 'use client'
 import { useState } from 'react'
-import { useRouter } from 'next/navigation'
 import Link from 'next/link'
-import { createClient } from '@/lib/supabase/client'
 
 export default function SignupPage() {
-  const router = useRouter()
   const [form, setForm] = useState({ name: '', email: '', password: '' })
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
@@ -40,44 +37,47 @@ export default function SignupPage() {
       return
     }
 
-    const supabase = createClient()
-    const { data, error: signUpError } = await supabase.auth.signUp({
-      email: form.email.toLowerCase().trim(),
-      password: form.password,
-      options: {
-        data: { full_name: form.name.trim() },
-        emailRedirectTo: `${window.location.origin}/auth/callback`
-      }
-    })
+    // Accounts are created server-side so signup never depends on an email
+    // being delivered (the Supabase mailer is rate limited per project).
+    try {
+      const response = await fetch('/api/auth/signup', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: form.name.trim(),
+          email: form.email.toLowerCase().trim(),
+          password: form.password
+        })
+      })
 
-    if (signUpError) {
-      setError(signUpError.message.includes('already') ? 'An account with this email already exists' : 'Unable to create account. Please try again.')
-      setLoading(false)
-      return
-    }
+      let result = {}
+      try {
+        result = await response.json()
+      } catch {}
 
-    if (data.user) {
-      if (!data.session) {
-        setError('✅ Check your email to confirm your account!')
+      if (!response.ok || !result.ok) {
+        setError(result.error || 'Unable to create account. Please try again.')
         setLoading(false)
         return
       }
-      await supabase.from('profiles').upsert({
-        id: data.user.id,
-        full_name: form.name.trim(),
-        xp: 0,
-        streak_days: 0,
-        level: 1,
-        onboarding_complete: false
-      })
-      window.location.href = '/onboarding'
+
+      // The database signup trigger creates the starter profile. Do not trust
+      // the browser to initialize entitlement or progress columns.
+      if (result.signedIn) {
+        window.location.href = '/onboarding'
+        return
+      }
+
+      window.location.href = '/login?next=/onboarding'
+    } catch {
+      setError('Unable to connect. Check your internet connection and try again.')
+      setLoading(false)
     }
-    setLoading(false)
   }
 
   return (
-    <div style={{
-      minHeight: '100vh',
+    <div className="auth-page" style={{
+      minHeight: '100dvh',
       background: '#0F172A',
       display: 'flex',
       alignItems: 'center',

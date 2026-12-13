@@ -1,0 +1,212 @@
+[
+  {
+    "question_number": 17,
+    "source_page": 85,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 17,
+    "source_page": 85,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 19,
+    "source_page": 89,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 21,
+    "source_page": 91,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 31,
+    "source_page": 101,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 41,
+    "source_page": 112,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 2,
+    "source_page": 336,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 8,
+    "source_page": 343,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 8,
+    "source_page": 343,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 10,
+    "source_page": 347,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 17,
+    "source_page": 354,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 19,
+    "source_page": 356,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 15,
+    "source_page": 413,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 2,
+    "source_page": 509,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 2,
+    "source_page": 509,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 3,
+    "source_page": 511,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 13,
+    "source_page": 523,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 16,
+    "source_page": 526,
+    "reason": "question depends on an omitted figure"
+  },
+  {
+    "question_number": 36,
+    "source_page": 547,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 42,
+    "source_page": 553,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 42,
+    "source_page": 553,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 48,
+    "source_page": 560,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 10,
+    "source_page": 662,
+    "reason": "answer key does not match its option"
+  },
+  {
+    "question_number": 17,
+    "source_page": 669,
+    "reason": "answer key does not match its option"
+  },
+  {
+    "question_number": 28,
+    "source_page": 680,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 45,
+    "source_page": 698,
+    "reason": "options are placeholders"
+  },
+  {
+    "question_number": 58,
+    "source_page": 713,
+    "reason": "duplicate of question"
+  },
+  {
+    "question_number": 64,
+    "source_page": 719,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 67,
+    "source_page": 722,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 5,
+    "source_page": 808,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 15,
+    "source_page": 819,
+    "reason": "duplicate of question"
+  },
+  {
+    "question_number": 51,
+    "source_page": 857,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 18,
+    "source_page": 1032,
+    "reason": "options are placeholders"
+  },
+  {
+    "question_number": 18,
+    "source_page": 1233,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 22,
+    "source_page": 1237,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 23,
+    "source_page": 1238,
+    "reason": "text came from OCR"
+  },
+  {
+    "question_number": 13,
+    "source_page": 1385,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 38,
+    "source_page": 1410,
+    "reason": "duplicate of question"
+  },
+  {
+    "question_number": 46,
+    "source_page": 1420,
+    "reason": "stem too short"
+  },
+  {
+    "question_number": 2,
+    "source_page": 1424,
+    "reason": "no answer key in the source"
+  },
+  {
+    "question_number": 2,
+    "source_page": 1424,
+    "reason": "answer key does not match its option"
+  },
+  {
+    "question_number": 3,
+    "source_page": 1452,
+    "reason": "stem too short"
+  }
+]

@@ -926,3 +926,6 @@ body {
   }
   .confetti-container { display: none; }
 }
+
+/* Lives remaining read as solid hearts; lost ones stay outlined. */
+.heart:not(.lost) .lucide { fill: currentColor; color: #FF6B6B; }

@@ -396,7 +396,7 @@ function QBankContent() {
               <button type="button" onClick={endFocusSession} className="btn btn-ghost btn-sm">Exit focus</button>
             </div>
           ) : (
-            <div style={{ display: 'flex', gap: 8 }}>
+            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
               <button type="button" onClick={() => startFocusSession(5)} className="btn btn-ghost btn-sm"><IconBrain size="1em" aria-hidden="true" /> ADHD-friendly focus · 5 min</button>
               <button type="button" onClick={() => startFocusSession(10)} className="btn btn-ghost btn-sm">Focus · 10 min</button>
             </div>

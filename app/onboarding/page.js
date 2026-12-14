@@ -140,7 +140,7 @@ export default function OnboardingPage() {
             {!question && !error && <div aria-busy="true">{[0, 1, 2, 3, 4].map((i) => <div key={i} className="skeleton" style={{ height: i ? 52 : 90, marginBottom: 10 }} />)}</div>}
             {question && (
               <>
-                <h1 style={{ fontSize: '1.1rem', lineHeight: 1.6, marginBottom: 18 }}>{question.question}</h1>
+                <p role="heading" aria-level={1} style={{ fontSize: '1.05rem', fontWeight: 600, lineHeight: 1.55, marginBottom: 18 }}>{question.question}</p>
                 <div style={list}>
                   {question.options.map((option) => {
                     const right = result && option.id === result.correct

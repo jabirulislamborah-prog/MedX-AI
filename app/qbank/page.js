@@ -265,7 +265,7 @@ function QBankContent() {
       }
       if (!alreadyAnswered) {
         setStreak(s => s + 1)
-        setStreakBonus(s >= 4)
+        setStreakBonus(streak >= 4)
       }
       if (!alreadyAnswered) keepStreak()
       if (source !== 'materials') setTimeout(() => setCelebration(null), 800)

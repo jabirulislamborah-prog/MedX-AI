@@ -243,7 +243,7 @@ export default function FmgeMockPage() {
             {result.passed ? `Above the pass line of ${result.pass_line}` : `Below the pass line of ${result.pass_line} by ${result.pass_line - result.correct}`}
           </div>
           <div style={{ color: '#A29BCC', fontSize: '0.85rem', marginTop: 6 }}>
-            {result.unanswered} unanswered · {result.recorded} answers saved to your coach
+            {result.unanswered} unanswered · {result.recorded} {result.recorded === 1 ? 'answer' : 'answers'} saved to your coach
           </div>
         </div>
 

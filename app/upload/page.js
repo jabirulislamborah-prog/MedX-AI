@@ -317,7 +317,7 @@ export default function UploadPage() {
               <label className="input-label">Subject / Topic Name <span style={{color:'#6B6490'}}>(optional)</span></label>
               <input
                 className="input"
-                placeholder="e.g. Cardiovascular Pathology, USMLE Step 1..."
+                placeholder="e.g. Head and neck, Microbiology"
                 value={subject}
                 onChange={e => setSubject(e.target.value)}
                 disabled={uploading}

@@ -1,4 +1,5 @@
 'use client'
+import { TriangleAlert as IconTriangleAlert } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { isNativePlatform } from '@/lib/native/platform'
 
@@ -40,7 +41,7 @@ export default function OfflineBanner() {
 
   return (
     <div className="offline-banner" role="status" aria-live="polite">
-      <span aria-hidden="true">⚠️</span> You&apos;re offline. Some actions may not save.
+      <span aria-hidden="true"><IconTriangleAlert size="1em" aria-hidden="true" /></span> You&apos;re offline. Some actions may not save.
     </div>
   )
 }

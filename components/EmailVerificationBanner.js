@@ -1,4 +1,5 @@
 'use client'
+import { Mail as IconMail } from 'lucide-react'
 
 import { useEffect, useState } from 'react'
 
@@ -64,7 +65,7 @@ export default function EmailVerificationBanner({ email, style = {} }) {
         ...style,
       }}
     >
-      <span aria-hidden="true" style={{ fontSize: '1.1rem' }}>✉️</span>
+      <span aria-hidden="true" style={{ fontSize: '1.1rem' }}><IconMail size="1em" aria-hidden="true" /></span>
       <div style={{ flex: '1 1 240px', minWidth: 0 }}>
         <strong style={{ display: 'block', fontSize: '0.9rem', marginBottom: 2 }}>
           Confirm your email

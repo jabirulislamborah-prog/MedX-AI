@@ -1,3 +1,4 @@
+import { Brain as IconBrain, File as IconFile, Flame as IconFlame, Gamepad2 as IconGamepad2, GraduationCap as IconGraduationCap, Mic as IconMic, Rocket as IconRocket, Stethoscope as IconStethoscope, Swords as IconSwords, Zap as IconZap } from 'lucide-react'
 import Link from 'next/link'
 import Image from 'next/image'
 
@@ -42,7 +43,7 @@ export default function LandingPage() {
             background:'linear-gradient(135deg,#1E40AF,#0D9488)',
             borderRadius:9,display:'flex',alignItems:'center',justifyContent:'center',
             fontSize:'1rem',boxShadow:'0 0 20px rgba(30,64,175,0.4)'
-          }}>⚕️</div>
+          }}><IconStethoscope size="1em" aria-hidden="true" /></div>
           <span style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700,fontSize:'1.1rem',letterSpacing:'-0.02em'}}>MedDrill</span>
         </div>
         <div style={{display:'flex',alignItems:'center',gap:8,flexShrink:0}}>
@@ -107,7 +108,7 @@ export default function LandingPage() {
         {/* CTAs */}
         <div style={{display:'flex',gap:16,justifyContent:'center',flexWrap:'wrap',marginBottom:20,width:'100%'}}>
           <Link href="/signup" className="btn btn-primary btn-lg" style={{width:'fit-content',background:'linear-gradient(135deg,#6C5CE7,#5A4BD1)'}}>
-            🚀 Start Free — No Credit Card
+            <IconRocket size="1em" aria-hidden="true" /> Start Free — No Credit Card
           </Link>
           <Link href="#how-it-works" className="btn btn-ghost btn-lg" style={{width:'fit-content'}}>
             See How It Works ↓
@@ -198,17 +199,17 @@ export default function LandingPage() {
             {/* Connecting lines (decorative) */}
             {[
               {
-                num:'01',icon:'📄',title:'Upload Your PDF',
+                num:'01',icon:IconFile,title:'Upload Your PDF',
                 desc:'Drop your course slides, notes, or other educational material you have permission to use.',
                 accent:'#6C5CE7'
               },
               {
-                num:'02',icon:'⚡',title:'Review generated practice',
+                num:'02',icon:IconZap,title:'Review generated practice',
                 desc:'Create practice questions and review cards from your study material, then ask the tutor about concepts.',
                 accent:'#00D2A0'
               },
               {
-                num:'03',icon:'🎮',title:'Study at your own pace',
+                num:'03',icon:IconGamepad2,title:'Study at your own pace',
                 desc:'Use short practice sessions and spaced-repetition reviews to revisit course topics.',
                 accent:'#FDCB6E'
               },
@@ -225,7 +226,7 @@ export default function LandingPage() {
                   background:`rgba(255,255,255,0.06)`,
                   border:`1px solid rgba(255,255,255,0.1)`,
                   fontSize:'1.5rem',marginBottom:24
-                }}>{step.icon}</div>
+                }}><step.icon size="1em" aria-hidden="true" /></div>
                 <div style={{
                   position:'absolute',top:32,right:32,
                   fontFamily:"'Space Grotesk',sans-serif",fontSize:'3rem',fontWeight:800,
@@ -263,7 +264,7 @@ export default function LandingPage() {
               background:'rgba(108,92,231,0.08)',border:'1px solid rgba(108,92,231,0.2)',
               position:'relative',overflow:'hidden',minHeight:280
             }}>
-              <div className="hide-on-mobile" style={{position:'absolute',right:-20,bottom:-20,fontSize:'8rem',opacity:0.06,pointerEvents:'none'}}>⚡</div>
+              <div className="hide-on-mobile" style={{position:'absolute',right:-20,bottom:-20,fontSize:'8rem',opacity:0.06,pointerEvents:'none'}}><IconZap size="1em" aria-hidden="true" /></div>
               <div style={{
                 display:'inline-flex',alignItems:'center',gap:6,padding:'4px 12px',borderRadius:999,
                 background:'rgba(108,92,231,0.2)',border:'1px solid rgba(108,92,231,0.3)',
@@ -281,7 +282,7 @@ export default function LandingPage() {
               padding:'36px 32px',borderRadius:20,
               background:'rgba(253,203,110,0.06)',border:'1px solid rgba(253,203,110,0.15)',
             }}>
-              <div style={{fontSize:'2.5rem',marginBottom:20}}>⚔️</div>
+              <div style={{fontSize:'2.5rem',marginBottom:20}}><IconSwords size="1em" aria-hidden="true" /></div>
               <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>PvP Medical Duels</h3>
               <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>
                 Practice with classmates using available medical study questions.
@@ -293,7 +294,7 @@ export default function LandingPage() {
               padding:'36px 32px',borderRadius:20,
               background:'rgba(0,210,160,0.06)',border:'1px solid rgba(0,210,160,0.15)',
             }}>
-              <div style={{fontSize:'2.5rem',marginBottom:20}}>🧠</div>
+              <div style={{fontSize:'2.5rem',marginBottom:20}}><IconBrain size="1em" aria-hidden="true" /></div>
               <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>AI study tutor</h3>
               <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>
                 Ask study questions and use the tutor to work through difficult concepts. Check explanations against trusted educational sources.
@@ -305,7 +306,7 @@ export default function LandingPage() {
               padding:'36px 32px',borderRadius:20,
               background:'rgba(0,210,160,0.05)',border:'1px solid rgba(0,210,160,0.18)',
             }}>
-              <div style={{fontSize:'2.5rem',marginBottom:20}}>🎙️</div>
+              <div style={{fontSize:'2.5rem',marginBottom:20}}><IconMic size="1em" aria-hidden="true" /></div>
               <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>Talk to Drilly</h3>
               <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>
                 Too tired to read? Drilly speaks your weak-spot questions, you answer out loud, hands free. Educational only — check answers against trusted sources.
@@ -317,7 +318,7 @@ export default function LandingPage() {
               padding:'36px 32px',borderRadius:20,
               background:'rgba(255,107,107,0.06)',border:'1px solid rgba(255,107,107,0.15)',
             }}>
-              <div style={{fontSize:'2.5rem',marginBottom:20}}>🔥</div>
+              <div style={{fontSize:'2.5rem',marginBottom:20}}><IconFlame size="1em" aria-hidden="true" /></div>
               <h3 style={{fontSize:'1.3rem',fontWeight:700,marginBottom:10,fontFamily:"'Space Grotesk',sans-serif",letterSpacing:'-0.02em'}}>Keep a study streak</h3>
               <p style={{color:'rgba(162,155,204,0.8)',lineHeight:1.65,fontSize:'0.93rem'}}>Track study sessions and build a routine at a pace that works for you.</p>
             </div>
@@ -381,7 +382,7 @@ export default function LandingPage() {
                 <tr style={{background:'rgba(0,0,0,0.3)'}}>
                   <th style={{padding:'20px 28px',textAlign:'left',fontFamily:"'Space Grotesk',sans-serif",fontWeight:600,fontSize:'0.85rem',color:'rgba(162,155,204,0.7)',letterSpacing:'0.04em',textTransform:'uppercase',width:'30%',borderBottom:'1px solid rgba(255,255,255,0.05)'}}>Feature</th>
                   <th style={{padding:'20px 28px',textAlign:'left',fontWeight:600,fontSize:'0.9rem',color:'#FF6B6B',borderBottom:'1px solid rgba(255,255,255,0.05)',width:'35%',borderRight:'1px solid rgba(255,255,255,0.04)'}}>UWorld / BnB / Anki</th>
-                  <th style={{padding:'20px 28px',textAlign:'left',fontWeight:700,fontSize:'1rem',color:'#00D2A0',borderBottom:'1px solid rgba(255,255,255,0.05)',width:'35%',background:'rgba(0,210,160,0.04)'}}>🚀 MedDrill</th>
+                  <th style={{padding:'20px 28px',textAlign:'left',fontWeight:700,fontSize:'1rem',color:'#00D2A0',borderBottom:'1px solid rgba(255,255,255,0.05)',width:'35%',background:'rgba(0,210,160,0.04)'}}><IconRocket size="1em" aria-hidden="true" /> MedDrill</th>
                 </tr>
               </thead>
               <tbody>
@@ -532,7 +533,7 @@ export default function LandingPage() {
             boxShadow:'0 0 0 1px rgba(139,124,246,0.5), 0 12px 0 rgba(90,75,209,1)',
             marginBottom:20,width:'fit-content',margin:'0 auto 20px',animationDelay:'0.3s'
           }}>
-            🎓 Start Your Free Track →
+            <IconGraduationCap size="1em" aria-hidden="true" /> Start Your Free Track →
           </Link>
           <div style={{display:'flex',alignItems:'center',justifyContent:'center',gap:20,flexWrap:'wrap',marginBottom:72}}>
             {['Study from your course materials','Review with generated cards','Check AI responses against trusted sources'].map(item=>(
@@ -581,7 +582,7 @@ export default function LandingPage() {
         color:'rgba(107,100,144,0.7)',fontSize:'0.83rem',position:'relative',zIndex:1
       }}>
         <div style={{display:'flex',alignItems:'center',gap:10}}>
-          <div style={{width:24,height:24,background:'linear-gradient(135deg,#6C5CE7,#00D2A0)',borderRadius:7,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.7rem'}}>⚕️</div>
+          <div style={{width:24,height:24,background:'linear-gradient(135deg,#6C5CE7,#00D2A0)',borderRadius:7,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.7rem'}}><IconStethoscope size="1em" aria-hidden="true" /></div>
           <span style={{fontWeight:600,color:'rgba(162,155,204,0.6)'}}>MedDrill</span>
         </div>
         <div>© 2026 · Educational use only · Not for diagnosis or treatment.</div>

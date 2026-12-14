@@ -1,4 +1,5 @@
 'use client'
+import { Check as IconCheck } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import Sidebar from '@/components/layout/Sidebar'
@@ -273,7 +274,7 @@ export default function FmgeMockPage() {
                   background: o.id === row.correct ? 'rgba(16,185,129,0.15)' : o.id === row.selected ? 'rgba(239,68,68,0.15)' : 'transparent',
                 }}>
                   <b>{o.id.toUpperCase()}.</b> {o.text}
-                  {o.id === row.correct && <span style={{ color: '#34D399' }}> ✓</span>}
+                  {o.id === row.correct && <span style={{ color: '#34D399' }}> <IconCheck size="1em" aria-hidden="true" /></span>}
                   {o.id === row.selected && o.id !== row.correct && <span style={{ color: '#FCA5A5' }}> your answer</span>}
                 </div>
               ))}
@@ -340,7 +341,7 @@ export default function FmgeMockPage() {
           <button onClick={() => goTo(index + 1)} disabled={index === paper.size - 1} style={btn('rgba(255,255,255,0.08)', index === paper.size - 1)}>Next →</button>
         </div>
         <div style={{ display: 'flex', gap: 8 }}>
-          <button onClick={() => setFlags((p) => ({ ...p, [q.id]: !flagged }))} style={btn(flagged ? '#F59E0B' : 'rgba(255,255,255,0.08)')}>{flagged ? '⚑ Flagged' : '⚐ Flag'}</button>
+          <button onClick={() => setFlags((p) => ({ ...p, [q.id]: !flagged }))} style={btn(flagged ? '#F59E0B' : 'rgba(255,255,255,0.08)')}>{flagged ? 'Flagged' : 'Flag'}</button>
           <button onClick={() => setConfirmSubmit(true)} style={btn('#10B981')}>Submit</button>
         </div>
       </div>

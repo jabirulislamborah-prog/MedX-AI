@@ -1,4 +1,5 @@
 'use client'
+import { Check as IconCheck } from 'lucide-react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 
@@ -56,7 +57,7 @@ export default function PricingPage() {
               <div style={{marginBottom:32,display:'flex',flexDirection:'column',gap:10,flexGrow:1}}>
                 {p.features.map(f=>(
                   <div key={f} style={{display:'flex',gap:10,fontSize:'0.88rem'}}>
-                    <span style={{color:p.color,flexShrink:0}}>✓</span>
+                    <span style={{color:p.color,flexShrink:0}}><IconCheck size="1em" aria-hidden="true" /></span>
                     <span style={{color:'#94A3B8'}}>{f}</span>
                   </div>
                 ))}

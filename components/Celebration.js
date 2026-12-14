@@ -1,4 +1,5 @@
 'use client'
+import { Flame as IconFlame, Heart as IconHeart, Rocket as IconRocket, Sparkles as IconSparkles, Star as IconStar, X as IconX } from 'lucide-react'
 import { useEffect, useState } from 'react'
 
 const COLORS = ['#6C5CE7','#00D2A0','#FDCB6E','#FF6B6B','#8B7CF6','#00F5BA']
@@ -80,7 +81,7 @@ export default function Celebration({ type = 'confetti', duration = 3000, onComp
             border:'3px solid rgba(108,92,231,0.5)',
             boxShadow:'0 0 80px rgba(108,92,231,0.5), 0 0 160px rgba(0,210,160,0.3)'
           }}>
-            <div style={{fontSize:'5rem',marginBottom:8}}>🚀</div>
+            <div style={{fontSize:'5rem',marginBottom:8}}><IconRocket size="1em" aria-hidden="true" /></div>
             <div style={{
               fontFamily:"'Space Grotesk',sans-serif",fontSize:'2.5rem',fontWeight:800,
               background:'linear-gradient(135deg,#6C5CE7,#00D2A0)',
@@ -101,7 +102,7 @@ export default function Celebration({ type = 'confetti', duration = 3000, onComp
             background:'linear-gradient(135deg,rgba(253,203,110,0.25),rgba(255,69,0,0.2))',
             border:'2px solid rgba(253,203,110,0.5)'
           }}>
-            <div style={{fontSize:'4rem',marginBottom:8,filter:'drop-shadow(0 0 15px #FDCB6E)'}}>🔥</div>
+            <div style={{fontSize:'4rem',marginBottom:8,filter:'drop-shadow(0 0 15px #FDCB6E)'}}><IconFlame size="1em" aria-hidden="true" /></div>
             <div style={{
               fontFamily:"'Space Grotesk',sans-serif",fontSize:'2rem',fontWeight:800,
               color:'#FDCB6E'
@@ -119,7 +120,7 @@ export function Hearts({ count = 5, max = 5 }) {
     <div className={`hearts-container ${count <= 1 ? 'low' : ''}`}>
       {Array.from({ length: max }).map((_, i) => (
         <span key={i} className={`heart ${i >= count ? 'lost' : ''} ${i === count - 1 && count <= 2 ? 'heart-beat' : ''}`}>
-          ❤️
+          <IconHeart size="1em" aria-hidden="true" />
         </span>
       ))}
     </div>
@@ -135,12 +136,12 @@ export function NotificationToast({ message, type = 'xp', duration = 3000, onClo
   return (
     <div className={`notification-toast notification-pop ${type}`}>
       <div style={{fontSize:'1.5rem'}}>
-        {type === 'streak' ? '🔥' : type === 'xp' ? '⭐' : type === 'level' ? '🚀' : '✨'}
+        {type === 'streak' ? <IconFlame size="1em" aria-hidden="true" /> : type === 'xp' ? <IconStar size="1em" aria-hidden="true" /> : type === 'level' ? <IconRocket size="1em" aria-hidden="true" /> : <IconSparkles size="1em" aria-hidden="true" />}
       </div>
       <div style={{flex:1,minWidth:0}}>
         <div style={{fontWeight:700,fontSize:'0.9rem'}}>{message}</div>
       </div>
-      <button onClick={onClose} style={{background:'transparent',border:'none',color:'#6B6490',cursor:'pointer',fontSize:'1.1rem',padding:4}}>✕</button>
+      <button onClick={onClose} style={{background:'transparent',border:'none',color:'#6B6490',cursor:'pointer',fontSize:'1.1rem',padding:4}}><IconX size="1em" aria-hidden="true" /></button>
     </div>
   )
 }

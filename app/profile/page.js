@@ -1,4 +1,5 @@
 'use client'
+import { Info as IconInfo, Bell as IconBell, CircleHelp as IconCircleHelp, Clipboard as IconClipboard, CreditCard as IconCreditCard, Flame as IconFlame, Gem as IconGem, GraduationCap as IconGraduationCap, Heart as IconHeart, Lock as IconLock, LogOut as IconLogOut, Pencil as IconPencil, Settings as IconSettings, Star as IconStar, X as IconX, Zap as IconZap } from 'lucide-react'
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
@@ -111,7 +112,7 @@ export default function ProfilePage() {
     </div>
   )
 
-  const MenuItem = ({ icon, label, onClick, danger }) => (
+  const MenuItem = ({ icon: ItemIcon, label, onClick, danger }) => (
     <div 
       onClick={onClick}
       style={{
@@ -119,7 +120,7 @@ export default function ProfilePage() {
         borderBottom: '1px solid #334155', cursor: 'pointer'
       }}
     >
-      <span style={{ fontSize: '1.2rem', width: 24, textAlign: 'center' }}>{icon}</span>
+      <span style={{ fontSize: '1.2rem', width: 24, textAlign: 'center' }}><ItemIcon size="1em" aria-hidden="true" /></span>
       <span style={{ flex: 1, color: danger ? '#EF4444' : '#F8FAFC', fontSize: '0.95rem' }}>{label}</span>
       <span style={{ color: '#64748B' }}>›</span>
     </div>
@@ -159,7 +160,7 @@ export default function ProfilePage() {
               alignItems: 'center', justifyContent: 'center',
               border: '3px solid #0F172A', cursor: 'pointer'
             }}>
-              <span style={{ fontSize: '0.9rem' }}>✏️</span>
+              <span style={{ fontSize: '0.9rem' }}><IconPencil size="1em" aria-hidden="true" /></span>
             </div>
           </div>
           
@@ -176,7 +177,7 @@ export default function ProfilePage() {
               background: 'rgba(59,130,246,0.15)', border: '1px solid rgba(59,130,246,0.3)',
               padding: '6px 14px', borderRadius: 20, display: 'flex', alignItems: 'center', gap: 6
             }}>
-              <span>⭐</span>
+              <span><IconStar size="1em" aria-hidden="true" /></span>
               <span style={{ color: '#3B82F6', fontWeight: 600, fontSize: '0.85rem' }}>
                 Level {profile?.level || 1}
               </span>
@@ -185,7 +186,7 @@ export default function ProfilePage() {
               background: 'rgba(245,158,11,0.15)', border: '1px solid rgba(245,158,11,0.3)',
               padding: '6px 14px', borderRadius: 20, display: 'flex', alignItems: 'center', gap: 6
             }}>
-              <span>🔥</span>
+              <span><IconFlame size="1em" aria-hidden="true" /></span>
               <span style={{ color: '#F59E0B', fontWeight: 600, fontSize: '0.85rem' }}>
                 {profile?.streak_days || 0} days
               </span>
@@ -194,7 +195,7 @@ export default function ProfilePage() {
               background: 'rgba(16,185,129,0.15)', border: '1px solid rgba(16,185,129,0.3)',
               padding: '6px 14px', borderRadius: 20, display: 'flex', alignItems: 'center', gap: 6
             }}>
-              <span>⚡</span>
+              <span><IconZap size="1em" aria-hidden="true" /></span>
               <span style={{ color: '#10B981', fontWeight: 600, fontSize: '0.85rem' }}>
                 {profile?.xp || 0} XP
               </span>
@@ -225,7 +226,7 @@ export default function ProfilePage() {
           
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
             <div style={{ width: 40, height: 40, borderRadius: 12, background: 'rgba(59,130,246,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              🎓
+              <IconGraduationCap size="1em" aria-hidden="true" />
             </div>
             <div style={{ flex: 1 }}>
               <div style={{ fontSize: '0.75rem', color: '#64748B' }}>Medical School</div>
@@ -237,7 +238,7 @@ export default function ProfilePage() {
           
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 16 }}>
             <div style={{ width: 40, height: 40, borderRadius: 12, background: 'rgba(124,58,237,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              📋
+              <IconClipboard size="1em" aria-hidden="true" />
             </div>
             <div style={{ flex: 1 }}>
               <div style={{ fontSize: '0.75rem', color: '#64748B' }}>Target Exam</div>
@@ -249,7 +250,7 @@ export default function ProfilePage() {
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
             <div style={{ width: 40, height: 40, borderRadius: 12, background: 'rgba(16,185,129,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-              💎
+              <IconGem size="1em" aria-hidden="true" />
             </div>
             <div style={{ flex: 1 }}>
               <div style={{ fontSize: '0.75rem', color: '#64748B' }}>Current Plan</div>
@@ -277,26 +278,26 @@ export default function ProfilePage() {
                 textTransform: 'capitalize'
               }}
             >
-              {tab === 'posts' ? '📚 Lessons' : tab === 'media' ? '📄 Documents' : '🃏 Cards'}
+              {tab === 'posts' ? 'Lessons' : tab === 'media' ? 'Documents' : 'Cards'}
             </button>
           ))}
         </div>
 
         {/* Menu Section */}
         <div style={{ background: '#1E293B', borderRadius: 16, padding: '0 20px', marginBottom: 24 }}>
-          <MenuItem icon="⚙️" label="Edit Profile" onClick={() => {}} />
-          <MenuItem icon="🔔" label="Notifications" onClick={() => {}} />
-          <MenuItem icon="🔒" label="Privacy & Security" onClick={() => {}} />
+          <MenuItem icon={IconSettings} label="Edit Profile" onClick={() => {}} />
+          <MenuItem icon={IconBell} label="Notifications" onClick={() => {}} />
+          <MenuItem icon={IconLock} label="Privacy & Security" onClick={() => {}} />
         </div>
 
         <div style={{ background: '#1E293B', borderRadius: 16, padding: '0 20px', marginBottom: 24 }}>
-          <MenuItem icon="💳" label="Billing & Subscription" onClick={() => router.push('/pricing')} />
-          <MenuItem icon="❓" label="Help & Support" onClick={() => {}} />
-          <MenuItem icon="ℹ️" label="About MedDrill" onClick={() => {}} />
+          <MenuItem icon={IconCreditCard} label="Billing & Subscription" onClick={() => router.push('/pricing')} />
+          <MenuItem icon={IconCircleHelp} label="Help & Support" onClick={() => {}} />
+          <MenuItem icon={IconInfo} label="About MedDrill" onClick={() => {}} />
         </div>
 
         <div style={{ background: '#1E293B', borderRadius: 16, padding: '0 20px' }}>
-          <MenuItem icon="🚪" label="Log Out" danger onClick={async () => {
+          <MenuItem icon={IconLogOut} label="Log Out" danger onClick={async () => {
             const { createClient } = await import('@/lib/supabase/client')
             const supabase = createClient()
             await supabase.auth.signOut()
@@ -306,7 +307,7 @@ export default function ProfilePage() {
         </div>
 
         <div style={{ textAlign: 'center', marginTop: 24, color: '#64748B', fontSize: '0.8rem' }}>
-          MedDrill v1.0.0 • Made with ❤️ for med students
+          MedDrill v1.0.0 • Made with <IconHeart size="1em" aria-hidden="true" /> for med students
         </div>
       </div>
 
@@ -322,7 +323,7 @@ export default function ProfilePage() {
           }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 20 }}>
               <h2 style={{ fontSize: '1.2rem', fontWeight: 700, color: '#F8FAFC', margin: 0 }}>Customize Avatar</h2>
-              <button onClick={() => setShowCustomizer(false)} style={{ background: 'none', border: 'none', color: '#64748B', fontSize: '1.5rem', cursor: 'pointer' }}>✕</button>
+              <button onClick={() => setShowCustomizer(false)} style={{ background: 'none', border: 'none', color: '#64748B', fontSize: '1.5rem', cursor: 'pointer' }}><IconX size="1em" aria-hidden="true" /></button>
             </div>
 
             <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 24 }}>

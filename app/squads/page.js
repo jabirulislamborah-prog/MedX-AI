@@ -1,4 +1,5 @@
 'use client'
+import { Calendar as IconCalendar, Flame as IconFlame, Hammer as IconHammer, Link2 as IconLink2, Medal as IconMedal, Users as IconUsers } from 'lucide-react'
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
@@ -102,7 +103,7 @@ export default function SquadsPage() {
     setTimeout(() => setInviteCopied(false), 2000)
   }
 
-  const rankEmoji = (i) => i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : `#${i+1}`
+  const rankEmoji = (i) => i === 0 ? <IconMedal size="1em" aria-hidden="true" /> : i === 1 ? <IconMedal size="1em" aria-hidden="true" /> : i === 2 ? <IconMedal size="1em" aria-hidden="true" /> : `#${i+1}`
 
   if (loading) return (
     <div style={{display:'flex'}}>
@@ -121,7 +122,7 @@ export default function SquadsPage() {
           {/* Header */}
           <div style={{marginBottom:36}}>
             <h1 style={{fontSize:'2rem',fontFamily:"'Space Grotesk',sans-serif",fontWeight:800,letterSpacing:'-0.03em',marginBottom:8}}>
-              👥 Study Squads
+              <IconUsers size="1em" aria-hidden="true" /> Study Squads
             </h1>
             <p style={{color:'#A29BCC',lineHeight:1.6}}>
               Form a squad with your classmates. Compete on weekly XP. Accountability is the #1 driver of consistency.
@@ -137,7 +138,7 @@ export default function SquadsPage() {
                 background:'rgba(108,92,231,0.07)',
                 border:'1px solid rgba(108,92,231,0.2)'
               }}>
-                <div style={{fontSize:'2rem',marginBottom:16}}>🏗️</div>
+                <div style={{fontSize:'2rem',marginBottom:16}}><IconHammer size="1em" aria-hidden="true" /></div>
                 <h2 style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700,fontSize:'1.3rem',marginBottom:8}}>Create a Squad</h2>
                 <p style={{color:'#A29BCC',fontSize:'0.88rem',lineHeight:1.6,marginBottom:20}}>Start a new squad and invite your classmates with a 6-character code.</p>
                 <input
@@ -156,7 +157,7 @@ export default function SquadsPage() {
                     border:'none',cursor:'pointer',opacity: !squadName.trim() ? 0.5 : 1
                   }}
                 >
-                  {creating ? '⟳ Creating...' : '🚀 Create Squad'}
+                  {creating ? 'Creating...' : 'Create Squad'}
                 </button>
               </div>
 
@@ -166,7 +167,7 @@ export default function SquadsPage() {
                 background:'rgba(0,210,160,0.06)',
                 border:'1px solid rgba(0,210,160,0.15)'
               }}>
-                <div style={{fontSize:'2rem',marginBottom:16}}>🔗</div>
+                <div style={{fontSize:'2rem',marginBottom:16}}><IconLink2 size="1em" aria-hidden="true" /></div>
                 <h2 style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700,fontSize:'1.3rem',marginBottom:8}}>Join a Squad</h2>
                 <p style={{color:'#A29BCC',fontSize:'0.88rem',lineHeight:1.6,marginBottom:20}}>Enter the 6-character invite code from your squad leader.</p>
                 <input
@@ -209,7 +210,7 @@ export default function SquadsPage() {
                       background:'rgba(253,203,110,0.1)',border:'1px solid rgba(253,203,110,0.25)',
                       fontSize:'0.78rem',fontWeight:700,color:'#FDCB6E',letterSpacing:'0.04em'
                     }}>
-                      📅 Resets Sunday
+                      <IconCalendar size="1em" aria-hidden="true" /> Resets Sunday
                     </div>
                   </div>
 
@@ -249,7 +250,7 @@ export default function SquadsPage() {
                               {member.full_name || 'Anonymous'} {isMe && <span style={{fontSize:'0.75rem',color:'#6B6490'}}>(you)</span>}
                             </div>
                             <div style={{fontSize:'0.75rem',color:'#6B6490',marginTop:2}}>
-                              🔥 {member.streak_days||0}d · Lv.{member.level||1}
+                              <IconFlame size="1em" aria-hidden="true" /> {member.streak_days||0}d · Lv.{member.level||1}
                             </div>
                           </div>
                           <div style={{textAlign:'right',flexShrink:0}}>
@@ -293,7 +294,7 @@ export default function SquadsPage() {
                       transition:'all 0.2s'
                     }}
                   >
-                    {inviteCopied ? '✅ Copied!' : '📋 Copy Invite Code'}
+                    {inviteCopied ? 'Copied!' : 'Copy Invite Code'}
                   </button>
                 </div>
 

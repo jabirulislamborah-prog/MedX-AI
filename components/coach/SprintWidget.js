@@ -1,4 +1,5 @@
 'use client'
+import { Zap as IconZap } from 'lucide-react'
 import { useState } from 'react'
 import Link from 'next/link'
 import { formatClock, useSprintTimer } from '@/components/coach/useSprintTimer'
@@ -43,7 +44,7 @@ export default function SprintWidget() {
   return (
     <div className="card" style={{ padding: 20, display: 'flex', flexDirection: 'column', gap: 12 }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-        <span style={{ fontSize: '1.3rem' }} aria-hidden="true">⚡</span>
+        <span style={{ fontSize: '1.3rem' }} aria-hidden="true"><IconZap size="1em" aria-hidden="true" /></span>
         <h3 style={{ margin: 0, fontSize: '1rem', fontFamily: "'Space Grotesk', sans-serif" }}>Sprint mode</h3>
       </div>
       <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.82rem', lineHeight: 1.55 }}>

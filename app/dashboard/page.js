@@ -1,3 +1,4 @@
+import { Brain as IconBrain, CircleCheck as IconCircleCheck, FileText as IconFileText, Flame as IconFlame, Hand as IconHand, Layers as IconLayers, Medal as IconMedal, Mic as IconMic, Microscope as IconMicroscope, Siren as IconSiren, Star as IconStar, Stethoscope as IconStethoscope, Swords as IconSwords, Target as IconTarget, Trophy as IconTrophy, Upload as IconUpload } from 'lucide-react'
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
 import Link from 'next/link'
@@ -13,20 +14,20 @@ import EmailVerificationBanner from '@/components/EmailVerificationBanner'
 import { loadSamplePack } from '@/lib/samples/load'
 
 const DAILY_GOALS = [
-  { icon: '📝', label: 'Answer 20 Qs', target: 20, type: 'questions' },
-  { icon: '🃏', label: 'Review 10 cards', target: 10, type: 'reviews' },
-  { icon: '🔥', label: '3 day streak', target: 3, type: 'streak' },
+  { icon: IconFileText, label: 'Answer 20 Qs', target: 20, type: 'questions' },
+  { icon: IconLayers, label: 'Review 10 cards', target: 10, type: 'reviews' },
+  { icon: IconFlame, label: '3 day streak', target: 3, type: 'streak' },
 ]
 
 const ACTIONS = [
-  { href: '/qbank', icon: '🎯', label: 'QBank Drill', xp: 0, color: '#1E40AF', bg: 'rgba(30,64,175,0.15)', desc: 'Board-style questions' },
-  { href: '/simulate', icon: '🔬', label: 'Exam Sim', xp: 0, color: '#3B82F6', bg: 'rgba(59,130,246,0.15)', desc: 'Timed blocks' },
-  { href: '/fmge', icon: '🩺', label: 'FMGE Prep', xp: 0, color: '#6C5CE7', bg: 'rgba(108,92,231,0.15)', desc: 'Timed FMGE mocks' },
-  { href: '/flashcards', icon: '🃏', label: 'Flashcards', xp: 0, color: '#0D9488', bg: 'rgba(13,148,136,0.15)', desc: 'Spaced repetition' },
-  { href: '/battle', icon: '⚔️', label: 'Battle', xp: 0, color: '#F59E0B', bg: 'rgba(245,158,11,0.15)', desc: 'PvP duels' },
-  { href: '/tutor', icon: '🧠', label: 'AI Tutor', xp: 0, color: '#7C3AED', bg: 'rgba(124,58,237,0.15)', desc: 'Ask anything' },
-  { href: '/voice', icon: '🎙️', label: 'Talk to Drilly', xp: 0, color: '#0D9488', bg: 'rgba(0,210,160,0.15)', desc: 'Hands-free revision' },
-  { href: '/upload', icon: '📤', label: 'Upload', xp: 0, color: '#EF4444', bg: 'rgba(239,68,68,0.15)', desc: 'New material' },
+  { href: '/qbank', icon: IconTarget, label: 'QBank Drill', xp: 0, color: '#1E40AF', bg: 'rgba(30,64,175,0.15)', desc: 'Board-style questions' },
+  { href: '/simulate', icon: IconMicroscope, label: 'Exam Sim', xp: 0, color: '#3B82F6', bg: 'rgba(59,130,246,0.15)', desc: 'Timed blocks' },
+  { href: '/fmge', icon: IconStethoscope, label: 'FMGE Prep', xp: 0, color: '#6C5CE7', bg: 'rgba(108,92,231,0.15)', desc: 'Timed FMGE mocks' },
+  { href: '/flashcards', icon: IconLayers, label: 'Flashcards', xp: 0, color: '#0D9488', bg: 'rgba(13,148,136,0.15)', desc: 'Spaced repetition' },
+  { href: '/battle', icon: IconSwords, label: 'Battle', xp: 0, color: '#F59E0B', bg: 'rgba(245,158,11,0.15)', desc: 'PvP duels' },
+  { href: '/tutor', icon: IconBrain, label: 'AI Tutor', xp: 0, color: '#7C3AED', bg: 'rgba(124,58,237,0.15)', desc: 'Ask anything' },
+  { href: '/voice', icon: IconMic, label: 'Talk to Drilly', xp: 0, color: '#0D9488', bg: 'rgba(0,210,160,0.15)', desc: 'Hands-free revision' },
+  { href: '/upload', icon: IconUpload, label: 'Upload', xp: 0, color: '#EF4444', bg: 'rgba(239,68,68,0.15)', desc: 'New material' },
 ]
 
 export default async function DashboardPage() {
@@ -90,10 +91,10 @@ export default async function DashboardPage() {
         <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:24,flexWrap:'wrap',gap:16}}>
           <div>
             <h1 style={{fontSize:'1.8rem',marginBottom:4}}>
-              {greeting}, {firstName} 👋
+              {greeting}, {firstName} <IconHand size="1em" aria-hidden="true" />
             </h1>
             <p style={{color:'#A29BCC',fontSize:'0.9rem'}}>
-              {streak > 0 ? `🔥 ${streak}-day streak! Keep it alive today.` : 'Start your streak today — just 1 lesson!'}
+              {streak > 0 ? `${streak}-day streak! Keep it alive today.` : 'Start your streak today — just 1 lesson!'}
             </p>
           </div>
           <Hearts count={hearts} max={5} />
@@ -115,7 +116,7 @@ export default async function DashboardPage() {
               </div>
             </div>
             <div style={{display:'flex',alignItems:'center',gap:16}}>
-              <span style={{color:'#FDCB6E',fontWeight:700,fontSize:'0.9rem'}}>⭐ {xp.toLocaleString()} XP</span>
+              <span style={{color:'#FDCB6E',fontWeight:700,fontSize:'0.9rem'}}><IconStar size="1em" aria-hidden="true" /> {xp.toLocaleString()} XP</span>
             </div>
           </div>
           <div className="xp-bar-glow">
@@ -190,7 +191,7 @@ export default async function DashboardPage() {
                 transition:'all 0.2s',
                 minHeight: 140
               }}>
-                <div style={{fontSize:'2rem'}}>{action.icon}</div>
+                <div style={{fontSize:'2rem'}}><action.icon size="1em" aria-hidden="true" /></div>
                 <div style={{fontWeight:700,fontSize:'0.92rem',color:action.color}}>{action.label}</div>
                 <div style={{fontSize:'0.72rem',color:'#6B6490',marginTop:2}}>{action.desc}</div>
               </Link>
@@ -205,7 +206,7 @@ export default async function DashboardPage() {
           background: 'rgba(0,210,160,0.06)', border: '1px solid rgba(0,210,160,0.25)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 14, minWidth: 240 }}>
-            <div style={{ fontSize: '2rem', animation: 'float 4s ease-in-out infinite' }}>🎙️</div>
+            <div style={{ fontSize: '2rem', animation: 'float 4s ease-in-out infinite' }}><IconMic size="1em" aria-hidden="true" /></div>
             <div>
               <div style={{ fontFamily: "'Space Grotesk',sans-serif", fontWeight: 700, fontSize: '1rem' }}>Too tired to read?</div>
               <div style={{ color: '#A29BCC', fontSize: '0.82rem', lineHeight: 1.5 }}>
@@ -221,7 +222,7 @@ export default async function DashboardPage() {
         {/* ── DAILY GOAL PROGRESS ── */}
         <div className="daily-goal-widget" style={{marginBottom:24}}>
           <div style={{display:'flex',alignItems:'center',gap:12,marginBottom:16}}>
-            <div style={{fontSize:'1.4rem'}}>🎯</div>
+            <div style={{fontSize:'1.4rem'}}><IconTarget size="1em" aria-hidden="true" /></div>
             <h3 style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700}}>Daily Goals</h3>
             <span className="badge badge-warning" style={{marginLeft:'auto'}}>RESETS AT MIDNIGHT</span>
           </div>
@@ -241,13 +242,13 @@ export default async function DashboardPage() {
                   border: isDone ? '1px solid rgba(0,210,160,0.3)' : '1px solid rgba(255,255,255,0.07)',
                   textAlign:'center',transition:'all 0.3s'
                 }}>
-                  <div style={{fontSize:'1.8rem',marginBottom:8}}>{isDone ? '✅' : goal.icon}</div>
+                  <div style={{fontSize:'1.8rem',marginBottom:8}}>{isDone ? <IconCircleCheck size="1em" aria-hidden="true" /> : <goal.icon size="1em" aria-hidden="true" />}</div>
                   <div style={{fontWeight:700,fontSize:'0.85rem',marginBottom:6}}>{goal.label}</div>
                   <div className="progress-bar" style={{marginBottom:6}}>
                     <div className="progress-fill" style={{width:`${progress}%`, background: isDone ? '#00D2A0' : undefined}} />
                   </div>
                   <div style={{color: isDone ? '#00D2A0' : '#6B6490',fontSize:'0.72rem'}}>
-                    {isDone ? 'Done! 🎉' : `${Math.round(progress)}% done`}
+                    {isDone ? 'Done!' : `${Math.round(progress)}% done`}
                   </div>
                 </div>
               )
@@ -266,7 +267,7 @@ export default async function DashboardPage() {
               background: dueCount >= 10 ? 'rgba(255,107,107,0.08)' : 'rgba(0,210,160,0.06)'
             }}>
               <div style={{fontSize:'3rem',marginBottom:12,animation:dueCount > 5 ? 'bounce 2s infinite' : 'tada 2s infinite'}}>
-                {dueCount >= 10 ? '🚨' : '🃏'}
+                {dueCount >= 10 ? <IconSiren size="1em" aria-hidden="true" /> : <IconLayers size="1em" aria-hidden="true" />}
               </div>
               <div style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:800,fontSize:'2.8rem',color:'#00D2A0',letterSpacing:'-0.04em'}}>
                 {dueCount}
@@ -275,7 +276,7 @@ export default async function DashboardPage() {
                 cards due now
               </div>
               <Link href="/flashcards" className="btn btn-secondary" style={{width:'100%',boxShadow:'0 6px 0 #00A67E'}}>
-                Review Now 🧠
+                Review Now <IconBrain size="1em" aria-hidden="true" />
               </Link>
             </div>
           )}
@@ -296,7 +297,7 @@ export default async function DashboardPage() {
                     transition:'all 0.2s',gap:12
                   }}>
                     <div style={{display:'flex',alignItems:'center',gap:10,minWidth:0}}>
-                      <span style={{fontSize:'1.2rem',flexShrink:0}}>{lesson.is_completed ? '✅' : '📝'}</span>
+                      <span style={{fontSize:'1.2rem',flexShrink:0}}>{lesson.is_completed ? <IconCircleCheck size="1em" aria-hidden="true" /> : <IconFileText size="1em" aria-hidden="true" />}</span>
                       <div style={{minWidth:0}}>
                         <div style={{fontWeight:600,fontSize:'0.88rem',overflow:'hidden',textOverflow:'ellipsis',whiteSpace:'nowrap'}}>{lesson.title}</div>
                         <div style={{color:'#6B6490',fontSize:'0.72rem'}}>{lesson.documents?.title}</div>
@@ -312,7 +313,7 @@ export default async function DashboardPage() {
           {/* ── TOP LEADERBOARD ── */}
           <div className="card">
             <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:16}}>
-              <h3 style={{fontSize:'1rem',fontFamily:"'Space Grotesk',sans-serif"}}>🏆 Top Students</h3>
+              <h3 style={{fontSize:'1rem',fontFamily:"'Space Grotesk',sans-serif"}}><IconTrophy size="1em" aria-hidden="true" /> Top Students</h3>
               <Link href="/leaderboard" style={{color:'#8B7CF6',fontSize:'0.8rem',fontWeight:600}}>Full Board →</Link>
             </div>
             {leaderboard?.map((p, i) => (
@@ -325,7 +326,7 @@ export default async function DashboardPage() {
                   background: i === 0 ? '#FDCB6E' : i === 1 ? '#A0A0A0' : '#CD7F32',
                   display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.7rem',fontWeight:700
                 }}>
-                  {i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : i + 1}
+                  {i === 0 ? <IconMedal size="1em" aria-hidden="true" /> : i === 1 ? <IconMedal size="1em" aria-hidden="true" /> : i === 2 ? <IconMedal size="1em" aria-hidden="true" /> : i + 1}
                 </span>
                 <div style={{flex:1,minWidth:0}}>
                   <div style={{

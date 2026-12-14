@@ -1,4 +1,5 @@
 'use client'
+import { Lock as IconLock } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { isNativePlatform } from '@/lib/native/platform'
 import { appLockAvailable, unlockWithBiometrics } from '@/lib/native/biometrics'
@@ -70,7 +71,7 @@ export default function AppLock() {
   return (
     <div className="app-lock" role="dialog" aria-modal="true" aria-label="MedDrill is locked">
       <div className="app-lock-card">
-        <div style={{ fontSize: '3rem', marginBottom: 12 }} aria-hidden="true">🔒</div>
+        <div style={{ fontSize: '3rem', marginBottom: 12 }} aria-hidden="true"><IconLock size="1em" aria-hidden="true" /></div>
         <h2 style={{ fontSize: '1.25rem', marginBottom: 8 }}>MedDrill is locked</h2>
         <p style={{ color: '#A29BCC', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: 20 }}>
           Unlock with Face ID, fingerprint, or your device passcode to continue studying.

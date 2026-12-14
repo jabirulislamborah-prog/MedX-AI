@@ -910,3 +910,6 @@ body {
   }
 }
 
+
+/* One icon set (lucide): sits on the text baseline at the surrounding size. */
+.lucide { display: inline-block; vertical-align: -0.15em; flex-shrink: 0; }

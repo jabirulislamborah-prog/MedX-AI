@@ -1,4 +1,5 @@
 'use client'
+import { Flame as IconFlame, LoaderCircle as IconLoaderCircle, Stethoscope as IconStethoscope } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
@@ -89,7 +90,7 @@ export default function LoginPage() {
               borderRadius: 16, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.6rem',
               boxShadow: '0 8px 32px rgba(30,64,175,0.3)'
             }}>
-              ⚕️
+              <IconStethoscope size="1em" aria-hidden="true" />
             </div>
           </Link>
         </div>
@@ -105,7 +106,7 @@ export default function LoginPage() {
             Welcome back
           </h1>
           <p style={{ color: '#94A3B8', fontSize: '0.9rem', textAlign: 'center', marginBottom: 28 }}>
-            Continue your streak 🔥
+            Continue your streak <IconFlame size="1em" aria-hidden="true" />
           </p>
 
           <form onSubmit={handleLogin} style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
@@ -194,11 +195,11 @@ export default function LoginPage() {
             >
               {loading ? (
                 <>
-                  <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}>⟳</span>
+                  <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}><IconLoaderCircle size="1em" aria-hidden="true" /></span>
                   Signing in...
                 </>
               ) : (
-                '🔑 Sign In'
+                'Sign In'
               )}
             </button>
           </form>

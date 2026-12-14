@@ -1,4 +1,5 @@
 'use client'
+import { GraduationCap as IconGraduationCap, Layers as IconLayers, MessageCircle as IconMessageCircle, Mic as IconMic, Square as IconSquare, Target as IconTarget } from 'lucide-react'
 
 import { useCallback, useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
@@ -11,9 +12,9 @@ import {
 } from '@/lib/voice/speech'
 
 const MODES = [
-  { id: 'weak_spots', icon: '🎯', label: 'Weak spots only', desc: 'Drilly quizzes what you get wrong' },
-  { id: 'due_cards', icon: '🃏', label: 'Due flashcards', desc: 'Talk through cards that are due' },
-  { id: 'free_talk', icon: '💬', label: 'Free talk', desc: 'Ask anything out loud' },
+  { id: 'weak_spots', icon: IconTarget, label: 'Weak spots only', desc: 'Drilly quizzes what you get wrong' },
+  { id: 'due_cards', icon: IconLayers, label: 'Due flashcards', desc: 'Talk through cards that are due' },
+  { id: 'free_talk', icon: IconMessageCircle, label: 'Free talk', desc: 'Ask anything out loud' },
 ]
 
 // Mirror the server's input rules so transcripts with punctuation do not bounce.
@@ -358,7 +359,7 @@ export default function VoicePage() {
                       color: 'inherit', minHeight: 60,
                     }}
                   >
-                    <span style={{ fontSize: '1.5rem' }}>{m.icon}</span>
+                    <span style={{ fontSize: '1.5rem' }}><m.icon size="1em" aria-hidden="true" /></span>
                     <span>
                       <span style={{ display: 'block', fontWeight: 700, fontSize: '0.95rem' }}>{m.label}</span>
                       <span style={{ display: 'block', color: '#A29BCC', fontSize: '0.8rem' }}>{m.desc}</span>
@@ -420,7 +421,7 @@ export default function VoicePage() {
                 className="btn btn-primary"
                 style={{ width: '100%', padding: 16, fontSize: '1rem' }}
               >
-                🎙️ Start talking
+                <IconMic size="1em" aria-hidden="true" /> Start talking
               </button>
               <p style={{ color: '#6B6490', fontSize: '0.72rem', textAlign: 'center', marginTop: 12, lineHeight: 1.6 }}>
                 Audio is transcribed in your browser — only the text is saved. Voice turns use your monthly tutor allowance.
@@ -465,7 +466,7 @@ export default function VoicePage() {
                     transition: 'all 0.2s',
                   }}
                 >
-                  {listening ? '⏹' : '🎙️'}
+                  {listening ? <IconSquare size="1em" aria-hidden="true" /> : <IconMic size="1em" aria-hidden="true" />}
                 </button>
               </div>
               <p style={{ textAlign: 'center', color: '#A29BCC', fontSize: '0.82rem', marginTop: 10 }}>
@@ -506,7 +507,7 @@ export default function VoicePage() {
 
           {phase === 'summary' && (
             <div className="card animate-fade-up" style={{ padding: 28, textAlign: 'center' }}>
-              <div style={{ fontSize: '3rem', marginBottom: 12 }}>🎓</div>
+              <div style={{ fontSize: '3rem', marginBottom: 12 }}><IconGraduationCap size="1em" aria-hidden="true" /></div>
               <h2 style={{ marginBottom: 12, fontFamily: "'Space Grotesk', sans-serif" }}>Session complete</h2>
               <p style={{ color: '#E0DFF8', lineHeight: 1.8, fontSize: '0.95rem', marginBottom: 20 }}>
                 {summary}

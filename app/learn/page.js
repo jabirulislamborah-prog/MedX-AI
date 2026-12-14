@@ -1,3 +1,4 @@
+import { Bean as IconBean, BookOpen as IconBookOpen, BookOpenText as IconBookOpenText, Brain as IconBrain, Bug as IconBug, Check as IconCheck, FileText as IconFileText, Heart as IconHeart, Hourglass as IconHourglass, LoaderCircle as IconLoaderCircle, Pill as IconPill, Star as IconStar, Wind as IconWind } from 'lucide-react'
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
 import Link from 'next/link'
@@ -7,7 +8,7 @@ import SamplePackCard from '@/components/SamplePackCard'
 const PRE_BUILT_TRACKS = [
   {
     id: 'neuro-core',
-    icon: '🧠',
+    icon: IconBrain,
     title: 'Neurology Core',
     subtitle: 'First Aid + BRS Neuroscience',
     tag: 'USMLE Step 1',
@@ -21,7 +22,7 @@ const PRE_BUILT_TRACKS = [
   },
   {
     id: 'renal-core',
-    icon: '🫘',
+    icon: IconBean,
     title: 'Nephrology & Renal',
     subtitle: 'Pathoma + First Aid',
     tag: 'USMLE Step 1',
@@ -35,7 +36,7 @@ const PRE_BUILT_TRACKS = [
   },
   {
     id: 'cardio-core',
-    icon: '❤️',
+    icon: IconHeart,
     title: 'Cardiology Core',
     subtitle: 'First Aid + Pathoma',
     tag: 'USMLE Step 1',
@@ -49,7 +50,7 @@ const PRE_BUILT_TRACKS = [
   },
   {
     id: 'pharm-essentials',
-    icon: '💊',
+    icon: IconPill,
     title: 'Pharmacology Essentials',
     subtitle: 'First Aid Pharmacology',
     tag: 'USMLE Step 1',
@@ -63,7 +64,7 @@ const PRE_BUILT_TRACKS = [
   },
   {
     id: 'pulm-core',
-    icon: '🫁',
+    icon: IconWind,
     title: 'Pulmonology Core',
     subtitle: 'First Aid + Robbins',
     tag: 'USMLE Step 1',
@@ -77,7 +78,7 @@ const PRE_BUILT_TRACKS = [
   },
   {
     id: 'immuno-micro',
-    icon: '🦠',
+    icon: IconBug,
     title: 'Immunology & Micro',
     subtitle: 'First Aid Microbiology',
     tag: 'USMLE Step 1',
@@ -126,7 +127,7 @@ export default async function LearnPage() {
           <div style={{marginBottom:28,display:'flex',alignItems:'flex-start',justifyContent:'space-between',flexWrap:'wrap',gap:12}}>
             <div>
               <h1 style={{fontSize:'1.6rem',fontFamily:"'Space Grotesk',sans-serif",fontWeight:800,letterSpacing:'-0.03em',marginBottom:6}}>
-                📚 Learning Library
+                <IconBookOpen size="1em" aria-hidden="true" /> Learning Library
               </h1>
               <p style={{color:'#A29BCC',lineHeight:1.5,fontSize:'0.88rem'}}>
                 Your private uploads stay separate from the curated library. Add notes or import your question sets below.
@@ -175,7 +176,7 @@ export default async function LearnPage() {
                         width:52,height:52,borderRadius:14,
                         background:`${track.color}15`,border:`1px solid ${track.color}30`,
                         display:'flex',alignItems:'center',justifyContent:'center',fontSize:'1.6rem'
-                      }}>{track.icon}</div>
+                      }}><track.icon size="1em" aria-hidden="true" /></div>
                       <div style={{display:'flex',gap:6,flexDirection:'column',alignItems:'flex-end'}}>
                         <div style={{
                           padding:'3px 10px',borderRadius:999,
@@ -228,7 +229,7 @@ export default async function LearnPage() {
                         width:'100%',padding:'11px',borderRadius:12,textAlign:'center',
                         background:'rgba(255,255,255,0.03)',border:'1px solid rgba(255,255,255,0.07)',
                         color:'#6B6490',fontSize:'0.85rem',fontWeight:600
-                      }}>⏳ Coming Soon</div>
+                      }}><IconHourglass size="1em" aria-hidden="true" /> Coming Soon</div>
                     ) : (
                       <Link href={track.href} style={{
                         display:'block',width:'100%',padding:'11px',borderRadius:12,textAlign:'center',
@@ -268,7 +269,7 @@ export default async function LearnPage() {
                   <div key={doc.id}>
                     <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:14,flexWrap:'wrap',gap:12}}>
                       <div>
-                        <h2 style={{fontSize:'1.1rem',marginBottom:4,fontFamily:"'Space Grotesk',sans-serif",fontWeight:700}}>📖 {doc.title}</h2>
+                        <h2 style={{fontSize:'1.1rem',marginBottom:4,fontFamily:"'Space Grotesk',sans-serif",fontWeight:700}}><IconBookOpenText size="1em" aria-hidden="true" /> {doc.title}</h2>
                         <p style={{color:'#A29BCC',fontSize:'0.8rem',margin:'0 0 6px'}}>{doc.subject || 'No subject'} · {doc.source_type === 'csv_import' ? 'CSV question import' : doc.source_type === 'sample' ? 'Original MedDrill sample · CC BY 4.0' : doc.file_name || 'Uploaded material'}</p>
                         <span className={`badge ${doc.status==='ready'?'badge-success':doc.status==='error'?'badge-error':'badge-warning'}`}>{doc.status}</span>
                         {doc.source_type === 'sample' && <span className="badge badge-primary" style={{marginLeft:6,fontSize:'0.66rem'}}>Sample</span>}
@@ -282,7 +283,7 @@ export default async function LearnPage() {
                     </div>
                     {doc.status==='processing' && (
                       <div className="card" style={{padding:24,textAlign:'center',color:'#A29BCC'}}>
-                        <div className="animate-spin" style={{fontSize:'2rem',display:'inline-block',marginBottom:8}}>⟳</div>
+                        <div className="animate-spin" style={{fontSize:'2rem',display:'inline-block',marginBottom:8}}><IconLoaderCircle size="1em" aria-hidden="true" /></div>
                         <p>Your material is being processed. Refresh in a moment to see available study tools.</p>
                       </div>
                     )}
@@ -291,9 +292,9 @@ export default async function LearnPage() {
                         {doc.lessons.map((lesson,i)=>(
                           <Link key={lesson.id} href={`/learn/lesson/${lesson.id}`} className="card card-glow" style={{padding:22,display:'block',position:'relative',overflow:'hidden'}}>
                             <div style={{position:'absolute',top:14,right:14,width:36,height:36,borderRadius:'50%',background:lesson.is_completed?'#00D2A0':'#2D2654',display:'flex',alignItems:'center',justifyContent:'center',fontSize:'1rem'}}>
-                              {lesson.is_completed?'✓':(i+1)}
+                              {lesson.is_completed?<IconCheck size="1em" aria-hidden="true" />:(i+1)}
                             </div>
-                            <div style={{marginBottom:10,fontSize:'1.5rem'}}>{lesson.is_completed?'⭐':'📝'}</div>
+                            <div style={{marginBottom:10,fontSize:'1.5rem'}}>{lesson.is_completed?<IconStar size="1em" aria-hidden="true" />:<IconFileText size="1em" aria-hidden="true" />}</div>
                             <h3 style={{fontSize:'0.95rem',marginBottom:5,paddingRight:44,fontWeight:600}}>{lesson.title}</h3>
                             <div style={{color:'#A29BCC',fontSize:'0.78rem',marginBottom:10}}>{lesson.total_questions} questions</div>
                             <div style={{display:'flex',alignItems:'center',justifyContent:'space-between'}}>

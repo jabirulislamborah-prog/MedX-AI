@@ -1,4 +1,5 @@
 'use client'
+import { Check as IconCheck, CircleCheck as IconCircleCheck, LoaderCircle as IconLoaderCircle, Stethoscope as IconStethoscope } from 'lucide-react'
 import { useState } from 'react'
 import Link from 'next/link'
 
@@ -100,7 +101,7 @@ export default function SignupPage() {
               borderRadius: 16, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.6rem',
               boxShadow: '0 8px 32px rgba(30,64,175,0.3)'
             }}>
-              ⚕️
+              <IconStethoscope size="1em" aria-hidden="true" />
             </div>
           </Link>
         </div>
@@ -119,9 +120,9 @@ export default function SignupPage() {
           </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 24 }}>
-            {['📚 AI lessons from your PDFs', '⚔️ Battle mode & leaderboards', '🔥 Streaks & gamification'].map(f => (
+            {['AI lessons from your PDFs', 'Battle mode & leaderboards', 'Streaks & gamification'].map(f => (
               <div key={f} style={{ display: 'flex', alignItems: 'center', gap: 10, color: '#94A3B8', fontSize: '0.88rem' }}>
-                <span style={{ color: '#10B981' }}>✓</span>
+                <span style={{ color: '#10B981' }}><IconCheck size="1em" aria-hidden="true" /></span>
                 {f}
               </div>
             ))}
@@ -194,10 +195,10 @@ export default function SignupPage() {
 
             {error && (
               <div style={{
-                background: error.startsWith('✅') ? 'rgba(16,185,129,0.1)' : 'rgba(239,68,68,0.1)',
-                border: `1px solid ${error.startsWith('✅') ? 'rgba(16,185,129,0.3)' : 'rgba(239,68,68,0.3)'}`,
+                background: 'rgba(239,68,68,0.1)',
+                border: '1px solid rgba(239,68,68,0.3)',
                 borderRadius: 12, padding: '14px 16px',
-                color: error.startsWith('✅') ? '#10B981' : '#EF4444',
+                color: '#EF4444',
                 fontSize: '0.88rem'
               }}>
                 {error}
@@ -218,11 +219,11 @@ export default function SignupPage() {
             >
               {loading ? (
                 <>
-                  <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}>⟳</span>
+                  <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}><IconLoaderCircle size="1em" aria-hidden="true" /></span>
                   Creating account...
                 </>
               ) : (
-                '🚀 Create Free Account'
+                'Create Free Account'
               )}
             </button>
           </form>

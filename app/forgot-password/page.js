@@ -1,4 +1,5 @@
 'use client'
+import { LoaderCircle as IconLoaderCircle, MailCheck as IconMailCheck, Stethoscope as IconStethoscope } from 'lucide-react'
 import { useState, Suspense } from 'react'
 import Link from 'next/link'
 import { createClient } from '@/lib/supabase/client'
@@ -69,7 +70,7 @@ function ForgotPasswordForm() {
               borderRadius: 16, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.6rem',
               boxShadow: '0 8px 32px rgba(30,64,175,0.3)'
             }}>
-              ⚕️
+              <IconStethoscope size="1em" aria-hidden="true" />
             </div>
           </Link>
         </div>
@@ -82,7 +83,7 @@ function ForgotPasswordForm() {
         }}>
           {sent ? (
             <div style={{ textAlign: 'center' }}>
-              <div style={{ fontSize: '3rem', marginBottom: 16 }}>📬</div>
+              <div style={{ fontSize: '3rem', marginBottom: 16 }}><IconMailCheck size="1em" aria-hidden="true" /></div>
               <h1 style={{ fontSize: '1.4rem', fontWeight: 700, color: '#F8FAFC', marginBottom: 8 }}>
                 Check your inbox
               </h1>
@@ -154,11 +155,11 @@ function ForgotPasswordForm() {
                 >
                   {loading ? (
                     <>
-                      <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}>⟳</span>
+                      <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}><IconLoaderCircle size="1em" aria-hidden="true" /></span>
                       Sending...
                     </>
                   ) : (
-                    '📧 Send Reset Link'
+                    'Send Reset Link'
                   )}
                 </button>
               </form>

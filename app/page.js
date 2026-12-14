@@ -2,11 +2,11 @@ import Link from 'next/link'
 import Image from 'next/image'
 
 export const metadata = {
-  title: 'MedDrill — Focused study tools for medical learners',
-  description: 'Turn course materials into practice questions and review cards, with an AI tutor for medical education. Check generated content against your trusted study resources.',
+  title: 'MedDrill: FMGE practice, free beta',
+  description: 'Practise FMGE previous-year questions in ENT, Microbiology and Pathology, take a timed mock, and turn your own notes into questions and review cards.',
   openGraph: {
-    title: 'MedDrill — Focused study tools for medical learners',
-    description: 'Create practice questions and review cards from your course materials, then study with an AI tutor.',
+    title: 'MedDrill: FMGE practice, free beta',
+    description: 'FMGE previous-year questions, a timed mock and study tools built from your own notes.',
     url: 'https://med-x-ai-eight.vercel.app',
     siteName: 'MedDrill',
     type: 'website',
@@ -71,7 +71,7 @@ export default function LandingPage() {
           textTransform:'uppercase'
         }}>
           <span style={{width:6,height:6,borderRadius:'50%',background:'#00D2A0',display:'inline-block',animation:'pulse 2s infinite'}} />
-          A study workspace for medical learners
+          FMGE beta
         </div>
 
         {/* Headline */}
@@ -82,11 +82,11 @@ export default function LandingPage() {
           fontWeight:800,lineHeight:1.05,letterSpacing:'-0.03em',
           color:'#F0EEFF'
         }}>
-          Make your study time{' '}
+          Practise for the FMGE{' '}
           <span style={{
             background:'linear-gradient(135deg,#3B82F6,#0D9488)',
             WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'
-          }}>more active.</span>
+          }}>one question at a time.</span>
         </h1>
 
         {/* Sub-headline */}
@@ -95,13 +95,13 @@ export default function LandingPage() {
           fontSize:'1.2rem',lineHeight:1.7,
           color:'rgba(162,155,204,0.9)',fontWeight:400
         }}>
-          Upload course materials to create practice questions and review cards, then ask the AI tutor to help you work through a topic. Generated content can be inaccurate, so check it against trusted sources.
+          Drill previous-year questions in ENT, Microbiology and Pathology, take a timed mock, and turn your own notes into review cards. More subjects are on the way. AI answers can be wrong, so check them against your textbooks.
         </p>
 
         {/* FMGE beta strip */}
         <Link href="/fmge" style={{display:'inline-flex',alignItems:'center',gap:8,margin:'0 auto 22px',padding:'8px 16px',borderRadius:999,textDecoration:'none',background:'rgba(108,92,231,0.15)',border:'1px solid rgba(108,92,231,0.4)',color:'#E0DAFF',fontSize:'0.88rem',fontWeight:600}}>
           <span style={{background:'#6C5CE7',color:'#fff',borderRadius:999,padding:'2px 8px',fontSize:'0.7rem',letterSpacing:0.5}}>BETA</span>
-          FMGE prep is live: full-length timed mocks and PYQ banks →
+          300-question timed mock: ENT, Micro and Patho →
         </Link>
 
         {/* CTAs */}
@@ -132,7 +132,7 @@ export default function LandingPage() {
           </div>
           <Image
             src="/assets/hero-dashboard.png"
-            alt="MedDrill Dashboard — Generate USMLE Questions from Your PDFs"
+            alt="MedDrill dashboard"
             width={1000} height={580} priority
             style={{display:'block',width:'100%',height:'auto',opacity:0.95}}
           />
@@ -339,9 +339,9 @@ export default function LandingPage() {
               </div>
               <div style={{display:'flex',flexDirection:'column',gap:10,flexShrink:0}}>
                 {[
-                  {label:'Neurology Core',tag:'USMLE Step 1',color:'#FF6B6B'},
-                  {label:'Nephrology & Renal',tag:'USMLE Step 1',color:'#00D2A0'},
-                  {label:'Cardiology Basics',tag:'Coming Soon',color:'#8B7CF6'},
+                  {label:'ENT previous-year questions',tag:'FMGE',color:'#FF6B6B'},
+                  {label:'Microbiology previous-year questions',tag:'FMGE',color:'#00D2A0'},
+                  {label:'Pathology previous-year questions',tag:'FMGE',color:'#8B7CF6'},
                 ].map((t,i)=>(
                   <div key={i} style={{
                     display:'flex',alignItems:'center',gap:12,padding:'10px 16px',borderRadius:12,

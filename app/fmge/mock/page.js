@@ -202,7 +202,7 @@ export default function FmgeMockPage() {
     return shell(
       <div style={{ maxWidth: 680 }}>
         <Link href="/fmge" style={{ color: '#A29BCC', fontSize: '0.9rem' }}>← FMGE Prep</Link>
-        <h1 style={{ fontSize: '2rem', fontWeight: 800, margin: '12px 0 8px' }}>FMGE full-length mock</h1>
+        <h1 style={{ fontSize: '2rem', fontWeight: 800, margin: '12px 0 8px' }}>FMGE timed mock</h1>
         <p style={{ color: '#A29BCC', lineHeight: 1.6, marginBottom: 18 }}>
           Up to 300 one-mark questions, no negative marking, one minute per question (300 minutes in total),
           just like the exam&apos;s pacing. You need half the paper correct to pass (150/300 on a full paper).

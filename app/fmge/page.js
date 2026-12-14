@@ -16,9 +16,9 @@ const PROBLEMS = [
   {
     title: 'Most candidates fail',
     evidence: 'Pass rate was 12.78% in June 2026 and about 23.9% in December 2025. Freshers appearing for the first time passed at over 35% in June 2026.',
-    answer: 'Full-length timed mock scored against the 150/300 pass line, with a per-subject breakdown.',
+    answer: '300-question timed mock (ENT, Micro, Patho) scored against the 150/300 pass line, with a per-subject breakdown.',
     href: '/fmge/mock',
-    cta: 'Start a full mock',
+    cta: 'Start a mock',
   },
   {
     title: 'Only 60 seconds per question',
@@ -70,7 +70,7 @@ export default async function FmgeHubPage() {
       <main style={{ flex: 1, padding: '28px 24px', maxWidth: 1000, margin: '0 auto', width: '100%' }}>
         <div style={{ fontSize: '0.8rem', color: '#A29BCC', letterSpacing: 1, textTransform: 'uppercase' }}>FMGE · MCI screening test</div>
         <h1 style={{ fontSize: '2.2rem', fontWeight: 800, margin: '6px 0 10px', fontFamily: "'Space Grotesk',sans-serif" }}>
-          Pass the FMGE on the first attempt
+          Practise for the FMGE
         </h1>
         <p style={{ color: '#A29BCC', lineHeight: 1.6, maxWidth: 680 }}>
           Built around what makes candidates fail: pacing, late format changes, recall-only papers and weak clinical subjects.
@@ -78,7 +78,7 @@ export default async function FmgeHubPage() {
         </p>
 
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', margin: '22px 0 8px' }}>
-          <Link href="/fmge/mock" style={cta('#6C5CE7')}>Start full-length mock ({size} Qs)</Link>
+          <Link href="/fmge/mock" style={cta('#6C5CE7')}>Start mock ({size} Qs)</Link>
           <Link href="/curated" style={cta('rgba(255,255,255,0.08)')}>Browse FMGE PYQ banks ({FMGE_POOL.length} Qs)</Link>
         </div>
         <p style={{ color: '#8C84B5', fontSize: '0.82rem', marginBottom: 26 }}>

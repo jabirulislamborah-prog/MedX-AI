@@ -1,4 +1,5 @@
 'use client'
+import EmptyState from '@/components/EmptyState'
 import { Check as IconCheck, Clipboard as IconClipboard, Handshake as IconHandshake, HeartCrack as IconHeartCrack, Hourglass as IconHourglass, Link2 as IconLink2, Pointer as IconPointer, Swords as IconSwords, Target as IconTarget, Timer as IconTimer, Trophy as IconTrophy, Upload as IconUpload, Zap as IconZap } from 'lucide-react'
 import { useState, useEffect, useCallback, useRef } from 'react'
 import Sidebar from '@/components/layout/Sidebar'
@@ -199,10 +200,9 @@ export default function BattlePage() {
               )}
 
               {!mode && (
-                <div style={{textAlign:'center',padding:40,color:'#A29BCC'}}>
-                  <div style={{fontSize:'2.5rem',marginBottom:12}}><IconPointer size="1em" aria-hidden="true" /></div>
-                  <p>Select a battle mode above to get started</p>
-                </div>
+                <EmptyState icon={IconSwords} line="No duels yet. A quick one takes ten questions.">
+                  <button className="btn btn-primary" onClick={() => setMode('quick')}>Set up a quick battle</button>
+                </EmptyState>
               )}
             </>
           )}

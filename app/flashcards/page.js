@@ -145,9 +145,9 @@ function FlashcardsContent() {
       <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100dvh', padding: '32px' }}>
         <div style={{ textAlign: 'center', maxWidth: 400 }}>
           <div style={{ fontSize: '4rem', marginBottom: 16 }}><IconInbox size="1em" aria-hidden="true" /></div>
-          <h2 style={{ marginBottom: 12 }}>No flashcards available</h2>
-          <p style={{ color: '#A29BCC', marginBottom: 24 }}>Try another source.</p>
-          <Link href="/flashcards" className="btn btn-ghost">← Choose Source</Link>
+          <h2 style={{ marginBottom: 12 }}>No flashcards due.</h2>
+          <p style={{ color: '#A29BCC', marginBottom: 24 }}>You're caught up here.</p>
+          <Link href="/qbank" className="btn btn-primary">Do a drill</Link>
         </div>
       </main>
     </div>
@@ -331,7 +331,7 @@ function MaterialDocsSelector({ documents }) {
           {documents.length === 0 ? (
             <div className="card" style={{ padding: 32, textAlign: 'center' }}>
               <div style={{ fontSize: '3rem', marginBottom: 16 }}><IconInbox size="1em" aria-hidden="true" /></div>
-              <h3 style={{ marginBottom: 8 }}>No documents uploaded</h3>                <p style={{ color: '#A29BCC', marginBottom: 24 }}>Upload a readable document and generate flashcards first.</p>
+              <h3 style={{ marginBottom: 8 }}>Nothing uploaded yet.</h3>                <p style={{ color: '#A29BCC', marginBottom: 24 }}>Upload a readable document and generate flashcards first.</p>
               <Link href="/upload" className="btn btn-primary"><IconUpload size="1em" aria-hidden="true" /> Upload Material</Link>
             </div>
           ) : (

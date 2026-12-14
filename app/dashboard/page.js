@@ -1,3 +1,5 @@
+import { Upload as IconNoUpload, Layers as IconNoCards, Target as IconNoWeak } from 'lucide-react'
+import EmptyState from '@/components/EmptyState'
 import { Brain as IconBrain, CircleCheck as IconCircleCheck, FileText as IconFileText, Flame as IconFlame, Hand as IconHand, Layers as IconLayers, Medal as IconMedal, Mic as IconMic, Microscope as IconMicroscope, Siren as IconSiren, Star as IconStar, Stethoscope as IconStethoscope, Swords as IconSwords, Target as IconTarget, Trophy as IconTrophy, Upload as IconUpload } from 'lucide-react'
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
@@ -154,6 +156,9 @@ export default async function DashboardPage() {
                 <p style={{margin:'0 0 12px',color:'#A29BCC',fontSize:'0.85rem',lineHeight:1.55}}>
                   {coach.nextAction?.detail || 'Answer a short QBank set so Drilly can find your weak spots.'}
                 </p>
+                {!(coach.topics || []).some(topic => topic.attempts >= 3) && (
+                  <p style={{margin:'0 0 8px',color:'#C9C4E6',fontSize:'0.85rem'}}><IconNoWeak size="1em" aria-hidden="true" /> No weak spots yet. A few drills will show them.</p>
+                )}
                 {(coach.topics || []).filter(topic => topic.attempts >= 3).slice(0,3).map(topic => {
                   const mastery = topic.mastery ?? topic.accuracy
                   const colour = mastery < 60 ? '#FF6B6B' : mastery < 80 ? '#FDCB6E' : '#00D2A0'
@@ -259,6 +264,8 @@ export default async function DashboardPage() {
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fill,minmax(min(340px,100%),1fr))',gap:24}}>
           
           {/* ── FLASHCARDS DUE ── */}
+          {dueCount === 0 && <EmptyState icon={IconNoCards} line="No flashcards due. You're caught up." href="/qbank" action="Do a drill" />}
+          {!documents?.length && <EmptyState icon={IconNoUpload} line="No uploads yet. Your notes can become questions." href="/upload" action="Upload notes" />}
           {dueCount > 0 && (
             <div className="card" style={{
               border:`2px solid ${dueCount >= 10 ? '#FF6B6B' : 'rgba(0,210,160,0.5)'}`,

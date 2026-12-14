@@ -1,4 +1,5 @@
 'use client'
+import PageSkeleton from '@/components/Skeleton'
 import { BookOpen as IconBookOpen, Brain as IconBrain, Check as IconCheck, CircleCheck as IconCircleCheck, CircleX as IconCircleX, File as IconFile, Flag as IconFlag, Flame as IconFlame, Heart as IconHeart, Inbox as IconInbox, PartyPopper as IconPartyPopper, RotateCcw as IconRotateCcw, Star as IconStar, Target as IconTarget, TrendingUp as IconTrendingUp, Upload as IconUpload, X as IconX } from 'lucide-react'
 import { Suspense, useState, useEffect, useRef, useMemo } from 'react'
 import Sidebar from '@/components/layout/Sidebar'
@@ -329,12 +330,7 @@ function QBankContent() {
     return <MaterialDocsSelector documents={documents} />
   }
 
-  if (loading) return (
-    <div style={{ minHeight: '100dvh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC', flexDirection: 'column', gap: 16 }}>
-      <div style={{ fontSize: '3rem', animation: 'bounce 2s infinite' }}><IconTarget size="1em" aria-hidden="true" /></div>
-      <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700, fontSize: '1.2rem' }}>Loading your drill...</div>
-    </div>
-  )
+  if (loading) return <PageSkeleton blocks={[48, 120, 56, 56, 56, 56]} label="Loading questions" />
 
   if (!questions.length) return (
     <div style={{ display: 'flex' }}>
@@ -342,8 +338,8 @@ function QBankContent() {
       <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100dvh', padding: '32px' }}>
         <div style={{ textAlign: 'center', maxWidth: 400 }}>
           <div style={{ fontSize: '4rem', marginBottom: 16 }}><IconInbox size="1em" aria-hidden="true" /></div>
-          <h2 style={{ marginBottom: 12 }}>No questions available</h2>
-          <p style={{ color: '#A29BCC', marginBottom: 24 }}>Try another source.</p>
+          <h2 style={{ marginBottom: 12 }}>No questions here yet.</h2>
+          <p style={{ color: '#A29BCC', marginBottom: 24 }}>Pick a different question bank.</p>
           <Link href="/qbank" className="btn btn-ghost">← Choose Source</Link>
         </div>
       </main>
@@ -587,7 +583,7 @@ function MaterialDocsSelector({ documents }) {
           {documents.length === 0 ? (
             <div className="card" style={{ padding: 32, textAlign: 'center' }}>
               <div style={{ fontSize: '3rem', marginBottom: 16 }}><IconInbox size="1em" aria-hidden="true" /></div>
-              <h3 style={{ marginBottom: 8 }}>No documents uploaded</h3>
+              <h3 style={{ marginBottom: 8 }}>Nothing uploaded yet.</h3>
               <p style={{ color: '#A29BCC', marginBottom: 24 }}>Upload readable notes or import a CSV with the original answer key.</p>
               <Link href="/upload" className="btn btn-primary"><IconUpload size="1em" aria-hidden="true" /> Upload Material</Link>
             </div>

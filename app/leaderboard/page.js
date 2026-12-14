@@ -1,3 +1,5 @@
+import { Trophy as IconEmptyBoard } from 'lucide-react'
+import EmptyState from '@/components/EmptyState'
 import { Flame as IconFlame, Medal as IconMedal, Star as IconStar, Swords as IconSwords, Trophy as IconTrophy } from 'lucide-react'
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
@@ -54,6 +56,7 @@ export default async function LeaderboardPage() {
             {/* XP Leaderboard */}
             <div className="card">
                 <h2 style={{fontSize:'1rem',marginBottom:16,fontFamily:"'Space Grotesk', sans-serif"}}>XP Rankings</h2>
+              {!weekly?.length && <EmptyState icon={IconEmptyBoard} line="Nobody is on the board yet. Yours could be the first name." href="/qbank" action="Start a drill" />}
               {weekly?.map((p,i)=>(
                 <div key={p.id} className={`leaderboard-row${i===0?' top-1':i===1?' top-2':i===2?' top-3':''}`} style={{borderBottom: i<weekly.length-1?'1px solid #2D2654':'none',padding:'12px 16px'}}>
                   <div className="rank-badge" style={{background:i===0?'rgba(253,203,110,0.2)':i===1?'rgba(163,163,163,0.2)':i===2?'rgba(180,120,80,0.2)':'rgba(108,92,231,0.1)',color:i===0?'#FDCB6E':i===1?'#A0A0A0':i===2?'#CD7F32':'#8B7CF6',width:28,height:28}}>

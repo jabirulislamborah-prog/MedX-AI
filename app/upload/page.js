@@ -1,4 +1,6 @@
 'use client'
+import { Circle as IconCircle } from 'lucide-react'
+import EmptyState from '@/components/EmptyState'
 import { Brain as IconBrain, ChartColumn as IconChartColumn, Check as IconCheck, CircleCheck as IconCircleCheck, CircleHelp as IconCircleHelp, CircleX as IconCircleX, CloudUpload as IconCloudUpload, File as IconFile, FileText as IconFileText, Folder as IconFolder, Layers as IconLayers, LoaderCircle as IconLoaderCircle, TrendingUp as IconTrendingUp, Upload as IconUpload, X as IconX, Zap as IconZap } from 'lucide-react'
 import { useState, useRef } from 'react'
 import { useRouter } from 'next/navigation'
@@ -44,14 +46,25 @@ const AI_OUTPUTS = [
   { icon: IconBrain, label: 'AI Tutor Context', desc: 'Chat gets smarter with your material', color: '#A855F7' },
 ]
 
-const STEPS = [
-  'Uploading files',
-  'AI extracting content',
-  'Generating lessons',
-  'Creating QBank questions',
-  'Building flashcards',
-  'All done!',
-]
+// Each step is a real stage of the request: bytes leaving the browser, the
+// server working, then the server's confirmation.
+const STEPS = ['Sending the file', 'Reading it and writing questions', 'Saved to your library']
+
+function sendFile(endpoint, body, onSent, onDone) {
+  return new Promise((resolve, reject) => {
+    const request = new XMLHttpRequest()
+    request.open('POST', endpoint)
+    request.upload.onprogress = (event) => { if (event.lengthComputable) onSent(event.loaded / event.total) }
+    request.upload.onload = onDone
+    request.onload = () => {
+      let data = {}
+      try { data = JSON.parse(request.responseText) } catch {}
+      resolve({ ok: request.status >= 200 && request.status < 300, data })
+    }
+    request.onerror = () => reject(new Error("The upload didn't finish. Check your internet and try again."))
+    request.send(body)
+  })
+}
 
 export default function UploadPage() {
   const router = useRouter()
@@ -138,8 +151,8 @@ export default function UploadPage() {
     for (const entry of pendingEntries) {
       if (entry.status === 'done') continue
 
-      // Update status
-      setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'uploading', progress: 10 } : f))
+      setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'uploading', progress: 0 } : f))
+      setCurrentStep(1)
 
       const formData = new FormData()
       const mimeType = acceptedMimeType(entry.file)
@@ -150,31 +163,26 @@ export default function UploadPage() {
       formData.append('subject', subject || entry.file.name.replace(/\.[^.]+$/, ''))
       formData.append('title', entry.file.name.replace(/\.[^.]+$/, ''))
 
-      setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, progress: 30 } : f))
-      setCurrentStep(2)
-
       try {
-        setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'processing', progress: 50 } : f))
-        setCurrentStep(3)
-
         const isCsv = entry.file.name.toLowerCase().endsWith('.csv')
         const endpoint = isCsv ? '/api/documents/import-questions' : '/api/documents/process'
-        const res = await fetch(endpoint, { method: 'POST', body: formData })
-        const data = await res.json().catch(() => ({}))
+        const res = await sendFile(endpoint, formData,
+          (part) => setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, progress: Math.round(part * 100) } : f)),
+          () => { setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'processing', progress: 100 } : f)); setCurrentStep(2) })
+        const { data } = res
 
         if (!res.ok) throw new Error(data.details?.join(' ') || data.error || 'Upload failed')
         if (data.status !== 'ready' || !data.generated) throw new Error('The server did not confirm that study assets were created.')
 
         successCount += 1
         setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'done', progress: 100, generated: data.generated } : f))
-        setCurrentStep(4)
+        setCurrentStep(3)
       } catch (err) {
         setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'error', error: err.message } : f))
         allDone = false
       }
     }
 
-    setCurrentStep(5)
     setFiles(prev => prev.map(f => f.status === 'uploading' || f.status === 'processing' ? { ...f, status: 'error', error: 'Processing did not finish. Retry this file.', progress: 0 } : f))
 
     setToast({ message: successCount ? `${successCount} file(s) added to your private library.` : 'No files were processed. Review the errors and try again.', type: successCount ? 'xp' : 'streak' })
@@ -318,21 +326,17 @@ export default function UploadPage() {
 
             {/* Processing steps */}
             {uploading && (
-              <div style={{marginBottom:16,padding:'14px 16px',borderRadius:12,background:'rgba(108,92,231,0.08)',border:'1px solid rgba(108,92,231,0.15)'}}>
-                <div style={{display:'flex',alignItems:'center',gap:12,marginBottom:12}}>
-                  <span className="animate-spin" style={{fontSize:'1.2rem',display:'inline-block'}}><IconLoaderCircle size="1em" aria-hidden="true" /></span>
-                  <div>
-                    <div style={{fontWeight:700,fontSize:'0.9rem',color:'#8B7CF6'}}>
-                      Processing {files.length} file{files.length > 1 ? 's' : ''}...
+              <div role="status" style={{marginBottom:16,padding:'14px 16px',borderRadius:12,background:'rgba(108,92,231,0.08)',border:'1px solid rgba(108,92,231,0.15)'}}>
+                <div style={{fontWeight:700,fontSize:'0.9rem',marginBottom:10}}>File {Math.min(done + 1, files.length)} of {files.length}</div>
+                {STEPS.map((label, i) => {
+                  const number = i + 1
+                  const Mark = number < currentStep || currentStep === 3 ? IconCircleCheck : number === currentStep ? IconLoaderCircle : IconCircle
+                  return (
+                    <div key={label} style={{display:'flex',alignItems:'center',gap:8,padding:'4px 0',fontSize:'0.85rem',color:number <= currentStep ? '#F0EEFF' : '#6B6490'}}>
+                      <Mark size={16} aria-hidden="true" /> {label}
                     </div>
-                    <div style={{color:'#A29BCC',fontSize:'0.78rem'}}>
-                      File {done + 1} of {files.length} · {STEPS[currentStep - 1] || STEPS[0]}
-                    </div>
-                  </div>
-                </div>
-                <div className="progress-bar">
-                  <div className="progress-fill" style={{width:`${(done / files.length) * 100}%`}} />
-                </div>
+                  )
+                })}
               </div>
             )}
 
@@ -366,9 +370,9 @@ export default function UploadPage() {
             )}
 
             {files.length === 0 && (
-              <div style={{textAlign:'center',color:'#6B6490',fontSize:'0.8rem',padding:'8px'}}>
-                Select files above to start generating
-              </div>
+              <EmptyState icon={IconUpload} line="No uploads yet. Start with one chapter of notes.">
+                <button className="btn btn-primary" onClick={openFilePicker}>Choose a file</button>
+              </EmptyState>
             )}
 
             <p style={{textAlign:'center',color:'#6B6490',fontSize:'0.72rem',marginTop:10}}>

@@ -2,6 +2,7 @@
 import { Check as IconCheck, CircleCheck as IconCircleCheck, LoaderCircle as IconLoaderCircle, Stethoscope as IconStethoscope } from 'lucide-react'
 import { useState } from 'react'
 import Link from 'next/link'
+import SocialSignIn from '@/components/SocialSignIn'
 
 export default function SignupPage() {
   const [form, setForm] = useState({ name: '', email: '', password: '' })
@@ -116,7 +117,7 @@ export default function SignupPage() {
             Create your account
           </h1>
           <p style={{ color: '#94A3B8', fontSize: '0.9rem', textAlign: 'center', marginBottom: 24 }}>
-            Start studying smarter — no credit card required
+            Free to start. No card needed.
           </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 24 }}>
@@ -127,6 +128,8 @@ export default function SignupPage() {
               </div>
             ))}
           </div>
+
+          <SocialSignIn />
 
           <form onSubmit={handleSignup} style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
             <div>
@@ -227,6 +230,9 @@ export default function SignupPage() {
               )}
             </button>
           </form>
+          <p style={{ textAlign: 'center', color: '#94A3B8', fontSize: '0.78rem', marginTop: 16 }}>
+            By continuing you agree to the <Link href="/terms" style={{ color: '#3B82F6' }}>Terms</Link> and <Link href="/privacy" style={{ color: '#3B82F6' }}>Privacy notice</Link>.
+          </p>
 
           <p style={{ textAlign: 'center', color: '#94A3B8', fontSize: '0.9rem', marginTop: 24 }}>
             Already have an account?{' '}

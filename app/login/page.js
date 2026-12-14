@@ -3,6 +3,7 @@ import { Flame as IconFlame, LoaderCircle as IconLoaderCircle, Stethoscope as Ic
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
+import SocialSignIn from '@/components/SocialSignIn'
 import { createClient } from '@/lib/supabase/client'
 
 export default function LoginPage() {
@@ -15,7 +16,11 @@ export default function LoginPage() {
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      if (new URLSearchParams(window.location.search).get('deleted') === '1') {
+      const params = new URLSearchParams(window.location.search)
+      if (params.get('error') === 'confirmation_failed') {
+        setError("That sign-in didn't finish. Try again.")
+      }
+      if (params.get('deleted') === '1') {
         setNotice('Your account and all of its data have been deleted.')
       }
     }, 0)
@@ -108,6 +113,8 @@ export default function LoginPage() {
           <p style={{ color: '#94A3B8', fontSize: '0.9rem', textAlign: 'center', marginBottom: 28 }}>
             Continue your streak <IconFlame size="1em" aria-hidden="true" />
           </p>
+
+          <SocialSignIn />
 
           <form onSubmit={handleLogin} style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             <div>
@@ -203,6 +210,9 @@ export default function LoginPage() {
               )}
             </button>
           </form>
+          <p style={{ textAlign: 'center', color: '#94A3B8', fontSize: '0.78rem', marginTop: 16 }}>
+            By continuing you agree to the <Link href="/terms" style={{ color: '#3B82F6' }}>Terms</Link> and <Link href="/privacy" style={{ color: '#3B82F6' }}>Privacy notice</Link>.
+          </p>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 16, margin: '24px 0' }}>
             <div style={{ flex: 1, height: 1, background: '#334155' }} />

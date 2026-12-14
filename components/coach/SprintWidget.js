@@ -95,7 +95,7 @@ export default function SprintWidget() {
       {error && <p role="alert" style={{ margin: 0, color: '#FCA5A5', fontSize: '0.82rem' }}>{error}</p>}
 
       {plan && (
-        <div className="animate-fade-up" style={{ padding: 14, borderRadius: 12, background: 'rgba(0,210,160,0.08)', border: '1px solid rgba(0,210,160,0.35)' }}>
+        <div className="" style={{ padding: 14, borderRadius: 12, background: 'rgba(0,210,160,0.08)', border: '1px solid rgba(0,210,160,0.35)' }}>
           <strong style={{ display: 'block', color: '#00D2A0', fontSize: '0.9rem' }}>{plan.title}</strong>
           <p style={{ margin: '6px 0 4px', color: '#F8F7FF', fontSize: '0.85rem', fontWeight: 600, lineHeight: 1.5 }}>{plan.headline}</p>
           <ol style={{ margin: '4px 0 10px', paddingLeft: 18, color: '#E0DFF8', fontSize: '0.8rem', lineHeight: 1.6 }}>

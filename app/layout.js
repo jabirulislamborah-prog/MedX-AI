@@ -1,3 +1,4 @@
+import StreakToast from '@/components/StreakToast'
 import './globals.css'
 import '@fontsource/inter/300.css'
 import '@fontsource/inter/400.css'
@@ -54,6 +55,7 @@ export default function RootLayout({ children }) {
         </AnalyticsProvider>
         <PWARegister />
         <OfflineBanner />
+        <StreakToast />
         <NativeBootstrap />
         <AppLock />
       </body>

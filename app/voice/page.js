@@ -506,7 +506,7 @@ export default function VoicePage() {
           )}
 
           {phase === 'summary' && (
-            <div className="card animate-fade-up" style={{ padding: 28, textAlign: 'center' }}>
+            <div className="card" style={{ padding: 28, textAlign: 'center' }}>
               <div style={{ fontSize: '3rem', marginBottom: 12 }}><IconGraduationCap size="1em" aria-hidden="true" /></div>
               <h2 style={{ marginBottom: 12, fontFamily: "'Space Grotesk', sans-serif" }}>Session complete</h2>
               <p style={{ color: '#E0DFF8', lineHeight: 1.8, fontSize: '0.95rem', marginBottom: 20 }}>

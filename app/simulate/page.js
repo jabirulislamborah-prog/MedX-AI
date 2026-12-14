@@ -1,4 +1,6 @@
 'use client'
+import { hapticImpact, hapticNotify, vibrate } from '@/lib/native/haptics'
+import { keepStreak } from '@/lib/study/keep-streak'
 import { BookOpen as IconBookOpen, Brain as IconBrain, Clipboard as IconClipboard, FileText as IconFileText, GraduationCap as IconGraduationCap, PartyPopper as IconPartyPopper, RotateCcw as IconRotateCcw, TrendingUp as IconTrendingUp } from 'lucide-react'
 import { useState, useEffect, useCallback, useRef } from 'react'
 import Link from 'next/link'
@@ -91,13 +93,16 @@ export default function SimulatePage() {
 
   const handleAnswer = (label) => {
     if (revealed[q.id]) return
+    hapticImpact('light')
     setAnswers(prev => ({...prev, [q.id]: label}))
   }
 
   const handleConfirm = () => {
     if (!answers[q.id]) return
     setRevealed(prev => ({...prev, [q.id]: true}))
+    hapticNotify(answers[q.id] === q.correct ? 'success' : 'error')
     if (answers[q.id] === q.correct) {
+      keepStreak()
       setMascotVisible(true)
       setTimeout(() => setMascotVisible(false), 2500)
     } else {
@@ -142,6 +147,8 @@ export default function SimulatePage() {
         body: JSON.stringify({ answers: payload }),
       }).catch(() => {})
     }
+    vibrate('submit')
+    hapticNotify('success')
     setSubmitted(true)
   }
 

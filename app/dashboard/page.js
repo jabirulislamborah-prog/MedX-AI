@@ -211,7 +211,7 @@ export default async function DashboardPage() {
           background: 'rgba(0,210,160,0.06)', border: '1px solid rgba(0,210,160,0.25)'
         }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 14, minWidth: 240 }}>
-            <div style={{ fontSize: '2rem', animation: 'float 4s ease-in-out infinite' }}><IconMic size="1em" aria-hidden="true" /></div>
+            <div style={{ fontSize: '2rem',}}><IconMic size="1em" aria-hidden="true" /></div>
             <div>
               <div style={{ fontFamily: "'Space Grotesk',sans-serif", fontWeight: 700, fontSize: '1rem' }}>Too tired to read?</div>
               <div style={{ color: '#A29BCC', fontSize: '0.82rem', lineHeight: 1.5 }}>
@@ -273,7 +273,7 @@ export default async function DashboardPage() {
               textAlign:'center',padding:28,
               background: dueCount >= 10 ? 'rgba(255,107,107,0.08)' : 'rgba(0,210,160,0.06)'
             }}>
-              <div style={{fontSize:'3rem',marginBottom:12,animation:dueCount > 5 ? 'bounce 2s infinite' : 'tada 2s infinite'}}>
+              <div style={{fontSize:'3rem',marginBottom:12,}}>
                 {dueCount >= 10 ? <IconSiren size="1em" aria-hidden="true" /> : <IconLayers size="1em" aria-hidden="true" />}
               </div>
               <div style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:800,fontSize:'2.8rem',color:'#00D2A0',letterSpacing:'-0.04em'}}>

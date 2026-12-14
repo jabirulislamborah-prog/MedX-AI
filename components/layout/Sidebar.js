@@ -87,7 +87,7 @@ export default function Sidebar({ profile }) {
           <div style={{width:28,height:28,background:'linear-gradient(135deg,#1E40AF,#0D9488)',borderRadius:8,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.9rem'}}><IconStethoscope size="1em" aria-hidden="true" /></div>
         </div>
         <div role="button" tabIndex={0} aria-label="Open streak details" onClick={() => setShowStreakModal(true)} onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') setShowStreakModal(true) }} style={{display:'flex', alignItems:'center', gap:6, background:'rgba(253,203,110,0.1)', padding:'6px 12px', borderRadius:999, border:'1px solid rgba(253,203,110,0.2)', cursor:'pointer'}}>
-           <span style={{fontSize:'1.1rem', animation: streak > 0 ? 'pulse 2s infinite' : 'none'}}><IconFlame size="1em" aria-hidden="true" /></span>
+           <span style={{fontSize:'1.1rem',}}><IconFlame size="1em" aria-hidden="true" /></span>
            <span style={{fontFamily:"'Space Grotesk',sans-serif", fontWeight:800, color:'#FDCB6E', letterSpacing:'-0.02em'}}>{streak}</span>
         </div>
       </div>
@@ -128,14 +128,14 @@ export default function Sidebar({ profile }) {
               position:'absolute',top:8,right:8,
               width:8,height:8,borderRadius:'50%',
               background:'#FF6B6B',
-              animation:'pulse 1.5s infinite',
+
               boxShadow:'0 0 8px rgba(255,107,107,0.8)'
             }} />
           )}
           <div style={{display:'flex',alignItems:'center',gap:10}}>
             <div style={{
               fontSize:'1.8rem',
-              animation: streak > 0 ? 'float 3s ease-in-out infinite' : 'none',
+
               filter: streak > 0 ? `drop-shadow(0 0 8px ${streakColor}80)` : 'grayscale(1) opacity(0.3)',
               lineHeight:1
             }}>
@@ -227,7 +227,7 @@ export default function Sidebar({ profile }) {
               boxShadow:'0 40px 100px rgba(0,0,0,0.6), 0 0 60px rgba(253,203,110,0.1)'
             }}
           >
-            <div style={{fontSize:'4rem',marginBottom:8,animation:'float 3s ease-in-out infinite'}}><IconFlame size="1em" aria-hidden="true" /></div>
+            <div style={{fontSize:'4rem',marginBottom:8,}}><IconFlame size="1em" aria-hidden="true" /></div>
             <div style={{
               fontFamily:"'Space Grotesk',sans-serif",fontWeight:800,
               fontSize:'3.5rem',color:streakColor,letterSpacing:'-0.05em',lineHeight:1

@@ -1,4 +1,5 @@
 'use client'
+import CountUp from '@/components/CountUp'
 import { File as IconFile, Flag as IconFlag, Inbox as IconInbox, Layers as IconLayers, PartyPopper as IconPartyPopper, Upload as IconUpload } from 'lucide-react'
 import { Suspense, useState, useEffect, useRef } from 'react'
 import Sidebar from '@/components/layout/Sidebar'
@@ -134,7 +135,7 @@ function FlashcardsContent() {
 
   if (loading) return (
     <div style={{ minHeight: '100dvh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC', flexDirection: 'column', gap: 16 }}>
-      <div style={{ fontSize: '3rem', animation: 'bounce 2s infinite' }}><IconLayers size="1em" aria-hidden="true" /></div>
+      <div style={{ fontSize: '3rem',}}><IconLayers size="1em" aria-hidden="true" /></div>
       <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700, fontSize: '1.2rem' }}>Loading cards...</div>
     </div>
   )
@@ -157,10 +158,10 @@ function FlashcardsContent() {
     <div style={{ display: 'flex' }}>
       <Sidebar />
       <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100dvh', padding: '32px' }}>
-        <div className="card animate-zoom" style={{ textAlign: 'center', padding: 48, maxWidth: 480 }}>
+        <div className="card" style={{ textAlign: 'center', padding: 48, maxWidth: 480 }}>
           <div style={{ fontSize: '4rem', marginBottom: 16 }}><IconPartyPopper size="1em" aria-hidden="true" /></div>
           <h2 style={{ marginBottom: 8 }}>Session Complete!</h2>
-          <p style={{ color: '#A29BCC', marginBottom: 24 }}>Reviewed {reviewed} cards • +{xpEarned} XP earned</p>
+          <p style={{ color: '#A29BCC', marginBottom: 24 }}>Reviewed {reviewed} cards • +<CountUp value={xpEarned} /> XP earned</p>
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
             <button className="btn btn-primary" onClick={() => { setIdx(0); setDone(false); setReviewed(0); setXpEarned(0); setFlipped(false) }}>Review Again</button>
             <Link href="/flashcards" className="btn btn-ghost">Choose Source</Link>
@@ -214,7 +215,7 @@ function FlashcardsContent() {
           </div>
 
           {flipped && (
-            <div className="animate-fade-up" style={{ marginTop: 24 }}>
+            <div className="" style={{ marginTop: 24 }}>
               <p style={{ textAlign: 'center', color: '#A29BCC', fontSize: '0.85rem', marginBottom: 14 }}>How well did you know this?</p>
               {error && <p role="alert" style={{ textAlign: 'center', color: '#FCA5A5', marginBottom: 12 }}>{error}</p>}
               <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 10 }}>

@@ -1,4 +1,5 @@
 'use client'
+import { keepStreak } from '@/lib/study/keep-streak'
 import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { Check, X } from 'lucide-react'
@@ -78,7 +79,7 @@ export default function OnboardingPage() {
       hapticNotify(data.is_correct ? 'success' : 'error')
       if (data.is_correct) {
         setScore((value) => value + 1)
-        if (score === 0) fetch('/api/profile/streak', { method: 'POST' }).catch(() => {})
+        if (score === 0) keepStreak()
       }
     } catch {
       setSelected(null)

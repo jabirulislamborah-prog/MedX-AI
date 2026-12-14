@@ -313,7 +313,7 @@ function TutorContent() {
               {planError && <p role="alert" style={{color:'#B91C1C', fontSize:'0.85rem', margin:'10px 0 0'}}>{planError}</p>}
 
               {plan && (
-                <div className="animate-fade-up" style={{marginTop:12, borderRadius:14, border:'1px solid rgba(0,210,160,0.4)', background:'rgba(0,210,160,0.07)', padding:14}}>
+                <div className="" style={{marginTop:12, borderRadius:14, border:'1px solid rgba(0,210,160,0.4)', background:'rgba(0,210,160,0.07)', padding:14}}>
                   <div style={{display:'flex', alignItems:'center', justifyContent:'space-between', gap:8, flexWrap:'wrap'}}>
                     <strong style={{color:'#047857'}}>{plan.title}</strong>
                     <button type="button" onClick={() => sprintTimer.start(plan.minutes)} className="btn btn-ghost btn-sm" style={{fontWeight:700}}>

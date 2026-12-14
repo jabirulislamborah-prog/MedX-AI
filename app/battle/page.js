@@ -169,7 +169,7 @@ export default function BattlePage() {
               </div>
 
               {mode && (
-                <div className="animate-fade-up">
+                <div className="">
                   <div className="card" style={{marginBottom:16,padding:24}}>
                     <h3 style={{marginBottom:12}}><IconLink2 size="1em" aria-hidden="true" /> Your Battle Code</h3>
                     <div style={{display:'flex',gap:10,alignItems:'center'}}>
@@ -208,8 +208,8 @@ export default function BattlePage() {
           )}
 
           {phase === 'waiting' && (
-            <div className="card animate-fade-up" style={{textAlign:'center',padding:48}}>
-              <div style={{fontSize:'3.5rem',marginBottom:16,animation:'bounce 2s infinite'}}><IconSwords size="1em" aria-hidden="true" /></div>
+            <div className="card" style={{textAlign:'center',padding:48}}>
+              <div style={{fontSize:'3.5rem',marginBottom:16,}}><IconSwords size="1em" aria-hidden="true" /></div>
               <h3 style={{marginBottom:10}}>Waiting for opponent...</h3>
               <p style={{color:'#A29BCC',marginBottom:20}}>Share your code: <strong style={{color:'#8B7CF6',fontFamily:'monospace',letterSpacing:'0.1em'}}>{inviteCode}</strong></p>
               <div style={{padding:'12px 20px',borderRadius:12,background:'rgba(253,203,110,0.1)',border:'1px solid rgba(253,203,110,0.2)',color:'#FDCB6E',fontSize:'0.88rem',fontWeight:600}}>
@@ -224,7 +224,7 @@ export default function BattlePage() {
             const isWin = score > opponentScore
             const isLose = score < opponentScore
             return (
-              <div className="animate-fade-up">
+              <div className="">
                 {/* Battle HUD */}
                 <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:16,flexWrap:'wrap',gap:8}}>
                   <div style={{display:'flex',alignItems:'center',gap:16}}>
@@ -241,8 +241,7 @@ export default function BattlePage() {
                     border: `1px solid ${timeLeft <= 10 ? 'rgba(255,107,107,0.4)' : 'rgba(26,79,214,0.3)'}`,
                     color: timeLeft <= 10 ? '#FF6B6B' : 'white',
                     fontFamily:'monospace',fontSize:'1.1rem',fontWeight:700,
-                    animation: timeLeft <= 10 ? 'pulse 1s infinite' : 'none'
-                  }}>
+}}>
                     <IconTimer size="1em" aria-hidden="true" /> {formatTime(timeLeft)}
                   </div>
                 </div>
@@ -270,7 +269,7 @@ export default function BattlePage() {
           })()}
 
           {phase === 'result' && (
-            <div className="card animate-zoom" style={{textAlign:'center',padding:48}}>
+            <div className="card" style={{textAlign:'center',padding:48}}>
               <div style={{fontSize:'4.5rem',marginBottom:16}}>
                 {score > opponentScore ? <IconTrophy size="1em" aria-hidden="true" /> : score < opponentScore ? <IconHeartCrack size="1em" aria-hidden="true" /> : <IconHandshake size="1em" aria-hidden="true" />}
               </div>

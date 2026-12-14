@@ -243,7 +243,7 @@ export default function UploadPage() {
             >
               <input ref={fileRef} type="file" accept=".pdf,.pptx,.docx,.xlsx,.txt,.csv" multiple style={{display:'none'}} onChange={handleFileChange} />
               <div style={{display:'flex',flexDirection:'column',alignItems:'center',gap:8}}>
-                <div style={{fontSize:'2.5rem',animation: files.length ? 'none' : 'float 3s ease-in-out infinite'}}>
+                <div style={{fontSize:'2.5rem',}}>
                   {files.length ? <IconFolder size="1em" aria-hidden="true" /> : <IconCloudUpload size="1em" aria-hidden="true" />}
                 </div>
                 <p style={{fontWeight:700,fontSize:'0.95rem'}}>

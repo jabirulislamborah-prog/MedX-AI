@@ -71,7 +71,7 @@ export default function LandingPage() {
           fontSize:'0.8rem',fontWeight:600,color:'#A29BCC',letterSpacing:'0.04em',
           textTransform:'uppercase'
         }}>
-          <span style={{width:6,height:6,borderRadius:'50%',background:'#00D2A0',display:'inline-block',animation:'pulse 2s infinite'}} />
+          <span style={{width:6,height:6,borderRadius:'50%',background:'#00D2A0',display:'inline-block',}} />
           FMGE beta
         </div>
 
@@ -519,8 +519,7 @@ export default function LandingPage() {
               WebkitMaskImage:'radial-gradient(circle,black 50%,transparent 70%)',
               maskImage:'radial-gradient(circle,black 50%,transparent 70%)',
               filter:'drop-shadow(0 0 24px rgba(108,92,231,0.7))',
-              animation:'float 4s ease-in-out infinite'
-            }}
+}}
           />
           <h2 style={{fontSize:'clamp(2.2rem,5vw,3.5rem)',fontWeight:800,letterSpacing:'-0.04em',marginBottom:16,fontFamily:"'Space Grotesk',sans-serif",lineHeight:1.1}}>
             Make your next study<br/><span style={{background:'linear-gradient(135deg,#8B7CF6,#00D2A0)',WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'}}>session more active.</span>
@@ -529,7 +528,7 @@ export default function LandingPage() {
             Create an account to explore the study tools. Check the pricing page for current plan and availability details.
           </p>
 
-          <Link href="/signup" className="btn btn-primary btn-lg animate-fade-up" style={{
+          <Link href="/signup" className="btn btn-primary btn-lg" style={{
             boxShadow:'0 0 0 1px rgba(139,124,246,0.5), 0 12px 0 rgba(90,75,209,1)',
             marginBottom:20,width:'fit-content',margin:'0 auto 20px',animationDelay:'0.3s'
           }}>

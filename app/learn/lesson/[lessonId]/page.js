@@ -1,9 +1,11 @@
 'use client'
+import { keepStreak } from '@/lib/study/keep-streak'
+import CountUp from '@/components/CountUp'
 import { Check as IconCheck, Heart as IconHeart, HeartCrack as IconHeartCrack, Layers as IconLayers, Lightbulb as IconLightbulb, LoaderCircle as IconLoaderCircle, PartyPopper as IconPartyPopper, Star as IconStar, Target as IconTarget, Upload as IconUpload, X as IconX } from 'lucide-react'
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
-import { hapticNotify } from '@/lib/native/haptics'
+import { hapticImpact, hapticNotify } from '@/lib/native/haptics'
 import { shareContent } from '@/lib/native/share'
 
 export default function LessonPage({ params }) {
@@ -54,6 +56,7 @@ export default function LessonPage({ params }) {
 
   async function submitAnswer(answer) {
     if (answered || !q) return
+    hapticImpact('light')
     setSelected(answer)
     setAnswered(true)
     let response
@@ -78,6 +81,7 @@ export default function LessonPage({ params }) {
 
     const isCorrect = result.is_correct
     hapticNotify(isCorrect ? 'success' : 'error')
+    if (isCorrect) keepStreak()
     const recordedAnswer = result.selected_answer || answer
     setSelected(recordedAnswer)
     if (q.type === 'cloze') setTextInput(recordedAnswer)
@@ -137,11 +141,11 @@ export default function LessonPage({ params }) {
 
   if (done) return (
     <div style={{minHeight:'100dvh',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',background:'#0F0A1A',color:'#F8F7FF',gap:24,padding:24}}>
-      <div className="animate-zoom" style={{textAlign:'center'}}>
+      <div className="" style={{textAlign:'center'}}>
         <div style={{fontSize:'5rem',marginBottom:16}}>{hearts > 0 ? <IconPartyPopper size="1em" aria-hidden="true" /> : <IconHeartCrack size="1em" aria-hidden="true" />}</div>
         <h1 style={{marginBottom:8}}>{hearts > 0 ? 'Lesson Complete!' : 'Out of Hearts'}</h1>
         <p style={{color:'#A29BCC',marginBottom:24}}>{hearts > 0 ? `You earned ${xpGained} XP!` : 'Better luck next time!'}</p>
-        {hearts > 0 && <div style={{fontSize:'2rem',fontWeight:700,color:'#FDCB6E',marginBottom:32}}>+{xpGained} XP <IconStar size="1em" aria-hidden="true" /></div>}
+        {hearts > 0 && <div style={{fontSize:'2rem',fontWeight:700,color:'#FDCB6E',marginBottom:32}}>+<CountUp value={xpGained} /> XP <IconStar size="1em" aria-hidden="true" /></div>}
         <div style={{display:'flex',gap:12,justifyContent:'center',flexWrap:'wrap'}}>
         <button className="btn btn-primary" onClick={() => router.push('/learn')}>Continue Learning →</button>
         {hearts > 0 && <button className="btn btn-ghost" onClick={() => shareContent({
@@ -189,7 +193,7 @@ export default function LessonPage({ params }) {
         </div>
 
         {/* Question */}
-        <div className={`question-card animate-fade-up${shake?' animate-shake':''}`}>
+        <div className={`question-card${shake?' animate-shake':''}`}>
           <div style={{ marginBottom: 8 }}>
             <span className="badge badge-primary">{(q.type || q.question_type || 'question').replaceAll('_', ' ').toUpperCase()}</span>
           </div>
@@ -202,7 +206,7 @@ export default function LessonPage({ params }) {
                 let cls='option-btn'
                 if(answered){
                   if(opt.id===q.correct_option_id) cls+=' correct'
-                  else if(selected===opt.id) cls+=' incorrect'
+                  else if(selected===opt.id) cls+=q.submitted_answer===undefined ? ' selected' : ' incorrect'
                 } else if(selected===opt.id) cls+=' selected'
                 return (
                   <button key={opt.id} className={cls} onClick={()=>handleSelect(opt)} disabled={answered}>
@@ -255,7 +259,7 @@ export default function LessonPage({ params }) {
 
           {/* Explanation */}
           {answered && q.explanation && (
-            <div style={{marginTop:20,padding:'16px',background:'rgba(108,92,231,0.1)',border:'1px solid rgba(108,92,231,0.3)',borderRadius:12,fontSize:'0.9rem',lineHeight:1.6,color:'#A29BCC',animationDelay:'0.3s'}} className="animate-fade-up">
+            <div style={{marginTop:20,padding:'16px',background:'rgba(108,92,231,0.1)',border:'1px solid rgba(108,92,231,0.3)',borderRadius:12,fontSize:'0.9rem',lineHeight:1.6,color:'#A29BCC',animationDelay:'0.3s'}} className="">
               <strong style={{color:'#8B7CF6'}}><IconLightbulb size="1em" aria-hidden="true" /> Explanation:</strong> {q.explanation}
             </div>
           )}

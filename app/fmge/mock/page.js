@@ -1,4 +1,7 @@
 'use client'
+import { hapticImpact, hapticNotify, vibrate } from '@/lib/native/haptics'
+import { keepStreak } from '@/lib/study/keep-streak'
+import CountUp from '@/components/CountUp'
 import { Check as IconCheck } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
@@ -97,6 +100,7 @@ export default function FmgeMockPage() {
     if (!paper) return
     const qid = paper.questions[index]?.id
     if (!qid) return
+    hapticImpact('light')
     setAnswers((prev) => ({ ...prev, [qid]: letter }))
   }, [paper, index])
 
@@ -139,6 +143,9 @@ export default function FmgeMockPage() {
       if (!res.ok) throw new Error(data.error || 'Could not grade the paper')
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ submitted: true }))
       setResult(data)
+      vibrate('submit')
+      hapticNotify('success')
+      if (Object.keys(answers).length) keepStreak()
       setPhase('result')
     } catch (e) {
       setError(e.message)
@@ -231,7 +238,7 @@ export default function FmgeMockPage() {
         <Link href="/fmge" style={{ color: '#A29BCC', fontSize: '0.9rem' }}>← FMGE Prep</Link>
         <div style={{ ...card, marginTop: 12, borderColor: result.passed ? '#10B981' : '#EF4444' }}>
           <div style={{ fontSize: '0.85rem', color: '#A29BCC' }}>Your result</div>
-          <div style={{ fontSize: '2.6rem', fontWeight: 800 }}>{result.correct}/{result.total} <span style={{ fontSize: '1.2rem', color: '#A29BCC' }}>({pct}%)</span></div>
+          <div style={{ fontSize: '2.6rem', fontWeight: 800 }}><CountUp value={result.correct} />/{result.total} <span style={{ fontSize: '1.2rem', color: '#A29BCC' }}>({pct}%)</span></div>
           <div style={{ fontWeight: 700, color: result.passed ? '#34D399' : '#FCA5A5' }}>
             {result.passed ? `Above the pass line of ${result.pass_line}` : `Below the pass line of ${result.pass_line} by ${result.pass_line - result.correct}`}
           </div>

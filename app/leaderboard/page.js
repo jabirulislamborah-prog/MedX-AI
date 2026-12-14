@@ -15,7 +15,7 @@ export default async function LeaderboardPage() {
   const { data: weekly } = await supabase.from('leaderboard_profiles').select('id,full_name,xp,streak_days,level').order('xp', { ascending: false }).limit(50)
   const { data: streaks } = await supabase.from('leaderboard_profiles').select('id,full_name,streak_days,xp,level').order('streak_days', { ascending: false }).limit(20)
 
-  const medals = [<IconMedal size="1em" aria-hidden="true" />,<IconMedal size="1em" aria-hidden="true" />,<IconMedal size="1em" aria-hidden="true" />]
+  const medals = [<IconMedal key="1" size="1em" aria-hidden="true" />,<IconMedal key="2" size="1em" aria-hidden="true" />,<IconMedal key="3" size="1em" aria-hidden="true" />]
   const myRank = weekly?.findIndex(p=>p.id===user.id) + 1
 
   const safeProfile = profile ? { full_name: profile.full_name || null, xp: profile.xp || 0, level: profile.level || 1, streak_days: profile.streak_days || 0 } : null

@@ -147,7 +147,7 @@ function FlashcardsContent() {
         <div style={{ textAlign: 'center', maxWidth: 400 }}>
           <div style={{ fontSize: '4rem', marginBottom: 16 }}><IconInbox size="1em" aria-hidden="true" /></div>
           <h2 style={{ marginBottom: 12 }}>No flashcards due.</h2>
-          <p style={{ color: '#A29BCC', marginBottom: 24 }}>You're caught up here.</p>
+          <p style={{ color: '#A29BCC', marginBottom: 24 }}>You&apos;re caught up here.</p>
           <Link href="/qbank" className="btn btn-primary">Do a drill</Link>
         </div>
       </main>

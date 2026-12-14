@@ -324,7 +324,7 @@ export default function SimulatePage() {
 
         <div style={{flex:'0 0 40%',display:'flex',flexDirection:'column',overflow:'hidden',minWidth:280}}>
           <div style={{display:'flex',borderBottom:'1px solid rgba(255,255,255,0.06)'}}>
-            {[['labs',<IconClipboard size="1em" aria-hidden="true" />],['notes',<IconFileText size="1em" aria-hidden="true" />]].map(([id,label])=>(
+            {[['labs',<IconClipboard key="1" size="1em" aria-hidden="true" />],['notes',<IconFileText key="2" size="1em" aria-hidden="true" />]].map(([id,label])=>(
               <button key={id} onClick={()=>setRightPanel(id)} style={{flex:1,padding:13,border:'none',cursor:'pointer',background:'transparent',fontWeight:rightPanel===id?700:500,color:rightPanel===id?'#E8E6F5':'rgba(162,155,204,0.5)',borderBottom:`2px solid ${rightPanel===id?'#1a4fd6':'transparent'}`}}>{label}</button>
             ))}
           </div>

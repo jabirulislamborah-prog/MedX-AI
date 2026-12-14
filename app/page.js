@@ -98,6 +98,12 @@ export default function LandingPage() {
           Upload course materials to create practice questions and review cards, then ask the AI tutor to help you work through a topic. Generated content can be inaccurate, so check it against trusted sources.
         </p>
 
+        {/* FMGE beta strip */}
+        <Link href="/fmge" style={{display:'inline-flex',alignItems:'center',gap:8,margin:'0 auto 22px',padding:'8px 16px',borderRadius:999,textDecoration:'none',background:'rgba(108,92,231,0.15)',border:'1px solid rgba(108,92,231,0.4)',color:'#E0DAFF',fontSize:'0.88rem',fontWeight:600}}>
+          <span style={{background:'#6C5CE7',color:'#fff',borderRadius:999,padding:'2px 8px',fontSize:'0.7rem',letterSpacing:0.5}}>BETA</span>
+          FMGE prep is live: full-length timed mocks and PYQ banks →
+        </Link>
+
         {/* CTAs */}
         <div style={{display:'flex',gap:16,justifyContent:'center',flexWrap:'wrap',marginBottom:20,width:'100%'}}>
           <Link href="/signup" className="btn btn-primary btn-lg" style={{width:'fit-content',background:'linear-gradient(135deg,#6C5CE7,#5A4BD1)'}}>

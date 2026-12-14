@@ -21,6 +21,7 @@ const DAILY_GOALS = [
 const ACTIONS = [
   { href: '/qbank', icon: '🎯', label: 'QBank Drill', xp: 0, color: '#1E40AF', bg: 'rgba(30,64,175,0.15)', desc: 'Board-style questions' },
   { href: '/simulate', icon: '🔬', label: 'Exam Sim', xp: 0, color: '#3B82F6', bg: 'rgba(59,130,246,0.15)', desc: 'Timed blocks' },
+  { href: '/fmge', icon: '🩺', label: 'FMGE Prep', xp: 0, color: '#6C5CE7', bg: 'rgba(108,92,231,0.15)', desc: 'Timed FMGE mocks' },
   { href: '/flashcards', icon: '🃏', label: 'Flashcards', xp: 0, color: '#0D9488', bg: 'rgba(13,148,136,0.15)', desc: 'Spaced repetition' },
   { href: '/battle', icon: '⚔️', label: 'Battle', xp: 0, color: '#F59E0B', bg: 'rgba(245,158,11,0.15)', desc: 'PvP duels' },
   { href: '/tutor', icon: '🧠', label: 'AI Tutor', xp: 0, color: '#7C3AED', bg: 'rgba(124,58,237,0.15)', desc: 'Ask anything' },

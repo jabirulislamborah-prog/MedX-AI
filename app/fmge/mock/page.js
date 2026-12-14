@@ -199,7 +199,7 @@ export default function FmgeMockPage() {
   if (phase === 'error') {
     return shell(
       <div>
-        <h1 style={{ fontSize: '1.5rem', fontWeight: 800 }}>Something went wrong</h1>
+        <h1 style={{ fontSize: '1.5rem', fontWeight: 800 }}>That didn&apos;t work</h1>
         <p style={{ color: '#FCA5A5', margin: '12px 0' }}>{error}</p>
         <button onClick={() => setPhase(paper ? 'running' : 'intro')} style={btn('#6C5CE7')}>Back</button>
       </div>,

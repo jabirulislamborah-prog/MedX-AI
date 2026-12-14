@@ -25,7 +25,7 @@ const PROBLEMS = [
     evidence: '300 one-mark questions in about 300 minutes (60 seconds each), with no negative marking, so an unpaced attempt runs out of time.',
     answer: 'The mock timer shows whether you are on pace, and every question records its time for the coach.',
     href: '/fmge/mock',
-    cta: 'Practise pacing',
+    cta: 'Practise your pace',
   },
   {
     title: 'Format changes arrive late',

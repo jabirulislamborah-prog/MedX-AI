@@ -27,7 +27,7 @@ export default async function LeaderboardPage() {
         <div style={{maxWidth:900,margin:'0 auto'}}>
           <div style={{marginBottom:24}}>
             <h1 style={{fontSize:'1.6rem',marginBottom:4,fontFamily:"'Space Grotesk',sans-serif"}}><IconTrophy size="1em" aria-hidden="true" /> Leaderboard</h1>
-            <p style={{color:'#A29BCC',fontSize:'0.88rem'}}>Compete with med students worldwide</p>
+            <p style={{color:'#A29BCC',fontSize:'0.88rem'}}>XP and streaks from everyone studying here</p>
           </div>
 
           {myRank > 0 && (

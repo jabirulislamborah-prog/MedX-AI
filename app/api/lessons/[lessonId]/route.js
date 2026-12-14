@@ -17,7 +17,7 @@ export async function GET(request, context) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   const admin = createAdminClient()
   const { data: lesson, error: lessonError } = await admin.from('lessons')
@@ -56,7 +56,7 @@ export async function POST(request, context) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   let body
   try {

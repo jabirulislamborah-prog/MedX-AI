@@ -40,7 +40,7 @@ function acceptedMimeType(file) {
 }
 
 const AI_OUTPUTS = [
-  { icon: IconFileText, label: 'Duolingo Drills', desc: 'Bite-sized lessons with gamified Q&A', color: '#6C5CE7' },
+  { icon: IconFileText, label: 'Short lessons', desc: 'A few questions at a time', color: '#6C5CE7' },
   { icon: IconCircleHelp, label: 'QBank Questions', desc: 'Board-style vignettes + explanations', color: '#3B82F6' },
   { icon: IconLayers, label: 'Flashcards (SRS)', desc: 'Spaced repetition — never forget', color: '#00D2A0' },
   { icon: IconBrain, label: 'AI Tutor Context', desc: 'Chat gets smarter with your material', color: '#A855F7' },
@@ -171,8 +171,8 @@ export default function UploadPage() {
           () => { setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'processing', progress: 100 } : f)); setCurrentStep(2) })
         const { data } = res
 
-        if (!res.ok) throw new Error(data.details?.join(' ') || data.error || 'Upload failed')
-        if (data.status !== 'ready' || !data.generated) throw new Error('The server did not confirm that study assets were created.')
+        if (!res.ok) throw new Error(data.details?.join(' ') || data.error || "The upload didn't work. Try again.")
+        if (data.status !== 'ready' || !data.generated) throw new Error("We couldn't make questions from this file. Try again.")
 
         successCount += 1
         setFiles(prev => prev.map(f => f.id === entry.id ? { ...f, status: 'done', progress: 100, generated: data.generated } : f))
@@ -183,9 +183,9 @@ export default function UploadPage() {
       }
     }
 
-    setFiles(prev => prev.map(f => f.status === 'uploading' || f.status === 'processing' ? { ...f, status: 'error', error: 'Processing did not finish. Retry this file.', progress: 0 } : f))
+    setFiles(prev => prev.map(f => f.status === 'uploading' || f.status === 'processing' ? { ...f, status: 'error', error: "This file didn't finish. Add it again to retry.", progress: 0 } : f))
 
-    setToast({ message: successCount ? `${successCount} file(s) added to your private library.` : 'No files were processed. Review the errors and try again.', type: successCount ? 'xp' : 'streak' })
+    setToast({ message: successCount ? `${successCount} file(s) added to your private library.` : "Nothing was added. The reason is shown under each file.", type: successCount ? 'xp' : 'streak' })
 
     if (allDone && successCount > 0) {
       setTimeout(() => router.push('/learn'), 2500)

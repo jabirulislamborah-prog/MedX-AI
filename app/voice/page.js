@@ -228,7 +228,7 @@ export default function VoicePage() {
         }
       }
     } catch (e) {
-      setError(e.message || 'Something went wrong. Try again.')
+      setError(e.message || "That didn't work. Try again.")
       setAvatarState('idle')
       hapticNotify('error')
     }

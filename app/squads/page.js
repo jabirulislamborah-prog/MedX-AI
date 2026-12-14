@@ -77,7 +77,7 @@ export default function SquadsPage() {
     const { data: { user } } = await supabase.auth.getUser()
 
     const { data: squad } = await supabase.from('squads').select('*').eq('invite_code', joinCode.toUpperCase()).single()
-    if (!squad) { alert('Invalid invite code. Check with your squad leader.'); return }
+    if (!squad) { alert("That code didn't match a squad. Check it with your squad leader."); return }
 
     const { data: memberCount } = await supabase.from('profiles').select('id', { count: 'exact' }).eq('squad_id', squad.id)
     if (memberCount?.length >= 10) { alert('This squad is full (max 10 members).'); return }

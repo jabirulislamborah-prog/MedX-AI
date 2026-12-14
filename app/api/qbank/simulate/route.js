@@ -17,13 +17,13 @@ export async function POST(request) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   let body
   try {
     body = await request.json()
   } catch {
-    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+    return Response.json({ error: "That didn't go through. Refresh the page and try again." }, { status: 400 })
   }
 
   const submitted = Array.isArray(body?.answers) ? body.answers.slice(0, MAX_ANSWERS) : null

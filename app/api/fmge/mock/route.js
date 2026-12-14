@@ -29,7 +29,7 @@ export async function GET(request) {
   if (rateLimitResult) return rateLimitResult
 
   const user = await requireUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   if (FMGE_POOL.length === 0) {
     return Response.json({ error: 'No FMGE questions are available yet' }, { status: 503 })
@@ -56,23 +56,23 @@ export async function POST(request) {
   if (rateLimitResult) return rateLimitResult
 
   const user = await requireUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   let body
   try {
     body = await request.json()
   } catch {
-    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+    return Response.json({ error: "That didn't go through. Refresh the page and try again." }, { status: 400 })
   }
 
   if (!isValidSeed(body?.seed)) {
-    return Response.json({ error: 'Invalid paper' }, { status: 400 })
+    return Response.json({ error: 'This mock expired. Start a new one.' }, { status: 400 })
   }
   const answers = body?.answers && typeof body.answers === 'object' && !Array.isArray(body.answers)
     ? body.answers
     : null
   if (!answers || Object.keys(answers).length > PAPER_SIZE) {
-    return Response.json({ error: 'Invalid answers' }, { status: 400 })
+    return Response.json({ error: "Your answers couldn't be read. Refresh the page and try again." }, { status: 400 })
   }
 
   const size = Math.min(PAPER_SIZE, FMGE_POOL.length)

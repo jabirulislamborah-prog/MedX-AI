@@ -8,7 +8,7 @@ export async function GET(request) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   const admin = createAdminClient()
   const { data: profile, error: profileError } = await admin.from('profiles').select('plan').eq('id', user.id).single()

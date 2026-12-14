@@ -186,7 +186,7 @@ function FlashcardsContent() {
         <div style={{ maxWidth: 640, margin: '0 auto' }}>
           <div style={{ marginBottom: 24 }}>
             <h1 style={{ fontSize: '1.6rem', marginBottom: 4 }}><IconLayers size="1em" aria-hidden="true" /> {source === 'general' ? `${exam?.toUpperCase() || 'General'} Flashcards` : 'My Materials'}</h1>
-            <p style={{ color: '#A29BCC', fontSize: '0.88rem' }}>Spaced repetition — study smarter</p>
+            <p style={{ color: '#A29BCC', fontSize: '0.88rem' }}>Cards come back when you are due to see them</p>
           </div>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24 }}>

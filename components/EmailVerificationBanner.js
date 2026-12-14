@@ -37,7 +37,7 @@ export default function EmailVerificationBanner({ email, style = {} }) {
       setMessage(data.error || 'We could not send the link. Please try again later.')
     } catch {
       setTone('error')
-      setMessage('Unable to connect. Please try again later.')
+      setMessage("Can't connect. Check your internet and try again.")
     } finally {
       setSending(false)
     }

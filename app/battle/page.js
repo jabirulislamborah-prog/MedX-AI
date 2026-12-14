@@ -117,8 +117,8 @@ export default function BattlePage() {
     if (!user || !joinCode) return
     const supabase = await getSupabase()
     const { data: found } = await supabase.from('battles').select('*').eq('invite_code', joinCode.toUpperCase()).single()
-    if (!found) return alert('Invalid invite code!')
-    if (found.status !== 'waiting') return alert('Battle already started or completed!')
+    if (!found) return alert("That code didn't match a battle. Check it and try again.")
+    if (found.status !== 'waiting') return alert('That battle has already started or finished.')
     const { data, error } = await supabase.from('battles').update({ opponent_id: user.id, status: 'active' }).eq('id', found.id).select().single()
     if (!error && data) { setBattle(data); startBattleGame(data.mode) }
   }
@@ -210,10 +210,10 @@ export default function BattlePage() {
           {phase === 'waiting' && (
             <div className="card" style={{textAlign:'center',padding:48}}>
               <div style={{fontSize:'3.5rem',marginBottom:16,}}><IconSwords size="1em" aria-hidden="true" /></div>
-              <h3 style={{marginBottom:10}}>Waiting for opponent...</h3>
+              <h3 style={{marginBottom:10}}>Waiting for your opponent</h3>
               <p style={{color:'#A29BCC',marginBottom:20}}>Share your code: <strong style={{color:'#8B7CF6',fontFamily:'monospace',letterSpacing:'0.1em'}}>{inviteCode}</strong></p>
               <div style={{padding:'12px 20px',borderRadius:12,background:'rgba(253,203,110,0.1)',border:'1px solid rgba(253,203,110,0.2)',color:'#FDCB6E',fontSize:'0.88rem',fontWeight:600}}>
-                <IconHourglass size="1em" aria-hidden="true" /> Room is live — game starts when opponent joins
+                <IconHourglass size="1em" aria-hidden="true" /> The room is open. It starts when your opponent joins.
               </div>
             </div>
           )}

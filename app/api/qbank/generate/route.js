@@ -9,7 +9,7 @@ export async function GET(request) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   const url = new URL(request.url)
   const limitParam = url.searchParams.get('limit')
@@ -89,18 +89,18 @@ export async function POST(request) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
   
   let body
   try {
     body = await request.json()
   } catch {
-    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+    return Response.json({ error: "That didn't go through. Refresh the page and try again." }, { status: 400 })
   }
 
   const { question_id, selected_option_id, time_taken_ms } = body || {}
   if (!validateUUID(question_id).valid || typeof selected_option_id !== 'string' || !selected_option_id.trim()) {
-    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+    return Response.json({ error: "That didn't go through. Refresh the page and try again." }, { status: 400 })
   }
 
   // Validate time_taken_ms if provided

@@ -31,13 +31,13 @@ export async function POST(request) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   let body
   try {
     body = await request.json()
   } catch {
-    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+    return Response.json({ error: "That didn't go through. Refresh the page and try again." }, { status: 400 })
   }
 
   const mode = MODES.includes(body?.mode) ? body.mode : 'weak_spots'
@@ -95,13 +95,13 @@ export async function PATCH(request) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   let body
   try {
     body = await request.json()
   } catch {
-    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+    return Response.json({ error: "That didn't go through. Refresh the page and try again." }, { status: 400 })
   }
 
   const { session_id, summary, turn_count } = body || {}

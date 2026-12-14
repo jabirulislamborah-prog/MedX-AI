@@ -57,7 +57,7 @@ export default function SignupPage() {
       } catch {}
 
       if (!response.ok || !result.ok) {
-        setError(result.error || 'Unable to create account. Please try again.')
+        setError(result.error || "Couldn't create your account. Try again.")
         setLoading(false)
         return
       }
@@ -71,7 +71,7 @@ export default function SignupPage() {
 
       window.location.href = '/login?next=/onboarding'
     } catch {
-      setError('Unable to connect. Check your internet connection and try again.')
+      setError("Can't connect. Check your internet and try again.")
       setLoading(false)
     }
   }

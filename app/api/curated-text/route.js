@@ -102,7 +102,7 @@ const UNREADABLE_RE = /\[No readable text detected/g
 async function authorize() {
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return { response: Response.json({ error: 'Unauthorized' }, { status: 401 }) }
+  if (!user) return { response: Response.json({ error: 'Please sign in again.' }, { status: 401 }) }
 
   const admin = createAdminClient()
   const { data: profile, error } = await admin.from('profiles').select('plan').eq('id', user.id).single()
@@ -400,7 +400,7 @@ export async function POST(request) {
   try {
     body = await request.json()
   } catch {
-    return json({ error: 'Invalid request body.' }, 400)
+    return json({ error: "That didn't go through. Refresh the page and try again." }, 400)
   }
 
   const { subject, question_id: questionId, selected_option_id: selectedOptionId, time_taken_ms: timeTakenMs } = body || {}

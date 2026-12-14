@@ -15,7 +15,7 @@ async function identify(request) {
   if (limited) return { response: limited }
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return { response: json({ error: 'Unauthorized' }, 401) }
+  if (!user) return { response: json({ error: 'Please sign in again.' }, 401) }
   return { user }
 }
 
@@ -46,7 +46,7 @@ export async function POST(request) {
   try {
     body = await request.json()
   } catch {
-    return json({ error: 'Invalid request body.' }, 400)
+    return json({ error: "That didn't go through. Refresh the page and try again." }, 400)
   }
 
   const subject = typeof body?.subject === 'string' ? body.subject.trim() : ''

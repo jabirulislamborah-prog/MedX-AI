@@ -36,7 +36,7 @@ function ForgotPasswordForm() {
       if (/rate limit|too many/i.test(message)) {
         setError('Too many reset emails right now. Please wait about an hour and try again.')
       } else {
-        setError(message || 'Unable to send the reset email. Please try again.')
+        setError(message || "Couldn't send the reset email. Try again.")
       }
     } else {
       setSent(true)

@@ -43,7 +43,7 @@ export default function LoginPage() {
         } else if (/invalid login credentials/i.test(message)) {
           setError('Wrong email or password. If you just signed up, use the exact password you chose.')
         } else {
-          setError(message || 'Unable to sign in. Please try again.')
+          setError(message || "Couldn't sign you in. Try again.")
         }
         setLoading(false)
         return
@@ -54,11 +54,11 @@ export default function LoginPage() {
         const nextPath = new URLSearchParams(window.location.search).get('next') || '/dashboard'
         window.location.href = nextPath.startsWith('/') && !nextPath.startsWith('//') ? nextPath : '/dashboard'
       } else {
-        setError('Please check your email to verify your account')
+        setError('Check your email to verify your account.')
         setLoading(false)
       }
     } catch (err) {
-      setError('Unable to connect. Please try again.')
+      setError("Can't connect. Check your internet and try again.")
       setLoading(false)
     }
   }

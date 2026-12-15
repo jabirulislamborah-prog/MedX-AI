@@ -39,10 +39,27 @@ export default function PricingPage() {
           <span className="badge badge-primary" style={{marginBottom:16,display:'inline-flex'}}>Pricing</span>
           <h1 style={{marginBottom:16}}>Simple, <span className="text-gradient">honest pricing</span></h1>
           <p style={{color:'#94A3B8',fontSize:'1.1rem',maxWidth:560,margin:'0 auto'}}>
-            Start with the free monthly allowance. Pro limits are provisional for launch; paid checkout is not enabled. Curated All-Access has no price while content rights are reviewed.
+            Start with the free monthly allowance. Card checkout is off for now; the Founding FMGE Pass is paid by UPI. Curated All-Access has no price while content rights are reviewed.
           </p>
         </div>
         
+        <div className="card" style={{border:'2px solid #F59E0B',background:'rgba(245,158,11,0.08)',padding:32,margin:'0 auto 40px',maxWidth:720}}>
+          <div style={{fontSize:'0.85rem',color:'#F59E0B',fontWeight:700,textTransform:'uppercase',letterSpacing:'0.05em',marginBottom:8}}>Founding FMGE Pass</div>
+          <div style={{display:'flex',alignItems:'baseline',gap:8,marginBottom:16}}>
+            <span style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700,fontSize:'2.8rem',color:'#F59E0B'}}>₹499</span>
+            <span style={{color:'#94A3B8'}}>one-time</span>
+          </div>
+          <p style={{color:'#CBD5E1',fontSize:'0.95rem',marginBottom:16}}>Pro limits on your MedDrill account, for the first FMGE students who back us. Paid by UPI while card checkout is off.</p>
+          <ol style={{color:'#94A3B8',fontSize:'0.9rem',paddingLeft:20,display:'flex',flexDirection:'column',gap:6,marginBottom:20}}>
+            <li><Link href="/signup" style={{color:'#60A5FA'}}>Create a free account</Link> if you don&apos;t have one.</li>
+            <li>Pay ₹499 by UPI to <strong style={{color:'#F8FAFC',userSelect:'all'}}>iamjabirul-4@okicici</strong>.</li>
+            <li>Put your MedDrill account email in the payment note.</li>
+            <li>We upgrade your account to Pro within 24 hours.</li>
+          </ol>
+          <a href="upi://pay?pa=iamjabirul-4@okicici&pn=MedDrill&am=499&cu=INR&tn=MedDrill%20Founding%20Pass" style={{display:'inline-block',padding:'14px 24px',borderRadius:14,background:'#F59E0B',color:'#0F172A',fontWeight:700,textDecoration:'none'}}>Pay ₹499 with a UPI app</a>
+          <p style={{color:'#64748B',fontSize:'0.8rem',marginTop:10}}>The button opens a UPI app on phones. On a computer, pay to the UPI ID above.</p>
+        </div>
+
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(min(300px,100%),1fr))',gap:24,margin:'0 auto'}}>
           {PLANS.map(p=>(
               <div key={p.id} className="card" style={{border:`2px solid ${p.primary?p.color:'#334155'}`,padding:32,position:'relative',background:p.primary?'rgba(30,64,175,0.08)':'#1E293B',height:'100%',display:'flex',flexDirection:'column'}}>
@@ -82,7 +99,7 @@ export default function PricingPage() {
         </div>
 
         <div style={{textAlign:'center',marginTop:64,color:'#94A3B8'}}>
-          <p style={{fontWeight:600,marginBottom:8}}>Paid plans and checkout are not available yet.</p>
+          <p style={{fontWeight:600,marginBottom:8}}>Card checkout isn&apos;t available yet. The Founding FMGE Pass above is the only paid option.</p>
           <p style={{fontSize:'0.88rem',maxWidth:620,margin:'0 auto'}}>Study only with files you are allowed to use. A browser cannot reliably block screenshots or external recording. Create a free account to explore the current tools, and read the <Link href="/terms" style={{color:'#60A5FA'}}>terms</Link> or visit <Link href="/support" style={{color:'#60A5FA'}}>support</Link>.</p>
         </div>
 

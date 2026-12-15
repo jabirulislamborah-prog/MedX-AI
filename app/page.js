@@ -83,11 +83,11 @@ export default function LandingPage() {
           fontWeight:800,lineHeight:1.05,letterSpacing:'-0.03em',
           color:'#F0EEFF'
         }}>
-          Practise for the FMGE{' '}
+          Sit a timed FMGE mock{' '}
           <span style={{
             background:'linear-gradient(135deg,#3B82F6,#0D9488)',
             WebkitBackgroundClip:'text',WebkitTextFillColor:'transparent',backgroundClip:'text'
-          }}>one question at a time.</span>
+          }}>before the real one.</span>
         </h1>
 
         {/* Sub-headline */}
@@ -96,7 +96,7 @@ export default function LandingPage() {
           fontSize:'1.2rem',lineHeight:1.7,
           color:'rgba(162,155,204,0.9)',fontWeight:400
         }}>
-          Drill previous-year questions in ENT, Microbiology and Pathology, take a timed mock, and turn your own notes into review cards. More subjects are on the way. AI answers can be wrong, so check them against your textbooks.
+          One minute a question, no negative marking, a pacing check as you go, and a subject-wise review when you finish. The mock covers ENT, Microbiology and Pathology for now, with more subjects on the way. You can also turn your own notes into review cards. AI answers can be wrong, so check them against your textbooks.
         </p>
 
         {/* FMGE beta strip */}
@@ -108,7 +108,7 @@ export default function LandingPage() {
         {/* CTAs */}
         <div style={{display:'flex',gap:16,justifyContent:'center',flexWrap:'wrap',marginBottom:20,width:'100%'}}>
           <Link href="/signup" className="btn btn-primary btn-lg" style={{width:'fit-content',background:'linear-gradient(135deg,#6C5CE7,#5A4BD1)'}}>
-            <IconRocket size="1em" aria-hidden="true" /> Start Free — No Credit Card
+            <IconRocket size="1em" aria-hidden="true" /> Take the free FMGE mock
           </Link>
           <Link href="#how-it-works" className="btn btn-ghost btn-lg" style={{width:'fit-content'}}>
             See How It Works ↓

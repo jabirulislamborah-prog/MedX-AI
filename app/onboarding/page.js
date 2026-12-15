@@ -173,8 +173,9 @@ export default function OnboardingPage() {
         {step === 'done' && (
           <div style={{ textAlign: 'center' }}>
             <h1 style={title}><CountUp value={score} /> of {questions.length} correct</h1>
-            <p style={{ color: '#A29BCC', marginBottom: 24 }}>Your dashboard has a timed mock and more previous-year questions.</p>
-            <button className="btn btn-primary" style={wide} onClick={() => { window.location.href = '/dashboard' }}>Go to dashboard</button>
+            <p style={{ color: '#A29BCC', marginBottom: 24 }}>Next, try the timed mock: one minute a question, the same pace as the real exam.</p>
+            <button className="btn btn-primary" style={wide} onClick={() => { window.location.href = '/fmge/mock' }}>Start the timed mock</button>
+            <button className="btn btn-ghost btn-sm" style={{ marginTop: 12 }} onClick={() => { window.location.href = '/dashboard' }}>Go to dashboard</button>
           </div>
         )}
       </main>

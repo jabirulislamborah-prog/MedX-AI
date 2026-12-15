@@ -10,6 +10,8 @@ import { Hearts } from '@/components/Celebration'
 import SprintWidget from '@/components/coach/SprintWidget'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { loadCoachSnapshot } from '@/lib/coach/snapshot'
+import { LAST_FMGE, shouldAskForResult, planRetakeRescue } from '@/lib/fmge/outcome'
+import ResultCheckIn from '@/components/fmge/ResultCheckIn'
 import { examCountdown } from '@/lib/fmge/exam-date'
 import { resolveNextFmge } from '@/lib/fmge/exam-date-feed'
 import { QBANK_QUESTIONS } from '@/lib/data/qbank'
@@ -41,6 +43,7 @@ export default async function DashboardPage() {
 
   const { data: profile } = await supabase.from('profiles').select('*').eq('id', user.id).single()
   const nextFmge = await resolveNextFmge()
+  const { data: fmgeOutcome } = await createAdminClient().from('fmge_outcomes').select('outcome,score,carryover_requested').eq('user_id', user.id).eq('session', LAST_FMGE.session).maybeSingle()
   const { data: documents } = await supabase.from('documents').select('*').eq('user_id', user.id).order('created_at', { ascending: false }).limit(3)
   const samplePack = await loadSamplePack(supabase, user.id)
   const { data: recentLessons } = await supabase.from('lessons').select('*,documents(title)').eq('user_id', user.id).order('created_at', { ascending: false }).limit(3)
@@ -163,6 +166,51 @@ export default async function DashboardPage() {
         ) : !documents?.length ? (
           <SamplePackCard style={{ marginBottom: 24 }} />
         ) : null}
+
+        {/* ── FMGE RESULT CHECK-IN / RETAKE RESCUE ── */}
+        {(!coach?.examTarget || coach.examTarget === 'FMGE') && (() => {
+          if (shouldAskForResult(fmgeOutcome)) return <ResultCheckIn label={LAST_FMGE.label} />
+          if (fmgeOutcome?.outcome === 'passed') {
+            return (
+              <div className="card" style={{marginBottom:24,padding:'20px 24px',border:'1px solid rgba(0,210,160,0.4)'}}>
+                <h2 style={{fontSize:'1.1rem',margin:'0 0 6px',fontFamily:"'Space Grotesk',sans-serif"}}>You cleared {LAST_FMGE.label}. Congratulations, doctor.</h2>
+                <p style={{color:'#94A3B8',fontSize:'0.9rem',margin:0}}>Thank you for telling us. Your result helps the next student get an honest estimate.</p>
+              </div>
+            )
+          }
+          if (fmgeOutcome?.outcome !== 'not_passed') return null
+          const exam = examCountdown(nextFmge)
+          const rescue = planRetakeRescue({ score: fmgeOutcome.score, passPlan: coach?.passPlan, weeksLeft: exam.status === 'scheduled' ? exam.weeks : null })
+          return (
+            <div className="card" style={{marginBottom:24,padding:'20px 24px',border:'1px solid rgba(245,158,11,0.45)'}}>
+              <h2 style={{fontSize:'1.1rem',margin:'0 0 6px',fontFamily:"'Space Grotesk',sans-serif"}}>Your retake plan</h2>
+              <p style={{color:'#CBD5E1',fontSize:'0.9rem',margin:'0 0 12px'}}>
+                {rescue.gap !== null
+                  ? <>You need about <strong>{rescue.gap} more marks</strong> to clear with a margin{fmgeOutcome.score !== null ? ` (you scored ${fmgeOutcome.score})` : ' (from MedDrill\'s estimate)'}. Most repeat takers miss by a few subjects, not the whole syllabus.</>
+                  : <>Practise a little across subjects so MedDrill can size the gap. A timed mock is the fastest way.</>}
+              </p>
+              {rescue.targets.length > 0 && (
+                <>
+                  <div style={{fontSize:'0.8rem',color:'#94A3B8',textTransform:'uppercase',letterSpacing:'0.05em',marginBottom:6}}>Where to find them</div>
+                  <div style={{display:'flex',flexDirection:'column',gap:6,marginBottom:12}}>
+                    {rescue.targets.map((t) => (
+                      <div key={t.subject} style={{display:'flex',justifyContent:'space-between',gap:12,fontSize:'0.9rem'}}>
+                        <span>{t.subject}</span><span style={{color:'#F59E0B',fontWeight:600}}>+{t.marks}</span>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
+              <p style={{color:'#94A3B8',fontSize:'0.85rem',margin:'0 0 12px'}}>
+                Pace: {rescue.questionsPerDay} questions a day and {rescue.mocksPerWeek} timed mocks a week{exam.status === 'scheduled' ? ` for the ${rescue.weeks} weeks to ${exam.dateLabel}` : ' until the next session'}.
+              </p>
+              {fmgeOutcome.carryover_requested && (
+                <p style={{color:'#00D2A0',fontSize:'0.85rem',margin:'0 0 12px'}}>Your pass carries over to the next FMGE at no cost. We&apos;ll confirm the new end date by email.</p>
+              )}
+              <Link href="/fmge/mock" className="btn btn-primary">Start a timed mock</Link>
+            </div>
+          )
+        })()}
 
         {/* ── FMGE PASS LINE ── */}
         {coach?.passPlan && (!coach.examTarget || coach.examTarget === 'FMGE') && (() => {

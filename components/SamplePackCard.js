@@ -1,4 +1,5 @@
 'use client'
+import { FlaskConical as IconFlaskConical, Layers as IconLayers, Target as IconTarget } from 'lucide-react'
 
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
@@ -67,7 +68,7 @@ export default function SamplePackCard({ sample = null, style = {} }) {
               )}
             </div>
             <h2 style={{ fontSize: '1.15rem', margin: '0 0 6px', fontFamily: "'Space Grotesk',sans-serif" }}>
-              🧪 {SAMPLE_PACK_META.title}
+              <IconFlaskConical size="1em" aria-hidden="true" /> {SAMPLE_PACK_META.title}
             </h2>
             <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.86rem', lineHeight: 1.6, maxWidth: 620 }}>
               {SAMPLE_PACK_META.description}
@@ -84,12 +85,12 @@ export default function SamplePackCard({ sample = null, style = {} }) {
           </Link>
           {cards > 0 && (
             <Link href={`/flashcards?source=materials&doc=${sample.id}`} className="btn btn-ghost btn-sm">
-              🃏 Review {cards} cards
+              <IconLayers size="1em" aria-hidden="true" /> Review {cards} cards
             </Link>
           )}
           {questions > 0 && (
             <Link href={`/qbank?source=materials&doc=${sample.id}`} className="btn btn-ghost btn-sm">
-              🎯 Practice {questions} questions
+              <IconTarget size="1em" aria-hidden="true" /> Practice {questions} questions
             </Link>
           )}
         </div>
@@ -110,7 +111,7 @@ export default function SamplePackCard({ sample = null, style = {} }) {
     >
       <div style={{ display: 'flex', gap: 18, alignItems: 'center', flexWrap: 'wrap' }}>
         <div style={{ width: 58, height: 58, borderRadius: 16, background: 'rgba(108,92,231,0.18)', border: '1px solid rgba(139,124,246,0.35)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem', flexShrink: 0 }}>
-          🧪
+          <IconFlaskConical size="1em" aria-hidden="true" />
         </div>
         <div style={{ flex: 1, minWidth: 220 }}>
           <div style={{ color: '#00D2A0', fontSize: '0.7rem', fontWeight: 800, letterSpacing: '0.06em', textTransform: 'uppercase', marginBottom: 5 }}>

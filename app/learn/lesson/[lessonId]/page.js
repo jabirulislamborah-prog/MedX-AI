@@ -1,8 +1,11 @@
 'use client'
+import { keepStreak } from '@/lib/study/keep-streak'
+import CountUp from '@/components/CountUp'
+import { Check as IconCheck, Heart as IconHeart, HeartCrack as IconHeartCrack, Layers as IconLayers, Lightbulb as IconLightbulb, LoaderCircle as IconLoaderCircle, PartyPopper as IconPartyPopper, Star as IconStar, Target as IconTarget, Upload as IconUpload, X as IconX } from 'lucide-react'
 import { useState, useEffect } from 'react'
 import { useRouter } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
-import { hapticNotify } from '@/lib/native/haptics'
+import { hapticImpact, hapticNotify } from '@/lib/native/haptics'
 import { shareContent } from '@/lib/native/share'
 
 export default function LessonPage({ params }) {
@@ -53,6 +56,7 @@ export default function LessonPage({ params }) {
 
   async function submitAnswer(answer) {
     if (answered || !q) return
+    hapticImpact('light')
     setSelected(answer)
     setAnswered(true)
     let response
@@ -77,6 +81,7 @@ export default function LessonPage({ params }) {
 
     const isCorrect = result.is_correct
     hapticNotify(isCorrect ? 'success' : 'error')
+    if (isCorrect) keepStreak()
     const recordedAnswer = result.selected_answer || answer
     setSelected(recordedAnswer)
     if (q.type === 'cloze') setTextInput(recordedAnswer)
@@ -130,23 +135,23 @@ export default function LessonPage({ params }) {
 
   if (loading) return (
     <div style={{minHeight:'100dvh',display:'flex',alignItems:'center',justifyContent:'center',background:'#0F0A1A',color:'#F8F7FF'}}>
-      <div className="animate-spin" style={{fontSize:'2rem'}}>⟳</div>
+      <div className="animate-spin" style={{fontSize:'2rem'}}><IconLoaderCircle size="1em" aria-hidden="true" /></div>
     </div>
   )
 
   if (done) return (
     <div style={{minHeight:'100dvh',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',background:'#0F0A1A',color:'#F8F7FF',gap:24,padding:24}}>
-      <div className="animate-zoom" style={{textAlign:'center'}}>
-        <div style={{fontSize:'5rem',marginBottom:16}}>{hearts > 0 ? '🎉' : '💔'}</div>
+      <div className="" style={{textAlign:'center'}}>
+        <div style={{fontSize:'5rem',marginBottom:16}}>{hearts > 0 ? <IconPartyPopper size="1em" aria-hidden="true" /> : <IconHeartCrack size="1em" aria-hidden="true" />}</div>
         <h1 style={{marginBottom:8}}>{hearts > 0 ? 'Lesson Complete!' : 'Out of Hearts'}</h1>
         <p style={{color:'#A29BCC',marginBottom:24}}>{hearts > 0 ? `You earned ${xpGained} XP!` : 'Better luck next time!'}</p>
-        {hearts > 0 && <div style={{fontSize:'2rem',fontWeight:700,color:'#FDCB6E',marginBottom:32}}>+{xpGained} XP ⭐</div>}
+        {hearts > 0 && <div style={{fontSize:'2rem',fontWeight:700,color:'#FDCB6E',marginBottom:32}}>+<CountUp value={xpGained} /> XP <IconStar size="1em" aria-hidden="true" /></div>}
         <div style={{display:'flex',gap:12,justifyContent:'center',flexWrap:'wrap'}}>
         <button className="btn btn-primary" onClick={() => router.push('/learn')}>Continue Learning →</button>
         {hearts > 0 && <button className="btn btn-ghost" onClick={() => shareContent({
           title: 'MedDrill lesson',
           text: `I just earned ${xpGained} XP in a MedDrill lesson.`,
-        })}>📤 Share</button>}
+        })}><IconUpload size="1em" aria-hidden="true" /> Share</button>}
         </div>
         {lesson?.is_sample && (
           <div className="card" style={{marginTop:8,padding:20,width:'100%',maxWidth:520,textAlign:'left',background:'rgba(0,210,160,0.06)',border:'1px solid rgba(0,210,160,0.25)'}}>
@@ -158,10 +163,10 @@ export default function LessonPage({ params }) {
             </p>
             <div style={{display:'flex',gap:8,flexWrap:'wrap'}}>
               <button className="btn btn-secondary btn-sm" onClick={() => router.push(`/flashcards?source=materials&doc=${lesson.document_id}`)}>
-                🃏 Review flashcards
+                <IconLayers size="1em" aria-hidden="true" /> Review flashcards
               </button>
               <button className="btn btn-ghost btn-sm" onClick={() => router.push(`/qbank?source=materials&doc=${lesson.document_id}`)}>
-                🎯 Practice questions
+                <IconTarget size="1em" aria-hidden="true" /> Practice questions
               </button>
             </div>
             <p style={{color:'#6B6490',fontSize:'0.72rem',margin:'12px 0 0'}}>Original MedDrill content · CC BY 4.0</p>
@@ -178,17 +183,17 @@ export default function LessonPage({ params }) {
       {/* Header */}
       <div style={{maxWidth:680,margin:'0 auto'}}>
         <div style={{display:'flex',alignItems:'center',gap:16,marginBottom:24}}>
-          <button className="btn btn-ghost btn-sm btn-icon" onClick={() => router.push('/learn')} style={{flexShrink:0}}>✕</button>
+          <button className="btn btn-ghost btn-sm btn-icon" onClick={() => router.push('/learn')} style={{flexShrink:0}}><IconX size="1em" aria-hidden="true" /></button>
           <div style={{flex:1}}>
             <div className="progress-bar"><div className="progress-fill" style={{width:`${progress}%`}} /></div>
           </div>
           <div className="hearts">{Array.from({length:5}).map((_,i)=>(
-            <span key={i} className={`heart${i >= hearts?' lost':''}`}>❤️</span>
+            <span key={i} className={`heart${i >= hearts?' lost':''}`}><IconHeart size="1em" aria-hidden="true" /></span>
           ))}</div>
         </div>
 
         {/* Question */}
-        <div className={`question-card animate-fade-up${shake?' animate-shake':''}`}>
+        <div className={`question-card${shake?' animate-shake':''}`}>
           <div style={{ marginBottom: 8 }}>
             <span className="badge badge-primary">{(q.type || q.question_type || 'question').replaceAll('_', ' ').toUpperCase()}</span>
           </div>
@@ -201,14 +206,14 @@ export default function LessonPage({ params }) {
                 let cls='option-btn'
                 if(answered){
                   if(opt.id===q.correct_option_id) cls+=' correct'
-                  else if(selected===opt.id) cls+=' incorrect'
+                  else if(selected===opt.id) cls+=q.submitted_answer===undefined ? ' selected' : ' incorrect'
                 } else if(selected===opt.id) cls+=' selected'
                 return (
                   <button key={opt.id} className={cls} onClick={()=>handleSelect(opt)} disabled={answered}>
                     <span className="option-label">{opt.id.toUpperCase()}</span>
                     <span>{opt.text}</span>
-                    {answered&&opt.id===q.correct_option_id&&<span style={{marginLeft:'auto'}}>✓</span>}
-                    {answered&&selected===opt.id&&opt.id!==q.correct_option_id&&<span style={{marginLeft:'auto'}}>✗</span>}
+                    {answered&&opt.id===q.correct_option_id&&<span style={{marginLeft:'auto'}}><IconCheck size="1em" aria-hidden="true" /></span>}
+                    {answered&&selected===opt.id&&opt.id!==q.correct_option_id&&<span style={{marginLeft:'auto'}}><IconX size="1em" aria-hidden="true" /></span>}
                   </button>
                 )
               })}
@@ -227,7 +232,7 @@ export default function LessonPage({ params }) {
                 } else {
                   style={...style,borderColor:'#2D2654',background:'#1A1432',color:'#F8F7FF'}
                 }
-                return <button key={val} style={style} onClick={()=>handleTrueFalse(val)} disabled={answered}>{val==='true'?'✅ True':'❌ False'}</button>
+                return <button key={val} style={style} onClick={()=>handleTrueFalse(val)} disabled={answered}>{val==='true'?'True':'False'}</button>
               })}
             </div>
           )}
@@ -247,15 +252,15 @@ export default function LessonPage({ params }) {
               />
               {!answered && <button className="btn btn-primary" style={{width:'100%'}} onClick={handleCloze} disabled={!textInput.trim()}>Check Answer</button>}
               {answered && <div style={{padding:'12px 16px',borderRadius:8,background:q.submitted_is_correct?'rgba(0,210,160,0.15)':'rgba(255,107,107,0.15)',color:q.submitted_is_correct?'#00D2A0':'#FF6B6B',fontWeight:600}}>
-                {q.submitted_is_correct?'✓ Correct!':'✗ Answer: '+q.correct_answer}
+                {q.submitted_is_correct?'Correct!':'Answer:'+q.correct_answer}
               </div>}
             </div>
           )}
 
           {/* Explanation */}
           {answered && q.explanation && (
-            <div style={{marginTop:20,padding:'16px',background:'rgba(108,92,231,0.1)',border:'1px solid rgba(108,92,231,0.3)',borderRadius:12,fontSize:'0.9rem',lineHeight:1.6,color:'#A29BCC',animationDelay:'0.3s'}} className="animate-fade-up">
-              <strong style={{color:'#8B7CF6'}}>💡 Explanation:</strong> {q.explanation}
+            <div style={{marginTop:20,padding:'16px',background:'rgba(108,92,231,0.1)',border:'1px solid rgba(108,92,231,0.3)',borderRadius:12,fontSize:'0.9rem',lineHeight:1.6,color:'#A29BCC',animationDelay:'0.3s'}} className="">
+              <strong style={{color:'#8B7CF6'}}><IconLightbulb size="1em" aria-hidden="true" /> Explanation:</strong> {q.explanation}
             </div>
           )}
         </div>

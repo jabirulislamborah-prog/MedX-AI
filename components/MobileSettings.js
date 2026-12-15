@@ -3,9 +3,11 @@ import { useEffect, useState } from 'react'
 import { isNativePlatform } from '@/lib/native/platform'
 import { appLockAvailable } from '@/lib/native/biometrics'
 import { setDailyReminder } from '@/lib/native/reminders'
+import { VIBRATION_KEY, vibrate, vibrationEnabled } from '@/lib/native/haptics'
 
 export default function MobileSettings() {
-  const [visible, setVisible] = useState(false)
+  const [native, setNative] = useState(false)
+  const [vibration, setVibration] = useState(true)
   const [biometry, setBiometry] = useState(false)
   const [appLock, setAppLock] = useState(false)
   const [reminder, setReminder] = useState(false)
@@ -13,8 +15,9 @@ export default function MobileSettings() {
 
   useEffect(() => {
     Promise.resolve().then(async () => {
+      setVibration(vibrationEnabled())
       if (!isNativePlatform()) return
-      setVisible(true)
+      setNative(true)
       setAppLock(window.localStorage.getItem('meddrill:app-lock') === '1')
       setReminder(window.localStorage.getItem('meddrill:daily-reminder') === '1')
       setBiometry(await appLockAvailable())
@@ -47,13 +50,29 @@ export default function MobileSettings() {
     setMessage(next ? 'Daily reminder set for 8:00 PM.' : 'Daily reminder turned off.')
   }
 
-  if (!visible) return null
+  function toggleVibration() {
+    const next = !vibration
+    window.localStorage.setItem(VIBRATION_KEY, next ? '1' : '0')
+    setVibration(next)
+    if (next) vibrate('success')
+  }
 
   return (
     <section className="card mobile-settings" aria-labelledby="mobile-settings-title">
       <h3 id="mobile-settings-title" style={{ fontSize: '0.8rem', fontWeight: 600, color: '#94A3B8', marginBottom: 16, textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-        📱 Mobile settings
+        Feedback and device
       </h3>
+
+      <div className="settings-row" style={native ? undefined : { borderBottom: 'none' }}>
+        <div>
+          <div style={{ fontWeight: 600, fontSize: '0.92rem' }}>Vibration</div>
+          <div style={{ color: '#64748B', fontSize: '0.78rem', marginTop: 2 }}>A short buzz when you answer. Not available on iPhone in the browser.</div>
+        </div>
+        <button type="button" role="switch" aria-checked={vibration} aria-label="Vibration" className={`toggle${vibration ? ' on' : ''}`} onClick={toggleVibration}>
+          <span /></button>
+      </div>
+
+      {native && <>
 
       <div className="settings-row">
         <div>
@@ -88,6 +107,8 @@ export default function MobileSettings() {
         >
           <span /></button>
       </div>
+
+      </>}
 
       {message && <p role="status" style={{ color: '#93C5FD', fontSize: '0.8rem', marginTop: 12 }}>{message}</p>}
     </section>

@@ -1,4 +1,5 @@
 'use client'
+import { Zap as IconZap } from 'lucide-react'
 import { useState } from 'react'
 import Link from 'next/link'
 import { formatClock, useSprintTimer } from '@/components/coach/useSprintTimer'
@@ -43,7 +44,7 @@ export default function SprintWidget() {
   return (
     <div className="card" style={{ padding: 20, display: 'flex', flexDirection: 'column', gap: 12 }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-        <span style={{ fontSize: '1.3rem' }} aria-hidden="true">⚡</span>
+        <span style={{ fontSize: '1.3rem' }} aria-hidden="true"><IconZap size="1em" aria-hidden="true" /></span>
         <h3 style={{ margin: 0, fontSize: '1rem', fontFamily: "'Space Grotesk', sans-serif" }}>Sprint mode</h3>
       </div>
       <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.82rem', lineHeight: 1.55 }}>
@@ -94,7 +95,7 @@ export default function SprintWidget() {
       {error && <p role="alert" style={{ margin: 0, color: '#FCA5A5', fontSize: '0.82rem' }}>{error}</p>}
 
       {plan && (
-        <div className="animate-fade-up" style={{ padding: 14, borderRadius: 12, background: 'rgba(0,210,160,0.08)', border: '1px solid rgba(0,210,160,0.35)' }}>
+        <div className="" style={{ padding: 14, borderRadius: 12, background: 'rgba(0,210,160,0.08)', border: '1px solid rgba(0,210,160,0.35)' }}>
           <strong style={{ display: 'block', color: '#00D2A0', fontSize: '0.9rem' }}>{plan.title}</strong>
           <p style={{ margin: '6px 0 4px', color: '#F8F7FF', fontSize: '0.85rem', fontWeight: 600, lineHeight: 1.5 }}>{plan.headline}</p>
           <ol style={{ margin: '4px 0 10px', paddingLeft: 18, color: '#E0DFF8', fontSize: '0.8rem', lineHeight: 1.6 }}>

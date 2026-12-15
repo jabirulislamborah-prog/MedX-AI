@@ -109,12 +109,16 @@ export async function POST(request) {
       return fail(400, 'Please enter a valid email address', 'invalid_email')
     }
     console.error('signup: admin.createUser failed', createError)
-    return fail(502, 'We could not create your account server-side. Nothing was saved — please try again.', 'create_failed')
+    return fail(502, "We couldn't create your account. Nothing was saved, so please try again.", 'create_failed')
   }
 
   if (!created?.user) {
     return fail(502, 'We could not create your account. Please try again.', 'create_failed')
   }
+
+  // The beta is for FMGE candidates; onboarding lets them change it.
+  const { error: examError } = await admin.from('profiles').update({ exam_target: 'FMGE' }).eq('id', created.user.id)
+  if (examError) console.error('signup: could not set the default exam', examError.message)
 
   // Establish the session so the browser lands on onboarding already signed in.
   const supabase = await createClient()

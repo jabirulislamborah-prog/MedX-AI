@@ -433,7 +433,7 @@ input, textarea, select { font-family: inherit; }
 .animate-pop-in { animation: pop-in 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; }
 
 /* Skeleton */
-.skeleton { background: linear-gradient(90deg, var(--surface) 25%, var(--surface-2) 50%, var(--surface) 75%); background-size:200% 100%; animation: shimmer 1.5s infinite; border-radius: var(--radius); }
+.skeleton { background: linear-gradient(90deg, var(--surface) 25%, var(--surface-2) 50%, var(--surface) 75%); background-size:200% 100%; border-radius: var(--radius); }
 
 /* Layout */
 .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
@@ -910,3 +910,22 @@ body {
   }
 }
 
+
+/* One icon set (lucide): sits on the text baseline at the surrounding size. */
+.lucide { display: inline-block; vertical-align: -0.15em; flex-shrink: 0; }
+
+/* Motion is reserved for answer feedback, XP, streak and score reveal, and
+   switched off entirely for people who ask for that. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .confetti-container { display: none; }
+}
+
+/* Lives remaining read as solid hearts; lost ones stay outlined. */
+.heart:not(.lost) .lucide { fill: currentColor; color: #FF6B6B; }

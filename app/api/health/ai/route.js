@@ -30,7 +30,7 @@ export async function GET(request) {
 
   if (!authorized) {
     return Response.json(
-      { error: 'Unauthorized' },
+      { error: 'Please sign in again.' },
       { status: 401, headers: { 'Cache-Control': 'private, no-store' } }
     )
   }

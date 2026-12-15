@@ -1,7 +1,9 @@
 'use client'
+import { Flame as IconFlame, LoaderCircle as IconLoaderCircle, Stethoscope as IconStethoscope } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import Link from 'next/link'
+import SocialSignIn from '@/components/SocialSignIn'
 import { createClient } from '@/lib/supabase/client'
 
 export default function LoginPage() {
@@ -14,7 +16,11 @@ export default function LoginPage() {
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      if (new URLSearchParams(window.location.search).get('deleted') === '1') {
+      const params = new URLSearchParams(window.location.search)
+      if (params.get('error') === 'confirmation_failed') {
+        setError("That sign-in didn't finish. Try again.")
+      }
+      if (params.get('deleted') === '1') {
         setNotice('Your account and all of its data have been deleted.')
       }
     }, 0)
@@ -42,7 +48,7 @@ export default function LoginPage() {
         } else if (/invalid login credentials/i.test(message)) {
           setError('Wrong email or password. If you just signed up, use the exact password you chose.')
         } else {
-          setError(message || 'Unable to sign in. Please try again.')
+          setError(message || "Couldn't sign you in. Try again.")
         }
         setLoading(false)
         return
@@ -53,11 +59,11 @@ export default function LoginPage() {
         const nextPath = new URLSearchParams(window.location.search).get('next') || '/dashboard'
         window.location.href = nextPath.startsWith('/') && !nextPath.startsWith('//') ? nextPath : '/dashboard'
       } else {
-        setError('Please check your email to verify your account')
+        setError('Check your email to verify your account.')
         setLoading(false)
       }
     } catch (err) {
-      setError('Unable to connect. Please try again.')
+      setError("Can't connect. Check your internet and try again.")
       setLoading(false)
     }
   }
@@ -89,7 +95,7 @@ export default function LoginPage() {
               borderRadius: 16, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.6rem',
               boxShadow: '0 8px 32px rgba(30,64,175,0.3)'
             }}>
-              ⚕️
+              <IconStethoscope size="1em" aria-hidden="true" />
             </div>
           </Link>
         </div>
@@ -105,8 +111,10 @@ export default function LoginPage() {
             Welcome back
           </h1>
           <p style={{ color: '#94A3B8', fontSize: '0.9rem', textAlign: 'center', marginBottom: 28 }}>
-            Continue your streak 🔥
+            Continue your streak <IconFlame size="1em" aria-hidden="true" />
           </p>
+
+          <SocialSignIn />
 
           <form onSubmit={handleLogin} style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
             <div>
@@ -194,14 +202,17 @@ export default function LoginPage() {
             >
               {loading ? (
                 <>
-                  <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}>⟳</span>
+                  <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}><IconLoaderCircle size="1em" aria-hidden="true" /></span>
                   Signing in...
                 </>
               ) : (
-                '🔑 Sign In'
+                'Sign In'
               )}
             </button>
           </form>
+          <p style={{ textAlign: 'center', color: '#94A3B8', fontSize: '0.78rem', marginTop: 16 }}>
+            By continuing you agree to the <Link href="/terms" style={{ color: '#3B82F6' }}>Terms</Link> and <Link href="/privacy" style={{ color: '#3B82F6' }}>Privacy notice</Link>.
+          </p>
 
           <div style={{ display: 'flex', alignItems: 'center', gap: 16, margin: '24px 0' }}>
             <div style={{ flex: 1, height: 1, background: '#334155' }} />

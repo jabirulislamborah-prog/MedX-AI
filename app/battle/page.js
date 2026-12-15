@@ -1,4 +1,6 @@
 'use client'
+import EmptyState from '@/components/EmptyState'
+import { Check as IconCheck, Clipboard as IconClipboard, Handshake as IconHandshake, HeartCrack as IconHeartCrack, Hourglass as IconHourglass, Link2 as IconLink2, Pointer as IconPointer, Swords as IconSwords, Target as IconTarget, Timer as IconTimer, Trophy as IconTrophy, Upload as IconUpload, Zap as IconZap } from 'lucide-react'
 import { useState, useEffect, useCallback, useRef } from 'react'
 import Sidebar from '@/components/layout/Sidebar'
 import Link from 'next/link'
@@ -7,8 +9,8 @@ import { appOrigin } from '@/lib/native/platform'
 import { shareContent } from '@/lib/native/share'
 
 const MODES = [
-  { id:'quick', label:'Quick Battle', questions:10, time:60, icon:'⚡', desc:'10 questions • 1 min each' },
-  { id:'standard', label:'Standard Battle', questions:30, time:90, icon:'⚔️', desc:'30 questions • 90 sec each' },
+  { id:'quick', label:'Quick Battle', questions:10, time:60, icon:IconZap, desc:'10 questions • 1 min each' },
+  { id:'standard', label:'Standard Battle', questions:30, time:90, icon:IconSwords, desc:'30 questions • 90 sec each' },
 ]
 
 export default function BattlePage() {
@@ -115,8 +117,8 @@ export default function BattlePage() {
     if (!user || !joinCode) return
     const supabase = await getSupabase()
     const { data: found } = await supabase.from('battles').select('*').eq('invite_code', joinCode.toUpperCase()).single()
-    if (!found) return alert('Invalid invite code!')
-    if (found.status !== 'waiting') return alert('Battle already started or completed!')
+    if (!found) return alert("That code didn't match a battle. Check it and try again.")
+    if (found.status !== 'waiting') return alert('That battle has already started or finished.')
     const { data, error } = await supabase.from('battles').update({ opponent_id: user.id, status: 'active' }).eq('id', found.id).select().single()
     if (!error && data) { setBattle(data); startBattleGame(data.mode) }
   }
@@ -145,7 +147,7 @@ export default function BattlePage() {
       <Sidebar />
       <main className="main-content" style={{padding:'24px',paddingTop:'72px'}}>
         <div style={{marginBottom:24}}>
-          <h1 style={{fontSize:'1.6rem',marginBottom:4}}>⚔️ Battle Mode</h1>
+          <h1 style={{fontSize:'1.6rem',marginBottom:4}}><IconSwords size="1em" aria-hidden="true" /> Battle Mode</h1>
           <p style={{color:'#A29BCC',fontSize:'0.88rem'}}>Challenge friends in real-time duels</p>
         </div>
 
@@ -159,7 +161,7 @@ export default function BattlePage() {
                     borderRadius:16,background:mode===m.id?'rgba(108,92,231,0.15)':'#1A1432',
                     color:'#F8F7FF',cursor:'pointer',textAlign:'center',transition:'all 0.2s'
                   }}>
-                    <div style={{fontSize:'2.2rem',marginBottom:10}}>{m.icon}</div>
+                    <div style={{fontSize:'2.2rem',marginBottom:10}}><m.icon size="1em" aria-hidden="true" /></div>
                     <div style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700,fontSize:'1rem',marginBottom:4}}>{m.label}</div>
                     <div style={{color:'#A29BCC',fontSize:'0.8rem'}}>{m.desc}</div>
                   </button>
@@ -167,24 +169,24 @@ export default function BattlePage() {
               </div>
 
               {mode && (
-                <div className="animate-fade-up">
+                <div className="">
                   <div className="card" style={{marginBottom:16,padding:24}}>
-                    <h3 style={{marginBottom:12}}>🔗 Your Battle Code</h3>
+                    <h3 style={{marginBottom:12}}><IconLink2 size="1em" aria-hidden="true" /> Your Battle Code</h3>
                     <div style={{display:'flex',gap:10,alignItems:'center'}}>
                       <div style={{flex:1,background:'#0F0A1A',border:'1.5px solid #2D2654',borderRadius:10,padding:'14px 20px',fontWeight:700,fontSize:'1.4rem',letterSpacing:'0.15em',textAlign:'center',color:'#8B7CF6'}}>
                         {inviteCode}
                       </div>
-                      <button className="btn btn-primary btn-sm" onClick={copyCode} aria-label="Copy battle code">{copied ? '✓' : '📋'}</button>
+                      <button className="btn btn-primary btn-sm" onClick={copyCode} aria-label="Copy battle code">{copied ? <IconCheck size="1em" aria-hidden="true" /> : <IconClipboard size="1em" aria-hidden="true" />}</button>
                       <button className="btn btn-ghost btn-sm" aria-label="Share battle code" onClick={() => shareContent({
                         title: 'MedDrill battle',
                         text: `Join my MedDrill battle with code ${inviteCode}.`,
                         url: `${appOrigin()}/battle`,
-                      })}>📤</button>
+                      })}><IconUpload size="1em" aria-hidden="true" /></button>
                     </div>
                   </div>
 
                   <div className="card" style={{padding:20,marginBottom:16}}>
-                    <h3 style={{marginBottom:10}}>🎯 Join a Battle</h3>
+                    <h3 style={{marginBottom:10}}><IconTarget size="1em" aria-hidden="true" /> Join a Battle</h3>
                     <div style={{display:'flex',gap:10}}>
                       <input className="input" placeholder="Enter code..." value={joinCode} onChange={e => setJoinCode(e.target.value.toUpperCase())} style={{letterSpacing:'0.1em',maxWidth:200}} />
                       <button className="btn btn-secondary btn-sm" onClick={joinBattleRoom}>Join</button>
@@ -192,27 +194,26 @@ export default function BattlePage() {
                   </div>
 
                   <button className="btn btn-primary" style={{width:'100%',padding:'14px',fontSize:'1rem'}} onClick={createBattleRoom}>
-                    ⚔️ Create Battle Room
+                    <IconSwords size="1em" aria-hidden="true" /> Create Battle Room
                   </button>
                 </div>
               )}
 
               {!mode && (
-                <div style={{textAlign:'center',padding:40,color:'#A29BCC'}}>
-                  <div style={{fontSize:'2.5rem',marginBottom:12}}>👆</div>
-                  <p>Select a battle mode above to get started</p>
-                </div>
+                <EmptyState icon={IconSwords} line="No duels yet. A quick one takes ten questions.">
+                  <button className="btn btn-primary" onClick={() => setMode('quick')}>Set up a quick battle</button>
+                </EmptyState>
               )}
             </>
           )}
 
           {phase === 'waiting' && (
-            <div className="card animate-fade-up" style={{textAlign:'center',padding:48}}>
-              <div style={{fontSize:'3.5rem',marginBottom:16,animation:'bounce 2s infinite'}}>⚔️</div>
-              <h3 style={{marginBottom:10}}>Waiting for opponent...</h3>
+            <div className="card" style={{textAlign:'center',padding:48}}>
+              <div style={{fontSize:'3.5rem',marginBottom:16,}}><IconSwords size="1em" aria-hidden="true" /></div>
+              <h3 style={{marginBottom:10}}>Waiting for your opponent</h3>
               <p style={{color:'#A29BCC',marginBottom:20}}>Share your code: <strong style={{color:'#8B7CF6',fontFamily:'monospace',letterSpacing:'0.1em'}}>{inviteCode}</strong></p>
               <div style={{padding:'12px 20px',borderRadius:12,background:'rgba(253,203,110,0.1)',border:'1px solid rgba(253,203,110,0.2)',color:'#FDCB6E',fontSize:'0.88rem',fontWeight:600}}>
-                ⏳ Room is live — game starts when opponent joins
+                <IconHourglass size="1em" aria-hidden="true" /> The room is open. It starts when your opponent joins.
               </div>
             </div>
           )}
@@ -223,7 +224,7 @@ export default function BattlePage() {
             const isWin = score > opponentScore
             const isLose = score < opponentScore
             return (
-              <div className="animate-fade-up">
+              <div className="">
                 {/* Battle HUD */}
                 <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:16,flexWrap:'wrap',gap:8}}>
                   <div style={{display:'flex',alignItems:'center',gap:16}}>
@@ -240,9 +241,8 @@ export default function BattlePage() {
                     border: `1px solid ${timeLeft <= 10 ? 'rgba(255,107,107,0.4)' : 'rgba(26,79,214,0.3)'}`,
                     color: timeLeft <= 10 ? '#FF6B6B' : 'white',
                     fontFamily:'monospace',fontSize:'1.1rem',fontWeight:700,
-                    animation: timeLeft <= 10 ? 'pulse 1s infinite' : 'none'
-                  }}>
-                    ⏱ {formatTime(timeLeft)}
+}}>
+                    <IconTimer size="1em" aria-hidden="true" /> {formatTime(timeLeft)}
                   </div>
                 </div>
 
@@ -269,9 +269,9 @@ export default function BattlePage() {
           })()}
 
           {phase === 'result' && (
-            <div className="card animate-zoom" style={{textAlign:'center',padding:48}}>
+            <div className="card" style={{textAlign:'center',padding:48}}>
               <div style={{fontSize:'4.5rem',marginBottom:16}}>
-                {score > opponentScore ? '🏆' : score < opponentScore ? '💔' : '🤝'}
+                {score > opponentScore ? <IconTrophy size="1em" aria-hidden="true" /> : score < opponentScore ? <IconHeartCrack size="1em" aria-hidden="true" /> : <IconHandshake size="1em" aria-hidden="true" />}
               </div>
               <h2 style={{marginBottom:8,fontFamily:"'Space Grotesk',sans-serif"}}>
                 {score > opponentScore ? 'You Won!' : score < opponentScore ? 'You Lost!' : "It's a Tie!"}

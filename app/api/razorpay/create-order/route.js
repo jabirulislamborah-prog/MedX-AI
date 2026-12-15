@@ -10,7 +10,7 @@ export async function GET() {
 export async function POST() {
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
   return Response.json(
     { error: 'Paid subscription checkout is not configured' },

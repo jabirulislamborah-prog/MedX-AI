@@ -14,11 +14,11 @@ export default function PrivacyPage() {
       <article style={{ maxWidth: 780, margin: '0 auto' }}>
         <Link href="/" style={{ color: '#60A5FA' }}>← MedDrill home</Link>
         <h1 style={{ fontSize: '2.4rem', marginTop: 28 }}>Privacy notice</h1>
-        <p style={paragraphStyle}>Last updated: November 20, 2026. This notice explains the information MedDrill processes when you use this medical-study application, including its iOS and Android apps.</p>
+        <p style={paragraphStyle}>Last updated: December 14, 2026. This notice explains the information MedDrill processes when you use this medical-study application, including its iOS and Android apps.</p>
 
         <section style={sectionStyle}>
           <h2>Information you provide</h2>
-          <p style={paragraphStyle}>We process your account details, study preferences, learning activity, messages you send to study tools, and files you upload. Do not upload patient records, identifiable health information, or other confidential information.</p>
+          <p style={paragraphStyle}>We process your account details, study preferences, learning activity, messages you send to study tools, and files you upload. If you sign in with Google or another provider, we receive your name, email address and profile picture from it. Do not upload patient records, identifiable health information, or other confidential information.</p>
         </section>
 
         <section style={sectionStyle}>

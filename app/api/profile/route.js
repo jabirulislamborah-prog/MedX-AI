@@ -8,7 +8,7 @@ export async function GET(request) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
   const { data } = await supabase.from('profiles').select('id,full_name,bio,medical_school,exam_target,avatar_url,avatar_config,email,onboarding_complete,hearts,xp,level,streak_days,last_active_date,plan,created_at,updated_at').eq('id', user.id).single()
   return Response.json({ profile: data }, { headers: { 'Cache-Control': 'private, no-store' } })
 }
@@ -19,16 +19,16 @@ export async function PATCH(request) {
 
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
-  if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+  if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
   
   let body
   try {
     body = await request.json()
   } catch {
-    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+    return Response.json({ error: "That didn't go through. Refresh the page and try again." }, { status: 400 })
   }
   if (!body || typeof body !== 'object' || Array.isArray(body)) {
-    return Response.json({ error: 'Invalid request body' }, { status: 400 })
+    return Response.json({ error: "That didn't go through. Refresh the page and try again." }, { status: 400 })
   }
   
   // Validate and sanitize all inputs

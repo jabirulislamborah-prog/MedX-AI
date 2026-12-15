@@ -1,11 +1,15 @@
 'use client'
+import { keepStreak } from '@/lib/study/keep-streak'
+import CountUp from '@/components/CountUp'
+import PageSkeleton from '@/components/Skeleton'
+import { BookOpen as IconBookOpen, Brain as IconBrain, Check as IconCheck, CircleCheck as IconCircleCheck, CircleX as IconCircleX, File as IconFile, Flag as IconFlag, Flame as IconFlame, Heart as IconHeart, Inbox as IconInbox, PartyPopper as IconPartyPopper, RotateCcw as IconRotateCcw, Star as IconStar, Target as IconTarget, TrendingUp as IconTrendingUp, Upload as IconUpload, X as IconX } from 'lucide-react'
 import { Suspense, useState, useEffect, useRef, useMemo } from 'react'
 import Sidebar from '@/components/layout/Sidebar'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import Celebration, { NotificationToast, Hearts } from '@/components/Celebration'
 import { QBANK_QUESTIONS } from '@/lib/data/qbank'
-import { hapticNotify } from '@/lib/native/haptics'
+import { hapticImpact, hapticNotify } from '@/lib/native/haptics'
 import { shareContent } from '@/lib/native/share'
 
 function QBankContent() {
@@ -45,6 +49,7 @@ function QBankContent() {
   const [streak, setStreak] = useState(0)
   const [documents, setDocuments] = useState([])
   const startTimeRef = useRef(0)
+  const pendingRef = useRef(false)
   const [streakBonus, setStreakBonus] = useState(false)
   const [focusMode, setFocusMode] = useState(false)
   const [focusPaused, setFocusPaused] = useState(false)
@@ -144,12 +149,31 @@ function QBankContent() {
 
   const q = questions[current]
 
+  async function saveAttempt(payload, attempt = 1) {
+    try {
+      const response = await fetch('/api/qbank/general', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      })
+      if (!response.ok) throw new Error()
+    } catch {
+      if (attempt < 3) setTimeout(() => saveAttempt(payload, attempt + 1), attempt * 2000)
+      else setToast({ message: "That answer didn't save. You can keep going.", type: 'streak' })
+    }
+  }
+
   async function handleSelect(opt) {
     if (answered || !q || focusComplete) return
     const timeTaken = new Date().getTime() - startTimeRef.current
     let isCorrect = opt.is_correct === true
     let alreadyAnswered = false
     let selectedOptionId = opt.id
+    if (pendingRef.current) return
+    pendingRef.current = true
+    hapticImpact('light')
+    setSelected(opt.id) // show the tap before the server answers
+    const release = () => { pendingRef.current = false; setSelected(null) }
 
     if (source === 'curated') {
       try {
@@ -161,6 +185,7 @@ function QBankContent() {
         const result = await response.json().catch(() => ({}))
         if (!response.ok) {
           setToast({ message: result.error || 'Your answer could not be checked.', type: 'streak' })
+          release()
           return
         }
         isCorrect = result.is_correct
@@ -174,37 +199,13 @@ function QBankContent() {
           : question))
       } catch {
         setToast({ message: 'Your answer could not be checked. Check your connection and try again.', type: 'streak' })
+        release()
         return
       }
     } else if (source === 'general') {
-      // Grade through the server so the attempt Drilly remembers is the one the
-      // answer key actually supports, not the browser's opinion.
-      try {
-        const response = await fetch('/api/qbank/general', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ question_id: q.id, selected_option_id: opt.id, time_taken_ms: timeTaken }),
-        })
-        const result = await response.json().catch(() => ({}))
-        if (!response.ok) {
-          setToast({ message: result.error || 'Your answer could not be checked.', type: 'streak' })
-          return
-        }
-        isCorrect = result.is_correct === true
-        setQuestions(existing => existing.map(question => question.id === q.id
-          ? {
-              ...question,
-              explanation: result.explanation || question.explanation,
-              options: (Array.isArray(question.options) ? question.options : []).map(option => ({
-                ...option,
-                is_correct: option.id === result.correct_option_id,
-              })),
-            }
-          : question))
-      } catch {
-        setToast({ message: 'Your answer could not be checked. Check your connection and try again.', type: 'streak' })
-        return
-      }
+      // The open bank ships its key, so the verdict is instant. The server
+      // still re-grades and records the attempt in the background.
+      saveAttempt({ question_id: q.id, selected_option_id: opt.id, time_taken_ms: timeTaken })
     } else if (source === 'materials') {
       try {
         const response = await fetch('/api/qbank/generate', {
@@ -215,6 +216,7 @@ function QBankContent() {
         const result = await response.json().catch(() => ({}))
         if (!response.ok) {
           setToast({ message: result.error || 'Your answer could not be saved. Please try again.', type: 'streak' })
+          release()
           return
         }
         isCorrect = result.is_correct
@@ -243,9 +245,11 @@ function QBankContent() {
           : question))
       } catch {
         setToast({ message: 'Your answer could not be saved. Check your connection and try again.', type: 'streak' })
+        release()
         return
       }
     }
+    pendingRef.current = false
     setSelected(selectedOptionId)
     setAnswered(true)
     hapticNotify(isCorrect ? 'success' : 'error')
@@ -257,15 +261,13 @@ function QBankContent() {
         setXp(x => x + gained)
         setXpEarned(value => value + gained)
         setCelebration('xp')
-        setToast({ message: `+${gained} XP ${streakBonus ? '🔥 STREAK BONUS!' : ''}`, type: 'xp' })
+        setToast({ message: `+${gained} XP ${streakBonus ? 'streak bonus' : ''}`, type: 'xp' })
       }
       if (!alreadyAnswered) {
         setStreak(s => s + 1)
-        setStreakBonus(s >= 4)
+        setStreakBonus(streak >= 4)
       }
-      if (source === 'materials' && !alreadyAnswered) {
-        await fetch('/api/profile/streak', { method: 'POST' }).catch(() => {})
-      }
+      if (!alreadyAnswered) keepStreak()
       if (source !== 'materials') setTimeout(() => setCelebration(null), 800)
     } else {
       setScore(s => ({ ...s, total: s.total + 1 }))
@@ -274,7 +276,7 @@ function QBankContent() {
         setStreak(0)
         setStreakBonus(false)
         setCelebration('wrong')
-        setToast({ message: 'Wrong answer — lose a heart!', type: 'streak' })
+        setToast({ message: 'Not quite. You lost a heart.', type: 'streak' })
         setTimeout(() => setCelebration(null), 600)
       }
     }
@@ -313,7 +315,6 @@ function QBankContent() {
     setSelected(null); setAnswered(false)
     if (current + 1 >= questions.length) {
       setDone(true)
-      if (score.correct / questions.length >= 0.7) setCelebration('confetti')
     } else {
       setCurrent(c => c + 1)
       startTimeRef.current = new Date().getTime()
@@ -328,21 +329,16 @@ function QBankContent() {
     return <MaterialDocsSelector documents={documents} />
   }
 
-  if (loading) return (
-    <div style={{ minHeight: '100dvh', background: '#0F0A1A', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#A29BCC', flexDirection: 'column', gap: 16 }}>
-      <div style={{ fontSize: '3rem', animation: 'bounce 2s infinite' }}>🎯</div>
-      <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 700, fontSize: '1.2rem' }}>Loading your drill...</div>
-    </div>
-  )
+  if (loading) return <PageSkeleton blocks={[48, 120, 56, 56, 56, 56]} label="Loading questions" />
 
   if (!questions.length) return (
     <div style={{ display: 'flex' }}>
       <Sidebar />
       <main className="main-content" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', minHeight: '100dvh', padding: '32px' }}>
         <div style={{ textAlign: 'center', maxWidth: 400 }}>
-          <div style={{ fontSize: '4rem', marginBottom: 16 }}>📭</div>
-          <h2 style={{ marginBottom: 12 }}>No questions available</h2>
-          <p style={{ color: '#A29BCC', marginBottom: 24 }}>Try another source.</p>
+          <div style={{ fontSize: '4rem', marginBottom: 16 }}><IconInbox size="1em" aria-hidden="true" /></div>
+          <h2 style={{ marginBottom: 12 }}>No questions here yet.</h2>
+          <p style={{ color: '#A29BCC', marginBottom: 24 }}>Pick a different question bank.</p>
           <Link href="/qbank" className="btn btn-ghost">← Choose Source</Link>
         </div>
       </main>
@@ -351,26 +347,26 @@ function QBankContent() {
 
   if (done) return (
     <div style={{ minHeight: '100dvh', background: '#0F0A1A', color: '#F8F7FF', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 24 }}>
-      <div className="card animate-zoom" style={{ textAlign: 'center', padding: 48, maxWidth: 480 }}>
-        <div style={{ fontSize: '5rem', marginBottom: 16 }}>{score.correct / questions.length >= 0.8 ? '🎉' : score.correct / questions.length >= 0.6 ? '📈' : '📚'}</div>
+      <div className="card" style={{ textAlign: 'center', padding: 48, maxWidth: 480 }}>
+        <div style={{ fontSize: '5rem', marginBottom: 16 }}>{score.correct / questions.length >= 0.8 ? <IconPartyPopper size="1em" aria-hidden="true" /> : score.correct / questions.length >= 0.6 ? <IconTrendingUp size="1em" aria-hidden="true" /> : <IconBookOpen size="1em" aria-hidden="true" />}</div>
         <h2 style={{ marginBottom: 8 }}>Session Complete!</h2>
         <div style={{ fontFamily: "'Space Grotesk', sans-serif", fontSize: '3rem', fontWeight: 800, color: score.correct / questions.length >= 0.7 ? '#00D2A0' : '#FF6B6B', margin: '16px 0', letterSpacing: '-0.04em' }}>
           {score.correct}/{questions.length}
         </div>
         <p style={{ color: '#A29BCC', marginBottom: 20 }}>{Math.round(score.correct / questions.length * 100)}% accuracy</p>
         <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap' }}>
-          <span style={{ padding: '8px 16px', borderRadius: 999, background: 'rgba(0,210,160,0.1)', border: '1px solid rgba(0,210,160,0.3)', color: '#00D2A0', fontWeight: 700 }}>⭐ {xpEarned} XP earned</span>
-          <span style={{ padding: '8px 16px', borderRadius: 999, background: 'rgba(255,107,107,0.1)', border: '1px solid rgba(255,107,107,0.3)', color: '#FF6B6B', fontWeight: 700 }}>❤️ {hearts} hearts left</span>
+          <span style={{ padding: '8px 16px', borderRadius: 999, background: 'rgba(0,210,160,0.1)', border: '1px solid rgba(0,210,160,0.3)', color: '#00D2A0', fontWeight: 700 }}><IconStar size="1em" aria-hidden="true" /> <CountUp value={xpEarned} /> XP earned</span>
+          <span style={{ padding: '8px 16px', borderRadius: 999, background: 'rgba(255,107,107,0.1)', border: '1px solid rgba(255,107,107,0.3)', color: '#FF6B6B', fontWeight: 700 }}><IconHeart size="1em" aria-hidden="true" /> {hearts} hearts left</span>
         </div>
         <div style={{ display: 'flex', gap: 12, justifyContent: 'center', marginTop: 24, flexWrap: 'wrap' }}>
           <button className="btn btn-primary" onClick={() => { setCurrent(0); setScore({ correct: 0, total: 0 }); setDone(false); setSelected(null); setAnswered(false); setHearts(5); setXp(0); setXpEarned(0); setStreak(0) }}>
-            🔄 Try Again
+            <IconRotateCcw size="1em" aria-hidden="true" /> Try Again
           </button>
           <Link href="/qbank" className="btn btn-ghost">Choose Source</Link>
           <button className="btn btn-ghost" onClick={() => shareContent({
             title: 'MedDrill QBank',
             text: `I scored ${score.correct}/${questions.length} (${Math.round(score.correct / questions.length * 100)}%) on a MedDrill QBank drill.`,
-          })}>📤 Share</button>
+          })}><IconUpload size="1em" aria-hidden="true" /> Share</button>
         </div>
       </div>
     </div>
@@ -400,8 +396,8 @@ function QBankContent() {
               <button type="button" onClick={endFocusSession} className="btn btn-ghost btn-sm">Exit focus</button>
             </div>
           ) : (
-            <div style={{ display: 'flex', gap: 8 }}>
-              <button type="button" onClick={() => startFocusSession(5)} className="btn btn-ghost btn-sm">🧠 ADHD-friendly focus · 5 min</button>
+            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+              <button type="button" onClick={() => startFocusSession(5)} className="btn btn-ghost btn-sm"><IconBrain size="1em" aria-hidden="true" /> ADHD-friendly focus · 5 min</button>
               <button type="button" onClick={() => startFocusSession(10)} className="btn btn-ghost btn-sm">Focus · 10 min</button>
             </div>
           )}
@@ -418,12 +414,12 @@ function QBankContent() {
             <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
               <Hearts count={hearts} max={5} />
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '6px 12px', borderRadius: 999, background: 'rgba(253,203,110,0.1)', border: '1px solid rgba(253,203,110,0.2)' }}>
-                <span style={{ fontSize: '1.1rem', animation: streak >= 3 ? 'pulse 1s infinite' : 'none' }}>🔥</span>
+                <span style={{ fontSize: '1.1rem',}}><IconFlame size="1em" aria-hidden="true" /></span>
                 <span style={{ fontFamily: "'Space Grotesk', sans-serif", fontWeight: 800, color: '#FDCB6E', fontSize: '1.1rem' }}>{streak}</span>
               </div>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <span style={{ color: '#FDCB6E', fontWeight: 700, fontSize: '0.9rem' }}>⭐ {xp} XP</span>
+              <span style={{ color: '#FDCB6E', fontWeight: 700, fontSize: '0.9rem' }}><IconStar size="1em" aria-hidden="true" /> {xp} XP</span>
               <Link href="/qbank" style={{ padding: '8px 14px', borderRadius: 999, background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: '#A29BCC', fontSize: '0.82rem', fontWeight: 600 }}>Exit</Link>
             </div>
           </div>
@@ -433,7 +429,7 @@ function QBankContent() {
           <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 20 }}>
             <span style={{ color: '#A29BCC', fontSize: '0.85rem', flexShrink: 0, minWidth: 40 }}>{current + 1}/{questions.length}</span>
             <div style={{ flex: 1 }}><div className="progress-bar"><div className="progress-fill" style={{ width: `${(current / questions.length) * 100}%` }} /></div></div>
-            {!focusMode && <span style={{ color: '#00D2A0', fontSize: '0.82rem', flexShrink: 0 }}>✓{score.correct} ✗{score.total - score.correct}</span>}
+            {!focusMode && <span style={{ color: '#00D2A0', fontSize: '0.82rem', flexShrink: 0 }}><IconCheck size="1em" aria-hidden="true" />{score.correct} <IconX size="1em" aria-hidden="true" />{score.total - score.correct}</span>}
           </div>
 
           {!focusMode && <div style={{ display: 'flex', gap: 6, overflowX: 'auto', paddingBottom: 12, marginBottom: 16, WebkitOverflowScrolling: 'touch' }}>
@@ -450,10 +446,10 @@ function QBankContent() {
 
           <div className="card" style={{ marginBottom: 16, padding: 20, background: focusMode ? '#0B1A2B' : undefined }}>
             <div style={{ display: 'flex', gap: 8, marginBottom: 14, flexWrap: 'wrap' }}>
-              <span className="badge badge-primary">{source === 'curated' ? `📚 ${curatedSubject} QBank` : source === 'general' ? `📚 ${topicFilter || exam?.toUpperCase() || 'General'}` : '📄 My Materials'}</span>
+              <span className="badge badge-primary">{source === 'curated' ? `${curatedSubject} QBank` : source === 'general' ? `${topicFilter || exam?.toUpperCase() || 'General'}` : 'My Materials'}</span>
               {q.topic && source !== 'curated' && <span className="badge" style={{ background: 'rgba(139,124,246,0.12)', color: '#B7ACE8', border: '1px solid rgba(139,124,246,0.25)' }}>{q.topic}</span>}
               {q.difficulty && <span className={`badge ${q.difficulty === 'hard' ? 'badge-error' : q.difficulty === 'easy' ? 'badge-success' : 'badge-warning'}`}>{q.difficulty.toUpperCase()}</span>}
-              {!focusMode && streakBonus && <span className="badge" style={{ background: 'rgba(253,203,110,0.15)', color: '#FDCB6E', border: '1px solid rgba(253,203,110,0.3)' }}>🔥 BONUS</span>}
+              {!focusMode && streakBonus && <span className="badge" style={{ background: 'rgba(253,203,110,0.15)', color: '#FDCB6E', border: '1px solid rgba(253,203,110,0.3)' }}><IconFlame size="1em" aria-hidden="true" /> BONUS</span>}
             </div>
             <p style={{ fontSize: '0.95rem', lineHeight: 1.8, color: focusMode ? '#E6F0FF' : '#E0DFF8', marginBottom: 14 }}>{q.question_stem || q.vignette || q.question}</p>
             {q.lead_in && <p style={{ fontWeight: 600, color: focusMode ? '#F8FAFC' : '#F8F7FF', fontSize: '0.95rem' }}>{q.lead_in}</p>}
@@ -471,17 +467,17 @@ function QBankContent() {
                 <button key={opt.id} className={cls} onClick={() => handleSelect(opt)} disabled={answered || focusComplete} style={{ padding: '14px 16px', minHeight: 52, background: focusMode && !answered ? (selected === opt.id ? 'rgba(59,130,246,0.2)' : '#0B1A2B') : undefined, color: focusMode ? '#E6F0FF' : undefined }}>
                   <span className="option-label">{String.fromCharCode(65 + i)}</span>
                   <span style={{ flex: 1 }}>{opt.text}</span>
-                  {answered && opt.is_correct && <span style={{ color: '#00D2A0', fontSize: '1.1rem' }}>✓</span>}
-                  {answered && selected === opt.id && !opt.is_correct && <span style={{ color: '#FF6B6B', fontSize: '1.1rem' }}>✗</span>}
+                  {answered && opt.is_correct && <span style={{ color: '#00D2A0', fontSize: '1.1rem' }}><IconCheck size="1em" aria-hidden="true" /></span>}
+                  {answered && selected === opt.id && !opt.is_correct && <span style={{ color: '#FF6B6B', fontSize: '1.1rem' }}><IconX size="1em" aria-hidden="true" /></span>}
                 </button>
               )
             })}
           </div>
 
           {answered && (
-            <div className="animate-fade-up card" style={{ marginBottom: 16, padding: 20, borderColor: 'rgba(108,92,231,0.4)' }}>
+            <div className="card" style={{ marginBottom: 16, padding: 20, borderColor: 'rgba(108,92,231,0.4)' }}>
               <div style={{ fontWeight: 700, marginBottom: 8, color: opts?.find(o => o.id === selected)?.is_correct ? '#00D2A0' : '#FF6B6B', display: 'flex', alignItems: 'center', gap: 8 }}>
-                <span style={{ fontSize: '1.2rem' }}>{opts?.find(o => o.id === selected)?.is_correct ? '✅' : '❌'}</span>
+                <span style={{ fontSize: '1.2rem' }}>{opts?.find(o => o.id === selected)?.is_correct ? <IconCircleCheck size="1em" aria-hidden="true" /> : <IconCircleX size="1em" aria-hidden="true" />}</span>
                 {opts?.find(o => o.id === selected)?.is_correct ? 'Correct!' : 'Incorrect'}
               </div>
               <p style={{ color: '#A29BCC', fontSize: '0.88rem', lineHeight: 1.7 }}>{q.explanation_brief || q.explanation}</p>
@@ -507,14 +503,14 @@ function QBankSelector() {
       <Sidebar />
       <main className="main-content" style={{ padding: '16px', paddingTop: '76px' }}>
         <div style={{ maxWidth: 600, margin: '0 auto', textAlign: 'center' }}>
-          <h1 style={{ fontSize: '2rem', marginBottom: 8, fontFamily: "'Space Grotesk', sans-serif" }}>🎯 Choose Your QBank</h1>
+          <h1 style={{ fontSize: '2rem', marginBottom: 8, fontFamily: "'Space Grotesk', sans-serif" }}><IconTarget size="1em" aria-hidden="true" /> Choose Your QBank</h1>
           <p style={{ color: '#A29BCC', marginBottom: 32 }}>Select a question bank source to start drilling</p>
 
           <div style={{ display: 'grid', gap: 16, textAlign: 'left' }}>
             <Link href="/qbank?source=general&exam=usmle" style={{ textDecoration: 'none' }}>
               <div className="card" style={{ padding: 24, cursor: 'pointer', border: '2px solid #6C5CE733' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #6C5CE7, #8B7CF6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>🇺🇸</div>
+                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #6C5CE7, #8B7CF6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}><IconFlag size="1em" aria-hidden="true" /></div>
                   <div>
                     <h3 style={{ margin: '0 0 4px', fontSize: '1.2rem', color: '#F8F7FF' }}>USMLE QBank</h3>
                     <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.9rem' }}>USMLE Step 1 & 2 high-yield questions</p>
@@ -526,7 +522,7 @@ function QBankSelector() {
             <Link href="/qbank?source=general&exam=plab" style={{ textDecoration: 'none' }}>
               <div className="card" style={{ padding: 24, cursor: 'pointer', border: '2px solid #6C5CE733' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #6C5CE7, #8B7CF6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>🇬🇧</div>
+                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #6C5CE7, #8B7CF6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}><IconFlag size="1em" aria-hidden="true" /></div>
                   <div>
                     <h3 style={{ margin: '0 0 4px', fontSize: '1.2rem', color: '#F8F7FF' }}>PLAB QBank</h3>
                     <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.9rem' }}>PLAB 1 & 2 questions</p>
@@ -538,7 +534,7 @@ function QBankSelector() {
             <Link href="/qbank?source=general&exam=neet" style={{ textDecoration: 'none' }}>
               <div className="card" style={{ padding: 24, cursor: 'pointer', border: '2px solid #6C5CE733' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #6C5CE7, #8B7CF6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>🇮🇳</div>
+                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #6C5CE7, #8B7CF6)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}><IconFlag size="1em" aria-hidden="true" /></div>
                   <div>
                     <h3 style={{ margin: '0 0 4px', fontSize: '1.2rem', color: '#F8F7FF' }}>NEET PG QBank</h3>
                     <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.9rem' }}>NEET PG questions</p>
@@ -550,7 +546,7 @@ function QBankSelector() {
             <Link href="/qbank?source=materials" style={{ textDecoration: 'none' }}>
               <div className="card" style={{ padding: 24, cursor: 'pointer', border: '2px solid rgba(13,148,136,0.3)' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #0D9488, #1E40AF)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>📄</div>
+                  <div style={{ width: 56, height: 56, borderRadius: 16, background: 'linear-gradient(135deg, #0D9488, #1E40AF)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}><IconFile size="1em" aria-hidden="true" /></div>
                   <div>
                     <h3 style={{ margin: '0 0 4px', fontSize: '1.2rem', color: '#F8F7FF' }}>My Materials</h3>
                     <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.9rem' }}>Generate questions from your uploaded study materials.</p>
@@ -572,7 +568,7 @@ function MaterialDocsSelector({ documents }) {
       <Sidebar />
       <main className="main-content" style={{ padding: '16px', paddingTop: '76px' }}>
         <div style={{ maxWidth: 600, margin: '0 auto', textAlign: 'center' }}>
-          <h1 style={{ fontSize: '2rem', marginBottom: 8, fontFamily: "'Space Grotesk', sans-serif" }}>📄 Choose Study Questions</h1>
+          <h1 style={{ fontSize: '2rem', marginBottom: 8, fontFamily: "'Space Grotesk', sans-serif" }}><IconFile size="1em" aria-hidden="true" /> Choose Study Questions</h1>
           <p style={{ color: '#A29BCC', marginBottom: 20 }}>Practice questions from one upload, or filter your private imports by exam, year, topic, or source.</p>
           <form action="/qbank" method="get" className="card" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(min(135px,100%),1fr))', gap: 10, padding: 16, marginBottom: 20, textAlign: 'left' }}>
             <input type="hidden" name="source" value="materials" />
@@ -585,10 +581,10 @@ function MaterialDocsSelector({ documents }) {
 
           {documents.length === 0 ? (
             <div className="card" style={{ padding: 32, textAlign: 'center' }}>
-              <div style={{ fontSize: '3rem', marginBottom: 16 }}>📭</div>
-              <h3 style={{ marginBottom: 8 }}>No documents uploaded</h3>
+              <div style={{ fontSize: '3rem', marginBottom: 16 }}><IconInbox size="1em" aria-hidden="true" /></div>
+              <h3 style={{ marginBottom: 8 }}>Nothing uploaded yet.</h3>
               <p style={{ color: '#A29BCC', marginBottom: 24 }}>Upload readable notes or import a CSV with the original answer key.</p>
-              <Link href="/upload" className="btn btn-primary">📤 Upload Material</Link>
+              <Link href="/upload" className="btn btn-primary"><IconUpload size="1em" aria-hidden="true" /> Upload Material</Link>
             </div>
           ) : (
             <div style={{ display: 'grid', gap: 12, textAlign: 'left' }}>
@@ -598,7 +594,7 @@ function MaterialDocsSelector({ documents }) {
                     onMouseOver={e => e.currentTarget.style.borderColor = '#00D2A0'}
                     onMouseOut={e => e.currentTarget.style.borderColor = 'transparent'}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-                      <div style={{ width: 40, height: 40, borderRadius: 10, background: 'rgba(0,210,160,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.2rem' }}>📄</div>
+                      <div style={{ width: 40, height: 40, borderRadius: 10, background: 'rgba(0,210,160,0.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.2rem' }}><IconFile size="1em" aria-hidden="true" /></div>
                       <div>
                       <h4 style={{ margin: '0 0 4px', fontSize: '1rem', color: '#F8F7FF' }}>{doc.title}</h4>
                       <p style={{ margin: 0, color: '#A29BCC', fontSize: '0.8rem' }}>{doc.subject} · {doc.generated_assets?.questions || 0} questions · {doc.status}</p>

@@ -23,7 +23,7 @@ export async function POST(request) {
   try {
     const supabase = await createClient()
     const { data: { user } } = await supabase.auth.getUser()
-    if (!user) return Response.json({ error: 'Unauthorized' }, { status: 401 })
+    if (!user) return Response.json({ error: 'Please sign in again.' }, { status: 401 })
 
     const body = await request.json()
     let { message, conversation_id, document_id, mode, voice_session_id, card_id } = body

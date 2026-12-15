@@ -1,4 +1,5 @@
 'use client'
+import { Mail as IconMail } from 'lucide-react'
 
 import { useEffect, useState } from 'react'
 
@@ -36,7 +37,7 @@ export default function EmailVerificationBanner({ email, style = {} }) {
       setMessage(data.error || 'We could not send the link. Please try again later.')
     } catch {
       setTone('error')
-      setMessage('Unable to connect. Please try again later.')
+      setMessage("Can't connect. Check your internet and try again.")
     } finally {
       setSending(false)
     }
@@ -64,7 +65,7 @@ export default function EmailVerificationBanner({ email, style = {} }) {
         ...style,
       }}
     >
-      <span aria-hidden="true" style={{ fontSize: '1.1rem' }}>✉️</span>
+      <span aria-hidden="true" style={{ fontSize: '1.1rem' }}><IconMail size="1em" aria-hidden="true" /></span>
       <div style={{ flex: '1 1 240px', minWidth: 0 }}>
         <strong style={{ display: 'block', fontSize: '0.9rem', marginBottom: 2 }}>
           Confirm your email

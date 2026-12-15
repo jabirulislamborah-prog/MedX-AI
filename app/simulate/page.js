@@ -1,4 +1,7 @@
 'use client'
+import { hapticImpact, hapticNotify, vibrate } from '@/lib/native/haptics'
+import { keepStreak } from '@/lib/study/keep-streak'
+import { BookOpen as IconBookOpen, Brain as IconBrain, Clipboard as IconClipboard, FileText as IconFileText, GraduationCap as IconGraduationCap, PartyPopper as IconPartyPopper, RotateCcw as IconRotateCcw, TrendingUp as IconTrendingUp } from 'lucide-react'
 import { useState, useEffect, useCallback, useRef } from 'react'
 import Link from 'next/link'
 import { SIMULATE_QUESTIONS } from '@/lib/data/simulate'
@@ -90,13 +93,16 @@ export default function SimulatePage() {
 
   const handleAnswer = (label) => {
     if (revealed[q.id]) return
+    hapticImpact('light')
     setAnswers(prev => ({...prev, [q.id]: label}))
   }
 
   const handleConfirm = () => {
     if (!answers[q.id]) return
     setRevealed(prev => ({...prev, [q.id]: true}))
+    hapticNotify(answers[q.id] === q.correct ? 'success' : 'error')
     if (answers[q.id] === q.correct) {
+      keepStreak()
       setMascotVisible(true)
       setTimeout(() => setMascotVisible(false), 2500)
     } else {
@@ -141,6 +147,8 @@ export default function SimulatePage() {
         body: JSON.stringify({ answers: payload }),
       }).catch(() => {})
     }
+    vibrate('submit')
+    hapticNotify('success')
     setSubmitted(true)
   }
 
@@ -210,7 +218,7 @@ export default function SimulatePage() {
   if (submitted) return (
     <div style={{minHeight:'100dvh',background:'#040816',color:'#E8E6F5',display:'flex',alignItems:'center',justifyContent:'center',padding:24,fontFamily:"'Inter',sans-serif"}}>
       <div style={{maxWidth:640,width:'100%'}}>
-        <div style={{fontSize:'3rem',marginBottom:16}}>{pct >= 70 ? '🎉' : pct >= 50 ? '📈' : '📚'}</div>
+        <div style={{fontSize:'3rem',marginBottom:16}}>{pct >= 70 ? <IconPartyPopper size="1em" aria-hidden="true" /> : pct >= 50 ? <IconTrendingUp size="1em" aria-hidden="true" /> : <IconBookOpen size="1em" aria-hidden="true" />}</div>
         <h1 style={{fontSize:'2rem',fontWeight:800,marginBottom:8}}>{exam.name} Complete</h1>
         
         <div style={{display:'grid',gridTemplateColumns:'repeat(3,1fr)',gap:16,marginBottom:32}}>
@@ -233,7 +241,7 @@ export default function SimulatePage() {
             <div style={{fontSize:'2rem',fontWeight:800,color:pct>=70?'#00D2A0':pct>=50?'#FDCB6E':'#FF6B6B'}}>{pct}%</div>
           </div>
         </div>        <div style={{display:'flex',gap:12}}>
-          <Link href="/dashboard" className="btn btn-ghost">← Dashboard</Link>          <button onClick={()=>{recordedRef.current=false;setStarted(false);setSubmitted(false);setAnswers({});setRevealed({});setFlagged(new Set());setCurrentQ(0);setTimeLeft(0)}} className="btn btn-primary" style={{flex:1}}>🔄 Retry</button>
+          <Link href="/dashboard" className="btn btn-ghost">← Dashboard</Link>          <button onClick={()=>{recordedRef.current=false;setStarted(false);setSubmitted(false);setAnswers({});setRevealed({});setFlagged(new Set());setCurrentQ(0);setTimeLeft(0)}} className="btn btn-primary" style={{flex:1}}><IconRotateCcw size="1em" aria-hidden="true" /> Retry</button>
         </div>
       </div>
     </div>
@@ -301,7 +309,7 @@ export default function SimulatePage() {
               <button onClick={handleConfirm} disabled={!answers[q.id]} className="btn btn-primary" style={{marginTop:20}}>Confirm →</button>
             ) : (
               <div style={{padding:'20px 22px',borderRadius:12,marginTop:20,background:'rgba(0,210,160,0.06)',border:'1px solid rgba(0,210,160,0.2)'}}>
-                <div style={{fontWeight:700,color:'#00D2A0',marginBottom:10}}>🎓 Explanation</div>
+                <div style={{fontWeight:700,color:'#00D2A0',marginBottom:10}}><IconGraduationCap size="1em" aria-hidden="true" /> Explanation</div>
                 {q.explanation}
               </div>
             )}
@@ -316,7 +324,7 @@ export default function SimulatePage() {
 
         <div style={{flex:'0 0 40%',display:'flex',flexDirection:'column',overflow:'hidden',minWidth:280}}>
           <div style={{display:'flex',borderBottom:'1px solid rgba(255,255,255,0.06)'}}>
-            {[['labs','📋'],['notes','📝']].map(([id,label])=>(
+            {[['labs',<IconClipboard key="1" size="1em" aria-hidden="true" />],['notes',<IconFileText key="2" size="1em" aria-hidden="true" />]].map(([id,label])=>(
               <button key={id} onClick={()=>setRightPanel(id)} style={{flex:1,padding:13,border:'none',cursor:'pointer',background:'transparent',fontWeight:rightPanel===id?700:500,color:rightPanel===id?'#E8E6F5':'rgba(162,155,204,0.5)',borderBottom:`2px solid ${rightPanel===id?'#1a4fd6':'transparent'}`}}>{label}</button>
             ))}
           </div>
@@ -342,7 +350,7 @@ export default function SimulatePage() {
 
       {mascotVisible && (
         <div style={{position:'fixed',bottom:24,left:24,zIndex:100,background:'#0F0A1A',border:'2px solid rgba(0,210,160,0.5)',borderRadius:20,padding:'16px 20px',boxShadow:'0 10px 40px rgba(0,210,160,0.2)'}}>
-          <div style={{fontSize:'2rem'}}>🧠</div>
+          <div style={{fontSize:'2rem'}}><IconBrain size="1em" aria-hidden="true" /></div>
           <div style={{fontWeight:700,color:'#00F5BA'}}>Correct!</div>
         </div>
       )}

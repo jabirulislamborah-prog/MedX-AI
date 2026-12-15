@@ -1,3 +1,4 @@
+import StreakToast from '@/components/StreakToast'
 import './globals.css'
 import '@fontsource/inter/300.css'
 import '@fontsource/inter/400.css'
@@ -16,9 +17,9 @@ import NativeBootstrap from '@/components/NativeBootstrap'
 import AppLock from '@/components/AppLock'
 
 export const metadata = {
-  title: 'MedDrill — The Duolingo for Medicine',
-  description: 'Master medicine through AI-powered micro-learning, smart flashcards, QBank, and gamified battles. Built for USMLE, NEET-PG, and beyond.',
-  keywords: 'medical education, USMLE, NEET-PG, flashcards, spaced repetition, medical quiz',
+  title: 'MedDrill: FMGE practice, free beta',
+  description: 'FMGE previous-year questions, timed mocks, flashcards and study tools built from your own notes.',
+  keywords: 'FMGE, FMGE previous year questions, FMGE mock test, NEET-PG, flashcards, medical quiz',
   applicationName: 'MedDrill',
   appleWebApp: {
     capable: true,
@@ -54,6 +55,7 @@ export default function RootLayout({ children }) {
         </AnalyticsProvider>
         <PWARegister />
         <OfflineBanner />
+        <StreakToast />
         <NativeBootstrap />
         <AppLock />
       </body>

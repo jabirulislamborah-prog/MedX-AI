@@ -1,4 +1,5 @@
 'use client'
+import { Hourglass as IconHourglass, Stethoscope as IconStethoscope } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import { createClient } from '@/lib/supabase/client'
@@ -71,7 +72,7 @@ export default function ResetPasswordPage() {
               background: 'linear-gradient(135deg, #1E40AF, #0D9488)',
               borderRadius: 16, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.6rem',
               boxShadow: '0 8px 32px rgba(30,64,175,0.3)',
-            }}>⚕️</div>
+            }}><IconStethoscope size="1em" aria-hidden="true" /></div>
           </Link>
         </div>
 
@@ -80,7 +81,7 @@ export default function ResetPasswordPage() {
             <p style={{ color: '#94A3B8', textAlign: 'center' }}>Checking your reset link…</p>
           ) : !hasSession ? (
             <div style={{ textAlign: 'center' }}>
-              <div style={{ fontSize: '3rem', marginBottom: 16 }}>⌛</div>
+              <div style={{ fontSize: '3rem', marginBottom: 16 }}><IconHourglass size="1em" aria-hidden="true" /></div>
               <h1 style={{ fontSize: '1.4rem', fontWeight: 700, color: '#F8FAFC', marginBottom: 8 }}>This link has expired</h1>
               <p style={{ color: '#94A3B8', fontSize: '0.9rem', lineHeight: 1.6, marginBottom: 24 }}>
                 Request a new password reset email and open the newest link on this device.

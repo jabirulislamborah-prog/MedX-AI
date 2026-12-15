@@ -1,4 +1,5 @@
 'use client'
+import { User as IconUser, Zap as IconZap } from 'lucide-react'
 import { useState, useEffect, useRef } from 'react'
 import { useSearchParams } from 'next/navigation'
 import { Suspense } from 'react'
@@ -13,7 +14,7 @@ function TutorContent() {
   const documentId = searchParams.get('doc')
 
   const [messages, setMessages] = useState([
-    { role:'assistant', content:"Hi, I'm Drilly — your study coach. 🧠\n\nAsk me what to study first, or tell me how many minutes you have and I'll pick the single highest-value thing to do." }
+    { role:'assistant', content:"Hi, I'm Drilly — your study coach. \n\nAsk me what to study first, or tell me how many minutes you have and I'll pick the single highest-value thing to do." }
   ])
   const [input, setInput] = useState('')
   const [loading, setLoading] = useState(false)
@@ -187,7 +188,7 @@ function TutorContent() {
               fontWeight: 700,
             }}
           >
-            ⚡ Sprint mode: {sprintMode ? 'on' : 'off'}
+            <IconZap size="1em" aria-hidden="true" /> Sprint mode: {sprintMode ? 'on' : 'off'}
           </button>
         </div>
 
@@ -312,7 +313,7 @@ function TutorContent() {
               {planError && <p role="alert" style={{color:'#B91C1C', fontSize:'0.85rem', margin:'10px 0 0'}}>{planError}</p>}
 
               {plan && (
-                <div className="animate-fade-up" style={{marginTop:12, borderRadius:14, border:'1px solid rgba(0,210,160,0.4)', background:'rgba(0,210,160,0.07)', padding:14}}>
+                <div className="" style={{marginTop:12, borderRadius:14, border:'1px solid rgba(0,210,160,0.4)', background:'rgba(0,210,160,0.07)', padding:14}}>
                   <div style={{display:'flex', alignItems:'center', justifyContent:'space-between', gap:8, flexWrap:'wrap'}}>
                     <strong style={{color:'#047857'}}>{plan.title}</strong>
                     <button type="button" onClick={() => sprintTimer.start(plan.minutes)} className="btn btn-ghost btn-sm" style={{fontWeight:700}}>
@@ -385,7 +386,7 @@ function TutorContent() {
                     width:32, height:32, background:'#F3F4F6',
                     borderRadius:'50%', display:'flex', alignItems:'center', justifyContent:'center',
                     fontSize:'0.9rem', flexShrink:0
-                  }}>👤</div>
+                  }}><IconUser size="1em" aria-hidden="true" /></div>
                 )}
 
                 <div style={{

@@ -1,6 +1,8 @@
 'use client'
+import { Check as IconCheck, CircleCheck as IconCircleCheck, LoaderCircle as IconLoaderCircle, Stethoscope as IconStethoscope } from 'lucide-react'
 import { useState } from 'react'
 import Link from 'next/link'
+import SocialSignIn from '@/components/SocialSignIn'
 
 export default function SignupPage() {
   const [form, setForm] = useState({ name: '', email: '', password: '' })
@@ -56,7 +58,7 @@ export default function SignupPage() {
       } catch {}
 
       if (!response.ok || !result.ok) {
-        setError(result.error || 'Unable to create account. Please try again.')
+        setError(result.error || "Couldn't create your account. Try again.")
         setLoading(false)
         return
       }
@@ -70,7 +72,7 @@ export default function SignupPage() {
 
       window.location.href = '/login?next=/onboarding'
     } catch {
-      setError('Unable to connect. Check your internet connection and try again.')
+      setError("Can't connect. Check your internet and try again.")
       setLoading(false)
     }
   }
@@ -100,7 +102,7 @@ export default function SignupPage() {
               borderRadius: 16, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.6rem',
               boxShadow: '0 8px 32px rgba(30,64,175,0.3)'
             }}>
-              ⚕️
+              <IconStethoscope size="1em" aria-hidden="true" />
             </div>
           </Link>
         </div>
@@ -115,17 +117,19 @@ export default function SignupPage() {
             Create your account
           </h1>
           <p style={{ color: '#94A3B8', fontSize: '0.9rem', textAlign: 'center', marginBottom: 24 }}>
-            Start studying smarter — no credit card required
+            Free to start. No card needed.
           </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginBottom: 24 }}>
-            {['📚 AI lessons from your PDFs', '⚔️ Battle mode & leaderboards', '🔥 Streaks & gamification'].map(f => (
+            {['AI lessons from your PDFs', 'Battle mode & leaderboards', 'Streaks & gamification'].map(f => (
               <div key={f} style={{ display: 'flex', alignItems: 'center', gap: 10, color: '#94A3B8', fontSize: '0.88rem' }}>
-                <span style={{ color: '#10B981' }}>✓</span>
+                <span style={{ color: '#10B981' }}><IconCheck size="1em" aria-hidden="true" /></span>
                 {f}
               </div>
             ))}
           </div>
+
+          <SocialSignIn />
 
           <form onSubmit={handleSignup} style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
             <div>
@@ -194,10 +198,10 @@ export default function SignupPage() {
 
             {error && (
               <div style={{
-                background: error.startsWith('✅') ? 'rgba(16,185,129,0.1)' : 'rgba(239,68,68,0.1)',
-                border: `1px solid ${error.startsWith('✅') ? 'rgba(16,185,129,0.3)' : 'rgba(239,68,68,0.3)'}`,
+                background: 'rgba(239,68,68,0.1)',
+                border: '1px solid rgba(239,68,68,0.3)',
                 borderRadius: 12, padding: '14px 16px',
-                color: error.startsWith('✅') ? '#10B981' : '#EF4444',
+                color: '#EF4444',
                 fontSize: '0.88rem'
               }}>
                 {error}
@@ -218,14 +222,17 @@ export default function SignupPage() {
             >
               {loading ? (
                 <>
-                  <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}>⟳</span>
+                  <span style={{ animation: 'spin 1s linear infinite', display: 'inline-block' }}><IconLoaderCircle size="1em" aria-hidden="true" /></span>
                   Creating account...
                 </>
               ) : (
-                '🚀 Create Free Account'
+                'Create Free Account'
               )}
             </button>
           </form>
+          <p style={{ textAlign: 'center', color: '#94A3B8', fontSize: '0.78rem', marginTop: 16 }}>
+            By continuing you agree to the <Link href="/terms" style={{ color: '#3B82F6' }}>Terms</Link> and <Link href="/privacy" style={{ color: '#3B82F6' }}>Privacy notice</Link>.
+          </p>
 
           <p style={{ textAlign: 'center', color: '#94A3B8', fontSize: '0.9rem', marginTop: 24 }}>
             Already have an account?{' '}

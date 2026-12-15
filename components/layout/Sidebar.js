@@ -1,4 +1,5 @@
 'use client'
+import { BookOpen as IconBookOpen, BookOpenText as IconBookOpenText, Brain as IconBrain, Flame as IconFlame, Gem as IconGem, House as IconHouse, Layers as IconLayers, LogOut as IconLogOut, Menu as IconMenu, Mic as IconMic, Microscope as IconMicroscope, Sparkles as IconSparkles, Stethoscope as IconStethoscope, Swords as IconSwords, Target as IconTarget, TriangleAlert as IconTriangleAlert, Trophy as IconTrophy, Upload as IconUpload, Users as IconUsers } from 'lucide-react'
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
@@ -6,19 +7,20 @@ import { useState, useEffect } from 'react'
 import BottomNav from './BottomNav'
 
 const NAV = [
-  { href:'/dashboard', icon:'🏠', label:'Dashboard' },
-  { href:'/learn', icon:'📚', label:'Learn' },
-  { href:'/simulate', icon:'🔬', label:'Exam Sim' },
-  { href:'/qbank', icon:'🎯', label:'QBank' },
-  { href:'/curated', icon:'📖', label:'Curated Library' },
-  { href:'/flashcards', icon:'🃏', label:'Flashcards' },
-  { href:'/battle', icon:'⚔️', label:'Battle' },
-  { href:'/squads', icon:'👥', label:'Study Squad' },
-  { href:'/leaderboard', icon:'🏆', label:'Leaderboard' },
-  { href:'/tutor', icon:'🧠', label:'AI Tutor' },
-  { href:'/voice', icon:'🎙️', label:'Talk to Drilly' },
-  { href:'/upload', icon:'📤', label:'Upload PDF' },
-  { href:'/pricing', icon:'💎', label:'Upgrade' },
+  { href:'/dashboard', icon:IconHouse, label:'Dashboard' },
+  { href:'/learn', icon:IconBookOpen, label:'Learn' },
+  { href:'/simulate', icon:IconMicroscope, label:'Exam Sim' },
+  { href:'/fmge', icon:IconStethoscope, label:'FMGE Prep' },
+  { href:'/qbank', icon:IconTarget, label:'QBank' },
+  { href:'/curated', icon:IconBookOpenText, label:'Curated Library' },
+  { href:'/flashcards', icon:IconLayers, label:'Flashcards' },
+  { href:'/battle', icon:IconSwords, label:'Battle' },
+  { href:'/squads', icon:IconUsers, label:'Study Squad' },
+  { href:'/leaderboard', icon:IconTrophy, label:'Leaderboard' },
+  { href:'/tutor', icon:IconBrain, label:'AI Tutor' },
+  { href:'/voice', icon:IconMic, label:'Talk to Drilly' },
+  { href:'/upload', icon:IconUpload, label:'Upload PDF' },
+  { href:'/pricing', icon:IconGem, label:'Upgrade' },
 ]
 
 export default function Sidebar({ profile }) {
@@ -80,12 +82,12 @@ export default function Sidebar({ profile }) {
       }}>
         <div style={{display:'flex', alignItems:'center', gap:12}}>
           <button onClick={() => setMobileOpen(true)} aria-label="Open navigation menu" style={{background:'transparent', border:'none', color:'#F8FAFC', fontSize:'1.5rem', cursor:'pointer', padding:8}}>
-            ☰
+            <IconMenu size="1em" aria-hidden="true" />
           </button>
-          <div style={{width:28,height:28,background:'linear-gradient(135deg,#1E40AF,#0D9488)',borderRadius:8,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.9rem'}}>⚕️</div>
+          <div style={{width:28,height:28,background:'linear-gradient(135deg,#1E40AF,#0D9488)',borderRadius:8,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'0.9rem'}}><IconStethoscope size="1em" aria-hidden="true" /></div>
         </div>
         <div role="button" tabIndex={0} aria-label="Open streak details" onClick={() => setShowStreakModal(true)} onKeyDown={(event) => { if (event.key === 'Enter' || event.key === ' ') setShowStreakModal(true) }} style={{display:'flex', alignItems:'center', gap:6, background:'rgba(253,203,110,0.1)', padding:'6px 12px', borderRadius:999, border:'1px solid rgba(253,203,110,0.2)', cursor:'pointer'}}>
-           <span style={{fontSize:'1.1rem', animation: streak > 0 ? 'pulse 2s infinite' : 'none'}}>🔥</span>
+           <span style={{fontSize:'1.1rem',}}><IconFlame size="1em" aria-hidden="true" /></span>
            <span style={{fontFamily:"'Space Grotesk',sans-serif", fontWeight:800, color:'#FDCB6E', letterSpacing:'-0.02em'}}>{streak}</span>
         </div>
       </div>
@@ -100,7 +102,7 @@ export default function Sidebar({ profile }) {
       <aside className={`sidebar ${mobileOpen ? 'mobile-open' : ''}`}>
         <div className="sidebar-logo">
           <Link href="/dashboard" style={{display:'flex',alignItems:'center',gap:10,color:'inherit',textDecoration:'none'}}>
-            <div style={{width:36,height:36,background:'linear-gradient(135deg,#1E40AF,#0D9488)',borderRadius:10,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'1.1rem',flexShrink:0}}>⚕️</div>
+            <div style={{width:36,height:36,background:'linear-gradient(135deg,#1E40AF,#0D9488)',borderRadius:10,display:'flex',alignItems:'center',justifyContent:'center',fontSize:'1.1rem',flexShrink:0}}><IconStethoscope size="1em" aria-hidden="true" /></div>
             <span style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700,fontSize:'1.1rem'}}>MedDrill</span>
           </Link>
         </div>
@@ -126,18 +128,18 @@ export default function Sidebar({ profile }) {
               position:'absolute',top:8,right:8,
               width:8,height:8,borderRadius:'50%',
               background:'#FF6B6B',
-              animation:'pulse 1.5s infinite',
+
               boxShadow:'0 0 8px rgba(255,107,107,0.8)'
             }} />
           )}
           <div style={{display:'flex',alignItems:'center',gap:10}}>
             <div style={{
               fontSize:'1.8rem',
-              animation: streak > 0 ? 'float 3s ease-in-out infinite' : 'none',
+
               filter: streak > 0 ? `drop-shadow(0 0 8px ${streakColor}80)` : 'grayscale(1) opacity(0.3)',
               lineHeight:1
             }}>
-              🔥
+              <IconFlame size="1em" aria-hidden="true" />
             </div>
             <div>
               <div style={{
@@ -149,7 +151,7 @@ export default function Sidebar({ profile }) {
                 {streak}<span style={{fontSize:'0.9rem',fontWeight:600,letterSpacing:0}}> days</span>
               </div>
               <div style={{fontSize:'0.7rem',fontWeight:600,color: streak > 0 ? streakColor+'99' : '#6B6490',letterSpacing:'0.04em',textTransform:'uppercase'}}>
-                {streak === 0 ? 'Start your streak' : streak >= 30 ? '🏆 Legend streak!' : streak >= 7 ? '🔥 On fire!' : 'Daily streak'}
+                {streak === 0 ? 'Start your streak' : streak >= 30 ? 'Legend streak!' : streak >= 7 ? 'On fire!' : 'Daily streak'}
               </div>
             </div>
           </div>
@@ -160,7 +162,7 @@ export default function Sidebar({ profile }) {
               fontSize:'0.72rem',color:'#FF6B6B',fontWeight:600,
               display:'flex',alignItems:'center',gap:6
             }}>
-              ⚠️ Study today to keep your streak!
+              <IconTriangleAlert size="1em" aria-hidden="true" /> Study today to keep your streak!
             </div>
           )}
         </div>
@@ -186,11 +188,11 @@ export default function Sidebar({ profile }) {
         </div>
 
         <nav className="sidebar-nav">
-          {NAV.map(({href,icon,label})=>{
+          {NAV.map(({href,icon:NavIcon,label})=>{
             const isActive = href==='/dashboard' ? pathname===href : pathname.startsWith(href)
             return (
               <Link key={href} href={href} onClick={() => setMobileOpen(false)} className={`sidebar-item${isActive?' active':''}`}>
-                <span className="icon">{icon}</span><span>{label}</span>
+                <span className="icon"><NavIcon size={20} strokeWidth={isActive ? 2.75 : 2} fill={isActive ? 'currentColor' : 'none'} fillOpacity={0.25} aria-hidden="true" /></span><span>{label}</span>
                 {href==='/pricing'&&<span className="badge badge-warning" style={{marginLeft:'auto',padding:'2px 6px',fontSize:'0.65rem'}}>PRO</span>}
                 {href==='/squads'&&<span className="badge badge-success" style={{marginLeft:'auto',padding:'2px 6px',fontSize:'0.65rem'}}>NEW</span>}
                 {href==='/simulate'&&<span className="badge badge-primary" style={{marginLeft:'auto',padding:'2px 6px',fontSize:'0.65rem'}}>NEW</span>}
@@ -201,7 +203,7 @@ export default function Sidebar({ profile }) {
         </nav>
 
         <div className="sidebar-footer">
-          <button onClick={handleLogout} className="btn btn-ghost btn-sm" style={{width:'100%'}}>🚪 Log Out</button>
+          <button onClick={handleLogout} className="btn btn-ghost btn-sm" style={{width:'100%'}}><IconLogOut size="1em" aria-hidden="true" /> Log Out</button>
         </div>
       </aside>
 
@@ -225,7 +227,7 @@ export default function Sidebar({ profile }) {
               boxShadow:'0 40px 100px rgba(0,0,0,0.6), 0 0 60px rgba(253,203,110,0.1)'
             }}
           >
-            <div style={{fontSize:'4rem',marginBottom:8,animation:'float 3s ease-in-out infinite'}}>🔥</div>
+            <div style={{fontSize:'4rem',marginBottom:8,}}><IconFlame size="1em" aria-hidden="true" /></div>
             <div style={{
               fontFamily:"'Space Grotesk',sans-serif",fontWeight:800,
               fontSize:'3.5rem',color:streakColor,letterSpacing:'-0.05em',lineHeight:1
@@ -243,14 +245,14 @@ export default function Sidebar({ profile }) {
                   border:`1px solid ${streak >= milestone ? 'rgba(253,203,110,0.4)' : 'rgba(255,255,255,0.08)'}`,
                   color: streak >= milestone ? '#FDCB6E' : '#6B6490'
                 }}>
-                  {milestone >= 100 ? '💎' : milestone >= 30 ? '🏆' : milestone >= 7 ? '🔥' : '✨'} {milestone}d
+                  {milestone >= 100 ? <IconGem size="1em" aria-hidden="true" /> : milestone >= 30 ? <IconTrophy size="1em" aria-hidden="true" /> : milestone >= 7 ? <IconFlame size="1em" aria-hidden="true" /> : <IconSparkles size="1em" aria-hidden="true" />} {milestone}d
                 </div>
               ))}
             </div>
 
             <p style={{color:'#A29BCC',fontSize:'0.9rem',lineHeight:1.6,marginBottom:24}}>
               {streakWarning
-                ? "⚠️ Don't lose your streak! Complete a lesson or drill today to keep it alive."
+                ? "Don't lose your streak! Complete a lesson or drill today to keep it alive."
                 : streak === 0
                 ? 'Complete a lesson or drill today to start your streak!'
                 : `You've been studying for ${streak} consecutive days. Keep it up — don't break the chain!`}
@@ -262,7 +264,7 @@ export default function Sidebar({ profile }) {
                 background:'linear-gradient(135deg,#FDCB6E,#F39C12)',
                 color:'#0F0A1A',fontWeight:700,fontSize:'0.95rem'
               }}>
-                🎯 Start Daily Drill
+                <IconTarget size="1em" aria-hidden="true" /> Start Daily Drill
               </Link>
               <button onClick={() => setShowStreakModal(false)} style={{
                 background:'transparent',border:'1px solid rgba(255,255,255,0.1)',

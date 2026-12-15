@@ -1,4 +1,5 @@
 'use client'
+import { Trash2 as IconTrash2, TriangleAlert as IconTriangleAlert } from 'lucide-react'
 import { useState } from 'react'
 import { createClient } from '@/lib/supabase/client'
 
@@ -38,7 +39,7 @@ export default function DeleteAccount() {
           border: 0, borderBottom: '1px solid #334155', background: 'transparent', cursor: 'pointer', textAlign: 'left',
         }}
       >
-        <span aria-hidden="true" style={{ fontSize: '1.2rem', width: 24, textAlign: 'center' }}>🗑️</span>
+        <span aria-hidden="true" style={{ fontSize: '1.2rem', width: 24, textAlign: 'center' }}><IconTrash2 size="1em" aria-hidden="true" /></span>
         <span style={{ flex: 1, color: '#EF4444', fontSize: '0.95rem' }}>Delete account</span>
         <span style={{ color: '#64748B' }}>›</span>
       </button>
@@ -60,7 +61,7 @@ export default function DeleteAccount() {
             style={{ width: '100%', maxWidth: 420, background: '#1E293B', padding: 28 }}
             onClick={event => event.stopPropagation()}
           >
-            <div style={{ fontSize: '2.2rem', marginBottom: 12 }} aria-hidden="true">⚠️</div>
+            <div style={{ fontSize: '2.2rem', marginBottom: 12 }} aria-hidden="true"><IconTriangleAlert size="1em" aria-hidden="true" /></div>
             <h2 id="delete-account-title" style={{ fontSize: '1.25rem', marginBottom: 10 }}>Delete your account?</h2>
             <p style={{ color: '#94A3B8', fontSize: '0.88rem', lineHeight: 1.65, marginBottom: 18 }}>
               This permanently removes your profile, uploads, lessons, flashcards, question history, battle records, and study progress. It cannot be undone.

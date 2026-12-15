@@ -10,6 +10,7 @@ import { Hearts } from '@/components/Celebration'
 import SprintWidget from '@/components/coach/SprintWidget'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { loadCoachSnapshot } from '@/lib/coach/snapshot'
+import { examCountdown } from '@/lib/fmge/exam-date'
 import { QBANK_QUESTIONS } from '@/lib/data/qbank'
 import SamplePackCard from '@/components/SamplePackCard'
 import EmailVerificationBanner from '@/components/EmailVerificationBanner'
@@ -106,6 +107,31 @@ export default async function DashboardPage() {
         {user.user_metadata?.email_verification_pending && user.email && (
           <EmailVerificationBanner email={user.email} />
         )}
+
+        {/* ── FMGE COUNTDOWN ── */}
+        {(() => {
+          const exam = examCountdown()
+          if (exam.status === 'past') return null
+          return (
+            <div className="card" style={{marginBottom:24,padding:'20px 24px',border:'1px solid rgba(245,158,11,0.4)',background:'rgba(245,158,11,0.06)',display:'flex',alignItems:'center',justifyContent:'space-between',gap:16,flexWrap:'wrap'}}>
+              <div>
+                <div style={{fontSize:'0.8rem',color:'#F59E0B',fontWeight:700,textTransform:'uppercase',letterSpacing:'0.05em',marginBottom:4}}>Next FMGE</div>
+                {exam.status === 'scheduled' ? (
+                  <>
+                    <div style={{fontSize:'1.6rem',fontWeight:700}}>{exam.days === 0 ? 'Exam day. Good luck!' : `${exam.days} ${exam.days === 1 ? 'day' : 'days'} to go`}</div>
+                    <div style={{color:'#94A3B8',fontSize:'0.9rem'}}>{exam.dateLabel}{exam.weeks > 0 ? ` · ${exam.weeks} timed ${exam.weeks === 1 ? 'mock' : 'mocks'} if you sit one a week` : ''}</div>
+                  </>
+                ) : (
+                  <>
+                    <div style={{fontSize:'1.3rem',fontWeight:700}}>{exam.window}</div>
+                    <div style={{color:'#94A3B8',fontSize:'0.9rem'}}>NBEMS hasn&apos;t announced the date yet. The countdown starts the day it does.</div>
+                  </>
+                )}
+              </div>
+              <Link href="/fmge/mock" className="btn btn-primary" style={{whiteSpace:'nowrap'}}>Take a timed mock</Link>
+            </div>
+          )
+        })()}
 
         {/* ── LEVEL PROGRESS BAR (Duolingo style) ── */}
         <div className="card" style={{marginBottom:24,padding:'20px 24px',border:'1px solid rgba(108,92,231,0.3)'}}>

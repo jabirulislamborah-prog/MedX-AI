@@ -11,6 +11,7 @@ import SprintWidget from '@/components/coach/SprintWidget'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { loadCoachSnapshot } from '@/lib/coach/snapshot'
 import { examCountdown } from '@/lib/fmge/exam-date'
+import { resolveNextFmge } from '@/lib/fmge/exam-date-feed'
 import { QBANK_QUESTIONS } from '@/lib/data/qbank'
 import SamplePackCard from '@/components/SamplePackCard'
 import EmailVerificationBanner from '@/components/EmailVerificationBanner'
@@ -39,6 +40,7 @@ export default async function DashboardPage() {
   if (!user) redirect('/login')
 
   const { data: profile } = await supabase.from('profiles').select('*').eq('id', user.id).single()
+  const nextFmge = await resolveNextFmge()
   const { data: documents } = await supabase.from('documents').select('*').eq('user_id', user.id).order('created_at', { ascending: false }).limit(3)
   const samplePack = await loadSamplePack(supabase, user.id)
   const { data: recentLessons } = await supabase.from('lessons').select('*,documents(title)').eq('user_id', user.id).order('created_at', { ascending: false }).limit(3)
@@ -110,7 +112,7 @@ export default async function DashboardPage() {
 
         {/* ── FMGE COUNTDOWN ── */}
         {(() => {
-          const exam = examCountdown()
+          const exam = examCountdown(nextFmge)
           if (exam.status === 'past') return null
           return (
             <div className="card" style={{marginBottom:24,padding:'20px 24px',border:'1px solid rgba(245,158,11,0.4)',background:'rgba(245,158,11,0.06)',display:'flex',alignItems:'center',justifyContent:'space-between',gap:16,flexWrap:'wrap'}}>
@@ -120,6 +122,9 @@ export default async function DashboardPage() {
                   <>
                     <div style={{fontSize:'1.6rem',fontWeight:700}}>{exam.days === 0 ? 'Exam day. Good luck!' : `${exam.days} ${exam.days === 1 ? 'day' : 'days'} to go`}</div>
                     <div style={{color:'#94A3B8',fontSize:'0.9rem'}}>{exam.dateLabel}{exam.weeks > 0 ? ` · ${exam.weeks} timed ${exam.weeks === 1 ? 'mock' : 'mocks'} if you sit one a week` : ''}</div>
+                    {nextFmge.source === 'news' && (
+                      <div style={{color:'#64748B',fontSize:'0.78rem',marginTop:4}}>Reported by {nextFmge.outlets} news outlets. Confirm on <a href="https://natboard.edu.in" target="_blank" rel="noopener noreferrer" style={{color:'#60A5FA'}}>natboard.edu.in</a>.</div>
+                    )}
                   </>
                 ) : (
                   <>

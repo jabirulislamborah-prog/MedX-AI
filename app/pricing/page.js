@@ -11,7 +11,7 @@ const PLANS = [
     cta:'Create a free account', primary:false,
   },
   {
-    id:'pro', name:'Pro', price:'₹1,000', period:'per month · planned price',
+    id:'pro', name:'Pro', price:'₹399', period:'per month, or ₹1,499 until your exam · planned',
     tag:'Checkout unavailable', color:'#3B82F6',
     features:['Up to 20 study-material uploads per month; 10 AI-processed documents','Files up to 25 MB and 75,000 extracted characters','300 tutor replies per month; 4,000 characters per message'],
     cta:'Paid checkout unavailable', primary:true,
@@ -47,9 +47,9 @@ export default function PricingPage() {
           <div style={{fontSize:'0.85rem',color:'#F59E0B',fontWeight:700,textTransform:'uppercase',letterSpacing:'0.05em',marginBottom:8}}>Founding FMGE Pass</div>
           <div style={{display:'flex',alignItems:'baseline',gap:8,marginBottom:16}}>
             <span style={{fontFamily:"'Space Grotesk',sans-serif",fontWeight:700,fontSize:'2.8rem',color:'#F59E0B'}}>₹499</span>
-            <span style={{color:'#94A3B8'}}>one-time</span>
+            <span style={{color:'#94A3B8'}}>one-time, until June 2027 FMGE</span>
           </div>
-          <p style={{color:'#CBD5E1',fontSize:'0.95rem',marginBottom:16}}>Pro limits on your MedDrill account, for the first FMGE students who back us. Paid by UPI while card checkout is off.</p>
+          <p style={{color:'#CBD5E1',fontSize:'0.95rem',marginBottom:16}}>Pro limits on your MedDrill account until the June 2027 FMGE session ends, for the first students who back us. Paid by UPI while card checkout is off.</p>
           <ol style={{color:'#94A3B8',fontSize:'0.9rem',paddingLeft:20,display:'flex',flexDirection:'column',gap:6,marginBottom:20}}>
             <li><Link href="/signup" style={{color:'#60A5FA'}}>Create a free account</Link> if you don&apos;t have one.</li>
             <li>Pay ₹499 by UPI to <strong style={{color:'#F8FAFC',userSelect:'all'}}>iamjabirul-4@okicici</strong>.</li>

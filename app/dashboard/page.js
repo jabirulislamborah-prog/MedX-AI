@@ -164,6 +164,58 @@ export default async function DashboardPage() {
           <SamplePackCard style={{ marginBottom: 24 }} />
         ) : null}
 
+        {/* ── FMGE PASS LINE ── */}
+        {coach?.passPlan && (!coach.examTarget || coach.examTarget === 'FMGE') && (() => {
+          const plan = coach.passPlan
+          if (!plan.hasData) {
+            return (
+              <div className="card" style={{marginBottom:24,padding:'20px 24px',border:'1px solid rgba(108,92,231,0.35)'}}>
+                <h2 style={{fontSize:'1.1rem',margin:'0 0 6px',fontFamily:"'Space Grotesk',sans-serif"}}>Your FMGE pass line</h2>
+                <p style={{color:'#94A3B8',fontSize:'0.9rem',margin:'0 0 14px'}}>Answer some questions and MedDrill estimates your score against the 150/300 pass mark, then shows which subjects add the most marks for you.</p>
+                <Link href="/fmge/mock" className="btn btn-primary">Take a timed mock</Link>
+              </div>
+            )
+          }
+          const good = plan.passChance >= 70
+          const colour = good ? '#00D2A0' : plan.passChance >= 40 ? '#F59E0B' : '#F87171'
+          return (
+            <div className="card" style={{marginBottom:24,padding:'20px 24px',border:`1px solid ${colour}55`}}>
+              <div style={{display:'flex',justifyContent:'space-between',alignItems:'baseline',flexWrap:'wrap',gap:8,marginBottom:10}}>
+                <h2 style={{fontSize:'1.1rem',margin:0,fontFamily:"'Space Grotesk',sans-serif"}}>Your FMGE pass line</h2>
+                <span style={{color:'#64748B',fontSize:'0.8rem'}}>{plan.hasData ? `From your ${plan.answered} answers` : 'No answers yet'}</span>
+              </div>
+              <div style={{display:'flex',alignItems:'baseline',gap:12,flexWrap:'wrap'}}>
+                <span style={{fontSize:'2.2rem',fontWeight:700,color:colour}}>{plan.passChance}%</span>
+                <span style={{color:'#CBD5E1'}}>chance of passing if the exam were today</span>
+              </div>
+              <div style={{position:'relative',height:10,background:'#1E293B',borderRadius:6,margin:'14px 0 6px'}}>
+                <div style={{width:`${Math.min(100, plan.expectedScore / 3)}%`,height:'100%',background:colour,borderRadius:6}} />
+                <div title="Pass mark: 150" style={{position:'absolute',left:'50%',top:-4,bottom:-4,width:2,background:'#F8FAFC'}} />
+              </div>
+              <div style={{color:'#94A3B8',fontSize:'0.85rem',marginBottom:14}}>
+                Estimated {plan.expectedScore}/300 · pass mark 150{plan.marksToPass > 0 ? ` · ${plan.marksToPass} marks to go` : ' · above the line'}
+              </div>
+              {plan.focus.length > 0 && (
+                <>
+                  <div style={{fontSize:'0.8rem',color:'#94A3B8',textTransform:'uppercase',letterSpacing:'0.05em',marginBottom:6}}>Where your next marks are</div>
+                  <div style={{display:'flex',flexDirection:'column',gap:6,marginBottom:14}}>
+                    {plan.focus.map((f) => (
+                      <div key={f.subject} style={{display:'flex',justifyContent:'space-between',gap:12,fontSize:'0.9rem'}}>
+                        <span>{f.subject} <span style={{color:'#64748B'}}>({f.marks} marks in the paper{f.practised ? `, you score ~${f.accuracy}%` : ', barely practised'})</span></span>
+                        <span style={{color:colour,fontWeight:600,whiteSpace:'nowrap'}}>up to +{Math.round(f.gainable)}</span>
+                      </div>
+                    ))}
+                  </div>
+                </>
+              )}
+              {plan.coverage < 50 && (
+                <p style={{color:'#64748B',fontSize:'0.8rem',margin:'0 0 12px'}}>Rough estimate: you have enough answers in subjects worth {plan.coverage}% of the paper. Subjects you haven&apos;t practised count at a typical candidate&apos;s level. A timed mock sharpens it fastest.</p>
+              )}
+              <Link href="/fmge/mock" className="btn btn-primary" style={{whiteSpace:'nowrap'}}>Take a timed mock</Link>
+            </div>
+          )
+        })()}
+
         {/* ── DRILLY COACH: study this first + sprint ── */}
         {coach && (
           <div style={{marginBottom:24}}>

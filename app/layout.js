@@ -21,6 +21,13 @@ export const metadata = {
   description: 'FMGE previous-year questions, timed mocks, flashcards and study tools built from your own notes.',
   keywords: 'FMGE, FMGE previous year questions, FMGE mock test, NEET-PG, flashcards, medical quiz',
   applicationName: 'MedDrill',
+  openGraph: {
+    title: 'MedDrill: FMGE practice, free beta',
+    description: 'Timed FMGE mocks, a pass-line estimate against the 150/300 mark, and study tools built from your own notes.',
+    siteName: 'MedDrill',
+    type: 'website',
+    images: [{ url: '/icons/icon-512.png', width: 512, height: 512 }],
+  },
   appleWebApp: {
     capable: true,
     title: 'MedDrill',

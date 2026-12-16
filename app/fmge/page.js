@@ -6,7 +6,7 @@ import { FMGE_POOL, FMGE_SUBJECTS } from '@/lib/fmge/bank'
 import { PAPER_SIZE } from '@/lib/fmge/paper'
 
 export const metadata = {
-  title: 'FMGE Prep | MedX AI',
+  title: 'FMGE Prep | MedDrill',
   description: 'FMGE mock exams, PYQ practice and the problems that trip up foreign medical graduates.',
 }
 

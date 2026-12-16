@@ -114,7 +114,7 @@ export default function LandingPage() {
             See How It Works ↓
           </Link>
         </div>
-        <p style={{fontSize:'0.8rem',color:'rgba(107,100,144,0.8)',marginBottom:60}}>See the pricing page for plan details and payment availability.</p>
+        <p style={{fontSize:'0.85rem',color:'rgba(107,100,144,0.95)',marginBottom:60}}>FMGE Exam Pass: ₹999 for the first 50 students, then ₹1,500, valid until the next official FMGE. <Link href="/pricing" style={{textDecoration:'underline'}}>See the pricing page.</Link></p>
 
         {/* Hero Product Screenshot */}
         <div style={{

@@ -45,6 +45,7 @@ export async function proxy(request) {
     '/auth/callback',
     '/api/auth',
     '/api/health',
+    '/api/fmge/exam-date',
     '/api/paypal',
     '/api/razorpay',
     '/pricing',

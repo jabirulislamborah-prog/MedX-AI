@@ -16,7 +16,7 @@ export default function SupportPage() {
         <p style={{ color: '#CBD5E1', marginTop: 12, lineHeight: 1.75 }}>
           {supportEmail
             ? <>For account or study-tool help, email <a href={`mailto:${supportEmail}`} style={{ color: '#60A5FA' }}>{supportEmail}</a>. Please do not include passwords, payment-card details, or patient information in a support request.</>
-            : 'A support email has not been configured for this deployment. The app is not ready to offer public support yet. Configure NEXT_PUBLIC_SUPPORT_EMAIL in the hosting environment before launch.'}
+            : 'Email support is opening soon. If you paid for the FMGE Exam Pass, put your MedDrill account email in the UPI payment note. Accounts are upgraded within 24 hours.'}
         </p>
         <p style={{ color: '#CBD5E1', marginTop: 20, lineHeight: 1.75 }}>
           MedDrill is for medical education only. Do not send patient records or identifiable health information through support.
